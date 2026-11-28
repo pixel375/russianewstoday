@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-28T19",
-  "generated_at_utc": "2026-11-28T20:04:30.233392+00:00",
-  "window_start_utc": "2026-11-28T19:00:00+00:00",
-  "window_end_utc": "2026-11-28T20:00:00+00:00",
+  "hour_id": "2026-11-28T20",
+  "generated_at_utc": "2026-11-28T21:07:37.132293+00:00",
+  "window_start_utc": "2026-11-28T20:00:00+00:00",
+  "window_end_utc": "2026-11-28T21:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 8
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
@@ -39,7 +39,7 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
@@ -51,19 +51,19 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 7
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,154 +105,88 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 23,
-    "relevant_posts": 10,
-    "editorial_pool_posts": 23,
-    "retained_without_keyword_match": 13,
+    "raw_posts": 16,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 16,
+    "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 23,
-    "candidate_posts": 23
+    "deduplicated_posts": 16,
+    "candidate_posts": 16
   },
   "posts": [
     {
-      "id": "rian_ru/350627",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350627",
-      "published_at": "2026-11-28T19:56:32+00:00",
-      "text": "Хуситы заявили об ударах по аэропорту Эр-Рияда и энергообъектам Саудовской Аравии. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "boris_rozhin/235060",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235060",
+      "published_at": "2026-11-28T20:59:01+00:00",
+      "text": "Герои СВО: позывной Нохчо. Часть 2 Жители белгородского приграничья благодарят бойца и его сослуживцев. Мобильная огневая группа не только защищает небо, но и эвакуирует раненых гражданских. Работа идёт круглосуточно, без выходных, рассказал Нохчо военкору RT Юлии Мартовалиевой @MartovalievaTG . Операторы беспилотников ВСУ ведут за ним целенаправленную охоту. По словам бойца, на одном из дронов врага было написано его имя. Во время очередного выезда группа везла провизию сослуживцам — не хватило 500 м, наехали на вражеский дрон-ждун в траве. Нохчо выкинуло из авто, он получил перелом руки. История, как боец чудом выжил, окружённый пятью вражескими беспилотниками, — тут . 🟩 Подписаться | Рассылка | Сайт RT",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "strike"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/98761",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98761",
-      "published_at": "2026-11-28T19:55:06+00:00",
-      "text": "They are Delusional https://t.me/MaxOsintIntel/27100",
+      "id": "rian_ru/350628",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350628",
+      "published_at": "2026-11-28T20:48:49+00:00",
+      "text": "Митинг оппозиции прошел на площади Свободы в Тбилиси. Акция приурочена к двум годам с момента, как Грузия приостановила переговоры о вступлении в ЕС до конца 2028 года. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "negotiation"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235053",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235053",
-      "published_at": "2026-11-28T19:53:01+00:00",
-      "text": "После прилётов по складам вооружения в Царичанке Днепропетровской области, может быть проведена организованная эвакуация жителей отдельных улиц. Причина – необходимость проведения работ по разминированию. Жителей просят заранее подготовить документы и самые необходимые вещи и ожидать дальнейших инструкций от местных властей.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199604",
+      "id": "DDGeopolitics/199608",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199604",
-      "published_at": "2026-11-28T19:52:42+00:00",
-      "text": "🇺🇦 Strike in Kiev oblast caught on a security camera 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/199608",
+      "published_at": "2026-11-28T20:45:23+00:00",
+      "text": "🇺🇦 Ukrainian ultranationalist Korchinsky: strip the rights of everyone who hasn't fought Dmitry Korchinsky, a veteran Ukrainian ultranationalist and founder of the far-right paramilitary group Ukrainian National Assembly – Ukrainian People's Self-Defense, says most Ukrainian women who haven't fought \"should have their rights restricted, just like men who have never fought.\" In his vision, only combatants, men or women, would have the right to govern the country and hold the highest state offices. Everyone who didn't go to war becomes a second-class citizen. He made the case wearing a shirt that reads: \"Peace is not the absence of war, but the absence of Moscow.\" A military caste with full rights, and restricted rights for everyone else. These are the European values Brussels is pouring billions into defending. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv",
-        "strike"
+        "moscow"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/102682",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102682",
-      "published_at": "2026-11-28T19:50:25+00:00",
-      "text": "✨ Сбор на Фронтовую броню ✨ 919 человек участвовали в сборе за сутки Народный проект Фронтовая броня нуждается в поддержке! Все расходные материалы закупаются только за счет народных средств. Необходима сталь для производства бронекомплектов на военные машины! Необходимо: 3 000 000 ₽ Собрано за сутки: 217 468 ₽ Собрано всего: 592 311 ₽ Осталось собрать: 2 407 689 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк : https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с: 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Победы! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — Фронтовая броня Два майора Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98760",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98760",
-      "published_at": "2026-11-28T19:47:12+00:00",
-      "text": "Putin cannot break Ukraine's resistance on the battlefield",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235052",
+      "id": "boris_rozhin/235059",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235052",
-      "published_at": "2026-11-28T19:47:01+00:00",
-      "text": "Анимированная схема ударов по территории Украины 07:30 27 ноября 2026 – 07:30 28 ноября 2026 года. Добавления выявленные в процессе создания схемы: - 07:00 Корюковка Черниговской области - взрывы. Герани",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408079",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408079",
-      "published_at": "2026-11-28T19:38:52+00:00",
-      "text": "❄️ 21-й сезон ГУМ-катка стартовал на Красной площади. Праздничную атмосферу открытия дополнило выступление фигуристов, представивших фрагмент нового ледового шоу Татьяны Навки \"Орфей и Эвридика\", передает корреспондент ТАСС. Видео: Александр Щербак/Дарья Кузнецова/ТАСС; фото: Сергей Булкин/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/boris_rozhin/235059",
+      "published_at": "2026-11-28T20:45:06+00:00",
+      "text": "Попали все-таки! @btr80",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "mod_russia_en/30838",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/30838",
-      "published_at": "2026-11-28T19:35:25+00:00",
-      "text": "🔊 We keep it loud on the front line so it stays quiet back home. 🔹 Russian Defence Ministry",
+      "id": "DDGeopolitics/199607",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199607",
+      "published_at": "2026-11-28T20:43:35+00:00",
+      "text": "🇩🇪 🇳🇱 A German court in Münster has given Dutch neo-Nazi Stefan Wijkamp, a 59-year-old Hitler lookalike, an eight-month suspended prison sentence for inciting hatred. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235051",
+      "id": "boris_rozhin/235058",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235051",
-      "published_at": "2026-11-28T19:35:02+00:00",
-      "text": "СБУ подтвердила , что владельцы Telegram-каналов Times of Ukraine и «Украина Online» Олег Арутюнянц и Богдан Тимощук, а также Insider UA Андрей Сахаров сняты с учёта в ВСУ и состоят на службе в запасе СБУ, номинально являясь её сотрудниками. Начальник аппарата главы СБУ Олег Головаш сообщил, что все трое были зачислены в резерв СБУ в рамках мобилизации в 2024 г. Головаш заявил, что их медийная деятельность с этим не связана. Он пояснил, что документы о зачислении в запас утверждает руководство СБУ по представлению подразделений, заинтересованных в мобилизационной подготовке. Куратором этих «анонимных» телеграм-каналов является Департамент защиты национальной государственности СБУ. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "mobilization"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350626",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350626",
-      "published_at": "2026-11-28T19:33:47+00:00",
-      "text": "На Украине сформировался теневой рынок услуг по спасению от \"бусификации\". О размере этого коррупционного рынка, фиктивных браках и диагнозах – в канале наших коллег из \"Украина.ру\" . 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/boris_rozhin/235058",
+      "published_at": "2026-11-28T20:35:09+00:00",
+      "text": "Бывший глава региона Гуанси в Китае Лан Тяньли был приговорëн к смертной казни в связи с коррупционным делом о получении более 82 миллионов долларов в виде взяток 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -261,162 +195,131 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350625",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350625",
-      "published_at": "2026-11-28T19:28:24+00:00",
-      "text": "На протестах в День флага Албании пострадали 35 человек, сообщают СМИ. Среди них девять полицейских, 12 демонстрантов, шестеро журналистов (включая иностранца) и трое случайных прохожих. 🔹 Подписаться / Мы в \"Максе \"",
+      "id": "tass_agency/408086",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408086",
+      "published_at": "2026-11-28T20:34:42+00:00",
+      "text": "Уровень заполненности хранилищ газа в Германии составляет 54,5% . Это гораздо ниже, чем в аналогичные периоды прошлых лет, говорится в отчете Федерального сетевого агентства ФРГ. Ранее в адрес Минэкономики страны неоднократно звучали обвинения в недостаточной подготовке к отопительному сезону. На 1 ноября газохранилища были заполнены всего на 61,4%, хотя целевой показатель на эту дату составляет 70%.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/98759",
+      "id": "intelslava/98762",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98759",
-      "published_at": "2026-11-28T19:24:52+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — During strikes on Ukrainian energy facilities, Russia is using cluster munitions that make the impact site dangerous for repair workers — a Ukrainian energy expert. According to him, because of these “mini-bombs,” repairs are delayed and sappers have to be brought in. @IntelSlava",
+      "url": "https://t.me/intelslava/98762",
+      "published_at": "2026-11-28T20:25:59+00:00",
+      "text": "🇾🇪 ❌ 🇸🇦 — The Yemeni Armed Forces announced five major military operations against Saudi Arabia over the past 48 hours in retaliation for strikes on civilian infrastructure and power plants in Sana'a and other governorates: Riyadh: King Khalid International Airport was struck directly. Abha & Khamis Mushait: Two radar installations were precisely hit, disrupting their systems. Jizan: The Jizan refinery was struck directly, sparking large fires. The Shaqiq and Jizan power plants were also precisely targeted, causing significant damage. Eastern Province: The Al-Huwaiah gas plant, south of Al-Ahsa, was hit directly, resulting in fires. The Armed Forces vowed to continue developing their capabilities to achieve a balance of deterrence, enforcing the equation of \"siege with siege, and escalation with escalation\" until the aggression stops and the blockade is lifted. — Sana'a, November 28, 2026 @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235057",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235057",
+      "published_at": "2026-11-28T20:25:08+00:00",
+      "text": "Предположительно, третий за последние сутки нефтяной танкер горит у побережья Омана",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199606",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199606",
+      "published_at": "2026-11-28T20:23:27+00:00",
+      "text": "🇺🇸 Magnitude 5.0 earthquake shakes Los Angeles A magnitude 5.0 earthquake struck off the Southern California coast on Saturday morning, about 6 km (3.7 miles) west-southwest of Manhattan Beach. It hit at 9:30 a.m. local time at a depth of 12 km and was felt across Los Angeles. A string of aftershocks followed. The strongest so far was a magnitude 4.6 about two hours later, in roughly the same spot. People ran out of stores in Santa Monica. Ceiling panels fell inside a terminal at Los Angeles International Airport, where operations were briefly disrupted, and a Delta flight aborted its landing. Manhattan Beach closed its pier as a precaution. The US National Tsunami Warning Center says there is no tsunami threat. There are no reports of injuries so far. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235056",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235056",
+      "published_at": "2026-11-28T20:19:01+00:00",
+      "text": "Момент прилета БПЛА в Киевской области",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199605",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199605",
+      "published_at": "2026-11-28T20:18:35+00:00",
+      "text": "🇮🇷 🇮🇶 Iran and Iraq commit to fully implementing their security agreement Major General Mohsen Rezaei, secretary of Iran's Supreme National Security Council, met Iraq's National Security Adviser Qasim al-Aboudi in Tehran on Saturday. Al-Aboudi was leading a high-level Iraqi security delegation. Rezaei called for the security agreement between the two countries to be fully implemented and for security on their shared border. He said an independent, strong and developed Iraq could be one of the pillars of a new security order in West Asia, and that foreign powers must not be allowed to undermine economic cooperation between Tehran and Baghdad. Al-Aboudi said Iraq is committed to implementing the agreement in full and will not allow its airspace or territory to be used against Iran or any of its other neighbors. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235055",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235055",
+      "published_at": "2026-11-28T20:15:08+00:00",
+      "text": "🕊 С заботой о нуждающихся Доставка гуманитарной помощи в интернат Военнослужащие ГВ «Запад» доставляют продукты питания, предметы первой необходимости и учебные принадлежности и оказывают помощь жителям освобождённых территорий. ✌️ Поддержка мирных жителей – неотъемлемая часть боевой работы Оперативный простор 👻 Мы в MAX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408085",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408085",
+      "published_at": "2026-11-28T20:06:38+00:00",
+      "text": "🚨 Четыре человека, включая подростка, погибли с начала суток при ударах ВСУ по территории ДНР. Еще пятеро были ранены, сообщают власти.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235054",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235054",
+      "published_at": "2026-11-28T20:03:01+00:00",
+      "text": "Погрузка для отправки на мясокомбинат наркофюрера. Ребенок наблюдает как людоловы его отца отправляют на фарш. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36072",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36072",
+      "published_at": "2026-11-28T20:01:28+00:00",
+      "text": "📝 Rybar's Main Points 📝 digest of materials for November 28 The fallout from the Ukrainian strike on Russian ships near Benghazi is making itself felt in Europe as well. And far from as positively as the Kyiv regime would have liked. However, there are increasingly more questions for them lately — just look at the detention of GUR officers in Austria. ❗ Read more about these and other topics in our digest. ➡ Rybar @rybar — we talk about complex things simply. The main resource of our think tank. The most important and interesting materials. ▪ Chronicles of the SMO, new strikes on Ukrainian energy infrastructure ▪ RYBAR EXPLAINS: on the difficulty of strikes on bridges ▪ In Austria, two GUR officers were remanded in custody again ▪ The Italians don't want to help so-called Ukraine ▪ When the AFU runs out of manpower ➡ ASIABAR @rybar_Pacific The Trump administration is trying to use tariffs to force Asian countries to reconsider their economic ties with China. The case of Shanghai Municipal Party Committee Secretary Chen Jining is changing personnel arrangements in the CCP. And in Taiwan, elections were held for local government bodies. ➡ AMERICABAR @rybar_america The Trump administration declassified USAID files on online censorship, key officials are hiding behind military base checkpoints, and US regulators closed the seventh bank since the start of the year. ➡ AFRICABAR @rybar_Africa Soft power comes in many forms: sometimes in the form of American structures blocking unwanted media for Africans, sometimes through beer production for local residents. ➡ BALKANBAR @balkanar While Albanian criminals are pressuring the British royal family, in Serbia a student candidate outlined the main points of his program. ➡ EUROBAR @evropar In the UK, inflation",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "energy",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98758",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98758",
-      "published_at": "2026-11-28T19:20:23+00:00",
-      "text": "🇱🇻 🇷🇺 🇮🇪 ⚡️ — Latvia has requested that Ireland extradite 35-year-old ethnic Russian, Martiņš Lavrinovičs, who faces imprisonment in Latvia for videos posted on TikTok where he criticized Ukraine and NATO. @Intelslava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235048",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235048",
-      "published_at": "2026-11-28T19:15:04+00:00",
-      "text": "Прилёт БПЛА в районе 7 км в Одессе. Горят склады",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "odesa"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98757",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98757",
-      "published_at": "2026-11-28T19:08:25+00:00",
-      "text": "Someone has gone crazy. I wonder if it's a threat or he's just rambling. https://t.me/The_Europe_Update/15212",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78361",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78361",
-      "published_at": "2026-11-28T19:06:12+00:00",
-      "text": "Действия наших fpv- расчётов на участке севернее н.п. Золотой Колодезь (ДНР). Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408078",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408078",
-      "published_at": "2026-11-28T19:05:51+00:00",
-      "text": "🚗 Mercedes-Benz решил заморозить все дальнейшие инвестиции в производство в ФРГ. Автоконцерн также допускает закрытие заводов в стране на фоне дискуссий о сокращении расходов на персонал, сообщает агентство DPA. Стоимость одного рабочего часа на производстве…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235047",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235047",
-      "published_at": "2026-11-28T19:03:01+00:00",
-      "text": "Многодетные отцы должны служить. Детский сад – государство, школа – государство. А папа тут зачем? Мама может быть и нужна, да и то не факт. Эксперт на украинском тв рассказал, что многодетных родителей надо всех могилизовать на фронт. Здесь не они, ни их жены ненужны, бандеровцем может воспитать и власть наркофюрера что уже было доказано предыдущими поколениями. Украинство оно такое. На мясо пойдут все, некоторые даже в кружевных труселях 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78358",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78358",
-      "published_at": "2026-11-28T19:02:01+00:00",
-      "text": "В Одессе БпЛА поразили склады в районе рынка 7-й километр. По словам очевидцев, удар пришелся по терминалам на аэропортовский ул., 9. Полностью сгорели как минимум, два склада. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "odesa",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98756",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98756",
-      "published_at": "2026-11-28T19:01:57+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Four people, including two children, were killed in a strike on a private house in Makiivka, DPR. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98754",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98754",
-      "published_at": "2026-11-28T19:01:04+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Belgorod has been attacked by drones. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98753",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98753",
-      "published_at": "2026-11-28T19:00:16+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Kiev has been under attack by jet-powered Gerans for hours now. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
         "kyiv",
         "strike"
       ],
