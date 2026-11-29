@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-29T18",
-  "generated_at_utc": "2026-11-29T19:00:46.557904+00:00",
-  "window_start_utc": "2026-11-29T18:00:00+00:00",
-  "window_end_utc": "2026-11-29T19:00:00+00:00",
+  "hour_id": "2026-11-29T19",
+  "generated_at_utc": "2026-11-29T20:02:54.820233+00:00",
+  "window_start_utc": "2026-11-29T19:00:00+00:00",
+  "window_end_utc": "2026-11-29T20:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -39,19 +39,19 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -99,355 +99,278 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 25,
-    "relevant_posts": 9,
-    "editorial_pool_posts": 25,
+    "raw_posts": 20,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 20,
     "retained_without_keyword_match": 16,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 25,
-    "candidate_posts": 25
+    "deduplicated_posts": 20,
+    "candidate_posts": 20
   },
   "posts": [
     {
-      "id": "rian_ru/350681",
+      "id": "dva_majors/102728",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102728",
+      "published_at": "2026-11-29T19:59:01+00:00",
+      "text": "Пашинян объявил о полном выводе русских пограничников из Армении Он заявил о завершении присутствия подразделений пограничных органов ФСБ России. По его словам, это произойдёт в рамках укрепления суверенитета страны. «Мы благодарны российским пограничникам…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19887",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19887",
+      "published_at": "2026-11-29T19:57:11+00:00",
+      "text": "JUST IN: 🇪🇸 Early polls indicate Pedro Sánchez is on track to lose his position as Spain's Prime Minister. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350683",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350681",
-      "published_at": "2026-11-29T18:59:18+00:00",
-      "text": "Проекты USAID на самом деле являлись схемами по отмыванию денег и хищению средств, заявил Маск. Он также обвинил агентство в причастности к пандемии коронавируса. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408174",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408174",
-      "published_at": "2026-11-29T18:59:02+00:00",
-      "text": "Россия хочет мира, и Путин открыт к переговорам по урегулированию, открыт к контактам в том числе с европейцами, заявил Песков телеканалу \"Первый информационный\". По его словам, европейцы сказали, что не хотят разговаривать с РФ в двустороннем формате и готовы…",
+      "url": "https://t.me/rian_ru/350683",
+      "published_at": "2026-11-29T19:49:05+00:00",
+      "text": "Rheinmetall приступил к разработке бюджетных крылатых ракет, сообщает Handelsblatt. Их дальность составит от 500 до 1,5 тысячи километров. Испытания пройдут в 2027 году, утверждает глава концерна Армин Паппергер. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "negotiation"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235161",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235161",
-      "published_at": "2026-11-29T18:57:13+00:00",
-      "text": "В Виннице идут очередные прилёты по объектам",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117659",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117659",
-      "published_at": "2026-11-29T18:51:01+00:00",
-      "text": "Уничтожение бронированной техники противника на Дружковском направлении в ДНР. К слову, наша артиллерия громит врага за Алексеево-Дружковкой и в самой Дружковке. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199690",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199690",
-      "published_at": "2026-11-29T18:42:54+00:00",
-      "text": "🇷🇺 🇪🇺 Russian hackers reportedly obtain personal data on more than 1,500 European diplomats from Kaka kallas department Mash reports. According to the publication, the cyberattack was carried out by hacking groups PalachPro and Desinformador Ruso and took just eight days to execute. The alleged breach began with a classic honeytrap operation. One European diplomat was reportedly targeted by a fake Ukrainian woman named Oksana, who spent around a week building a relationship with him before sending intimate photographs. However, one of the images allegedly contained a malicious file. When the diplomat opened it, he inadvertently gave the hackers access to his work computer. According to Mash, the hackers subsequently obtained a database containing information on more than 1,500 employees of the European External Action Service, including passport details, dates and places of birth, home addresses, telephone numbers, email addresses and information about family members. Mash claims the operation was retaliation for Kaja Kallas’s reported suggestion that Russian databases be hacked to obtain information that could be used to impose visa restrictions on Russian military personnel. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408173",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408173",
-      "published_at": "2026-11-29T18:42:50+00:00",
-      "text": "Международная федерация плавания приняла решение перенести из Канады два турнира из-за позиции правительства страны не выдавать визы российским спортсменам. Об этом сообщила пресс-служба организации. В Канаде должны были пройти этапы Кубка мира по прыжкам…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235160",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235160",
-      "published_at": "2026-11-29T18:40:14+00:00",
-      "text": "Как проехать относительно безопасно трассу Новороссия Р-280 - полный разбор по всем вопросам (опасные участки, фары, топливо, МОГ, шины, что делать при атаках) \" Опасно ли ехать по сухопутке \" - главные вопросы и ответы .",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38703",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38703",
-      "published_at": "2026-11-29T18:31:18+00:00",
-      "text": "Мы начинаем наш стрим с Семёном Пеговым и Пашей Чуприной о донорах на Донбасе! Паша Чуприна – почётный донор ДНР, уже 400 раз сдавал кровь на 156 литров(!). Мы поговорим о специфике и важности донорства на войне. Подключайтесь к трансляции ВКонтакте, лайкайте и задавайте вопросы. Видео-трансляция 👉🏻 ЗДЕСЬ @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117658",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117658",
-      "published_at": "2026-11-29T18:28:38+00:00",
-      "text": "Россия хочет мира, Путин открыт для контактов по урегулированию, в том числе с европейцами, заявил Песков. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350680",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350680",
-      "published_at": "2026-11-29T18:26:36+00:00",
-      "text": "Россия хочет мира, Путин открыт для контактов по урегулированию, в том числе с европейцами, заявил Песков. Что еще он сказал: 🔹 Европейцы хотят не способствовать разрешению конфликта, а наоборот, сохранять его причины, заявляя о планах ввести контингент 🔹 Москва хотела бы сначала понять позицию ЕС по урегулированию, прежде чем расширять трехсторонний формат переговоров 🔹 Россия продолжает контакты с США по урегулированию на Украине 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408172",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408172",
-      "published_at": "2026-11-29T18:26:05+00:00",
-      "text": "Почва для переговоров с Украиной есть всегда, Россия открыта к ним, сообщил Песков. Главное из его заявлений: ▪️ Никакой конкретики от ЕС на фоне предложений Путина о визите в Москву не было; ▪️ Россия открыта и готова к контактам с Европой; ▪️ Определенные…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199689",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199689",
-      "published_at": "2026-11-29T18:24:53+00:00",
-      "text": "🇺🇸 ⚽️ The FIFA Peace Prize, established for Trump, may be canceled The FIFA Peace Prize, whose first and only laureate to date is Donald Trump, may be abolished or renamed. This is reported by The New York Times, citing senior football officials. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235159",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235159",
-      "published_at": "2026-11-29T18:21:01+00:00",
-      "text": "Представитель КСИР заявил, что США покидают Ближний Восток, перебрасывая свои силы в Африку, и в настоящее время строят военные базы в таких странах, как Кения.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36101",
+      "id": "rybar_in_english/36102",
       "channel": "rybar_in_english",
       "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36101",
-      "published_at": "2026-11-29T18:18:20+00:00",
-      "text": "📝 Zombie cities 📝 Western media is discussing again how Ukraine, for the first time in its post-Soviet history, has run out of steel. The Financial Times warns that industrial cities in Dnipropetrovsk Region and Zaporizhia Region could turn into \"zombie cities\" due to Russian strikes. This is a clear illustration of how \"urban warfare\" works. 🔻 What the publication says ▪️ Since August, dozens of ballistic missiles have struck four remaining major metallurgical plants: two belong to Metinvest, one to Interpipe, and another to ArcelorMittal. According to FT, 23 workers died at the plants. ▪️ ArcelorMittal's Kryvyi Rih Steel plant operated for 92 years and never completely shut down. After strikes on two operating blast furnaces, which plant head Mauro Longobardo called the \"heart of production,\" the company began a \"cold shutdown\" in October. Restart will be considered only \"after the end of hostilities.\" ▪️ Even before this, since 2022, the plant's workforce shrank from 27,000 to 16,000 people, and steel output fell from 4.9 million to 1.7 million tons. The Dnipro plant remained idle as of mid-November. ▪️ Berlin Economics analyst Yigit Tahmisoglu says that previously the question was whether Ukrainian steelmakers could remain profitable, but now it's whether they can work at all. 🖍 The key point in the article is not production figures, but consequences. GMK Center head Stanislav Zinchenko notes that metallurgy is concentrated in the south and east, where there are almost no other sources of income. Cascading closures could force people to leave , and cities will turn into \"zombies.\" Even ArcelorMittal, which denies leaving so-called Ukraine, admits: after a year of downtime, major investments will be needed to restart, and the most skilled workers will find jobs elsewhere during that time. 🚩 This is exactly what we wrote about when analyzing the long-term effect of \"urban warfare.\" A plant that sits idle for a year turns from an asset into a burden . There is no point in restoring it when demand has collapsed, logistics and electricity have become many times more expensive, and workers have scattered. Without metallurgy, Kryvyi Rih, Dnipro, and Zaporizhia lose not just enterprises, but their reason for existence, and the population leaves for places where there is work, taking the mobilization resource with them. 📌 Every closed plant is minus export revenue, taxes, and jobs, and all of this falls on the shoulders of Western sponsors. The more \"zombie cities,\" the more expensive it becomes to maintain so-called Ukraine and the less desire Europeans have to pay for its reconstruction even after a \"freeze.\" This means stronger arguments for those in the EU who demand an end to this endless flow of money. #Germany #Russia #Ukraine #economy ✉",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "mobilization",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/rian_ru/350677"
-      ]
-    },
-    {
-      "id": "DDGeopolitics/199687",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199687",
-      "published_at": "2026-11-29T18:13:41+00:00",
-      "text": "🇪🇺 Europe finally united... 🔴 @DDGeopolitics",
+      "url": "https://t.me/rybar_in_english/36102",
+      "published_at": "2026-11-29T19:40:43+00:00",
+      "text": "Fwd from @ 📝 Consistently bad 📝 On Albania's 114th independence anniversary, November 28 , the streets of Tirana became a battlefield between protesters and police for nearly ten hours. Familiar protest tactics came into play — Molotov cocktails and pyrotechnics on one side, and tear gas with water cannons on the other. According to the Health Ministry, by nightfall 47 people sought medical assistance, including police officers, journalists and bystanders, with another 16 taken into police custody. 🖍 Protests against Edi Rama have been ongoing for over six months, and just two days before the \"holiday,\" students who joined the movement in the fall announced the creation of their own political party. 📌 Judging by the dynamics of events, activists in the streets are not prepared to wait for scheduled elections in 2029 to force the prime minister's resignation. #Albania #protests 💣 @balkanar — chronicle of Europe's powder keg 💸 Support us Original msg",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199686",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199686",
-      "published_at": "2026-11-29T18:12:50+00:00",
-      "text": "🇬🇧 Britons could be forced to pay the TV licence fee just for subscribing to Netflix and other streaming services. Subscribers to Netflix, Amazon Prime Video and Disney+ could be required to pay the £180 annual TV licence fee, even if they never watch live television or BBC programmes, according to The Times. YouTube and social media platforms would reportedly be exempt from the proposed charge. The reform is intended to secure funding for the BBC amid a declining number of TV licence fee payers. The Times reports that the proposals could be announced before Christmas, although any changes would not come into force before 2028. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98811",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98811",
-      "published_at": "2026-11-29T18:12:33+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Objective footage showing Russian Aerospace Forces (VKS) strikes against a concentration of Ukrainian personnel in Dnipropetrovsk Oblast. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199685",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199685",
-      "published_at": "2026-11-29T18:09:25+00:00",
-      "text": "🇩🇰 🇺🇦 Denmark tightens residence rules for Ukrainian refugees. The Danish Parliament has passed legislation restricting the issuance of temporary residence permits to Ukrainian refugees from regions less affected by the war. The legislation also removes a number of special provisions previously granted to Ukrainian refugees, bringing their rights and obligations closer to those applying to other foreign nationals. Under the new rules, Ukrainians will be required to participate in mandatory work-related activities and employment programmes for up to 37 hours per week. Special provisions allowing education in Ukrainian and English, as well as distance learning, will also be abolished. The bill was supported by 100 MPs, while 11 voted against it. Some provisions will enter into force on 1 December 2026 , with the remaining changes taking effect on 1 January 2027 . 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199684",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199684",
-      "published_at": "2026-11-29T18:04:58+00:00",
-      "text": "🇬🇧 🇺🇦 When your propaganda backfires and you accidentally report that Ukrainian soldiers are pedos. Just British things... 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199683",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199683",
-      "published_at": "2026-11-29T18:04:57+00:00",
-      "text": "🇺🇦 Preliminary reports indicate that the “Fort” plant in Vinnitsa was hit by Geran drones. The plant is a state scientific and production complex in Vinnitsa that develops and manufactures small arms, ammunition, special equipment and gear. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235158",
+      "id": "boris_rozhin/235165",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235158",
-      "published_at": "2026-11-29T18:04:52+00:00",
-      "text": "Утром 29 ноября в 08:20 с использованием реактивного БПЛА «Герань-5» был нанесен удар по складским помещениям на территории центрального рынка в г. Фастов Киевской области. В результате нанесения удара цель была поражена. На месте нанесения удара зафиксировано возникновение пожара и разрушения складских помещений. На видео – результаты нанесения удара. @geran_gerbera",
+      "url": "https://t.me/boris_rozhin/235165",
+      "published_at": "2026-11-29T19:40:15+00:00",
+      "text": "В Турции разбился и сдетонировал украинский ударный БПЛА FP-1. Ночью 29 ноября аппарат упал на чайной плантации в уезде Чайели, что на черноморском побережье. Сапёры установили: обломки принадлежат украинской компании Fire Point. Люди не пострадали, однако ударной волной в соседнем доме выбило стекло. @geranium_chronicles",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "kyiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117657",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117657",
-      "published_at": "2026-11-29T18:04:18+00:00",
-      "text": "Регулировать энергосистему ДНР будут при помощи создаваемого межведомственного ситуационного центра, сообщил Денис Пушилин. ✔️ Уже разработан ряд комбинированных подходов для стабилизации ситуации в энергетике, в том числе по отключению абонентов, работы рекламных экранов и уличного освещения. ✔️ В случае нехватки мощности в ночное время в приоритете будет подача электроэнергии котельным для сохранения тепла, следует из разъяснения главы региона. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199682",
+      "id": "DDGeopolitics/199693",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199682",
-      "published_at": "2026-11-29T18:02:39+00:00",
-      "text": "🇷🇺 This find is more than 35,000 years old. In Yakutia, Russia, the carcass of an ancient wolverine was discovered in an almost perfect state of preservation, with its fur and internal organs intact. Scientists have already determined that it was a young male. He died of exhaustion, probably after getting trapped. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/199693",
+      "published_at": "2026-11-29T19:39:38+00:00",
+      "text": "🇪🇸 Polls have closed in Spain. RTVE's Sigma Dos poll has Alberto Núñez Feijóo's People's Party first with 32.2% and 129–134 seats. Pedro Sánchez's Socialists come second with 28.8% and 119–124 seats. Santiago Abascal's Vox takes 16.2% and 44–48 seats, up from 33 in 2023. Together, PP and Vox reach 173–182 seats. The threshold for a majority in Congress is 176, and RTVE says the two parties would clear it. Feijóo can't govern alone, so he will need Vox. That would bring Vox into a national government for the first time. For Sánchez, the snap election he called after losing the housing vote in October could end his eight years in office. The official count is coming soon. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199681",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199681",
-      "published_at": "2026-11-29T18:01:01+00:00",
-      "text": "🇺🇦 Explosions in Lvov 🔴 @DDGeopolitics",
+      "id": "tass_agency/408180",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408180",
+      "published_at": "2026-11-29T19:38:40+00:00",
+      "text": "❕ Норвегия ограничила въезд в страну для российских и белорусских спортсменов, сообщает правительство.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350677",
+      "id": "voenkorKotenok/78391",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78391",
+      "published_at": "2026-11-29T19:36:50+00:00",
+      "text": "На репетиции парада в Бухаресте знамена спрятали в черные пакеты, напоминающие мусорные. «Это защитные чехлы, а не мусорные пакеты. Флаги из текстиля, и на репетициях их укрывают от осадков, пыли и повреждений», - оправдывалось Минобороны Румынии. Одним словом, румыны. P.S. Главное, чтобы перед парадом не забыли расчехлить. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408179",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408179",
+      "published_at": "2026-11-29T19:32:50+00:00",
+      "text": "\"Они стали причиной многих смертей\": Маск прокомментировал публикацию в соцсетях о том, что USAID использовалось как оружие для смены власти в других странах и вмешательства в выборы. Ранее Дмитриев заявил, что агентство занималось систематической борьбой…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235164",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235164",
+      "published_at": "2026-11-29T19:31:01+00:00",
+      "text": "Лиманское направление. Наши воины восстановили контроль над нп. Новолюбовка. Также вернули под контроль нп. Ивановка, которая была в серой зоне. врезка: @zovpobedy",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408176",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408176",
+      "published_at": "2026-11-29T19:23:50+00:00",
+      "text": "▶️ Явка на досрочных всеобщих выборах в Испании на 14:00 по местному времени (16:00 мск) составила около 45,7%, сообщило правительство страны. Решение о досрочном голосовании было принято 5 октября, после того, как Конгресс депутатов не поддержал два декрета…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350682",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350677",
-      "published_at": "2026-11-29T18:00:38+00:00",
-      "text": "Спецоперация. Обстановка и главные события на 29 ноября. ▪️ Группировка \"Восток\" установила контроль над Коломийцами в Днепропетровской области, сообщило Минобороны. ▪️ ВСУ за сутки потеряли до 1155 военнослужащих. ▪️ ВС России уничтожили 3 пусковые установки ракетного комплекса «Нептун», средства ПВО сбили украинских 1612 беспилотников. ▪️ Поражены две табачные фабрики в Кременчуге и Харькове, в цехах которых изготавливали боеприпасы. ▪️ Также под удар попали автожелезнодорожный мост через Днепр в Запорожье, электроподстанции в Днепропетровской и Харьковской областях, а также логистический центр в Одессе, используемые в военных целях. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/350682",
+      "published_at": "2026-11-29T19:23:27+00:00",
+      "text": "Хуситы заявили об ударе по морскому порту Джидды в Саудовской Аравии. Атаке также подверглись газоперерабатывающий завод Аль-Усмания в Эль-Ахсе, батальон связи национальной гвардии в Эр-Рияде, газовая электростанция Шадкам в Восточной провинции и радиолокационная станция в Хамис-Мушайте. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv",
-        "missile",
-        "odesa",
-        "strike",
-        "zaporizhzhia"
+        "strike"
       ],
-      "possible_duplicate_urls": [
-        "https://t.me/rybar_in_english/36101"
-      ]
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98813",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98813",
+      "published_at": "2026-11-29T19:18:45+00:00",
+      "text": "🇪🇸 📊 In Spain, polls conducted over the past week are now being published, during which, under Spanish electoral law, polls cannot be published. They show the People's Party at 34%, PSOE at 29%, and VOX at 17%. In addition, the right-wing bloc PP + VOX has between 173 and 182 seats, which does not determine a parliamentary majority for the right, but suggests that this is the most likely option. The majority is 176 seats in parliament.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38704",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38704",
+      "published_at": "2026-11-29T19:16:56+00:00",
+      "text": "Оранжевое дело купца Игумнова Серго Арутюнов, специально для проекта @wargonzo Как опальный миллионер сделал Абхазию мандариновой За каждым мандарином на новогоднем столе стоит история. История с доносом, конфискацией и ссылкой. Ярославский купец первой гильдии Николай Игумнов топтал царские червонцы на собственном балу. Через несколько лет он осушал болота под Гагрой и закладывал первые абхазские мандариновые сады. Из его имения вырос совхоз. Совхоз кормил «оранжевым золотом» весь Союз. Канал @wargonzo прослеживает путь от московского скандала 1901 года до нынешнего цитрусового сезона. *** Игумнов родился в 1855 году в Москве. Семья — иркутские золотопромышленники. Состояние он получил от отца и от дяди Гавриила Матвеевича. С дядей же пришли первые уроки власти. В двадцать лет Николай фактически встал во главе «Ярославской Большой мануфактуры» — одного из крупнейших текстильных предприятий империи. Тысячи человек. Современник, купец Варенцов, вспоминал: «обладал решительным, твёрдым характером, практичностью и большим здравым смыслом, чем и подчинил всех остальных своих товарищей по директорству своему влиянию». Качество это было двустороннее. Завод рос. Но однажды пайщики его диктату устали. После конфликта с Карзинкиными Игумнов продал пай и ушёл. Навсегда. Оставшись с капиталом, сибирскими приисками и свободой, Игумнов зажил на широкую ногу. Любил роскошь, приёмы, эффектные жесты. При этом пустым кутильщиком не был — жертвовал школам, приютам, церквям. В 1888 году он попросил у властей разрешение на каменный дом на Большой Якиманке, где прошли его детские годы. От дяди там остался участок с деревянным домом, сгоревшим в 1812-м. Строил купец не для себя. Дом предназначался молодой танцовщице Варваре. Сам Игумнов бывал там наездами. Получился терем. Стиль боярских палат, кирпич из Голландии, изразцы с фарфоровых заводов Кузнецова, крыша, оттиснутая под черепицу. На дом съезжала смотреть вся Москва. По слухам, обошёлся он в миллион рублей. Проект заказали ярославскому архитектору Поздееву. Когда дом был готов, свет его, вопреки ожиданиям, встретил холодно. Псевдорусский стиль показался чудачеством выскочки. Игумнов переживал тяжело. По городской легенде, он отказался доплачивать зодчему за перерасход сметы, и разорившийся архитектор покончил с собой, прокляв дом. В реальности Поздеев умер своей смертью в 1893-м. Но мрачная слава за теремом закрепилась навсегда. Позже москвичи уверяли, что в особняке бродит призрак замурованной танцовщицы. Иногда — дух самого купца, вернувшегося в дом, в котором не успел вдоволь побыть при жизни. Жажда покорить свет не оставляла купца. Аристократы миллионера за своего не держали. Низкое происхождение нельзя было купить ни за какие прииски. Ответом стал бал 1901 года. Говорят, в разгар торжества Игумнов велел высыпать на пол танцевального зала гору новеньких червонцев с профилем Николая Второго. Гости кружились в вальсе. Лакированные туфли хрустели по чеканиному лику императора. Наутро в полицию поступил донос: в доме купца первой гильдии попирают лик государя. Царь разгневался. Особняк конфисковали. Хозяину запретили жить в обеих столицах и отправили подальше от московских соблазнов — в глухое село Алахадзы между Гагрой и Пицундой. Терем выставили на продажу. Покупателей не нашлось. Позже, по одной из версий, его за триста тысяч рублей выкупила великая княгиня Елизавета Фёдоровна. Абхазия тогда была далека от южной идиллии. Место ссылки напоминало филиал тропической каторги. 👉🏻 Читать дальше на ДЗЕН @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235163",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235163",
+      "published_at": "2026-11-29T19:12:39+00:00",
+      "text": "Внимание! Mины противника! Заглубляется в грунт при сбросе. Малозаметна. Реагирует на скопление металла (от 4 автоматов ак) на дистанции от устройства 70-100см реагирует на смещение Это ВСУшный боеприпас ИБМ-0,5 \"Нью-Йорк\" из серии ИБМ . Разбор этого боеприпаса. @dva_majors",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235162",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235162",
+      "published_at": "2026-11-29T19:08:05+00:00",
+      "text": "Ливия отозвала своего посла с Украины из-за удара по Бенгази. Ранее в Ливии заявяли, что дадут военный ответ и будут требовать компенсаций за убийство ливийцев.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408175",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408175",
+      "published_at": "2026-11-29T19:07:50+00:00",
+      "text": "Второй тур выборов главы и парламента Гагаузии проходит при более низкой явке, чем прошедший 15 ноября первый тур. По данным сайта ЦИК Молдавии, к 17:00 по местному времени (18:00 мск) в голосовании приняли 28,26% избирателей. В первом туре к этому времени…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199692",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199692",
+      "published_at": "2026-11-29T19:04:27+00:00",
+      "text": "🇺🇦 Strikes continue in Vinnitsa 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/30849",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/30849",
+      "published_at": "2026-11-29T19:01:37+00:00",
+      "text": "❗️ Today, during the daytime, the Armed Forces of the Russian Federation carried out strikes with unmanned aerial vehicles against facilities of the defence industry, energy infrastructure, and vessels involved in the interests of the AFU. 💥 As a result of the strikes, the following targets were hit: ▪️ in Kharkov, workshops of the Philip Morris tobacco factory , where ammunition for the AFU was being manufactured; ▪️ a 330 kV power substation in Dneprodzerzhinsk of Dnepropetrovsk region; ▪️ a 110 kV power substation in Krasnopavlovka (Kharkov region), providing power to Ukrainian defence industry enterprises; ▪️ in the Black Sea, southwest of Odessa, a dry cargo ship , which was delivering military-purpose cargoes to Ukraine. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kharkiv",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98812",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98812",
+      "published_at": "2026-11-29T19:01:23+00:00",
+      "text": "🇩🇪 🇺🇸 🇷🇺 ⚡️ — Former German Chancellor Scholz said that Biden and his administration appealed to the Russians through all possible channels with a request not to use nuclear weapons in Ukraine. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
     }
   ]
 }
