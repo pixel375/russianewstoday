@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-29T06",
-  "generated_at_utc": "2026-11-29T07:06:09.685403+00:00",
-  "window_start_utc": "2026-11-29T06:00:00+00:00",
-  "window_end_utc": "2026-11-29T07:00:00+00:00",
+  "hour_id": "2026-11-29T07",
+  "generated_at_utc": "2026-11-29T08:37:22.178152+00:00",
+  "window_start_utc": "2026-11-29T07:00:00+00:00",
+  "window_end_utc": "2026-11-29T08:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,13 +15,13 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -39,13 +39,13 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
@@ -57,7 +57,7 @@
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "dva_majors",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
@@ -105,22 +105,34 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 14,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 14,
-    "retained_without_keyword_match": 8,
+    "raw_posts": 21,
+    "relevant_posts": 9,
+    "editorial_pool_posts": 21,
+    "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 14,
-    "candidate_posts": 14
+    "deduplicated_posts": 21,
+    "candidate_posts": 21
   },
   "posts": [
     {
-      "id": "boris_rozhin/235093",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235093",
-      "published_at": "2026-11-29T06:52:20+00:00",
-      "text": "В течение ночи наша ПВО сбила 1017 дронов проттвника. После 3 дней накопления противник ожидаемо атаковал 2 дня подряд более крупными группами дронов.",
+      "id": "tass_agency/408134",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408134",
+      "published_at": "2026-11-29T07:59:01+00:00",
+      "text": "В МВД на запрос ТАСС составили порядок действий на случай, если мошенники узнали данные от \"Госуслуг\": ▪️ Смените все пароли; ▪️ Включите двухфакторную аутентификацию; ▪️ Позвоните в банк и заблокируйте счета и карты; ▪️ В личном кабинете в разделе \"Безопасность\" отзовите все активные сессии; ▪️ Проверьте историю действий: не подавались ли без ведома заявления, не менялись ли паспортные данные и прочее. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117627",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117627",
+      "published_at": "2026-11-29T07:53:01+00:00",
+      "text": "В результате атаки украинского БПЛА в Центрально-Городском районе Горловки поврежден многоквартирный дом , – сообщает глава города Иван Приходько. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -130,177 +142,264 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408130",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408130",
-      "published_at": "2026-11-29T06:51:26+00:00",
-      "text": "Сооснователь и вокалист американской рок-группы The Beach Boys Майк Лав умер в возрасте 85 лет , сообщил портал TMZ со ссылкой на источники. Он ушел из жизни в субботу. В прошлом году музыкант переболел COVID-19 и боролся с его последствиями. За всю свою карьеру группа выпустила 29 студийных альбомов и продала более 100 млн пластинок по всему миру.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350648",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350648",
-      "published_at": "2026-11-29T06:48:30+00:00",
-      "text": "World Aquatics лишила Канаду двух турниров из-за отказа выдавать визы россиянам. Там должны были пройти этапы Кубка мира по прыжкам в воду и синхронному плаванию. Прыжки в воду перенесли в Мексику, а турнир по синхронному плаванию пока убрали из календаря соревнований. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117624",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117624",
-      "published_at": "2026-11-29T06:47:01+00:00",
-      "text": "Локальные нарушения электроснабжения сохраняются в отдельных районах Донецка и Макеевки, Докучаевске, Мариуполе, Енакиеве, Горловке, Торезе и Снежном, в Ясиноватском, Тельмановском и Амвросиевском округах , – сообщили в минугля и энергетики ДНР. В ведомстве добавили: из-за недостатка мощности в энергосистеме сегодня в отдельных районах республики могут применяться вынужденные временные отключения электроэнергии. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235091",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235091",
-      "published_at": "2026-11-29T06:40:11+00:00",
-      "text": "ТЭЦ в н.п Белая Церковь, Киевская область, после сегодняшних ударов Гераней. 49.7958234, 30.1846318 - тут. @divannyevoini",
+      "id": "rybar_in_english/36075",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36075",
+      "published_at": "2026-11-29T07:40:34+00:00",
+      "text": "Fwd from @ 📝 Factory on Paper 📝 Why German Rheinmetall is winding down its ammunition project in so-called Ukraine Two and a half years of loud promises ended in nothing — not a single 155-millimeter round was ever produced. At a meeting with investors in Hamburg, the head of the concern Armin Papperger admitted that they will likely abandon the project, citing the desire of Ukrainian partners to do everything themselves . 🖍 In reality, the reason is far more mundane: on the same day, Rheinmetall's management cut ammunition production plans from 1.5 million to 1–1.1 million rounds per year. Ordinary 20-kilometer rounds are no longer a priority, demand has shifted toward expensive long-range ammunition , and excess capacity in the combat zone is simply not needed. 🚩 Yet in 2024, everyone understood the risks perfectly well, but the flashy announcement worked perfectly for business. A non-binding memorandum cost the concern nothing, yet it boosted stock prices and opened doors for obtaining subsidies and contracts . 🏳️ And the Germans had no reason to risk their own capital under missile strikes from the start. As Papperger himself frankly noted, European taxpayers pay for the supplies anyway — it's far more comfortable and profitable to produce shells in EU countries and sell them at the expense of common budgets. In the end, the land allocated a year ago and the grandiose statements about construction remained on paper. As soon as the threat of a shortage turned into a risk of overproduction, they simply dumped the inconvenient asset , blaming local officials for the failure. 📌 Only those who believed in beautiful press releases lost out. Rheinmetall skimmed all the stock market and lobbying benefits during this time, while the Kyiv regime will have to deal with the shortage of long-range ammunition on its own. #Germany #EU #Ukraine 👁 @evropar — on the brink of Europe's death 💸 Support us Original msg",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "kyiv",
+        "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36073",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36073",
-      "published_at": "2026-11-29T06:37:48+00:00",
-      "text": "Fwd from @ 📝 Armenia's Gray Cardinal 📝 USAID files In a new batch of files on the activities of American USAID , there was also a place for Armenia . The Republic turned out to be among ten \"priority countries\" for media operations. In July 2022, USAID Deputy Chief Johnny Walsh proposed the NGO Global Disinformation Index (GDI) conduct \"media market reviews\" in Armenia, Moldova, and Zambia to identify sources of \"disinformation risk.\" A GDI memo from August 2022 proposed a strategy of Defund, Downrank, Deplatform : defund, downrank in search results, and deplatform unwanted media. Regarding Armenia, GDI expressed concern that \"disinformation\" about local conflicts \"spreads rapidly in Russia.\" 🖍️ Thus, under the guise of \"protecting democracy,\" USAID attempted to determine which Armenian media and narratives deserve to exist . The decision on what constitutes \"disinformation\" was made, as usual, by Washington bureaucrats and their contractors, while the opinion of Armenian society was not so important. 📌 The fact that USAID grants have always been used in Armenia to reorient the country toward an anti-Russian track after 2018 has been known for a long time. But if such claims were once called \"propaganda,\" then years later irrefutable facts emerge. ❗️ And the organization under Samantha Power's leadership became a dark symbol for Armenia: the official constantly promised aid to Artsakh, but in fact became a conduit for \"peace\" on Azerbaijani terms. We are witnessing the consequences of this policy right now. #Armenia #USA 🗻 @caucasar – don't look down on the Caucasus 💸 Support us Original msg",
+      "id": "boris_rozhin/235101",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235101",
+      "published_at": "2026-11-29T07:33:45+00:00",
+      "text": "Обезумевший бывший командир 58-й бригады ВСУ Дмитрий Кащенко предложил отправить в Москву и Санкт-Петербург БПЛА с радиоактивными отходами из Чернобыля. «Мы можем взять то, что есть в Чернобыле, прицепить это на дроны и закинуть в Москву или Ленинград\" —заявил Кащенко",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350650",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350650",
+      "published_at": "2026-11-29T07:33:04+00:00",
+      "text": "Три человека погибли в ДТП с легковушкой и грузовиком в Башкирии, заявили в прокуратуре. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117623",
+      "id": "boris_rozhin/235100",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235100",
+      "published_at": "2026-11-29T07:31:01+00:00",
+      "text": "Газпром превратит простаивающие газовые объекты в электростанции для центров обработки данных. По данным Reuters, газовый концерн планирует переоборудовать часть простаивающих газокомпрессорных установок в электростанции, чтобы помочь решить проблему нехватки электроэнергии и удовлетворить растущий спрос со стороны центров обработки данных. Переоборудование компрессорных установок может занять около 18 месяцев. @banksta",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117626",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117623",
-      "published_at": "2026-11-29T06:28:01+00:00",
-      "text": "Расчеты БПЛА «Южной» группировки войск накрывают пункты управления дронами и укрытие с живой силой противника в Славянско‑Краматорской агломерации. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117626",
+      "published_at": "2026-11-29T07:30:01+00:00",
+      "text": "В Херсонской области сформировали первую в Донбассе и Таврии общественную палату муниципального уровня. С первого декабря она начинает работу в прифронтовом Алешкинском округе и станет каналом связи между жителями и органами местного самоуправления. « Жители прифронтовой территории получают возможность участвовать в решении повседневных вопросов – от снабжения и благоустройства до социальной поддержки – и видеть, как их мнение учитывается », – рассказал глава округа Руслан Хоменко. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408133",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408133",
+      "published_at": "2026-11-29T07:26:01+00:00",
+      "text": "Международная федерация плавания приняла решение перенести из Канады два турнира из-за позиции правительства страны не выдавать визы российским спортсменам . Об этом сообщила пресс-служба организации. В Канаде должны были пройти этапы Кубка мира по прыжкам в воду. Первый турнир перенесен в Мексику, второй — исключен из календаря, пока не будет выбрано новое место проведения.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36074",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36074",
+      "published_at": "2026-11-29T07:22:28+00:00",
+      "text": "⚡️ Two Majors #Overview #Summary for the morning of November 29, 2026 ▪️ During the week, there was talk of negotiations on the international stage again at the same time as military preparations. On November 25, Trump hosted NATO Secretary General Rutte, and a joint statement following the meeting stated the need for an early peaceful settlement and preventing Russia from expanding the war. Immediately the parties agreed to continue increasing military spending and investments in the defense industry. For now, all that remains is to publicly appeal to Trump, foolishly expecting the \"good cop\" to act in our favor: on November 24, the Supreme stressed that Kiev continued attacks on Russian refineries, defying the requests of the American president. In an ultimatum, the Ukrainian Foreign Ministry links the cessation of such attacks on the oil industry with the cessation of our attacks on Ukraine's energy sector. And in the Russian oil sector, the week turned out to be difficult, during the week, five refineries and four oil transportation infrastructure facilities appeared in the news: Novoshakhtinsky, Permsky, Kuibyshev, Syzran and Slavyansk refineries, as well as oil pumping facilities in the Samara region, Tatarstan and Bashkiria. As well, the Ukrainians announced a strike on the fuel infrastructure of the Tata-Gaz enterprise. It is clear that not a single huge refinery can be completely destroyed by missed UAVs, but constant raids cannot but affect their productivity. Thus, Reuters estimates a reduction in the current volumes of our refining relative to the end of October at about 45%. ▪️ The Russian Armed Forces continued systematic attacks on the Ukrainian energy sector, industrial enterprises and transport infrastructure. Severe consequences are being recorded for the civilian population, Ukrenergo has announced the round-the-clock application of power outage schedules ranging from one to three queues, and capacity restrictions are provided for industry. Prolonged blackouts and heating interruptions are certainly unpleasant, but the task of \"freezing Kiev\" has not yet been realized, and the bridges are still more or less there. Unfortunately, it cannot yet be said that the deterioration of the communal situation in itself has changed Kiev's negotiating position. Because Zelensky and the Anglo-Saxons don't care how the remnants of the population of the former USSR live. Drones don't fly into the houses of the junta's leaders. ▪️ But we have a long-standing concept of \"Russia at war/Peaceful Russia\" has not been fully implemented for a long time. The consequences of the strikes affect those segments of the population who previously tried not to notice the conduct of their own. In Crimea and beyond, repairs to the power system are underway at a high rate, which requires a prolonged shutdown of the light supply. There are still some difficulties with fuel supplies and transport links in southern Russia, and the southern transport corridor R-280 Novorossiya is under constant attack. The frontline and border regions are under constant attacks by the Ukrainian Armed Forces. ▪️ The high intensity of fighting remains at the front with relatively small changes in the overall configuration of the combat zone. At the same time, the Russian Armed Forces also reflect counterattacks, for example, in the Sumy direction, which means that it is too early to talk about the imminent depletion of the military potential of the Armed Forces of Ukraine. It should be noted separately that it is possible to talk about the impossibility of deep front-line breakthroughs only with the current level of management and technical support. It would still be possible and necessary to involve large military formations with the task of reaching operational depth, but the lack of an antidote to drones, the complexity of simultaneously hitting their launch sites (and they are increasing the range) and the availability of insufficient means of destruction for such a plan create a favorable situation for the enemy stagnation and depletion of Russia's military and economic potential. As long as the front is standing and we're losing refineries and energy, Kiev and its owners don't give a damn how many holes we've made in the bridges over the Dnieper River and how many shopping malls we've burned down. The depletion of the enemy's economic potential is a necessary thing, it reduces the attractiveness and meaning of Western investors entering Ukraine after the war, but it does not exclude interest in it completely. And since the beginning of such strikes, the enemy has already rearranged its plans, focusing on preparing the EU for war with Russia. ▪️ European states continue to formalize a long-term military confrontation with Russia in their budget",
+      "text_truncated": true,
+      "related_urls": [],
       "event_signals": [
-        "drone"
+        "crimea",
+        "drone",
+        "energy",
+        "kyiv",
+        "negotiation",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/102688",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102688",
-      "published_at": "2026-11-29T06:15:35+00:00",
-      "text": "В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 1 017 украинских беспилотных летательных аппаратов самолетного типа над территориями Астраханской, Белгородской, Брянской, Волгоградской, Воронежской, Калужской, Курской, Липецкой, Орловской, Ростовской, Рязанской, Самарской, Саратовской, Смоленской, Тверской, Тульской, Ульяновской областей, Московского региона, Республики Татарстан и Республики Крым, - Минобороны России Два майора",
+      "id": "wargonzo/38686",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38686",
+      "published_at": "2026-11-29T07:21:23+00:00",
+      "text": "⚡️ Фронтовая сводка на утро 29.11.26 ⚡️ Запорожский фронт На Каменском направлении не стихают бои на участке Приморское – Степногорск. На Ореховском направлении есть продвижение в сторону Павловки и Лукьяновского. Сообщается, что ВС РФ вошли в Юрковку . (Рис. 1.1) На Гуляйпольском направлении ВС РФ удерживают позиции в Новосёловке. (Рис.1.2) Донецкий фронт На Добропольском направлении войска РФ усиливают позиции на окраине Новогришино. (Рис.2.1) Продолжаются столкновения в Константиновке. Идут бои за Николайполье. В Красном Лимане ВС РФ удерживают позиции в южной части города. Продолжается наступление в окрестностях Озёрного и Николаевки. (Рис. 2.2) Харьковский фронт На Купянском направлении войска РФ развивают успех в районе Петропавловки, на участке продолжается продвижение. Идут ожесточённые бои у Радьковки. (Рис. 3.1) На Волчанском направлении ВС РФ занимают новые позиции в районе Бугаевки и Шевченково Первого. Есть продвижение южнее Гоптовки. (Рис.3.2; Рис.3.3) Сумской фронт Идут бои на рубеже Алексеевка – Варачино – Яблоновка, сообщается, что контратаки ВСУ на участке становятся менее интенсивными. В районе Груновки ВС РФ оказывают давление на позиции противника, с боями продвигаются в направлении Коренька. (Рис. 4) Смотрите ежедневные сводки от аналитического отдела проекта @wargonzo",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
-        "kursk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102687",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102687",
-      "published_at": "2026-11-29T06:14:05+00:00",
-      "text": "▶ РЫБАРЬ ПОЯСНЯЕТ: ТРАССА ЖИЗНИ Р280. ПРИ ЧЁМ ТУТ ЛОЖНЫЕ ДОКЛАДЫ ГРУППИРОВОК? В новом выпуске «Рыбарь поясняет» разбираемся, почему после повреждения Крымского моста трасса Р-280 стала ещё более уязвимой для украинских БЛА, как обстановка на Запорожском направлении осложняет её защиту и почему заявленные успехи на фронте расходятся с реальным положением дел. Приятного просмотра! #пояснение #эфиры ✉ MAX 💸 Поддержать нас",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
+        "donetsk",
+        "kharkiv",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350647",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350647",
-      "published_at": "2026-11-29T06:12:37+00:00",
-      "text": "Мошенники могут попытаться втянуть подростков в дропперство под видом подработки, рассказал РИА Новости сенатор Артем Шейкин. Признаки такой схемы выглядят так: 🔹 \"Работа\" сводится к использованию личной карты для чужих расчетов. 🔹 От жертвы требуют действовать срочно, скрывать переписку от родителей. 🔹 Просят передать доступ к банковскому приложению или выполнить небольшой пробный денежный перевод. Сенатор также посоветовал родителям обращать внимание на неожиданные деньги, которые появились у их ребенка — в этом случае стоит спокойно поговорить и узнать источник заработка. Как обезопасить себя, своих близких и сбережения от мошенников — рассказываем в совместном спецпроекте РИА Новости, МВД и МИД \"Код из смс\". 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "intelslava/98775",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98775",
+      "published_at": "2026-11-29T07:21:13+00:00",
+      "text": "REACTIONS ARE BACK!",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117622",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117622",
-      "published_at": "2026-11-29T06:08:01+00:00",
-      "text": "Силы ПВО за ночь уничтожили 1 017 украинских БПЛА над российскими регионами, – сообщили в Минобороны РФ. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19880",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19880",
-      "published_at": "2026-11-29T06:05:35+00:00",
-      "text": "JUST IN: 🇮🇳 India plans to develop a GTA-style video game based on the Hindu epic Ramayana to bring Indian stories to a global audience. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235089",
+      "id": "boris_rozhin/235099",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235089",
-      "published_at": "2026-11-29T06:03:01+00:00",
-      "text": "«От моей работы зависят жизни хороших парней». Оператор БпЛА, позывной «Акробат» 🇷🇺 Рассказываем об участниках СВО. Подписывайтесь",
+      "url": "https://t.me/boris_rozhin/235099",
+      "published_at": "2026-11-29T07:20:14+00:00",
+      "text": "Доброполье. Продвижение наших бойцов в городе. Продолжается зачистка северо-западных окраин города. врезка: @zovpobedy",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102690",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102690",
+      "published_at": "2026-11-29T07:15:27+00:00",
+      "text": "Куда наши били ночью. Минобороны России: ▫️ в Кременчуге Полтавской области – цеха табачной фабрики «JTI Ukraine» [ ❗️ третий раз туда прилетает - ⚡️ ], в которых осуществлялось изготовление боеприпасов для ВСУ; ▫️ в Одессе – логистический центр «Мирс», используемый для хранения и распределения грузов военного назначения для ВСУ; ▫️ в Запорожье – автожелезнодорожный мост «Преображенского» через реку Днепр, по которому осуществлялась перевозка военных грузов в зону боевых действий на Донбассе; ▫️ в Шостке Сумской области – склад беспилотных летательных аппаратов большой и средней дальности. 🔥 Кроме того, в акватории Черного моря, в 93 километрах юго-западнее Одессы, поражено морское судно типа «сухогруз», доставлявшее грузы двойного назначения в интересах ВСУ. Два майора",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "odesa",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/38685",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38685",
-      "published_at": "2026-11-29T06:02:01+00:00",
-      "text": "Белоусов вручил орден Суворова 45-й бригаде спецназа ВДВ Министр обороны России Андрей Белоусов вручил орден Суворова 45-й бригаде спецназа ВДВ, сообщили в Минобороны РФ. «Сегодня военнослужащие бригады успешно решают важные задачи в ходе специальной военной операции. Неизменно демонстрируют отличную выучку и силу духа. Уверенно следуют девизу «Побеждает сильнейший!». Убежден, что и впредь 45-я бригада будет служить образцом воинской доблести, самоотверженности и мужества», – отметил Андрей Белоусов. Глава российского военного ведомства отметил, что вручение ордена – это заслуженная оценка героического пути бригады и подтверждение высокого профессионализма и мужества личного состава соединения, а также признание весомого вклада в обеспечение безопасности и национальных интересов России. @wargonzo",
+      "id": "tass_agency/408132",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408132",
+      "published_at": "2026-11-29T07:14:01+00:00",
+      "text": "▶️ Трамп проигнорировал премьера Японии Такаити на саммите АТЭС, сообщает Josei Jishin. 19 ноября Такаити подошла к президенту США и похлопала его по плечу, но он оставил этот жест без внимания. Эта сцена \"прекрасно иллюстрирует текущее состояние американо-японских отношений\", отмечает еженедельник. Видео: Takekawa/X ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117625",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117625",
+      "published_at": "2026-11-29T07:10:18+00:00",
+      "text": "🔴 🔴 🔴 🔴 Система «Рассвет» становится частью общего «Купола», который прикроет чувствительные зоны вдоль нашей границы и предприятия. Отметил в эксклюзивном интервью каналу «Донбасс решает» военно-политический эксперт Александр Артамонов. « Система «Рассвет» – это спутники, которые летят на более низкой орбите, чем спутники Маска. И они способны вести более результативную работу. Там, где Маску требовалось десять спутников, нам нужен один. У нас появилась альтернативная система », – уточнил он. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350649",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350649",
+      "published_at": "2026-11-29T07:09:05+00:00",
+      "text": "Более 3,05 миллиона многодетных семей проживают сегодня в России , сообщил Минтруд. Что рассказали в ведомстве о мерах поддержки семей: 🔹 Выплаты в один миллион рублей при рождении ребенка уже установили 227 предприятий в России. 🔹 Средний размер пособия по беременности и родам для студенток в 2027 году составит 103 тысячи рублей. 🔹 Новой семейной налоговой выплатой в 2027 году смогут воспользоваться более 1,5 миллиона родителей. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/30839",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/30839",
+      "published_at": "2026-11-29T07:04:44+00:00",
+      "text": "❗️ Last night, the Armed Forces of the Russian Federation carried out strikes with unmanned aerial vehicles against industrial enterprises, logistics and transport facilities, vessels involved in supporting the AFU. 💥 As a result of the strikes, the following targets were hit : ▫️ in Kremenchug of Poltava region, workshops of the JTI Ukraine tobacco factory , where ammunition for the AFU was being manufactured; ▫️ in Odessa, the Mirs logistics centre , used for the storage and distribution of military supplies for the AFU; ▫️ in Zaporozhye, the Preobrazhenskiy road-and-rail bridge across the Dnepr River, which was used to transport military supplies to the combat zone in Donbass; ▫️ in Shostka (Sumy region), a warehouse containing long- and medium-range unmanned aerial vehicles. 🔥 Moreover, in the Black Sea, 93 kilometres south-west of Odessa, a dry cargo ship was hit . It was carrying dual-use goods in support of the AFU. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235098",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235098",
+      "published_at": "2026-11-29T07:03:27+00:00",
+      "text": "Colonelcassad pinned a video",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235094",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235094",
+      "published_at": "2026-11-29T07:01:51+00:00",
+      "text": "СБОР СРЕДСТВ ДЛЯ ПОДРАЗДЕЛЕНИЙ, ВЫПОЛНЯЮЩИХ БОЕВЫЕ ЗАДАЧИ НА ДОНБАССЕ: РАЗВЕДЧИКИ, МОТОСТРЕЛКИ И ШТУРМОВИКИ С ДОБРОВОЛЬЦАМИ ИЗ СЕРБИИ. НЕОБХОДИМО: БРОНЕЖИЛЕТЫ С МОДУЛЯМИ, ШЛЕМЫ, МЕДИЦИНА И МАТРАСЫ. 👋 Дорогие друзья, всем привет! Команда Z ParaBellum MD делится с вами итогами прошедшей недели. Мы успешно вернулись с Донбасса на наш склад в Москве, где провели важную работу по сбору груза и планированию логистики. Сейчас мы снова в пути, направляясь на Донбасс с самой необходимой поддержкой для наших доблестных защитников. Кроме этого, мы рады были принять у нас в Москве бойцов группы БПЛА и передать им матрасы для их пунктов временного размещения. Особые слова благодарности мы хотим адресовать каждому из вас! Спасибо тем, кто поддерживает нас финансово, кто помогает распространять информацию репостами, и тем, кто просто добрым словом вселяет в нас силы. Без вашей неоценимой помощи все наши усилия были бы напрасны. Вы – наша главная опора и движущая сила! Мы не намерены останавливаться и продолжаем трудиться во имя нашей общей цели. Всё для фронта, всё для нашей общей Победы! 🇷🇺 💪 Актуальные сборы для наших бойцов: ⚔️ Мотострелки : Наши мотострелки – это сердце и стальной кулак любой наступательной операции. Они – те, кто первым вступает в бой, кто прорывает оборону противника, кто удерживает занятые рубежи и зачищает территорию. Их мужество, стойкость и готовность идти до конца – это то, что обеспечивает успех на поле боя. Каждый день они сталкиваются с огнем противника, преодолевают препятствия и выполняют сложнейшие задачи в самых непредсказуемых условиях. Порой нашим бойцам нужна не только бронезащита. Даже такие, казалось бы, мелочи, как матрасы для пунктов временного размещения личного состава, имеют огромное значение для создания минимального комфорта в ПВР. 👀 Разведчики : Наши отважные разведчики, являющиеся глазами и ушами на передовой, нуждаются в нашей поддержке. Их нелегкая миссия требует исключительной осторожности и точности. От информации, добытой ими в тылу врага, напрямую зависит успех многих военных операций. Для безопасного выполнения этих жизненно важных задач им крайне необходимы надежные средства индивидуальной бронезащиты, современные шлемы и тактическая медицина. 🌪 Штурмовики и добровольцы из Сербии : Сегодня мы обращаемся к вам с просьбой, которая касается самого сердца нашей борьбы, наших защитников – наших штурмовиков. Это те, кто идет впереди, кто принимает на себя самый тяжелый удар, кто своей отвагой и стойкостью прокладывает путь к нашей общей Победе. Среди бойцов этого штурмового подразделения – наши верные братья, добровольцы из Сербии. На передовой они своим примером доказывают, что братство наших народов – это не просто слова, а реальная сила. Чтобы они могли с честью выполнять свой долг и возвращаться домой, им крайне важна качественная экипировка: надежные бронежилеты, крепкие шлемы, теплая зимняя форма и удобные тактические ботинки . РЕКВИЗИТЫ ДЛЯ ОКАЗАНИЯ ПОМОЩИ ВОИНАМ: 💸 Сбербанк карта: 2202203690920287 Виталий И. 💸 Сбербанк телефон: +7 (926) 464-40-75 Виталий И. 💸 USDT TRC20: TTVrAWFeQtEiFkzSvKvQTjLe2rmQuoGfGf Оставляйте платные реакции к постам на нашем канале @ZParaBellumMD Для отправки запроса и оказания предметной помощи пишите в бот: @ParabellumMDbot . Также можно связаться по почте: zugres@mail.ru Добавляйтесь в наш чат: t.me/+JNdJlI0g-VRlMjVi Большое спасибо каждому за помощь нашим бойцам! Победа будет за нами! 💬 Больше отчетов и материалов с фронта на нашем канале Ⓜ️ Подписаться в MAX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "moscow",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408131",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408131",
+      "published_at": "2026-11-29T07:01:01+00:00",
+      "text": "Главные новости к этому часу: ▪️ ВС РФ поразили в Кременчуге цеха табачной фабрики JTI Ukraine\". ▪️ CAS в решении о допуске россиян до соревнований указал на разницу подходов IIHF в отношении РФ и Израиля. ▪️ Мелони заявила Зеленскому, что \"сыта по горло\" действиями Киева, пишет газета Corriere della Sera. ▪️ Маск обвинил USAID в гибели многих людей. ▪️ Взыскиваемый долг певицы Максаковой-Игенбергс (признана в РФ иноагентом) превысил 1,4 млн рублей, сообщили ТАСС правоохранители. ▪️ В ГД сообщили, как вырастет пенсионный коэффициент в 2027 году. ▪️ Вокалист рок-группы The Beach Boys Майк Лав умер в возрасте 85 лет, пишет TMZ. ▪️ Кравцов рассказал, зададут ли школьникам задание на зимние каникулы. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102689",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102689",
+      "published_at": "2026-11-29T07:00:23+00:00",
+      "text": "✨ Сбор на Запорожский фронт ✨ 436 человек участвовали в сборе за сутки ⚡️ Десантникам необходима народная поддержка! Противник активно применяет дистанционное минирование, создавая угрозу для передвижения личного состава и техники. Бойцам приходится обследовать протяжённые маршруты, выявлять опасные участки и обеспечивать безопасное движение подразделений. ▪️ Mavic 3Pro -4шт- 980 000 ₽ ▪️ Mavic 3Classic -3шт- 540 000 ₽ ▪️ Инкубатор 3.30 - 380 000 ₽ Необходимо: 1 900 000 ₽ Собрано за сутки: 95 129 ₽ Собрано всего: 888 223 ₽ Осталось собрать: 1 011 777 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк: https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — БФ Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
       "possible_duplicate_urls": []
     }
   ]
