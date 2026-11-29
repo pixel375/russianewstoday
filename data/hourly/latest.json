@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-29T05",
-  "generated_at_utc": "2026-11-29T06:06:15.545120+00:00",
-  "window_start_utc": "2026-11-29T05:00:00+00:00",
-  "window_end_utc": "2026-11-29T06:00:00+00:00",
+  "hour_id": "2026-11-29T06",
+  "generated_at_utc": "2026-11-29T07:06:09.685403+00:00",
+  "window_start_utc": "2026-11-29T06:00:00+00:00",
+  "window_end_utc": "2026-11-29T07:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,19 +15,19 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,31 +45,31 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 8
+      "raw_count": 1
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
@@ -99,308 +99,205 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 21,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 21,
-    "retained_without_keyword_match": 13,
+    "raw_posts": 14,
+    "relevant_posts": 6,
+    "editorial_pool_posts": 14,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 21,
-    "candidate_posts": 21
+    "deduplicated_posts": 14,
+    "candidate_posts": 14
   },
   "posts": [
     {
-      "id": "donbassr/117621",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117621",
-      "published_at": "2026-11-29T05:55:07+00:00",
-      "text": "В Минобороны РФ рассказали, что минувшей ночью стало целью для ВС России на территории Украины: 💥 в Кременчуге Полтавской области – цеха табачной фабрики «JTI Ukraine», в которых осуществлялось изготовление боеприпасов для ВСУ; 💥 в Одессе – логистический центр «Мирс», где хранились и распределялись грузы военного назначения для ВСУ; 💥 в Запорожье – автожелезнодорожный мост «Преображенского» через Днепр, по которому осуществлялась перевозка военных грузов в зону боевых действий в Донбассе; 💥 в Шостке Сумской области – склад БПЛА большой и средней дальности. Кроме того, в акватории Черного моря, в 93 километрах юго-западнее Одессы, поражен сухогруз, обслуживающий интересы ВСУ. Донбасс решает в MАX",
+      "id": "boris_rozhin/235093",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235093",
+      "published_at": "2026-11-29T06:52:20+00:00",
+      "text": "В течение ночи наша ПВО сбила 1017 дронов проттвника. После 3 дней накопления противник ожидаемо атаковал 2 дня подряд более крупными группами дронов.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "odesa",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/rian_ru/350644"
-      ]
-    },
-    {
-      "id": "tass_agency/408129",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408129",
-      "published_at": "2026-11-29T05:51:01+00:00",
-      "text": "📹 Спецназ \"Анвар\" перекрыли участок дороги, используемый для снабжения подразделения ВСУ. Об этом ТАСС сообщил командир группы, управлявший операцией в Харьковской области, с позывным Бык. Корреспондент ТАСС несколько дней наблюдал за боевой работой подразделения на позициях отряда. Видео: Виктор Антонюк/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98772",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98772",
-      "published_at": "2026-11-29T05:48:13+00:00",
-      "text": "🇦🇱 ⚡️ In the capital of Albania, an anti-government protest escalated into clashes with police. Protesters in Tirana are demanding the resignation of Prime Minister Edi Rama. Demonstrators threw stones and \"Molotov cocktails\" at police. In response, police used water cannons, tear gas, and rubber bullets. Protests in Albania have been ongoing since mid-October and have already spread to several cities in the country. Demonstrators accuse the authorities of corruption and are dissatisfied with the lack of jobs and the poor quality of education. @Intelslava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350646",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350646",
-      "published_at": "2026-11-29T05:47:03+00:00",
-      "text": "Россия стала второй среди стран «Большой двадцатки» по доступности десятка яиц, следует из анализа РИА Новости, проведенного на основе открытых данных. В сентябре средняя стоимость такой упаковки составила 101,39 рубля или 1,2 доллара — дешевле яйца можно купить только в Индии. Дороже всего десяток яиц обойдется жителям Дании — там за него придется заплатить в среднем 4,13 доллара. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53615",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53615",
-      "published_at": "2026-11-29T05:38:36+00:00",
-      "text": "❗️ Avi Yemeni claims Russia is mad that Labor lost the Victorian State election. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350645",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350645",
-      "published_at": "2026-11-29T05:36:48+00:00",
-      "text": "ПВО за ночь уничтожила 1017 украинских дронов, сообщили в Минобороны. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408128",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408128",
-      "published_at": "2026-11-29T05:36:47+00:00",
-      "text": "🚨 За ночь над регионами РФ сбиты 1 017 украинских БПЛА, сообщили в Минобороны России. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117620",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117620",
-      "published_at": "2026-11-29T05:34:01+00:00",
-      "text": "Более 80 украинских БПЛА сбиты ночью над Новошахтинском и 8 районами Ростовской области, – сообщает губернатор региона Юрий Слюсарь. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408127",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408127",
-      "published_at": "2026-11-29T05:26:54+00:00",
-      "text": "❗️ ВС РФ поразили склад с БПЛА большой и средней дальности в Сумской области, сообщили в Минобороны.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408126",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408126",
-      "published_at": "2026-11-29T05:26:27+00:00",
-      "text": "❗️ В Запорожье поражен автомобильно-железнодорожный мост Преображенского через реку Днепр, сообщили в МО РФ. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408125",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408125",
-      "published_at": "2026-11-29T05:25:42+00:00",
-      "text": "❗️ Армия России поразила в Одессе логистический центр \"Мирс\", используемый для хранения военных грузов, сообщили в МО РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "odesa"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408124",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408124",
-      "published_at": "2026-11-29T05:24:59+00:00",
-      "text": "ВС РФ поразили сухогруз с грузами для ВСУ в 93 км от Одессы, сообщили в Минобороны.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "odesa"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408123",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408123",
-      "published_at": "2026-11-29T05:24:21+00:00",
-      "text": "❗️ ВС РФ поразили в Кременчуге цеха табачной фабрики JTI Ukraine, где осуществлялось изготовление боеприпасов для ВСУ, сообщили в Минобороны. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350644",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350644",
-      "published_at": "2026-11-29T05:23:48+00:00",
-      "text": "Российские войска ударили по цехам табачной фабрики JTI Ukraine в Кременчуге Полтавской области, где изготавливали боеприпасы для ВСУ, сообщили в Минобороны. Бойцы также поразили: 🔹 Автожелезнодорожный мост через Днепр в Запорожье, по которому перевозили военные грузы в зону боевых действий в Донбассе 🔹 Склад дронов большой и средней дальности в Сумской области 🔹 Логистический центр в Одессе, где хранили и распределяли грузы военного назначения 🔹 Судно с товарами двойного назначения для ВСУ в Черном море 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "odesa",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/donbassr/117621"
-      ]
-    },
-    {
-      "id": "tass_agency/408122",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408122",
-      "published_at": "2026-11-29T05:23:36+00:00",
-      "text": "❗️ ВС РФ нанесли удары по предприятиям, объектам логистики, транспорта, задействованным в интересах ВСУ, сообщили в Минобороны.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235088",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235088",
-      "published_at": "2026-11-29T05:21:01+00:00",
-      "text": "По ситуации в Албании — передовые отряды протестующих перешли в контрнаступление.",
+      "id": "tass_agency/408130",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408130",
+      "published_at": "2026-11-29T06:51:26+00:00",
+      "text": "Сооснователь и вокалист американской рок-группы The Beach Boys Майк Лав умер в возрасте 85 лет , сообщил портал TMZ со ссылкой на источники. Он ушел из жизни в субботу. В прошлом году музыкант переболел COVID-19 и боролся с его последствиями. За всю свою карьеру группа выпустила 29 студийных альбомов и продала более 100 млн пластинок по всему миру.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350643",
+      "id": "rian_ru/350648",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350643",
-      "published_at": "2026-11-29T05:16:44+00:00",
-      "text": "«Вспышки на Солнце — это электрические взрывы». Они похожи на те, которые случаются в неисправных трансформаторах или лампочках, только намного мощнее, рассказал РИА Новости руководитель Лаборатории солнечной астрономии ИКИ РАН Сергей Богачев. По его словам, активные области на Солнце можно сравнить с клубками проводов без изоляции, где «токи текут прямо в плазме, как Гольфстрим в океане». Вспышки происходят тогда, когда такая огромная электрическая машина «искрит и пробивает». 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/350648",
+      "published_at": "2026-11-29T06:48:30+00:00",
+      "text": "World Aquatics лишила Канаду двух турниров из-за отказа выдавать визы россиянам. Там должны были пройти этапы Кубка мира по прыжкам в воду и синхронному плаванию. Прыжки в воду перенесли в Мексику, а турнир по синхронному плаванию пока убрали из календаря соревнований. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117619",
+      "id": "donbassr/117624",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117619",
-      "published_at": "2026-11-29T05:16:02+00:00",
-      "text": "Четыре человека погибли, еще пять мирных жителей ранены вчера в результате атак ударных беспилотников ВСУ по территории ДНР , – сообщили власти республики. Кроме этого, повреждено семнадцать жилых домов, четыре объекта гражданской инфраструктуры, поезд, тепловозы, спецтехника, легковые автомобили в Донецке, Макеевке, Горловке, Дебальцево, Иловайске, Харцызске, Шахтерском и Ясиноватском округах. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117624",
+      "published_at": "2026-11-29T06:47:01+00:00",
+      "text": "Локальные нарушения электроснабжения сохраняются в отдельных районах Донецка и Макеевки, Докучаевске, Мариуполе, Енакиеве, Горловке, Торезе и Снежном, в Ясиноватском, Тельмановском и Амвросиевском округах , – сообщили в минугля и энергетики ДНР. В ведомстве добавили: из-за недостатка мощности в энергосистеме сегодня в отдельных районах республики могут применяться вынужденные временные отключения электроэнергии. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "donetsk",
+        "energy"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235091",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235091",
+      "published_at": "2026-11-29T06:40:11+00:00",
+      "text": "ТЭЦ в н.п Белая Церковь, Киевская область, после сегодняшних ударов Гераней. 49.7958234, 30.1846318 - тут. @divannyevoini",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235087",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235087",
-      "published_at": "2026-11-29T05:06:51+00:00",
-      "text": "Трамп снова сообщил, что ранее по авианосцам США было выпущено 111 ракет Исламской республикой Япония 😀",
+      "id": "rybar_in_english/36073",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36073",
+      "published_at": "2026-11-29T06:37:48+00:00",
+      "text": "Fwd from @ 📝 Armenia's Gray Cardinal 📝 USAID files In a new batch of files on the activities of American USAID , there was also a place for Armenia . The Republic turned out to be among ten \"priority countries\" for media operations. In July 2022, USAID Deputy Chief Johnny Walsh proposed the NGO Global Disinformation Index (GDI) conduct \"media market reviews\" in Armenia, Moldova, and Zambia to identify sources of \"disinformation risk.\" A GDI memo from August 2022 proposed a strategy of Defund, Downrank, Deplatform : defund, downrank in search results, and deplatform unwanted media. Regarding Armenia, GDI expressed concern that \"disinformation\" about local conflicts \"spreads rapidly in Russia.\" 🖍️ Thus, under the guise of \"protecting democracy,\" USAID attempted to determine which Armenian media and narratives deserve to exist . The decision on what constitutes \"disinformation\" was made, as usual, by Washington bureaucrats and their contractors, while the opinion of Armenian society was not so important. 📌 The fact that USAID grants have always been used in Armenia to reorient the country toward an anti-Russian track after 2018 has been known for a long time. But if such claims were once called \"propaganda,\" then years later irrefutable facts emerge. ❗️ And the organization under Samantha Power's leadership became a dark symbol for Armenia: the official constantly promised aid to Artsakh, but in fact became a conduit for \"peace\" on Azerbaijani terms. We are witnessing the consequences of this policy right now. #Armenia #USA 🗻 @caucasar – don't look down on the Caucasus 💸 Support us Original msg",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117618",
+      "id": "donbassr/117623",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117618",
-      "published_at": "2026-11-29T05:04:10+00:00",
-      "text": "🟥 День в истории Донбасса 29 ноября 1665 года. Основано село Ямполь на севере Донбасса в пойме Северского Донца ◽️ По поводу основания поселений и заселения этой местности известна запись царя Михаила Федоровича. ◽️ \"Слыша мы от бусурман на Православных крестьян разорение и всякое злое полонское расхищение, указали на Калмиюсской и на Изюмской сакме, и на Муравском шляху от Татарской войны поставить городы\" ◽️ До указа первого русского царя из династии Романовых на этом месте находится скит Святогорского монастыря . ◽️ Реализация указа царя Михаила растянулась на годы, так, Ямполь \"поставили\" уже при его сыне Алексее \"Тишайшем\" (на картинке). ◽️ В 1712 году Ямполь стал одним из форпостов-расположений русских драгун. ◽️ После расформирования Изюмского слободского полка в 1765 году жители переселились на возвышенность у Пещаного озера. ◽️ До 1917 года относился к Изюмскому уезду Харьковской губернии. ◽️ 27 октября 1938 года Ямполь получил статус поселка городского типа Сталинской области . ◽️ В январе 1989 года численность населения составляла 2602 человека. В 2013 году – около 2100. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117623",
+      "published_at": "2026-11-29T06:28:01+00:00",
+      "text": "Расчеты БПЛА «Южной» группировки войск накрывают пункты управления дронами и укрытие с живой силой противника в Славянско‑Краматорской агломерации. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235084",
+      "id": "dva_majors/102688",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102688",
+      "published_at": "2026-11-29T06:15:35+00:00",
+      "text": "В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 1 017 украинских беспилотных летательных аппаратов самолетного типа над территориями Астраханской, Белгородской, Брянской, Волгоградской, Воронежской, Калужской, Курской, Липецкой, Орловской, Ростовской, Рязанской, Самарской, Саратовской, Смоленской, Тверской, Тульской, Ульяновской областей, Московского региона, Республики Татарстан и Республики Крым, - Минобороны России Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea",
+        "kursk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102687",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102687",
+      "published_at": "2026-11-29T06:14:05+00:00",
+      "text": "▶ РЫБАРЬ ПОЯСНЯЕТ: ТРАССА ЖИЗНИ Р280. ПРИ ЧЁМ ТУТ ЛОЖНЫЕ ДОКЛАДЫ ГРУППИРОВОК? В новом выпуске «Рыбарь поясняет» разбираемся, почему после повреждения Крымского моста трасса Р-280 стала ещё более уязвимой для украинских БЛА, как обстановка на Запорожском направлении осложняет её защиту и почему заявленные успехи на фронте расходятся с реальным положением дел. Приятного просмотра! #пояснение #эфиры ✉ MAX 💸 Поддержать нас",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350647",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350647",
+      "published_at": "2026-11-29T06:12:37+00:00",
+      "text": "Мошенники могут попытаться втянуть подростков в дропперство под видом подработки, рассказал РИА Новости сенатор Артем Шейкин. Признаки такой схемы выглядят так: 🔹 \"Работа\" сводится к использованию личной карты для чужих расчетов. 🔹 От жертвы требуют действовать срочно, скрывать переписку от родителей. 🔹 Просят передать доступ к банковскому приложению или выполнить небольшой пробный денежный перевод. Сенатор также посоветовал родителям обращать внимание на неожиданные деньги, которые появились у их ребенка — в этом случае стоит спокойно поговорить и узнать источник заработка. Как обезопасить себя, своих близких и сбережения от мошенников — рассказываем в совместном спецпроекте РИА Новости, МВД и МИД \"Код из смс\". 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117622",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117622",
+      "published_at": "2026-11-29T06:08:01+00:00",
+      "text": "Силы ПВО за ночь уничтожили 1 017 украинских БПЛА над российскими регионами, – сообщили в Минобороны РФ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19880",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19880",
+      "published_at": "2026-11-29T06:05:35+00:00",
+      "text": "JUST IN: 🇮🇳 India plans to develop a GTA-style video game based on the Hindu epic Ramayana to bring Indian stories to a global audience. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235089",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235084",
-      "published_at": "2026-11-29T05:03:58+00:00",
-      "text": "Плавучий мост для высадки на Тайвань На морском полигоне в заливе Дачэн провинции Фуцзянь, в 280 км от Тайваня, с 1 по 16 ноября отмечено проведение учения НОАК по наведению плавучих переправ из восьми гражданских судов, включая четыре баржи, два полупогружных и два других судна. Они неоднократно собирали и разбирали переправу длиной 800 м. Такая конструкция позволяет выгружать тяжёлую технику и грузы на необорудованных участках побережья, где крупные корабли могут подойти, но нет портовой инфраструктуры. Рядом были замечены корабли ВМС Китая, суда обеспечения и десантные катера. Отмечается, что в районе маневров применялись средства радиоэлектронной борьбы. Операционный директор ingeniSPACE Джейсон Ван отмечает: военные отрабатывают скрытную доставку подкреплений и снабжения. Использование гражданского флота резко расширяет возможности НОАК по созданию дополнительных пунктов высадки вдоль всего тайваньского побережья. @china3army",
+      "url": "https://t.me/boris_rozhin/235089",
+      "published_at": "2026-11-29T06:03:01+00:00",
+      "text": "«От моей работы зависят жизни хороших парней». Оператор БпЛА, позывной «Акробат» 🇷🇺 Рассказываем об участниках СВО. Подписывайтесь",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38685",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38685",
+      "published_at": "2026-11-29T06:02:01+00:00",
+      "text": "Белоусов вручил орден Суворова 45-й бригаде спецназа ВДВ Министр обороны России Андрей Белоусов вручил орден Суворова 45-й бригаде спецназа ВДВ, сообщили в Минобороны РФ. «Сегодня военнослужащие бригады успешно решают важные задачи в ходе специальной военной операции. Неизменно демонстрируют отличную выучку и силу духа. Уверенно следуют девизу «Побеждает сильнейший!». Убежден, что и впредь 45-я бригада будет служить образцом воинской доблести, самоотверженности и мужества», – отметил Андрей Белоусов. Глава российского военного ведомства отметил, что вручение ордена – это заслуженная оценка героического пути бригады и подтверждение высокого профессионализма и мужества личного состава соединения, а также признание весомого вклада в обеспечение безопасности и национальных интересов России. @wargonzo",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
