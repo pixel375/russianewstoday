@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-29T17",
-  "generated_at_utc": "2026-11-29T18:09:52.101863+00:00",
-  "window_start_utc": "2026-11-29T17:00:00+00:00",
-  "window_end_utc": "2026-11-29T18:00:00+00:00",
+  "hour_id": "2026-11-29T18",
+  "generated_at_utc": "2026-11-29T19:00:46.557904+00:00",
+  "window_start_utc": "2026-11-29T18:00:00+00:00",
+  "window_end_utc": "2026-11-29T19:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 9
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -39,19 +39,19 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -63,25 +63,25 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -99,152 +99,289 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 38,
-    "relevant_posts": 15,
-    "editorial_pool_posts": 38,
-    "retained_without_keyword_match": 23,
+    "raw_posts": 25,
+    "relevant_posts": 9,
+    "editorial_pool_posts": 25,
+    "retained_without_keyword_match": 16,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 38,
-    "candidate_posts": 38
+    "deduplicated_posts": 25,
+    "candidate_posts": 25
   },
   "posts": [
     {
-      "id": "DDGeopolitics/199677",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199677",
-      "published_at": "2026-11-29T17:59:47+00:00",
-      "text": "🇾🇪 💥 🇸🇦 Smoke rises, reportedly over Saudi Aramco's Shaybah oil facility after Yemeni strikes. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199675",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199675",
-      "published_at": "2026-11-29T17:56:49+00:00",
-      "text": "🇺🇦 Strikes in Sumy 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/30848",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/30848",
-      "published_at": "2026-11-29T17:56:30+00:00",
-      "text": "If you’re in sight, you’re out of fight 💥 Drone pilots of the Tsentr Group of Forces eliminate step by step manpower and unmanned ground vehicles of AFU formations. 📍 Dnepropetrovsk direction 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199674",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199674",
-      "published_at": "2026-11-29T17:56:29+00:00",
-      "text": "🇵🇰 🇸🇦 Pakistan sends more troops to Saudi Arabia Pakistan has sent another army contingent to Saudi Arabia, the Pakistani military's press service (ISPR) said on Sunday. Defense Minister Khawaja Asif and the Saudi ambassador saw the troops off at a ceremony on Saturday. ISPR didn't say how many troops are going or how long they'll stay. It said only that they will carry out \"assigned responsibilities\" on Saudi territory. Pakistan already has a large force in Saudi Arabia. According to Reuters, it includes around 8,000 troops, a squadron of about 16 JF-17 fighters, two drone squadrons and a Chinese-made HQ-9 air defense system. The jets are based at King Abdulaziz Air Base in Dhahran. Riyadh pays for the deployment, and Pakistani personnel operate all the equipment. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98810",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98810",
-      "published_at": "2026-11-29T17:55:44+00:00",
-      "text": "🇬🇧 ⚡️ — UK streaming service subscribers could be required to pay an annual TV licence fee of $235, even if they do not watch television, The Sunday Times reports, citing sources. The measure is expected to be announced in December, but would not come into effect before 2028. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408171",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408171",
-      "published_at": "2026-11-29T17:52:50+00:00",
-      "text": "Подросток погиб от удара током на крыше электрички в Подмосковье. Проводится проверка, сообщили ТАСС в Московской межрегиональной транспортной прокуратуре. Инцидент произошел на платформе станции Отдых МЦД-3.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98809",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98809",
-      "published_at": "2026-11-29T17:50:23+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Between 08:00 and 20:00 Moscow time today, air defence forces destroyed 19 Ukrainian fixed-wing unmanned aerial vehicles over the Belgorod, Bryansk, Kursk and Oryol Oblasts. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kursk",
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199673",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199673",
-      "published_at": "2026-11-29T17:49:55+00:00",
-      "text": "🇺🇦 🇪🇺 More than half of Ukraine's F-16 fleet can't fly combat missions because the jets are stuck in maintenance in Belgium, The Wall Street Journal reports, citing a Western source. F-16s need a full inspection of the engine, avionics, hydraulics and fuel lines after roughly 300 flight hours. Washington hired the Belgian company Sabena Aerospace Engineering to service Ukraine's jets. In the US the check takes two to six weeks, but in Belgium it can drag on for up to 40 weeks. That figure comes from Mark Montgomery, a retired US Navy rear admiral and senior director at the Foundation for Defense of Democracies, the Washington hawkish think tank. He says NATO's repair capacity is running \"as if it were peacetime.\" Kiev relies on its F-16s to shoot down Russia's new jet-powered Geran drones, which are too fast for many of Ukraine's drone interceptors. Zelensky has since admitted that about half of the fleet is sitting in European workshops and wants part of the maintenance moved to Ukraine. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350676",
+      "id": "rian_ru/350681",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350676",
-      "published_at": "2026-11-29T17:48:04+00:00",
-      "text": "Ряд электричек Казанского направления МЖД и МЦД-3 задерживаются из-за гибели зацепера , сообщили в МЖД. Его тело нашли на крыше вагона на станции \"Отдых\", рассказали в прокуратуре. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/350681",
+      "published_at": "2026-11-29T18:59:18+00:00",
+      "text": "Проекты USAID на самом деле являлись схемами по отмыванию денег и хищению средств, заявил Маск. Он также обвинил агентство в причастности к пандемии коронавируса. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199672",
+      "id": "tass_agency/408174",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408174",
+      "published_at": "2026-11-29T18:59:02+00:00",
+      "text": "Россия хочет мира, и Путин открыт к переговорам по урегулированию, открыт к контактам в том числе с европейцами, заявил Песков телеканалу \"Первый информационный\". По его словам, европейцы сказали, что не хотят разговаривать с РФ в двустороннем формате и готовы…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235161",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235161",
+      "published_at": "2026-11-29T18:57:13+00:00",
+      "text": "В Виннице идут очередные прилёты по объектам",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117659",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117659",
+      "published_at": "2026-11-29T18:51:01+00:00",
+      "text": "Уничтожение бронированной техники противника на Дружковском направлении в ДНР. К слову, наша артиллерия громит врага за Алексеево-Дружковкой и в самой Дружковке. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199690",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199672",
-      "published_at": "2026-11-29T17:47:50+00:00",
-      "text": "🇱🇾 🇺🇦 Libya recalls its ambassador from Kiev over Ukrainian strike on Benghazi Libya has recalled its ambassador to Ukraine, Usama Mohamed al-Abed Abdul Qasim, for consultations after the Ukrainian drone attack on the port of Benghazi on November 22. Libyan Foreign Minister El-Taher el-Baour ordered the recall. The ministry said the strike violated Libya's sovereignty and international law. The drones targeted Russian ships in the port and killed at least two sailors of the Libyan National Army's navy. Libyan officials had earlier said Ukraine's strikes on Russian vessels in Benghazi amounted to a declaration of war. The protest is coming from the Tripoli-based government, which, according to Libyan officials who spoke to AP, has quietly hosted Ukrainian drone teams in Tripoli, Misrata and Zawiya since early this year. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/199690",
+      "published_at": "2026-11-29T18:42:54+00:00",
+      "text": "🇷🇺 🇪🇺 Russian hackers reportedly obtain personal data on more than 1,500 European diplomats from Kaka kallas department Mash reports. According to the publication, the cyberattack was carried out by hacking groups PalachPro and Desinformador Ruso and took just eight days to execute. The alleged breach began with a classic honeytrap operation. One European diplomat was reportedly targeted by a fake Ukrainian woman named Oksana, who spent around a week building a relationship with him before sending intimate photographs. However, one of the images allegedly contained a malicious file. When the diplomat opened it, he inadvertently gave the hackers access to his work computer. According to Mash, the hackers subsequently obtained a database containing information on more than 1,500 employees of the European External Action Service, including passport details, dates and places of birth, home addresses, telephone numbers, email addresses and information about family members. Mash claims the operation was retaliation for Kaja Kallas’s reported suggestion that Russian databases be hacked to obtain information that could be used to impose visa restrictions on Russian military personnel. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408173",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408173",
+      "published_at": "2026-11-29T18:42:50+00:00",
+      "text": "Международная федерация плавания приняла решение перенести из Канады два турнира из-за позиции правительства страны не выдавать визы российским спортсменам. Об этом сообщила пресс-служба организации. В Канаде должны были пройти этапы Кубка мира по прыжкам…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235160",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235160",
+      "published_at": "2026-11-29T18:40:14+00:00",
+      "text": "Как проехать относительно безопасно трассу Новороссия Р-280 - полный разбор по всем вопросам (опасные участки, фары, топливо, МОГ, шины, что делать при атаках) \" Опасно ли ехать по сухопутке \" - главные вопросы и ответы .",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38703",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38703",
+      "published_at": "2026-11-29T18:31:18+00:00",
+      "text": "Мы начинаем наш стрим с Семёном Пеговым и Пашей Чуприной о донорах на Донбасе! Паша Чуприна – почётный донор ДНР, уже 400 раз сдавал кровь на 156 литров(!). Мы поговорим о специфике и важности донорства на войне. Подключайтесь к трансляции ВКонтакте, лайкайте и задавайте вопросы. Видео-трансляция 👉🏻 ЗДЕСЬ @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117658",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117658",
+      "published_at": "2026-11-29T18:28:38+00:00",
+      "text": "Россия хочет мира, Путин открыт для контактов по урегулированию, в том числе с европейцами, заявил Песков. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350680",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350680",
+      "published_at": "2026-11-29T18:26:36+00:00",
+      "text": "Россия хочет мира, Путин открыт для контактов по урегулированию, в том числе с европейцами, заявил Песков. Что еще он сказал: 🔹 Европейцы хотят не способствовать разрешению конфликта, а наоборот, сохранять его причины, заявляя о планах ввести контингент 🔹 Москва хотела бы сначала понять позицию ЕС по урегулированию, прежде чем расширять трехсторонний формат переговоров 🔹 Россия продолжает контакты с США по урегулированию на Украине 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408172",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408172",
+      "published_at": "2026-11-29T18:26:05+00:00",
+      "text": "Почва для переговоров с Украиной есть всегда, Россия открыта к ним, сообщил Песков. Главное из его заявлений: ▪️ Никакой конкретики от ЕС на фоне предложений Путина о визите в Москву не было; ▪️ Россия открыта и готова к контактам с Европой; ▪️ Определенные…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199689",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199689",
+      "published_at": "2026-11-29T18:24:53+00:00",
+      "text": "🇺🇸 ⚽️ The FIFA Peace Prize, established for Trump, may be canceled The FIFA Peace Prize, whose first and only laureate to date is Donald Trump, may be abolished or renamed. This is reported by The New York Times, citing senior football officials. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235159",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235159",
+      "published_at": "2026-11-29T18:21:01+00:00",
+      "text": "Представитель КСИР заявил, что США покидают Ближний Восток, перебрасывая свои силы в Африку, и в настоящее время строят военные базы в таких странах, как Кения.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36101",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36101",
+      "published_at": "2026-11-29T18:18:20+00:00",
+      "text": "📝 Zombie cities 📝 Western media is discussing again how Ukraine, for the first time in its post-Soviet history, has run out of steel. The Financial Times warns that industrial cities in Dnipropetrovsk Region and Zaporizhia Region could turn into \"zombie cities\" due to Russian strikes. This is a clear illustration of how \"urban warfare\" works. 🔻 What the publication says ▪️ Since August, dozens of ballistic missiles have struck four remaining major metallurgical plants: two belong to Metinvest, one to Interpipe, and another to ArcelorMittal. According to FT, 23 workers died at the plants. ▪️ ArcelorMittal's Kryvyi Rih Steel plant operated for 92 years and never completely shut down. After strikes on two operating blast furnaces, which plant head Mauro Longobardo called the \"heart of production,\" the company began a \"cold shutdown\" in October. Restart will be considered only \"after the end of hostilities.\" ▪️ Even before this, since 2022, the plant's workforce shrank from 27,000 to 16,000 people, and steel output fell from 4.9 million to 1.7 million tons. The Dnipro plant remained idle as of mid-November. ▪️ Berlin Economics analyst Yigit Tahmisoglu says that previously the question was whether Ukrainian steelmakers could remain profitable, but now it's whether they can work at all. 🖍 The key point in the article is not production figures, but consequences. GMK Center head Stanislav Zinchenko notes that metallurgy is concentrated in the south and east, where there are almost no other sources of income. Cascading closures could force people to leave , and cities will turn into \"zombies.\" Even ArcelorMittal, which denies leaving so-called Ukraine, admits: after a year of downtime, major investments will be needed to restart, and the most skilled workers will find jobs elsewhere during that time. 🚩 This is exactly what we wrote about when analyzing the long-term effect of \"urban warfare.\" A plant that sits idle for a year turns from an asset into a burden . There is no point in restoring it when demand has collapsed, logistics and electricity have become many times more expensive, and workers have scattered. Without metallurgy, Kryvyi Rih, Dnipro, and Zaporizhia lose not just enterprises, but their reason for existence, and the population leaves for places where there is work, taking the mobilization resource with them. 📌 Every closed plant is minus export revenue, taxes, and jobs, and all of this falls on the shoulders of Western sponsors. The more \"zombie cities,\" the more expensive it becomes to maintain so-called Ukraine and the less desire Europeans have to pay for its reconstruction even after a \"freeze.\" This means stronger arguments for those in the EU who demand an end to this endless flow of money. #Germany #Russia #Ukraine #economy ✉",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "mobilization",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/rian_ru/350677"
+      ]
+    },
+    {
+      "id": "DDGeopolitics/199687",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199687",
+      "published_at": "2026-11-29T18:13:41+00:00",
+      "text": "🇪🇺 Europe finally united... 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199686",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199686",
+      "published_at": "2026-11-29T18:12:50+00:00",
+      "text": "🇬🇧 Britons could be forced to pay the TV licence fee just for subscribing to Netflix and other streaming services. Subscribers to Netflix, Amazon Prime Video and Disney+ could be required to pay the £180 annual TV licence fee, even if they never watch live television or BBC programmes, according to The Times. YouTube and social media platforms would reportedly be exempt from the proposed charge. The reform is intended to secure funding for the BBC amid a declining number of TV licence fee payers. The Times reports that the proposals could be announced before Christmas, although any changes would not come into force before 2028. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98811",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98811",
+      "published_at": "2026-11-29T18:12:33+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Objective footage showing Russian Aerospace Forces (VKS) strikes against a concentration of Ukrainian personnel in Dnipropetrovsk Oblast. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199685",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199685",
+      "published_at": "2026-11-29T18:09:25+00:00",
+      "text": "🇩🇰 🇺🇦 Denmark tightens residence rules for Ukrainian refugees. The Danish Parliament has passed legislation restricting the issuance of temporary residence permits to Ukrainian refugees from regions less affected by the war. The legislation also removes a number of special provisions previously granted to Ukrainian refugees, bringing their rights and obligations closer to those applying to other foreign nationals. Under the new rules, Ukrainians will be required to participate in mandatory work-related activities and employment programmes for up to 37 hours per week. Special provisions allowing education in Ukrainian and English, as well as distance learning, will also be abolished. The bill was supported by 100 MPs, while 11 voted against it. Some provisions will enter into force on 1 December 2026 , with the remaining changes taking effect on 1 January 2027 . 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199684",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199684",
+      "published_at": "2026-11-29T18:04:58+00:00",
+      "text": "🇬🇧 🇺🇦 When your propaganda backfires and you accidentally report that Ukrainian soldiers are pedos. Just British things... 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199683",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199683",
+      "published_at": "2026-11-29T18:04:57+00:00",
+      "text": "🇺🇦 Preliminary reports indicate that the “Fort” plant in Vinnitsa was hit by Geran drones. The plant is a state scientific and production complex in Vinnitsa that develops and manufactures small arms, ammunition, special equipment and gear. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235158",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235158",
+      "published_at": "2026-11-29T18:04:52+00:00",
+      "text": "Утром 29 ноября в 08:20 с использованием реактивного БПЛА «Герань-5» был нанесен удар по складским помещениям на территории центрального рынка в г. Фастов Киевской области. В результате нанесения удара цель была поражена. На месте нанесения удара зафиксировано возникновение пожара и разрушения складских помещений. На видео – результаты нанесения удара. @geran_gerbera",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -255,384 +392,62 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53625",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53625",
-      "published_at": "2026-11-29T17:46:00+00:00",
-      "text": "❗️ Libya has recalled its ambassador to Ukraine following the attack on Benghazi. @AussieCossack",
+      "id": "donbassr/117657",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117657",
+      "published_at": "2026-11-29T18:04:18+00:00",
+      "text": "Регулировать энергосистему ДНР будут при помощи создаваемого межведомственного ситуационного центра, сообщил Денис Пушилин. ✔️ Уже разработан ряд комбинированных подходов для стабилизации ситуации в энергетике, в том числе по отключению абонентов, работы рекламных экранов и уличного освещения. ✔️ В случае нехватки мощности в ночное время в приоритете будет подача электроэнергии котельным для сохранения тепла, следует из разъяснения главы региона. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "energy"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117656",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117656",
-      "published_at": "2026-11-29T17:44:01+00:00",
-      "text": "В течение дня над регионами РФ уничтожены 19 украинских беспилотников, сообщили в Минобороны. Донбасс решает в MАX",
+      "id": "DDGeopolitics/199682",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199682",
+      "published_at": "2026-11-29T18:02:39+00:00",
+      "text": "🇷🇺 This find is more than 35,000 years old. In Yakutia, Russia, the carcass of an ancient wolverine was discovered in an almost perfect state of preservation, with its fur and internal organs intact. Scientists have already determined that it was a young male. He died of exhaustion, probably after getting trapped. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350675",
+      "id": "DDGeopolitics/199681",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199681",
+      "published_at": "2026-11-29T18:01:01+00:00",
+      "text": "🇺🇦 Explosions in Lvov 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350677",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350675",
-      "published_at": "2026-11-29T17:43:04+00:00",
-      "text": "Россия предлагает Оману сотрудничество в развитии коридора \"Север-Юг\" , заявил вице-премьер Никитин в ходе визита в султанат. Для Омана это дополнительный маршрут к российскому рынку и рынкам стран Евразии. Предлагаем совместно обеспечить загрузку в обоих направлениях и проработать сквозной логистический сервис между Россией, Оманом и третьими странами. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98808",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98808",
-      "published_at": "2026-11-29T17:43:00+00:00",
-      "text": "🇱🇾 🇺🇦 ⚡️ — Libya has recalled its ambassador to Ukraine following the attack on Benghazi, according to the Foreign Ministry of the Tripoli-based Government of National Unity (GNU). @IntelSlava",
+      "url": "https://t.me/rian_ru/350677",
+      "published_at": "2026-11-29T18:00:38+00:00",
+      "text": "Спецоперация. Обстановка и главные события на 29 ноября. ▪️ Группировка \"Восток\" установила контроль над Коломийцами в Днепропетровской области, сообщило Минобороны. ▪️ ВСУ за сутки потеряли до 1155 военнослужащих. ▪️ ВС России уничтожили 3 пусковые установки ракетного комплекса «Нептун», средства ПВО сбили украинских 1612 беспилотников. ▪️ Поражены две табачные фабрики в Кременчуге и Харькове, в цехах которых изготавливали боеприпасы. ▪️ Также под удар попали автожелезнодорожный мост через Днепр в Запорожье, электроподстанции в Днепропетровской и Харьковской областях, а также логистический центр в Одессе, используемые в военных целях. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98807",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98807",
-      "published_at": "2026-11-29T17:42:33+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Two young men were killed as a result of a Ukrainian Armed Forces strike on Luhansk. Seven people were also injured, five of them students of colleges and universities. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98806",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98806",
-      "published_at": "2026-11-29T17:41:31+00:00",
-      "text": "🇷🇺 🇸🇦 ⚡️ — Saudi Arabia, Russia, and 19 other OPEC+ countries have postponed a key decision on oil production, as conflicts in Iran and Ukraine threaten to disrupt global oil supplies. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235157",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235157",
-      "published_at": "2026-11-29T17:40:18+00:00",
-      "text": "«Атаки России на сталелитейные заводы Украины вызывают опасения по поводу «зомби-городов»: Промышленные города Украины остаются без заводов из-за нерентабельности производства. «Закрытие металлургических предприятий может вызвать массовый отток жителей из промышленных регионов Украины. Глава GMK Center Станислав Зинченко предупредил, что там, где заводы остаются основным источником заработка, каскадные остановки грозят появлением «городов-зомби». Удары усугубили проблемы отрасли, уже столкнувшейся с дорогой электроэнергией, ограничениями экспорта и потерей доступа к дешёвому углю. Даже прекращение боевых действий не гарантирует быстрого восстановления - чем дольше простаивают заводы, тем сложнее вернуть квалифицированных работников и поставщиков, а перезапуск требует крупных вложений. Так возникает риск затяжного упадка, предприятия не работают, жители уезжают, а потеря кадров осложняет возобновление производства» @dimsmirnov175",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38702",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38702",
-      "published_at": "2026-11-29T17:33:34+00:00",
-      "text": "⚡️ За Балаклавой ⚡️ «Монах»: Монастырь придётся отложить ⚡️ «Монастырь придётся отложить». Он решил это после просмотра видео, на котором «азовцы» распяли на кресте нашего десантника, облили бензином и подожгли. Человек, который готовился к тишине, подписал контракт. Дальше – снайпер, своя разведгруппа, мясорубка в Бахмуте, спецназ «Ахмат», Курская битва. Сегодня он говорит не о войне, а о том, что под ней. Страшно всегда – только мёртвые не боятся, а смелость в том, чтобы страх преодолевать. Дружба – это форма любви: человек готов пожертвовать всем ради тебя. Война не делает людей злее – он видел многих, кто стал добрее, а звереют и без неё. Золото очищается огнём. А без любви человек не живёт – он существует. А потом «Монах» вспоминает песню: «Запах женщины моей, я хочу остаться с ней». И признаётся – этого запаха я ещё не почувствовал – «Если даст Бог, почувствую и не забуду». Прошедший Бахмут и Курскую битву, он гордится двумя вещами: что он православный и что он русский. Эксклюзивно для проекта @wargonzo в МАХ. Смотрите новый выпуск авторской программы Ульяны Стриж «За Балаклавой»: 👉🏻 Смотреть видео в MAX @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kursk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102727",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102727",
-      "published_at": "2026-11-29T17:29:59+00:00",
-      "text": "❗️ Внимание! Mины противника! Заглубляется в грунт при сбросе. Малозаметна. Реагирует на скопление металла (от 4 автоматов ак) на дистанции от устройства 70-100см реагирует на смещение Это ВСУшный боеприпас ИБМ-0,5 \"Нью-Йорк\" из серии ИБМ . Разбор этого боеприпаса от коллег. ⚡️ Два майора",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53624",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53624",
-      "published_at": "2026-11-29T17:24:51+00:00",
-      "text": "❗️ A Ukrainian suicide drone exploded in the northeastern province of Rize, Turkey, according to the provincial administration. The explosion from the drone shattered a window in a house. There were no casualties. The explosion created a crater with an area of about 70 square meters. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98805",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98805",
-      "published_at": "2026-11-29T17:23:24+00:00",
-      "text": "🇺🇦 ⚡️ — An interesting time is beginning: frosts down to -15°C will grip Ukraine even before the start of December, — Ukrhydrometcenter. After an anomalously cold weekend, the frosts will intensify. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19886",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19886",
-      "published_at": "2026-11-29T17:23:15+00:00",
-      "text": "JUST IN: 🇮🇷 🇺🇸 Iranian President Masoud Pezeshkian says US economic warfare is much harder to endure than missile attacks. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
+        "kharkiv",
         "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199671",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199671",
-      "published_at": "2026-11-29T17:21:11+00:00",
-      "text": "🇺🇦 💥 Explosions in Kiev 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235153",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235153",
-      "published_at": "2026-11-29T17:20:17+00:00",
-      "text": "Раскрутка по заказу Как USAID и Facebook сделали Эфиопию козлом отпущения В недавно выложенном архиве документов USAID продолжают всплывать любопытные вещи. На этот раз наше внимание привлекли электронные письма, проливающие свет на американскую информационную кампанию вокруг войны в эфиопском Тыграе. В июне 2021 года директор USAID по вопросам нацбезопасности Колин Томас-Дженсен через своих подчинённых из африканских проектов агентства установил контакт с Семхар Арайей — американкой эритрейского происхождения, занимавшей на тот момент пост главы отдела по взаимодействию с диаспорами в департаменте публичной политики компании Facebook. Предметом переписки было продвижение запланированного в Facebook и Instagram большого эфира с участием Саманты Пауэр, главы USAID. В беседе со своей эритрейской коллегой Томас-Дженсен весьма прямолинейно обозначил цель пропагандистского мероприятия — привлечь мировое внимание к «геноциду в Тыграе», чтобы «предотвратить полное уничтожение тыграйского региона». Менеджеры соцсетей с удовольствием согласились помочь — нужный USAID эфир был проведён меньше чем через неделю и стал неплохим подспорьем для медиаресурсов тыграйских сепаратистов. В ноябре того же года последовал ещё один ход — через топ-менеджеров соцсетей, уже объединённых под брендом Meta, чиновники USAID продавили кампанию по блокировкам анти-тыграйского эфиопского контента. Таким образом, через «ручные» соцсети агентство USAID слепило из тяжёлого, комплексного и запутанного конфликта в Тыграе простые нарративы, тотально дискредитирующие правительство Эфиопии. И самое интересное здесь то, что на официальном уровне у американцев и вовсе не было фаворитов в той войне, а Эритрея даже попала под санкции за поддержку тех же самых тыграйцев. Выходит, что власти США в очередной раз действовали по принципу «разделяй и властвуй» и, не вставая на чью-либо сторону, просто устраивали себе пиар на наиболее громких и выгодных сюжетах. @rybar_africa",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199670",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199670",
-      "published_at": "2026-11-29T17:19:36+00:00",
-      "text": "🇺🇦 🇪🇺 European values on display A video has emerged online showing a TCC vehicle pulling up to the gate of what appears to be a private residence, where a man is standing. The man seemingly realised what was about to happen and immediately made a run for the house. At that moment, three jackals jumped out of the vehicle and chased him onto the property. Two more TCC officers then piled out of the van and followed them onto the grounds as if they owned the place. Luckily the man seemed to have escaped Busification this time. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408170",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408170",
-      "published_at": "2026-11-29T17:19:05+00:00",
-      "text": "В течение дня над регионами РФ уничтожены 19 украинских БПЛА, сообщает МО. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98802",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98802",
-      "published_at": "2026-11-29T17:17:37+00:00",
-      "text": "🇺🇦 ⚡️ — A strike hit a residential building in Dnipropetrovsk. Whether it was air defense or a stray UAV is unknown. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98801",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98801",
-      "published_at": "2026-11-29T17:16:39+00:00",
-      "text": "🇺🇦 🇹🇷 ⚡️ — A Ukrainian FP-1 drone flew into Turkish territory and exploded in the city of Rize. The explosion created a crater with an area of about 70 square meters. No one was injured. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98800",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98800",
-      "published_at": "2026-11-29T17:12:07+00:00",
-      "text": "Israeli settler shoving Spanish TV reporter Laura de Chiclana against a wall near Jericho in the West Bank,",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408169",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408169",
-      "published_at": "2026-11-29T17:11:50+00:00",
-      "text": "Два солдата ВС Ливии погибли при атаке Украины на порт Бенгази 22 ноября. Об этом сообщает Генеральное командование страны, заявление которого цитирует телеканал Al Hadath.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19885",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19885",
-      "published_at": "2026-11-29T17:10:19+00:00",
-      "text": "JUST IN: 🇮🇳 India approves constitutional amendment to expand its lower house of Parliament from 543 to about 850 seats. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78390",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78390",
-      "published_at": "2026-11-29T17:10:13+00:00",
-      "text": "Последствия утреннего прилета реактивного БпЛА «Герань-4» ВС РФ по предприятию лесной промышленности «Славянские обои — КФТБ» в Корюковке Черниговской обл. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117655",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117655",
-      "published_at": "2026-11-29T17:08:01+00:00",
-      "text": "В Днепропетровской области ВС РФ расширяют зону контроля в районе освобожденного села Коломийцы. ▪️ Российские штурмовые группы действуют на окраинах соседнего Добропасово, сообщают военные паблики. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235152",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235152",
-      "published_at": "2026-11-29T17:03:25+00:00",
-      "text": "Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам военно-промышленного комплекса, энергетики и морским судам, задействованным в интересах ВСУ. В результате ударов поражены: — в г. Харьков – цеха табачной фабрики «Philip Morris», в которых осуществлялось изготовление боеприпасов для ВСУ; — электроподстанция 330 кВ в городе Днепродзержинск Днепропетровской области; — электроподстанция 110 кВ в населенном пункте Краснопавловка Харьковской области, обеспечивающие работу предприятий ВПК Украины; — морское судно типа «сухогруз» в акватории Черного моря юго-западнее Одессы, доставлявшее на Украину грузы военного назначения.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kharkiv",
         "odesa",
-        "strike"
+        "strike",
+        "zaporizhzhia"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36100",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36100",
-      "published_at": "2026-11-29T17:03:14+00:00",
-      "text": "Fwd from @ 📝 How to Master Millions 📝 on a Doomed Initiative It would be strange if uncomfortable details about American operations in the Middle East didn't surface in the published USAID archives. But they're there, so all is well. So, internal briefings on the Middle East Partnership for Peace Act (MEPPA), aimed at reconciling Israelis and Palestinians, came to light. Formally, Trump himself signed the law back in late 2020, but Biden's team had to implement the program with a budget of up to $250 million. And the documents showed that the project was stalling even before the October 7 events. 🔻 What's the problem? ▪️ Within the program, Washington wanted to replicate the success of the Northern Ireland fund: through USAID and the DFC financial corporation, money was planned to flow into joint business projects, startups, and public initiatives of Israelis and Palestinians, which, as it was supposed to , would reduce hostility. ▪️ But USAID officials themselves warned from the start that Palestinians could massively boycott American grants, despite potential profits. Any joint event or business with Israelis in the West Bank and Gaza was perceived as \"normalization\" of occupation, and program participants became pariahs. ▪️ Moreover, the Palestinian National Authority (PNA) was also against it, since the money bypassed it and went directly to grant recipients. Without direct benefit and control over the flows, PNA officials simply blocked project approvals on the ground. ❗️ As a result, the methods that worked in Europe had no effect in the Palestinian-Israeli conflict zone. But tens of millions of taxpayer dollars were safely distributed to the right pockets while the situation on the ground rapidly spiraled toward a major war. True, it's doubtful that Trump will use this awkward moment in his \"battles\" with Democrats. First, Democrats tried to implement his initiative, and second, current Gaza programs turned out to be no more successful. #Gaza #Israel #Palestine #USA 🧨 @rybar_mena — on Middle Eastern chaos with love 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102726",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102726",
-      "published_at": "2026-11-29T17:02:06+00:00",
-      "text": "🇹🇷 🛫 В Турции упал украинский ударный беспилотник По официальному сообщению администрации губернатора провинции Ризе около 01:30 ночи в деревне Сырт района Чайели провинции Ризе, упал на чайную плантацию и сдетонировал БПЛА-камикадзе FP-1 . В результате взрыва было повреждено окно дома, никто не погиб и не пострадал. Ранее к берегам Турции прибивало 4 украинских БЭКа. ✨ А мог бы этот беспилотник упасть на газодобывающую платформу Турции на месторождении «Сакарья» в Чёрном море. ✨ ⭐️ Пикантность ситуации придаёт то, что хохлы создавали FP-1 на основании конструктивных особенностей турецких Bayraktar TB-2, и вероятно, изучения внутреннего состава ( обратный инжиниринг ), которые им радостно продавала Турция ещё до войны. Два майора Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38700",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38700",
-      "published_at": "2026-11-29T17:02:01+00:00",
-      "text": "Воздушная доставка европейского воздуха свободы Албанская полиция опробовала новый способ разгона протестов – слезоточивый газ с воздуха. Во время столкновений в Тиране правоохранители задействовали беспилотники, сбрасывавшие газовые баллоны на участников демонстрации. Дроны применялись наряду с водомётами и обычными средствами полицейского разгона. По сообщениям албанских СМИ, беспилотники сбрасывали на протестующих баллоны со слезоточивым газом. Сообщается, что после сброса шести баллонов аппараты возвращались на крыши министерств, где их снаряжали ещё шестью. Один из полицейских дронов протестующим удалось сбить. На улицы Тираны вышли студенты, сторонники оппозиции и другие противники правительства. Они требуют отставки премьер-министра Эди Рамы, обвиняя его кабинет в коррупции, ухудшении уровня жизни и отсутствии перспектив для молодёжи. Протесты начались ещё весной из-за спорного проекта роскошного туристического комплекса на юге страны, связанного с инвестиционной компанией зятя Дональда Трампа Джареда Кушнера, а затем переросли в более широкое движение против действующей власти. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption",
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408168",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408168",
-      "published_at": "2026-11-29T17:00:21+00:00",
-      "text": "Главные новости к этому часу: ▪️ ВС РФ установили контроль над населенным пунктом Коломийцы Днепропетровской области. ▪️ На прямую линию с Путиным поступает много острых вопросов, отметил Песков в беседе журналистом \"Вестей\" Зарубиным. ▪️ ВС РФ ударили по электроподстанциям в Днепропетровской и Харьковской областях, обеспечивающих предприятия ВПК Украины. ▪️ World Aquatics лишила Канаду двух турниров из-за отказа выдавать визы россиянам. ▪️ Новак заявил журналисту \"Вестей\" Павлу Зарубину о планах России нарастить поставки топлива на внутренний рынок. ▪️ Трамп проигнорировал премьера Японии Такаити на саммите АТЭС, сообщает Josei Jishin. ▪️ Мэттью Макконахи мог бы баллотироваться на пост президента США в 2028 году, сообщает The Hill. ▪️ Подросток, подозреваемый в убийстве 14-летней девочки в Карелии, нанес ей множественные удары ножом из-за личной неприязни, сообщили в СК по региону. ▪️ В самолет \"Ямала\" при посадке в Сочи попала молния. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
+      "possible_duplicate_urls": [
+        "https://t.me/rybar_in_english/36101"
+      ]
     }
   ]
 }
