@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-29T02",
-  "generated_at_utc": "2026-11-29T03:04:13.215746+00:00",
-  "window_start_utc": "2026-11-29T02:00:00+00:00",
-  "window_end_utc": "2026-11-29T03:00:00+00:00",
+  "hour_id": "2026-11-29T03",
+  "generated_at_utc": "2026-11-29T04:02:30.606564+00:00",
+  "window_start_utc": "2026-11-29T03:00:00+00:00",
+  "window_end_utc": "2026-11-29T04:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,13 +15,13 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -105,121 +105,64 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 8,
-    "relevant_posts": 2,
-    "editorial_pool_posts": 8,
-    "retained_without_keyword_match": 6,
+    "raw_posts": 4,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 4,
+    "retained_without_keyword_match": 3,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 8,
-    "candidate_posts": 8
+    "deduplicated_posts": 4,
+    "candidate_posts": 4
   },
   "posts": [
     {
-      "id": "intelslava/98771",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98771",
-      "published_at": "2026-11-29T02:53:02+00:00",
-      "text": "🇺🇦 🇸🇪 ⚡ The Ministry of Defence of Ukraine has ordered compact Giraffe 1X radars from the Swedish company Saab for a total of €450 million, with deliveries planned during 2027. Range: 75 km; Cost: ~€2 million per unit (225 units). @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98770",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98770",
-      "published_at": "2026-11-29T02:46:01+00:00",
-      "text": "🇮🇱 Israeli Prime Minister Benjamin Netanyahu is ready to serve as the second prime minister in a rotation after head of the opposition Yashar party Gadi Eisenkot to form a national unity government, the Ynet portal quoted him as saying. “Given the scale of the threats and the likelihood that a government might be formed that is unable to counter them, my duty as a leader is to abandon the principle that the right to lead the government belongs to the largest party, and to agree that Gadi Eisenkot should take the post of prime minister first, while I, at the initial stage, would serve as prime minister on a rotating basis,” Netanyahu said.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408112",
+      "id": "tass_agency/408115",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408112",
-      "published_at": "2026-11-29T02:14:01+00:00",
-      "text": "▶️ Зенитчики \"Запада\" сорвали атаку дронов ВСУ на краснолиманском направлении, сообщили в МО РФ. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408115",
+      "published_at": "2026-11-29T03:29:41+00:00",
+      "text": "▶️ Военные \"Центра\" и \"Востока\" поздравили женщин с Днем матери. Также бойцы подарили цветы жительницам Донецка, рассказали в МО РФ. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "strike"
+        "donetsk"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350639",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350639",
-      "published_at": "2026-11-29T02:11:22+00:00",
-      "text": "Дроноводы «Центра» уничтожили робототехнические комплексы и боевиков ВСУ на днепропетровском направлении. Операторы дронов наносят удары по одиночным и групповым целям днем и ночью, сообщили в Минобороны. Это позволяет сокращать численность формирований противника и срывать подвоз боеприпасов и провизии на передовые позиции. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19879",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19879",
-      "published_at": "2026-11-29T02:10:23+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 US military disables ship attempting to bypass its blockade of Iranian ports. @BRICSNews",
+      "id": "tass_agency/408114",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408114",
+      "published_at": "2026-11-29T03:17:01+00:00",
+      "text": "В РФ оказывают около 40 социальных мер поддержки материнства , сообщили ТАСС в пресс-службе Соцфонда. Так, более 537 тыс. мам получили пособие по беременности и родам за 9 месяцев 2026 года. Кроме того, около 100 тыс. руб. составляет пособие для беременных студенток и аспиранток, отметили в ведомстве.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235080",
+      "id": "boris_rozhin/235081",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235080",
-      "published_at": "2026-11-29T02:03:01+00:00",
-      "text": "Вступил в законную силу приговор суда в отношении 7 членов этнической ОПГ, которые держали в страхе жителей г. Ливны Орловской области пока силовики не пресекли их деятельность. Проживающие в г. Ливны беспредельщики в январе 2025 г. терроризировали местных жителей: нападали на них, при этом применяли насилие и использовали оружие, в результате пострадали несколько ливенцев, которым был нанесен ущерб здоровью различной степени тяжести. Своими выходками злоумышленники хвастались перед знакомыми и родственниками. В результате были оперативно задержаны силовиками и уже за решеткой рассказывали о всех деталях своих «подвигов». Пока шло следствие родственник нападавших пытался их отмазать от уголовного преследования и предложил взятку сотруднику регионального УФСБ, но попытка не удалась – он был задержан с поличным оперативниками в момент передачи денежных средств. Его осудили на 8 лет колонии строго режима и штраф свыше 10 млн рублей. Следом за ним за решетку отправятся и ливенские хулиганы. Их признали виновными в совершении преступлений, предусмотренных ч. 2 ст. 213 (3 эпизода), п.п. «г», «д», «з» ч. 2 ст. 112 УК РФ. В зависимости от степени участия им назначено наказание в виде лишения свободы в колонии общего режима на срок от 3 лет до 4 лет 6 месяцев. Одному из подсудимых, который является несовершеннолетним, назначено наказание в виде 2 лет 6 месяцев лишения свободы условно. Они пытались обжаловать приговор, но суд апелляционной инстанции оставил приговор без изменения. @opersvodki",
+      "url": "https://t.me/boris_rozhin/235081",
+      "published_at": "2026-11-29T03:03:01+00:00",
+      "text": "Актуальная схема организационной структуры министерства обороны и вооруженных сил Канады. По сравнению с 2025 годом основным нововведением стала передача береговой охраны (CCG) в ведение МО с одновременным совмещением постов ее комиссара и старшего заместителя министра обороны, а также создание командования объединенных сил (CJFC). Осенью 2026 года в сухопутных войсках началась масштабная реорганизация с переходом от территориального деления дивизий к функциональному. @poisk_mil",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "corruption"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408111",
+      "id": "tass_agency/408113",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408111",
-      "published_at": "2026-11-29T02:02:09+00:00",
-      "text": "Уничтожены 19 БПЛА, летевших на Москву, заявил Собянин. Ранее он сообщал еще о 17 сбитых беспилотниках.",
+      "url": "https://t.me/tass_agency/408113",
+      "published_at": "2026-11-29T03:02:17+00:00",
+      "text": "Мелони предупредила Зеленского, что после украинского удара в Ливии помощь будет оказывать сложнее, сообщает La Repubblica. Во время телефонного разговора премьер Италии указала, что в парламенте страны уже растут возражения против военной поддержки Украины.…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350638",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350638",
-      "published_at": "2026-11-29T02:01:43+00:00",
-      "text": "ПВО сбила 17 беспилотников, летевших на Москву, сообщил Собянин. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
+        "strike"
       ],
       "possible_duplicate_urls": []
     }
