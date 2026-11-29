@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-29T03",
-  "generated_at_utc": "2026-11-29T04:02:30.606564+00:00",
-  "window_start_utc": "2026-11-29T03:00:00+00:00",
-  "window_end_utc": "2026-11-29T04:00:00+00:00",
+  "hour_id": "2026-11-29T04",
+  "generated_at_utc": "2026-11-29T05:08:34.327245+00:00",
+  "window_start_utc": "2026-11-29T04:00:00+00:00",
+  "window_end_utc": "2026-11-29T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 6
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -99,70 +99,281 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 4,
-    "relevant_posts": 1,
-    "editorial_pool_posts": 4,
-    "retained_without_keyword_match": 3,
+    "raw_posts": 19,
+    "relevant_posts": 6,
+    "editorial_pool_posts": 19,
+    "retained_without_keyword_match": 13,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 4,
-    "candidate_posts": 4
+    "deduplicated_posts": 19,
+    "candidate_posts": 19
   },
   "posts": [
     {
-      "id": "tass_agency/408115",
+      "id": "tass_agency/408121",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408115",
-      "published_at": "2026-11-29T03:29:41+00:00",
-      "text": "▶️ Военные \"Центра\" и \"Востока\" поздравили женщин с Днем матери. Также бойцы подарили цветы жительницам Донецка, рассказали в МО РФ. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408121",
+      "published_at": "2026-11-29T04:57:12+00:00",
+      "text": "На Украине заявили о хищении более 800 млн гривен, выделенных на защиту энергообъектов. С этим связан введенный в стране запрет на публикацию последствий ударов по критической инфраструктуре, сообщило издание \"Страна\". \"Из 900 млн [гривен], выделенных на защиту энергетики в Киевской области, 800 млн разворовали <...> Защитить подстанции денег не хватило. А чтобы об этом молчали — хватило одного указа\", — сказал служащий в ВСУ журналист Бутусов. 28 ноября Зеленский своим указом ввел в действие решение Совета нацбезопасности и обороны Украины о запрете СМИ освещать повреждения критической инфраструктуры. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "donetsk"
+        "energy",
+        "kyiv",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408114",
+      "id": "tass_agency/408120",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408114",
-      "published_at": "2026-11-29T03:17:01+00:00",
-      "text": "В РФ оказывают около 40 социальных мер поддержки материнства , сообщили ТАСС в пресс-службе Соцфонда. Так, более 537 тыс. мам получили пособие по беременности и родам за 9 месяцев 2026 года. Кроме того, около 100 тыс. руб. составляет пособие для беременных студенток и аспиранток, отметили в ведомстве.",
+      "url": "https://t.me/tass_agency/408120",
+      "published_at": "2026-11-29T04:51:01+00:00",
+      "text": "Минтранс поддерживает инициативу депутатов о едином черном списке авиадебоширов, которым компании смогут отказывать в перелетах. Об этом заявил в интервью ТАСС глава министерства Ядров. Новый механизм позволит сделать так, чтобы грубое нарушение на рейсе…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235081",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235081",
-      "published_at": "2026-11-29T03:03:01+00:00",
-      "text": "Актуальная схема организационной структуры министерства обороны и вооруженных сил Канады. По сравнению с 2025 годом основным нововведением стала передача береговой охраны (CCG) в ведение МО с одновременным совмещением постов ее комиссара и старшего заместителя министра обороны, а также создание командования объединенных сил (CJFC). Осенью 2026 года в сухопутных войсках началась масштабная реорганизация с переходом от территориального деления дивизий к функциональному. @poisk_mil",
+      "id": "dva_majors/102686",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102686",
+      "published_at": "2026-11-29T04:46:57+00:00",
+      "text": "Собянин: В период с 17:00 28 ноября по 7:00 29 ноября в сторону Московского региона летели 542 БПЛА. Большая часть нейтрализована силами ПВО Минобороны на дальних подступах. 105 беспилотников уничтожены на подлёте к Москве. Два майора",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "drone",
+        "moscow"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408113",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408113",
-      "published_at": "2026-11-29T03:02:17+00:00",
-      "text": "Мелони предупредила Зеленского, что после украинского удара в Ливии помощь будет оказывать сложнее, сообщает La Repubblica. Во время телефонного разговора премьер Италии указала, что в парламенте страны уже растут возражения против военной поддержки Украины.…",
+      "id": "dva_majors/102685",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102685",
+      "published_at": "2026-11-29T04:45:31+00:00",
+      "text": "▪️ Ночью противник атаковал Самарскую область. Утверждает, что целью был Тольяттикаучук Два майора",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117617",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117617",
+      "published_at": "2026-11-29T04:45:12+00:00",
+      "text": "☂️ Погода на Юге России утром 29 ноября: ☁️ В Донецке -4°, пасмурно. ☁️ В Луганске -4°, пасмурно. ☁️ В Ростове-на-Дону: -3°, пасмурно. ☁️ В Херсоне -3°, пасмурно. ☁️ В Запорожье -4°, пасмурно. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408119",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408119",
+      "published_at": "2026-11-29T04:39:01+00:00",
+      "text": "В паспорте гражданина РФ расписаться можно только ручкой с черными или синими чернилами, сообщили ТАСС в пресс-центре МВД РФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199621",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199621",
+      "published_at": "2026-11-29T04:36:40+00:00",
+      "text": "🇺🇦 🚨 Air raid alert in Kiev and the Kiev region 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199620",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199620",
+      "published_at": "2026-11-29T04:36:16+00:00",
+      "text": "🇷🇺 ⚔️ 🇺🇦 The Ukrainian Armed Forces attempted to attack industrial enterprises in the Samara region, according to Governor Vyacheslav Fedorischev. Air defense systems shot down more than 20 drones in the sky over the region. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350642",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350642",
+      "published_at": "2026-11-29T04:32:55+00:00",
+      "text": "ВСУ пытались атаковать промпредприятия в Самарской области, сообщил губернатор Вячеслав Федорищев. ПВО сбила более 20 беспилотников в небе над регионом. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53614",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53614",
+      "published_at": "2026-11-29T04:27:29+00:00",
+      "text": "❗️ Iran reportedly used Elon Musk’s Starlink satellite network to support military operations against US forces, according to The Washington Post. Iranian forces allegedly used the system for military communications and to coordinate drone operations targeting American positions. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102683",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102683",
+      "published_at": "2026-11-29T04:23:30+00:00",
+      "text": "гр. «Русский строй» - «Рать» Топим за своих и шлем бандеровским сучкам очередной привет из русского города Владивостока ==== Подписаться: Русский Строй ==== Благодарны команде канала «Два Майора» за доверие и бескорыстную поддержку творчества из народа. Несем их логотип с гордостью!",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53613",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53613",
+      "published_at": "2026-11-29T04:23:16+00:00",
+      "text": "❗️ Ukraine's national debt reached $235 billion by the end of November, according to calculations by TASS. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408118",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408118",
+      "published_at": "2026-11-29T04:22:01+00:00",
+      "text": "📹 Европа \"отложила в сторону\" идею стратегического поражения РФ, однако новой переговорной позиции у нее нет. Об этом в интервью ТАСС заявил сенатор Келин. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235083",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235083",
+      "published_at": "2026-11-29T04:20:42+00:00",
+      "text": "17:00 28 ноября по 07:00 29 ноября было сбито 542 БПЛА которые летели в в сторону Москвы.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408117",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408117",
+      "published_at": "2026-11-29T04:14:01+00:00",
+      "text": "Многие мошеннические схемы предполагают добровольный перевод денег . Аферисты могут угрожать уголовной ответственностью за \"финансирование терроризма\" или предложить \"защитить средства\", рассказали ТАСС в МВД: ▪️ они звонят и представляются сотрудниками службы доставки, магазина, управляющей компании, учебного заведения или военкомата и под различными предлогами выманивать СМС-код; ▪️ иногда на телефон приходят коды подтверждения, уведомления о взломе \"Госуслуг\" или других сервисов, подозрительной активности, оформлении займов. В них жертве рекомендуется перезвонить по указанному номеру; ▪️ далее выходит на контакт лжесотрудник правоохранительных органов, финмониторинга или техподдержки, якобы уполномоченный разобраться в ситуации; ▪️ он может потребовать провести \"видеообыск\" по мобильному телефону, предоставить доступ в квартиру для вскрытия сейфа или передать деньги курьеру, который может оказаться такой же жертвой аферистов.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350641",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350641",
+      "published_at": "2026-11-29T04:06:50+00:00",
+      "text": "542 беспилотника летели в сторону Московского региона с 17:00 28 ноября по 7:00 29 ноября, большая часть нейтрализована на дальних подступах, сообщил Собянин. 105 беспилотников сбили на подлете к Москве. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408116",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408116",
+      "published_at": "2026-11-29T04:06:26+00:00",
+      "text": "🚨 В период с 17:00 28 ноября по 07:00 29 ноября в сторону Московского региона летели 542 БПЛА, сообщил Собянин. 105 беспилотников были уничтожены на подлете к Москве, большая часть нейтрализована силами ПВО на дальних подступах.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350640",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350640",
+      "published_at": "2026-11-29T04:06:00+00:00",
+      "text": "Ливия направила жалобы в ООН и Совет Безопасности в связи с ударом ВСУ по порту Бенгази, заявил в интервью РИА Новости глава МИД Абд аль-Хади аль-Хувейдж. 🔹 Подписаться / Мы в \"Максе \"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235082",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235082",
+      "published_at": "2026-11-29T04:03:01+00:00",
+      "text": "Герои СВО: позывной Рыбак. Окончил гражданский вуз, карьеру военного не планировал. Однако не раздумывая подписал контракт, когда поступило предложение. Сейчас командует взводом связи. Выполняя боевую задачу по восстановлению обрыва линии связи, Рыбак на себе вынес раненого подчинённого. Боец, спасаясь от дрона врага, отклонился от безопасного маршрута и наступил на мину, рассказал командир спецкору RT Александру Пискунову @frontovaR_kitchen . Самостоятельно солдат передвигаться не мог. Рыбак оттащил его на 200—300 м до лесополосы, остановил кровь, перевязал ногу и довёз на квадроцикле до медиков. Повезло: вылетев на трассу, встретили медиков, ехавших из другого подразделения. Всё произошло буквально за минуты, подчеркнул Рыбак. «Там насыпали мелкой гадости, солдаты называют такие мины «шоколадка», «фломастер», «маркер» и куча ещë вариантов. Опасность таких штук в том, что они очень маленькие и под травой их почти не видно. Человека не убьёт, но ногу разворотит сильно», — объясняет военкор. Во время выполнения ещё одной задачи связистам из взвода Рыбака пришлось паять оптоволокно прямо посреди открытой местности. Пока один занимался ремонтом линии, парни, прикрывавшие его, сбили более десятка FPV-дронов ВСУ. 🟩 Подписаться | Рассылка | Сайт RT",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
       ],
       "possible_duplicate_urls": []
     }
