@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-30T00",
-  "generated_at_utc": "2026-11-30T01:55:55.720658+00:00",
-  "window_start_utc": "2026-11-30T00:00:00+00:00",
-  "window_end_utc": "2026-11-30T01:00:00+00:00",
+  "hour_id": "2026-11-30T01",
+  "generated_at_utc": "2026-11-30T02:03:37.551530+00:00",
+  "window_start_utc": "2026-11-30T01:00:00+00:00",
+  "window_end_utc": "2026-11-30T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
@@ -105,73 +105,35 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 6,
-    "relevant_posts": 0,
-    "editorial_pool_posts": 6,
-    "retained_without_keyword_match": 6,
+    "raw_posts": 11,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 10,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 6,
-    "candidate_posts": 6
+    "deduplicated_posts": 11,
+    "candidate_posts": 11
   },
   "posts": [
     {
-      "id": "tass_agency/408207",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408207",
-      "published_at": "2026-11-30T00:32:01+00:00",
-      "text": "Мошенники от лица управляющей компании (УК) похищают коды из СМС под предлогом подключения камер видеонаблюдения, убедился корреспондент ТАСС. Неизвестный звонит человеку и представляется сотрудником УК. Он предлагает получить новые ключи от калиток и домофонов, активировать старые или подключить доступ к камерам видеонаблюдения. Затем для оказания услуги аферист просит назвать код из СМС, который приходит в сообщении. В реальности данные коды могут быть доступом к социальным сетям или порталу \"Госуслуги\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408206",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408206",
-      "published_at": "2026-11-30T00:18:01+00:00",
-      "text": "💲 Продажи GTA VI в первый день релиза достигли $3,79 млрд. Игра стала самым успешным продуктом в истории развлекательной индустрии, говорится в пресс-релизе в компании Take-Two Interactive.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350693",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350693",
-      "published_at": "2026-11-30T00:16:31+00:00",
-      "text": "Над территорией Ленинградской области сбили шесть БПЛА. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "AussieCossack/53629",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53629",
+      "published_at": "2026-11-30T01:52:15+00:00",
+      "text": "❗️ Man charged with assault and predatory driving after this road rage incident in Western Sydney. The man attacked a muslim women but got bashed himself by an asian good samaritan. After getting back into his car the man rammed the asian driver's audi. He was taken to Liverpool Police Station and charged with attempting to stalk or intimidate with intent to cause fear of harm, two counts of common assault, predatory driving, dangerous driving and failing to exchange particulars with another driver. The asian driver and the muslim woman were not charged. The attack unfolded about 5pm on Sunday when a 35-year-old woman was driving behind a Hyundai i45 on Homepride Avenue in Warwick Farm. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408205",
+      "id": "tass_agency/408212",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408205",
-      "published_at": "2026-11-30T00:08:01+00:00",
-      "text": "Около 20 подпольных тюрем сконцентрированы в Киеве. В городе находится наибольшее число пыточных на всей Украине, сообщили ТАСС в российских силовых структурах.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408204",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408204",
-      "published_at": "2026-11-30T00:02:17+00:00",
+      "url": "https://t.me/tass_agency/408212",
+      "published_at": "2026-11-30T01:49:14+00:00",
       "text": "🚨 Над Ленинградской областью сбиты шесть БПЛА, сообщил губернатор.",
       "text_truncated": false,
       "related_urls": [],
@@ -181,17 +143,113 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235173",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235173",
-      "published_at": "2026-11-30T00:02:01+00:00",
-      "text": "По линии МОО Вече еще одно подразделение, выполняющее задачи в зоне проведения Специальной военной операции получило гуманитарную помощь в виде, маскировочных сетей, продуктов питания, а также другого нужного имущества. Выражаем искреннюю благодарность нашим подписчикам, а также всем, кто поддерживает нашу работу не только рублём, но и репостом. Вместе мы Сила! Враг будут разбит. Победа будет за нами!!! 🔻 РЕКВИЗИТЫ ДЛЯ ОКАЗАНИЯ ПОМОЩИ ВОИНАМ: 📄 Расчетный счет МОО «ВЕЧЕ» Скачать Квитанцию | Код QR 💳 +79037001243 | СБП | (Владимир О.) 💸 4276380166806872 | СБЕР 🔹 41001552182739 | ЮMoney 💳 Перевод по любой карте и СБП https://pay.cloudtips.ru/p/636c0868 По вопросам помощи переводами криптовалютой 💸 BTC ; 💸 ETH ; ⬜ USDT , TRX (TRC20); 🔸 XMR (Monero), и другими, пишите в бот, предоставим одноразовый токен. Для предметной помощи пишите в бот: @veche_feedback_bot . Почта: post@veche-info.ru Отчеты : https://veche-info.ru/reports/ МОО «ВЕЧЕ» | Склад в Москве | Канал @MOOVeche | Сайт",
+      "id": "tass_agency/408211",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408211",
+      "published_at": "2026-11-30T01:49:01+00:00",
+      "text": "Проекты USAID использовались для отмывания денег и взяточничества, заявил Илон Маск. Он добавил, что \"именно поэтому мошенники так расстроены сокращением выглядевших бессмысленными программ\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350694",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350694",
+      "published_at": "2026-11-30T01:33:55+00:00",
+      "text": "Семья \"смеющихся\" тигров попала на фото в нацпарке Приморья. \"Взрослая тигрица и один из тигрят ответственно подошли к фотографированию, а второй котенок засмущался и решил в камеру не смотреть\", - рассказали в центре \"Амурский тигр\". 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408210",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408210",
+      "published_at": "2026-11-30T01:32:01+00:00",
+      "text": "▶️ Истерика Зеленского в истории с \"тайной тюрьмой\" объясняется тем, что она вскрыла систему издевательств под видом мобилизации. Об этом в разговоре с ТАСС заявил Родион Мирошник. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "mobilization"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408209",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408209",
+      "published_at": "2026-11-30T01:18:01+00:00",
+      "text": "Ким Чен Ын в ближайшее время посетит Китай по приглашению Си Цзиньпина, сообщило ЦТАК.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53628",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53628",
+      "published_at": "2026-11-30T01:14:09+00:00",
+      "text": "❗️ One Nation has replaced Warren Pickering as Victorian party leader after he failed to win a seat at the election. Former Liberal Colleen Harkin will replace Pickering the new Victorian One Nation leader after Ms Harkin secured a seat in the Legislative Council representing the South-Eastern Metropolitan Region. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19894",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19894",
+      "published_at": "2026-11-30T01:13:34+00:00",
+      "text": "JUST IN: 🇰🇵 🇨🇳 North Korean leader Kim Jong Un to visit China for talks with Chinese President Xi Jinping. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408208",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408208",
+      "published_at": "2026-11-30T01:05:01+00:00",
+      "text": "▶️ На сумском направлении идут тяжелые стрелковые бои, рассказал в беседе с ТАСС начальник разведки спецназа \"Ахмат\" с позывным Аид. Видео: Алена Хлевнюк/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235174",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235174",
+      "published_at": "2026-11-30T01:03:01+00:00",
+      "text": "Очередная подборка видео с усилившейся могилизацией населения Украины",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53627",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53627",
+      "published_at": "2026-11-30T01:00:29+00:00",
+      "text": "❗️ 9/10 nurses in the UK are unvaccinated. They knew. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
