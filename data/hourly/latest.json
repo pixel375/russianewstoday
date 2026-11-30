@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-30T13",
-  "generated_at_utc": "2026-11-30T14:01:55.888417+00:00",
-  "window_start_utc": "2026-11-30T13:00:00+00:00",
-  "window_end_utc": "2026-11-30T14:00:00+00:00",
+  "hour_id": "2026-11-30T14",
+  "generated_at_utc": "2026-11-30T15:02:32.794239+00:00",
+  "window_start_utc": "2026-11-30T14:00:00+00:00",
+  "window_end_utc": "2026-11-30T15:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,19 +15,19 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
@@ -39,37 +39,37 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 11
+      "raw_count": 12
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "boris_rozhin",
@@ -87,7 +87,7 @@
       "handle": "nab_ukraine",
       "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "sap_gov_ua",
@@ -105,344 +105,255 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 33,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 33,
-    "retained_without_keyword_match": 26,
+    "raw_posts": 40,
+    "relevant_posts": 10,
+    "editorial_pool_posts": 40,
+    "retained_without_keyword_match": 30,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 32,
-    "candidate_posts": 32
+    "deduplicated_posts": 40,
+    "candidate_posts": 40
   },
   "posts": [
     {
-      "id": "boris_rozhin/235235",
+      "id": "boris_rozhin/235241",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235235",
-      "published_at": "2026-11-30T13:59:58+00:00",
-      "text": "Ким Чен Ын посетил авиабазу 1-й гвардейской авиационной дивизии Корейской народной армии: «На авиабазе состоялась церемония встречи главы государства. Ким Чен Ын поздравил военнослужащих ВВС, встретился с командованием и отставными генералами, а также принял участие в праздничных мероприятиях. В рамках торжеств прошли демонстрационные полеты авиации, беспилотников и вертолетов, выступления воздушных десантников и пилотажные выступления. Лидер КНДР также сфотографировался с летчиками, в том числе с женщинами-пилотами, которых назвал гордостью страны» @dimsmirnov175",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408316",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408316",
-      "published_at": "2026-11-30T13:54:02+00:00",
-      "text": "❗️ В акватории Черного моря юго-западнее Одессы поражено судно, доставлявшее на Украину грузы военного назначения, сообщили в МО РФ.",
+      "url": "https://t.me/boris_rozhin/235241",
+      "published_at": "2026-11-30T14:59:58+00:00",
+      "text": "Передача информации врагу о перемещении наших войск и их размещение - предательство! ФСБ задержала агента Киева, который передавал украинским спецслужбам данные для ударов по территории ЛНР. В перечне объектов — места дислокации наших войск и техники. Также задержанный рассказал, что отдельно ему поручили к 9 Мая снять сожжение георгиевской ленты, флагов ВОВ и ЛНР, чтобы создать видимость поддержки киевского режима среди местных жителей. Негодяя будут судить за шпионаж и оказание помощи противнику в деятельности против безопасности страны. Задержанный сотрудничает со следствием, чтобы смягчить будущее наказание, ведь его могут лишить свободы на несколько десятков лет. @frontbird",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "odesa"
+        "kyiv",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408315",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408315",
-      "published_at": "2026-11-30T13:53:34+00:00",
-      "text": "❗️ Поражена электроподстанция 110 кВ в Полтавской области, обеспечивающая работу предприятий ВПК Украины, сообщили в МО РФ.",
+      "id": "MFARussia/33733",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33733",
+      "published_at": "2026-11-30T14:59:56+00:00",
+      "text": "⚡️ Arctic.ru has published the full English translation of Russia’s Strategy for the Socio-Economic Development of the Far Eastern Federal District to 2030, with an outlook to 2036. Readers around the world can now explore the full range of opportunities the Russian Far East has to offer . The Strategy sets out long-term priorities, goals and objectives for the regions that make up the Far Eastern Federal District. It takes into account current economic and geopolitical conditions, Russia’s national development goals and spatial development priorities, recent changes to sectoral strategies and the longer planning horizon. The Strategy draws on an assessment of the economy, infrastructure, social conditions and human capital across the Far East. It examines current trends and long-term prospects in each of these areas, alongside developments in the Russian and global economies. 👉 READ IN FULL (PDF)",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408314",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408314",
-      "published_at": "2026-11-30T13:52:56+00:00",
-      "text": "❗️ ВС РФ поразили в Сумах логистический терминал \"Новой почты\", на территории которого хранились грузы двойного назначения для ВСУ, сообщили в Минобороны РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408313",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408313",
-      "published_at": "2026-11-30T13:51:58+00:00",
-      "text": "🚨 Тринадцатилетний мальчик умер во время занятий в одной из школ Вологды. Возбуждено уголовное дело о причинении смерти по неосторожности, сообщили в СК. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19906",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19906",
-      "published_at": "2026-11-30T13:51:38+00:00",
-      "text": "JUST IN: 🇰🇷 Former South Korean Prime Minister Han Duck-soo sentenced to 3 years in prison. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350721",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350721",
-      "published_at": "2026-11-30T13:47:54+00:00",
-      "text": "Путин поговорил по телефону с президентом Египта, сообщили в Кремле. Президент России выразил признательность египетскому лидеру за активное участие в работе третьего саммита Россия-Африка. Лидеры также обсудили развитие сотрудничества между Россией и Египтом. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98845",
+      "id": "intelslava/98848",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98845",
-      "published_at": "2026-11-30T13:46:23+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Zaporozhye Oblast Governor Yevgeny Balitsky has urged drivers to avoid travelling along the R-280 Novorossiya highway at night due to high levels of Ukrainian UAV activity. @IntelSlava",
+      "url": "https://t.me/intelslava/98848",
+      "published_at": "2026-11-30T14:59:54+00:00",
+      "text": "🇺🇸 🇷🇺 ⚡️ — Another small-scale UAV raid targeted Leningrad Oblast overnight, while a U.S. Air Force Boeing RC-135U Combat Sent reconnaissance aircraft monitored the activity from Finnish airspace. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117705",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117705",
+      "published_at": "2026-11-30T14:59:01+00:00",
+      "text": "ВС России нанесли удар по логистическому терминалу «Новой почты» в Сумах: там хранились грузы двойного назначения для ВСУ , – сообщили в Минобороны РФ. Кроме этого, под удары российских сил попали: 💥 электроподстанция в Полтавской области, обеспечивающая работу предприятий ВПК Украины; 💥 сухогруз в Черном море в районе Одессы, работавший на ВСУ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102777",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102777",
+      "published_at": "2026-11-30T14:56:24+00:00",
+      "text": "🔥 ОСТАЛОСЬ 150 НОЖЕЙ. ТЫ С НАМИ? 50 человек уже сделали свой вклад в Победу через проект с « Два Майора ». Подробнее о проекте … Что получаешь ты: 🔪 Один из четырех ножей ручной работы из отечественных материалов. Ножны из натуральной кожи в комплекте. 🔻 Спеццена | (возможна оплата при получении). 1. Нож Сити - 4.900₽ 2. Нож Атаман - 4.900₽ 3. Нож Султан - 5.900₽ 4. Нож Акула - 5.900₽ Что получают наши бойцы: 📦 Часть средств с каждого ножа уходит в фонд «Два Майора» на реальную помощь. Осталось всего 150 из 200. Ограниченная серия. Пока одни думают — другие действуют! 👉 ОФОРМИТЬ ЗАКАЗ НА НОЖ 👈 🎁 Получи нож бесплатно| КОНКУРС 👈",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199739",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199739",
+      "published_at": "2026-11-30T14:53:27+00:00",
+      "text": "🇺🇦 Ukraine’s mobilisation crisis has reached a new and alarming stage. Men are reportedly being forcibly taken not only from the streets but also from their own homes, with the active involvement of the police. European values 🇪🇺 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408328",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408328",
+      "published_at": "2026-11-30T14:53:02+00:00",
+      "text": "▶️ Житель Новоуральска в состоянии опьянения врезался в другую машину и позволил жене выпрыгнуть из автомобиля на ходу , сообщили в Госавтоинспекции. В результате водитель не справился с управлением и съехал с дороги в кювет. Он попытался убежать в лес, но был задержан. Видео: Официальный канал Госавтоинспекции Свердловской области в \"Максе\"/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98847",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98847",
+      "published_at": "2026-11-30T14:51:27+00:00",
+      "text": "🇷🇺 ⚡️ — Russia's Federal Security Service (FSB) says it has foiled planned terrorist attacks in Moscow, Donetsk and Kursk, detaining four teenagers . The suspects were preparing attacks against a religious institution in Moscow and educational institutions in Donetsk and Kursk. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kursk",
+        "moscow",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102776",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102776",
+      "published_at": "2026-11-30T14:48:55+00:00",
+      "text": "На российских маркетплейсах продолжается торговля символикой террористов и экстремистов. Так, в Ozon обнаружился торговец, предлагающий напечатать толстовку или футболку с символикой террористической организации РДК. Любой дурак или вражеский провокатор в несколько кликов способен создать условия для распространения экстремистской и террористической символики. Не исключаем, что через такие «магазины» могут начать действовать и вражеские вербовщики, которые сначала будут втюхивать подросткам одежду с непонятной символикой, а потом начнут шантажировать их и требовать выполнять задачи террористов. А скоро такие магазины для вербовок и вовсе делать будет ИИ Блокнот пропагандиста",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408327",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408327",
+      "published_at": "2026-11-30T14:45:58+00:00",
+      "text": "В Казахстане задержали 23 человека после проверки в Минобороны , сообщила пресс-служба президента Токаева. Зарегистрировано 63 уголовных дела, проверено 122 объекта. Выявлены проблемы в бюджетном планировании, исполнении гособоронзаказа, реализации инфраструктурных проектов и материально-техническом обеспечении войск.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98846",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98846",
+      "published_at": "2026-11-30T14:43:15+00:00",
+      "text": "🇷🇺 ⚡️ — Russian President Vladimir Putin has signed a law raising the minimum monthly wage to 28,935 rubles, effective January 1. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235240",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235240",
+      "published_at": "2026-11-30T14:39:58+00:00",
+      "text": "Из-за нехватки снабжения ВСУ начали отступать из Дружковки @yuzhny_front_ZOV",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408326",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408326",
+      "published_at": "2026-11-30T14:38:36+00:00",
+      "text": "Военные пенсии увеличатся почти на 4% задним числом — с 1 октября 2026 года. Соответствующие параметры прописаны в одном из законов бюджетного пакета, подписанном Путиным.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350730",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350730",
+      "published_at": "2026-11-30T14:38:03+00:00",
+      "text": "Закон о повышении МРОТ до 28 935 рублей с 1 января подписал Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408325",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408325",
+      "published_at": "2026-11-30T14:37:11+00:00",
+      "text": "📃 Совет Федерации утвердил повышение МРОТ до 28 935 рублей в 2027 году. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117704",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117704",
+      "published_at": "2026-11-30T14:37:01+00:00",
+      "text": "В ЛНР, чтобы обеспечить стабильную работу предприятий региона, запустили новый инструмент поддержки – микрофинансовый продукт «Генератор» , – сообщил Леонид Пасечник. « Теперь через региональный Фонд микрофинансирования субъекты малого и среднего предпринимательства могут получить до 1,5 миллиона рублей на срок до 18 месяцев под 4–6% годовых », – уточнил он. ✔️ Деньги можно направить на покупку и установку генераторов, солнечных панелей, аккумуляторов или инверторов. ✔️ Воспользоваться льготным займом могут предприниматели, которые ведут деятельность в республике более шести месяцев. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350724",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350724",
+      "published_at": "2026-11-30T14:36:19+00:00",
+      "text": "Обновленные ПДД для электросамокатов и электровелосипедов утвердили в России. Например, управлять ими смогут только те, кто старше 16 лет. Подробности - на карточках. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/30858",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/30858",
+      "published_at": "2026-11-30T14:34:30+00:00",
+      "text": "❗️ Today, during the daytime, the Armed Forces of the Russian Federation delivered UAV strikes at logistics and power infrastructure facilities, as well as vessels used in the interests of the AFU. 💥 As a result of the strikes, the following targets were hit: ▪️ the Novaya Pochta logistics terminal used to store dual-use cargoes to support the AFU in Sumy; ▪️ a 110 kV power substation used to provide the Ukrainian defence industry facilities' operation in the settlement of Volnaya Tereshkovka (Poltava region); ▪️ a dry cargo ship delivering military cargo to Ukraine in the Black Sea waters south-west of Odessa. 🔹 Russian Defence Ministry",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/33732",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33732",
-      "published_at": "2026-11-30T13:44:56+00:00",
-      "text": "🇷🇺 🇦🇲 📞 On November 30, President of Russia Vladimir Putin and Prime Minister of Armenia Nikol Pashinyan had a telephone conversation at the initiative of the Armenian Side. They discussed a number of issues relating to the Armenian Prime Minister’s visit to Russia , scheduled for December 2. #RussiaArmenia",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408312",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408312",
-      "published_at": "2026-11-30T13:43:58+00:00",
-      "text": "Представители студии \"Маша и Медведь\" считают, что Маша и Медведь эволюционировали, поэтому права на их использование принадлежат студии. Так они объяснили иск об исключительных правах на персонажей к автору популярных мультгероев Олегу Кузовкову, говорится…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117699",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117699",
-      "published_at": "2026-11-30T13:43:01+00:00",
-      "text": "46 мирных жителей ранены, девять погибли за неделю в ДНР в результате атак ВСУ , – сообщили в аппарате уполномоченного по правам человека в регионе. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
+        "odesa",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235234",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235234",
-      "published_at": "2026-11-30T13:39:58+00:00",
-      "text": "Верховный лидер Ирана аятолла Сеййид Моджтаба Хаменеи поручил пересмотреть работу разведывательных структур страны на фоне серьёзных провалов в сфере безопасности и разведки, допущенных в последние годы. Об этом сообщил председатель парламента Ирана Мохаммад-Багер Галибаф. В воскресенье парламент одобрил общую концепцию законопроекта о реорганизации Министерства разведки. Предлагаемые изменения предусматривают, в частности, расширение круга кандидатов, которые могут занимать пост министра разведки. Галибаф призвал правительство как можно скорее назначить постоянного главу ведомства после окончательного одобрения законопроекта Советом стражей Конституции. По его словам, парламенту пришлось самостоятельно взять на себя законодательную инициативу, поскольку правительство затягивало внесение соответствующего законопроекта. Реформа направлена на пересмотр всей системы разведывательной работы Ирана после выявленных уязвимостей в сфере национальной безопасности. (с) Голос Ирана Да, реформа напрашивалась. В 2025-2026 годах хорошо вскрылись провалы контрразведывательных структур Ирана. Особенно вопиющим провал смотрелся на фоне успехов ракетных и беспилотных частей КСИР. Понятное дело, нужны лояльны единоверцы, но в такой работе крайне важны именно профессиональные навыки, потому что цена провалов спецслужб порой запредельно высока, в том числе и для высших руководителей государства.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408311",
+      "id": "tass_agency/408324",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408311",
-      "published_at": "2026-11-30T13:37:02+00:00",
-      "text": "Врачи в Кузбассе удалили женщине опухоль весом 30 кг , которая составляла треть массы тела, сообщает правительство Кемеровской области. Операция длилась 4,5 часа. Хирурги и онкогинекологи проводили операцию с предельной точностью, так как образование уже сдавливало печень и почку, деформировало желудок и нарушало работу легких. Женщину уже выписали домой.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98844",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98844",
-      "published_at": "2026-11-30T13:34:37+00:00",
-      "text": "🇫🇷 🇱🇾 ⚡️ — The Paris Court of Appeal has again found former French President Nicolas Sarkozy guilty of conspiring to obtain illegal campaign financing from Muammar Gaddafi's regime in Libya ahead of the 2007 presidential election. Sarkozy was first found guilty in the case in September 2025 and sentenced to five years in prison. He was released after spending 20 days in custody, pending the outcome of his appeal. Now, following the appeal proceedings, he has once again been found guilty, and prosecutors are seeking a seven-year prison sentence. But due to his health condition, he will serve his sentence not in prison but under house arrest. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102775",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102775",
-      "published_at": "2026-11-30T13:34:01+00:00",
-      "text": "Когда кажется, что выплата «задерживается» — важно знать, куда обратиться напрямую! Региональные представители Военно-социального центра (ВСЦ) Минобороны России работают во всех субъектах РФ. Они помогают военнослужащим и их семьям решать вопросы социального обеспечения. Чем поможет специалист ВСЦ на месте: ▪️ Проверит данные в единой базе Минобороны России. ▪️ Свяжется с воинской частью, военкоматом или ведомствами для уточнения информации. ▪️ Разъяснит ситуацию и подскажет дальнейшие шаги. ▪️ Поможет собрать и оформить недостающие документы. 📍 Случай из практики: Республика Хакасия Член семьи погибшего военнослужащего обратился в частную юридическую фирму по вопросу получения единовременной выплаты по Указу Президента РФ № 98. Сотрудники организации за отдельную плату составили и направили обращение в официальные структуры. Когда запрос передали региональному представителю ВСЦ, проверка по единой базе показала: все данные были внесены, а выплату назначили ещё до обращения к юристам. Более того, деньги поступили на счёт получателя раньше, чем платное обращение дошло до ведомства. В чём ошибка? Заявитель потратил время и деньги на услуги посредников, хотя проверить статус выплаты можно было бесплатно, обратившись к представителю ВСЦ. Главный вывод: Если кажется, что оформление документов затянулось или выплата не приходит — не спешите платить посредникам за составление жалоб. Сначала свяжитесь с Военно-социальным центром Минобороны России: возможно, ваше решение уже готово. 📌 О том, как получить поддержку регионального представителя Военно-социального центра Минобороны РФ и фонда «Защитники Отечества» прочитать сможете здесь Военно-социальный центр Минобороны России ВКонтакте | MAX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78402",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78402",
-      "published_at": "2026-11-30T13:29:57+00:00",
-      "text": "Друзья, хочу предупредить о вбросах, которые публикует один из каналов, мимикрирующих под белгородские. Там сегодня утром вышла новость со ссылкой на мой канал. На самом деле ничего подобного на канале никогда не размещалось. Прошу сохранять бдительность. Враг не дремлет, в т.ч. на информационном фронте. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408310",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408310",
-      "published_at": "2026-11-30T13:29:01+00:00",
-      "text": "▶️ Рост суммарного коэффициента рождаемости отмечается в 11 регионах РФ. Об этом сообщила Голикова на пресс-конференции в ТАСС, посвященной проведению ежегодной национальной премии \"Большая семья России\". Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408306"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38719",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38719",
-      "published_at": "2026-11-30T13:27:53+00:00",
-      "text": "Украинская металлургия уходит в консервацию: «ArcelorMittal Кривой Рог» останавливает производство Крупнейшее металлургическое предприятие Украины прекращает работу. Около 11 тысяч сотрудников отправят в вынужденный простой с сохранением двух третей зарплаты, ещё примерно 1,5 тыс. останутся обслуживать законсервированные мощности. Ранее персонал уже сократили с 27 тысяч до 16 тысяя человек, а выпуск стали упал с 4,9 млн до 1,7 млн тонн. Фактически промышленный гигант замораживают на неопределённый срок. Решающим фактором стала серия высокоточных ударов российских войск. В сентябре были выведены из строя две работавшие доменные печи – сердце выплавки чугуна. Всего по предприятию, по данным самой компании, выпущено 19 баллистических ракет. После этого ArcelorMittal официально признал: безопасное возобновление работы в условиях продолжающихся боевых действий невозможно. Восстановление рассмотрят только после их окончания. Однако удары лишь ускорили неизбежное. Руководство признаёт: вопрос не только в повреждениях, но и в рентабельности. Высокие цены на электроэнергию, разрушенная морская логистика (блокада черноморских портов), потеря доступа к дешёвому углю, европейские торговые ограничения и углеродные сборы сделали производство стали экономически бессмысленным. Комбинат, обеспечивавший около 30% бюджета Кривого Рога, перестал быть прибыльным активом. Проблема, конечно, шире одного предприятия. Украинская металлургия – одна из опор экономики – стремительно теряет потенциал. Чем дольше печи стоят холодными, тем выше риск утраты квалифицированных кадров и самого отраслевого ядра. Вопрос уже не в том, когда запустят конкретные агрегаты, а в том, сохранится ли металлургия Украины как полноценная отрасль после нескольких лет специальной военной операции и связанных с ней экономических последствий. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117698",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117698",
-      "published_at": "2026-11-30T13:25:16+00:00",
-      "text": "В Мариуполе сформируют добровольческую дружину, – сообщил глава города Антон Кольцов. Сейчас, как он уточнил, начинается активный набор добровольцев. Полным ходом проводятся консультации с правоохранителями. Уже сейчас присоединяются представители общественных и спортивных организаций, молодежных движений. « Практика других регионов показывает, что участие горожан в поддержании общественного порядка заметно снижает уровень преступности и повышает безопасность на улицах », – подчеркнул Кольцов. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408309",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408309",
-      "published_at": "2026-11-30T13:23:01+00:00",
-      "text": "⚖️ Верховный суд РФ признал, что направленные на участок соседей камеры нарушают право на частную жизнь. Ранее семейная пара из Самарской области обратилась в суд с иском о защите неприкосновенности частной жизни. Пара потребовала изменить направление камер на соседнем участке так, чтобы в объектив не попадали их постройки и прилегающая территория.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350720",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350720",
-      "published_at": "2026-11-30T13:22:05+00:00",
-      "text": "Австриец получил тяжелые переломы после 13 часов игры в GTA VI. Он упал с кресла от усталости и сломал позвоночник, таз и плечо, пишут СМИ. Причиной таких тяжелых повреждений стал остеопороз, от которого кости стали хрупкими. Медики выясняют, обусловлена ли болезнь генетическими факторами или многолетним чрезмерным увлечением компьютерными играми. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117697",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117697",
-      "published_at": "2026-11-30T13:21:07+00:00",
-      "text": "ВСУ атаковали магистральные энергосети в Запорожской области, нарушено электроснабжение региона, графики подачи электроэнергии временно не действуют , – сообщил губернатор региона Евгений Балицкий. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408308",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408308",
-      "published_at": "2026-11-30T13:17:46+00:00",
-      "text": "Апелляционный суд Парижа признал экс-президента Франции Саркози виновным в преступном сговоре по делу о ливийском финансировании его избирательной кампании в 2007 году, сообщает LCI.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235233",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235233",
-      "published_at": "2026-11-30T13:13:39+00:00",
-      "text": "Боевые будни операторов гексакоптеров \"Мангас\" на Южно-Донецком направлении. Доставка бк, провизии и медикаментов нашим штурмовикам на передовую. 🟢 Подписаться на канал 🟢 Подписаться в MAX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98843",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98843",
-      "published_at": "2026-11-30T13:12:18+00:00",
-      "text": "🇱🇹 🇫🇮 🇸🇪 🇳🇴 🇳🇱 ⚡️ — Lithuania, alongside Finland, Sweden, Norway, and the Netherlands, has signed a contract with Swedish defence company BAE Systems Hägglunds to procure more than 400 CV90 family infantry fighting vehicles (IFVs), worth a total of $6 billion. Lithuania's share of the procurement includes 100 vehicles of the latest CV90 MkIV variant, valued at approximately $1.42 billion. The acquisition is part of a large-scale reform of the Lithuanian Armed Forces. By 2030, Lithuania aims to establish a fully-fledged national infantry division. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408307",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408307",
-      "published_at": "2026-11-30T13:12:01+00:00",
-      "text": "Мороз до минус 11 градусов ожидается в Московском регионе в первую ночь зимы, сообщили ТАСС в Гидрометцентре. Днем во вторник синоптики ожидают в Москве минус 5-3 градуса, в Подмосковье — от минус 7 до минус 4 градусов. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408324",
+      "published_at": "2026-11-30T14:34:01+00:00",
+      "text": "▶️ Премия \"Большая семья России\" оказалась очень востребованной в журналистском сообществе, заявил гендиректор ТАСС Андрей Кондрашов на пресс-конференции в агентстве, посвященной старту премии. По его словам, география первых лауреатов премии охватила Нижний Новгород, Тулу, Иваново, Липецк, Белгород, Югорск и Москву. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -451,24 +362,62 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199737",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199737",
-      "published_at": "2026-11-30T13:10:52+00:00",
-      "text": "🇷🇺 🇪🇪 🇫🇷 “Families criticize the Estonian government for closing the border” French propagandists from BFMTV have joined in broadcasting the main event for Estonian Russophobes. ‘In a few hours, exactly at 18:00 French time, this border between Estonia and…",
+      "id": "bricsnews/19908",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19908",
+      "published_at": "2026-11-30T14:33:55+00:00",
+      "text": "JUST IN: Oil tanker struck by unknown projectile in the Strait of Hormuz. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/98842",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98842",
-      "published_at": "2026-11-30T13:07:38+00:00",
-      "text": "🇺🇸 🇮🇷 ⚡️ — U.S. President Donald Trump responds to reports that Iran used Starlink to conduct attacks: Reporter: Any comments on the reports that Iran may have accessed Starlink at the beginning of the war to conduct attacks? Trump: It is possible that they…",
+      "id": "nab_ukraine/4308",
+      "channel": "nab_ukraine",
+      "source": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "url": "https://t.me/nab_ukraine/4308",
+      "published_at": "2026-11-30T14:30:04+00:00",
+      "text": "​​ ⚖️ По 5 років 6 місяців позбавлення волі: ВАКС оголосив вирок колишньому голові райсуду та адвокату 30 листопада 2026 року Вищий антикорупційний суд оголосив вирок колишньому голові Новопсковського районного суду Луганської області та адвокату. Колишнього голову райсуду визнано винуватим за ч. 3 ст. 368 КК України. Йому призначено покарання у вигляді 5 років 6 місяців позбавлення волі з позбавленням права обіймати посаду судді строком на 3 роки та конфіскацією всього належного йому на праві власності майна. Адвоката визнано винуватим за ч. 5 ст. 27, ч. 3 ст. 368 КК України. Його засуджено до 5 років 6 місяців позбавлення волі з позбавленням права займатися адвокатською діяльністю строком на 3 роки та конфіскацією майна. Нагадаємо, у межах досудового розслідування встановлено, що протягом березня – серпня 2017 року суддя – голова Новопсковського районного суду Луганської області та адвокат-пособник вимагали й одержали від підзахисної останнього 5 тис. доларів США та додатково 500 доларів США адвокату за незастосування до неї запобіжного заходу й постановлення суддею виправдувального вироку у справі за її обвинуваченням, що перебувала у нього на розгляді. Вирок суду набирає законної сили через тридцять днів із дня проголошення, якщо його не буде оскаржено в апеляційному порядку.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "nab_ukraine/4307",
+      "channel": "nab_ukraine",
+      "source": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "url": "https://t.me/nab_ukraine/4307",
+      "published_at": "2026-11-30T14:30:04+00:00",
+      "text": "👩‍⚖️ 👩‍⚖️ 👩‍⚖️ 5 років 6 місяців позбавлення волі: ВАКС ухвалив вирок колишньому голові Новопсковського райсуду Луганської області та адвокату 👨‍⚖️ Їх визнали винними у вимаганні та одержанні від фізичної особи 5,5 тис. дол. США неправомірної вигоди. Докладніше #вирок",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36112",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36112",
+      "published_at": "2026-11-30T14:29:46+00:00",
+      "text": "📝 Beat your own so that strangers fear 📝 The European Union's sanctions policy increasingly backfires against its own citizens. Restrictions on European correspondents not only complicate their work, but also expose an alarming trend in which control over the media space becomes a tool for promoting narratives beneficial to bureaucracy . ©️ How European journalists fall under restrictions and why the fight against \"destabilizing activities\" plays into the hands of those pushing military budget inflation — we analyzed on our channel in MAX . ❗️ Subscribe so you don't miss other exclusive materials. ✉ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408323",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408323",
+      "published_at": "2026-11-30T14:27:59+00:00",
+      "text": "Иран мог заполучить доступ к Starlink для ударов по объектам США на Ближнем Востоке, предположил Трамп.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -477,53 +426,213 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117696",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117696",
-      "published_at": "2026-11-30T13:05:34+00:00",
-      "text": "Более 800 километров различных сетей были построены в Донбассе и Новороссии , сообщил генеральный директор ППК \"Фонд развития территорий\" Василий Купызин. «Фонд развития территорий с первых дней приступил к работе по восстановлению объектов ЖКХ на территории воссоединенных субъектов. Уже построено более 800 км сетей. В числе них такие важные объекты, как водоводы, магистральные водоводы для ДНР, тепловые сети» , - уточнил он. ✔️ Кузыпин пояснил, что с 2025 года реализуется программа по расселению аварийного жилья на территории воссоединенных субъектов, и на текущий момент мы уже 163 гражданин расселили, улучшили их условия проживания. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98841",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98841",
-      "published_at": "2026-11-30T13:05:30+00:00",
-      "text": "🇺🇦 ⚡️ — Elections in Ukraine are not being discussed at the peace talks — sources tell RBC-Ukraine. According to the outlet, Zelensky believes it is better to throw everything at trying to stop the war 24 hours a day. \"This is a risky bet, essentially a bet on zero — but if it works, then it will be a success.\" @IntelSlava",
+      "id": "tass_agency/408322",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408322",
+      "published_at": "2026-11-30T14:25:26+00:00",
+      "text": "Полного отключения электроснабжения на Крымском полуострове нет. Ремонтные бригады работают над устранением аварий, заявила ТАСС помощник главы Республики Крым Ольга Курлаева.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "negotiation"
+        "crimea"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199736",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199736",
-      "published_at": "2026-11-30T13:05:13+00:00",
-      "text": "🇷🇺 🇪🇪 🇫🇷 “Families criticize the Estonian government for closing the border” French propagandists from BFMTV have joined in broadcasting the main event for Estonian Russophobes. ‘In a few hours, exactly at 18:00 French time, this border between Estonia and Russia will be closed. We are currently in Narva, at one of the checkpoints. Here, the two countries are separated only by this river and a bridge. On the other side is Russia, just a few hundred meters away. And since this morning, we have seen border guards, as well as the last people crossing this checkpoint, passing over this bridge. A little while ago, we spoke with some of them. Mostly, they were Russians. For example, we met one woman who told us that she came here, to Narva, one last time to see her sister. She came to spend a few hours with her sister because she understands that after this, she will not be able to do so for many months. For these families, this is a real shock, and they criticize the decision to close the border.’ 🔴 @DDGeopolitics",
+      "id": "tass_agency/408321",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408321",
+      "published_at": "2026-11-30T14:21:58+00:00",
+      "text": "В России утвердили новые правила использования электросамокатов и электровелосипедов , сообщили в Минтрансе РФ. Теперь управлять СИМ на дорогах смогут только лица старше 16 лет. Также вводится запрет на перевозку пассажиров на СИМ и движение по тротуарам при коммерческой доставке товаров.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "sap_gov_ua/4590",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4590",
-      "published_at": "2026-11-30T13:01:10+00:00",
-      "text": "​​ ⚖️ По 5 років 6 місяців позбавлення волі: ВАКС оголосив вирок колишньому голові райсуду та адвокату 30 листопада 2026 року Вищий антикорупційний суд оголосив вирок колишньому голові Новопсковського районного суду Луганської області та адвокату. Колишнього голову райсуду визнано винуватим за ч. 3 ст. 368 КК України. Йому призначено покарання у вигляді 5 років 6 місяців позбавлення волі з позбавленням права обіймати посаду судді строком на 3 роки та конфіскацією всього належного йому на праві власності майна. Адвоката визнано винуватим за ч. 5 ст. 27, ч. 3 ст. 368 КК України. Його засуджено до 5 років 6 місяців позбавлення волі з позбавленням права займатися адвокатською діяльністю строком на 3 роки та конфіскацією майна. Нагадаємо, у межах досудового розслідування встановлено, що протягом березня – серпня 2017 року суддя – голова Новопсковського районного суду Луганської області та адвокат-пособник вимагали й одержали від підзахисної останнього 5 тис. доларів США та додатково 500 доларів США адвокату за незастосування до неї запобіжного заходу й постановлення суддею виправдувального вироку у справі за її обвинуваченням, що перебувала у нього на розгляді. Вирок суду набирає законної сили через тридцять днів із дня проголошення, якщо його не буде оскаржено в апеляційному порядку.",
+      "id": "voenkorKotenok/78403",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78403",
+      "published_at": "2026-11-30T14:20:10+00:00",
+      "text": "Новые взрывы в Сумах, Харькове, Кременчуге и Кировоградской области. Продолжается работа по энергетике. Вражеские ресурсы сообщают, что в течение прошлой недели повреждения подстанций зафиксированы в Житомирской, Кировоградской, Николаевской, Сумской и Ровенской…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235238",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235238",
+      "published_at": "2026-11-30T14:19:58+00:00",
+      "text": "Краснолиманское направление ( данные от @DnevnikDesantnika ) Отсутствие видимых изменений по ЛБС не исключает активную ежедневную работу наших воинов по проведению разведывательных мероприятий, нанесению арт ударов, зачистку территории, а также другие действия, не приводящие к немедленному изменению территориального контроля. (1) Противник закрепляется в Колодезях, наращивает контратаки отсюда с целью выйти к реке Жеребец и взять под контроль переправы. ВСУ работает не только дронами, но и пехотой. (1) Красный Лиман. Можно отметить некую стабилизацию ситуации и попытки проведения контратак со стороны ВС РФ. В черте города и у его восточных окраин не стихают бои. (1) Наши воины удерживают южные кварталы города и развивают наступление в сторону Озёрного и Николаевки, где идут тяжелые позиционные бои. (1) Треугольник Диброва – Ямполь – Озёрное пока остается основной проблемой на этом участке. У Озёрного и Дибровы противник копит силы, активно работает дронами по нашей логистике, но наши парни не дают ВСУ продвинуться вперед. Наносим удары по логистике противника и объектам ВПК в прифронтовых районах. (1) На прошлой неделе отлично отработали артиллерией и дронами по позициям ВСУ в районе Маяков. Видео 2. Краснолиманское направление. Работает тяжелая техника. Наши танки Т-90М «Прорыв» уничтожили пункты управления БПЛА, опорники и лс ВСУ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408320",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408320",
+      "published_at": "2026-11-30T14:17:58+00:00",
+      "text": "Власти Свердловской области опровергли информацию о перебоях в обеспечении региона бензином — запасов достаточно. Локальное отсутствие отдельных марок бензина может быть связано с влиянием погоды на логистику, сообщили в департаменте информационной политики правительства региона. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53642",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53642",
+      "published_at": "2026-11-30T14:17:33+00:00",
+      "text": "❗️ President Trump urged Israel to delay further strikes against Iran until a new government is formed. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117703",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117703",
+      "published_at": "2026-11-30T14:17:01+00:00",
+      "text": "Верховный суд ЛНР приговорил украинского шпиона к 16-ти годам колонии. 22-летний гражданин Украины согласился сотрудничать с администраторами интернет-ресурсов: он вел наблюдение за российскими военнослужащими и передавал сведения военного характера украинским спецслужбам. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199738",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199738",
+      "published_at": "2026-11-30T14:15:36+00:00",
+      "text": "🇫🇷 🇱🇾 Paris appeals court confirms Sarkozy's 5-year sentence over Gaddafi money A Paris appeals court has upheld former French President Nicolas Sarkozy's conviction for criminal conspiracy over seeking Libyan funding for his 2007 election campaign. As in the first trial, it sentenced him to five years in prison. The court said Sarkozy played a \"decisive role\" in the scheme. Prosecutors say Sarkozy's camp sought money from Muammar Gaddafi's government in exchange for helping the Libyan leader restore his international image. The court acquitted him of corruption only because he was covered by presidential immunity at the time. Sarkozy won't go back to prison for now. The court issued no order to jail him, and if he appeals to France's highest court, the Court of Cassation, the sentence is suspended until it rules. That could take at least a year. Last year he became the first former president of modern France to go to prison, spending 20 days in Paris' La Santé jail before his release pending appeal. Four years after the alleged deal, Sarkozy led the NATO war on Libya that ended with Gaddafi overthrown and killed. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350723",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350723",
+      "published_at": "2026-11-30T14:13:06+00:00",
+      "text": "Тринадцатилетний мальчик умер в школе в Вологде. По предварительным данным, он внезапно почувствовал себя плохо. На место приехали медики, но спасти ребенка не удалось. СК возбудил дело о причинении смерти по неосторожности. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350722",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350722",
+      "published_at": "2026-11-30T14:10:53+00:00",
+      "text": "Апелляционный суд Парижа подтвердил приговор Саркози по делу о ливийском финансировании его избирательной кампании – речь идет о пяти годах тюрьмы. Расследование дела началось еще 2012-м - после публикации в СМИ документов, в которых говорилось о передаче властями Ливии 50 миллионов евро на нужды президентской кампании политика 2007 года. Затем Саркози предъявили обвинения - в том числе в незаконном финансировании этой кампании и коррупции. Экс-президента приговорили к пяти годам тюрьмы в 2025-м, в ней он провел около трех недель, потом его отпустили под судебный контроль – как раз на время рассмотрения апелляции. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19907",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19907",
+      "published_at": "2026-11-30T14:10:22+00:00",
+      "text": "JUST IN: 🇪🇸 Spain's Prime Minister Pedro Sánchez resigns as Socialist Party leader and says he will give up his seat in parliament following election defeat. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408319",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408319",
+      "published_at": "2026-11-30T14:09:01+00:00",
+      "text": "📞 Путин провел телефонный разговор с президентом Египта, сообщили в Кремле. Главное: ▪️ Российский лидер выразил признательность президенту Египта за активное участие в работе третьего саммита Россия — Африка 28-29 октября в Москве; ▪️ Путин выразил ас-Сиси искренние соболезнования в связи с гибелью египетских граждан в результате ДТП 25 ноября в пригороде Каира; ▪️ Стороны обсудили развитие двустороннего сотрудничества, включая реализацию взаимовыгодных совместных проектов в различных областях; ▪️ Ас-Сиси в разговоре с Путиным заявил о стремлении Египта увеличить турпоток из РФ, заявили в офисе египетского лидера. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408318",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408318",
+      "published_at": "2026-11-30T14:08:00+00:00",
+      "text": "Апелляционный суд Парижа признал экс-президента Франции Саркози виновным в преступном сговоре по делу о ливийском финансировании его избирательной кампании в 2007 году, сообщает LCI.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "sap_gov_ua/4591",
+      "channel": "sap_gov_ua",
+      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "url": "https://t.me/sap_gov_ua/4591",
+      "published_at": "2026-11-30T14:04:10+00:00",
+      "text": "Вже завтра розпочнеться останній місяць 2026 року. Час підбивати підсумки та фіксувати результати. Цей рік був насичений подіями: від резонансних викриттів до відшкодувань на користь Сил оборони України. Про все це розповімо в Антикорупційному адвент-календарі від НАБУ та САП. Кожен день — це конкретна цифра, справа або вирок, що наближають справедливість. Залишайтеся з нами! #адвенткалендар #результати",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117700",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117700",
+      "published_at": "2026-11-30T14:02:01+00:00",
+      "text": "Арифметика сибирских гастролей: в «Донбассе» посчитали дни, километры, зрителей. ✔️ По данным пресс-службы ансамбля, большой гастрольный тур по Сибирскому округу занял две недели. ✔️ Коллектив побывал в трех регионах, намотав 13 000 километров автобусом и самолетом. ✔️ В рамках программы «Многонациональный Донбасс» они дали 13 концертов в республиканских и краевых центрах, городах и поселках. ✔️ Их выступления увидели пять тысяч зрителей. ✔️ Эти гастроли стали юбилейными, десятыми, по линии сотрудничества с РОСКОНЦЕРТом. « В Сибири мы выступаем не впервые, но она не перестает поражать. Открытиями этого тура для нас стали две республики Тува и Хакасия – особенные, удивительные, самобытные », – поделилась гендиректор ансамбля «Донбасс» Ольга Горячева. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408317",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408317",
+      "published_at": "2026-11-30T14:00:58+00:00",
+      "text": "Главные новости к этому часу: ▪️ Закрытие погранпереходов со стороны Эстонии является продолжением враждебной политики Таллина по отношению к России, заявил Песков. ▪️ Путин поручил представить идеи по введению педсопровождения родителей в детсадах. ▪️ Следствие прекратило уголовное преследование в отношении сестер Хачатурян по делу об убийстве отца, сообщила ТАСС защита. ▪️ Суд признал Саркози виновным в сговоре по делу о ливийском финансировании его предвыборной кампании в 2007 году, сообщил телеканал LCI. ▪️ В ГД внесен проект о наследстве детей, рожденных через ЭКО после смерти родителей. ▪️ Шестимесячного ребенка оставили в сугробе в Нижнем Новгороде. ▪️ Футболист Промес заявил, что не занимался наркоторговлей , передает корреспондент ТАСС. ▪️ \"Яндекс\" запустил роботакси в районах Марьино и Люблино в Москве. ▪️ МОК может отозвать заявку Германии на Олимпиады-2036, если российских хоккеистов не допустят до участия в ЧМ 2027 года, сообщил Дегтярев \"России-24\". ▪ Худруком \"Электротеатра \"Станиславский\" назначен Денис Хуснияров. ▪️ Ямпольская объявила цвета 2027 года. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
       "possible_duplicate_urls": []
     }
   ]
