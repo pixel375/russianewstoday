@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-30T04",
-  "generated_at_utc": "2026-11-30T05:05:50.347146+00:00",
-  "window_start_utc": "2026-11-30T04:00:00+00:00",
-  "window_end_utc": "2026-11-30T05:00:00+00:00",
+  "hour_id": "2026-11-30T05",
+  "generated_at_utc": "2026-11-30T06:04:43.660053+00:00",
+  "window_start_utc": "2026-11-30T05:00:00+00:00",
+  "window_end_utc": "2026-11-30T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -63,13 +63,13 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "boris_rozhin",
@@ -99,74 +99,202 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 16,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 16,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 25,
+    "relevant_posts": 10,
+    "editorial_pool_posts": 25,
+    "retained_without_keyword_match": 14,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 14,
-    "candidate_posts": 14
+    "deduplicated_posts": 24,
+    "candidate_posts": 24
   },
   "posts": [
     {
-      "id": "donbassr/117661",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117661",
-      "published_at": "2026-11-30T04:55:13+00:00",
-      "text": "Россия не будет делать паузу в СВО во время переговоров , заявил Сергей Лавров Глава МИД РФ сказал, что официальное присутствие на Украине регулярных сил НАТО кратно повысит риски прямого столкновения с Россией. Безопасность РФ на западных рубежах должна быть надежно обеспечена, а угроза от киевского режима и его кураторов устранена. Донбасс решает в MАX",
+      "id": "intelslava/98826",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98826",
+      "published_at": "2026-11-30T05:56:00+00:00",
+      "text": "🇪🇸 ⚡️ — The right-wing bloc is likely to win a majority in the snap parliamentary election in Spain, according to Bloomberg, citing exit poll data. According to a Sigma Dos poll, the conservative People's Party, the far-right Vox, and another smaller party…",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "negotiation"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199703",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199703",
-      "published_at": "2026-11-30T04:55:12+00:00",
-      "text": "🇷🇺 🔹 The Russian Ministry of Defense reported strikes on a radar station and a launcher of the NASAMS air defense system in the Kharkov region. There was a strike on the \"NPO Fort\" enterprise in Vinnitsa, which produced small arms and ammunition. 🔴 @DDGeopolitics",
+      "id": "dva_majors/102733",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102733",
+      "published_at": "2026-11-30T05:54:26+00:00",
+      "text": "▶ РЫБАРЬ ПОЯСНЯЕТ: ИНФЛЯЦИЯ ФЛАГОВТЫКОВ И КАДРОВ ОБЪЕКТИВНОГО КОНТРОЛЯ В новом выпуске «Рыбарь поясняет» разбираемся, почему кадры с флагами и удары по противнику больше не позволяют достоверно определить, кто контролирует населённый пункт, как разрастание серых зон меняет представление о линии боевого соприкосновения и почему победные реляции всё чаще расходятся с реальностью. Приятного просмотра! #пояснение #эфиры ✉ MAX 💸 Поддержать нас",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/DDGeopolitics/199702"
-      ],
+      "related_urls": [],
       "event_signals": [
-        "kharkiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408229",
+      "id": "tass_agency/408236",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408229",
-      "published_at": "2026-11-30T04:52:27+00:00",
-      "text": "Юго-западнее Одессы поражено морское судно, доставлявшее грузы двойного назначения в интересах ВСУ, сообщили в Минобороны.",
+      "url": "https://t.me/tass_agency/408236",
+      "published_at": "2026-11-30T05:54:19+00:00",
+      "text": "❗️ Готовившие теракты в Москве, Курске и Донецке подростки арестованы. У них изъяты холодное оружие и планы нападений, сообщили в ФСБ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "odesa"
+        "donetsk",
+        "kursk",
+        "moscow"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/tass_agency/408235",
+        "https://t.me/DDGeopolitics/199706",
+        "https://t.me/tass_agency/408234",
+        "https://t.me/rian_ru/350701"
+      ]
+    },
+    {
+      "id": "intelslava/98825",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98825",
+      "published_at": "2026-11-30T05:51:08+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — Four people have died in the Belgorod region in the past 24 hours as a result of attacks by the Ukrainian Armed Forces, and another nine have been injured, according to the governor. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408228",
+      "id": "donbassr/117665",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117665",
+      "published_at": "2026-11-30T05:50:14+00:00",
+      "text": "На Днепропетровском направлении Расчет ТОС-2 «Тосочка» группировки «Центр» выжег опорный пункт формирований ВСУ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408235",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408228",
-      "published_at": "2026-11-30T04:49:25+00:00",
-      "text": "❗️ ВС РФ поразили место сборки БПЛА в Черниговской области и цеха по сборке БПЛА Ан-196 \"Лютый\" в Сумах, сообщили в Минобороны. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408235",
+      "published_at": "2026-11-30T05:49:15+00:00",
+      "text": "❗️ Четверо подростков готовили нападения на религиозное учреждение в Москве и учебные заведения в Донецке и Курске, сообщила ФСБ. Они действовали под влиянием администратора террористической сети. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kursk",
+        "moscow"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/tass_agency/408236",
+        "https://t.me/DDGeopolitics/199706",
+        "https://t.me/tass_agency/408234",
+        "https://t.me/rian_ru/350701"
+      ]
+    },
+    {
+      "id": "intelslava/98824",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98824",
+      "published_at": "2026-11-30T05:47:31+00:00",
+      "text": "🇷🇺 🇪🇺 ⚡️ — Europeans are militarizing their countries, openly predicting, and even planning, an armed conflict with our country within the next 3-5 years – Lavrov. He also stated that military operations will not be halted for the sake of negotiations, because Europe will use the time to replenish Ukraine's supplies. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199706",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199706",
+      "published_at": "2026-11-30T05:47:21+00:00",
+      "text": "🇷🇺 The FSB has prevented a group of teenagers from planning terrorist attacks in Moscow, Donetsk, and Kursk. The teenagers have been arrested. Weapons and plans for the attacks were seized, according to the FSB. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kursk",
+        "moscow",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/tass_agency/408236",
+        "https://t.me/tass_agency/408235",
+        "https://t.me/tass_agency/408234",
+        "https://t.me/rian_ru/350701"
+      ]
+    },
+    {
+      "id": "tass_agency/408234",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408234",
+      "published_at": "2026-11-30T05:47:05+00:00",
+      "text": "❗️ В Москве, Донецке и Курске предотвращена подготовка терактов подростками, сообщает ФСБ.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/408233"
+      ],
+      "event_signals": [
+        "donetsk",
+        "kursk",
+        "moscow"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/tass_agency/408236",
+        "https://t.me/tass_agency/408235",
+        "https://t.me/DDGeopolitics/199706",
+        "https://t.me/rian_ru/350701"
+      ]
+    },
+    {
+      "id": "rian_ru/350701",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350701",
+      "published_at": "2026-11-30T05:46:57+00:00",
+      "text": "Силовики предотвратили теракты в Москве, Донецке и Курске, задержали четверых подростков, сообщили в ФСБ. Что известно: ▪️ Теракты хотели совершить в религиозном учреждении в Москве и учебных заведениях в Донецке и Курске. ▪️ Подростками руководил задержанный ранее администратор крупнейшего международного сетевого сообщества террористов под псевдонимом Flester. ▪️ Подросток, планировавший теракт в религиозном учреждении в Москве, рассказал на допросе, что собирался взорвать СВУ и стрелять по прихожанам, сообщили в СК. ▪️ Один из задержанных рассказал на допросе, что избил бездомного по указке админа Flester. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kursk",
+        "moscow"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/tass_agency/408236",
+        "https://t.me/tass_agency/408235",
+        "https://t.me/DDGeopolitics/199706",
+        "https://t.me/tass_agency/408234"
+      ]
+    },
+    {
+      "id": "tass_agency/408232",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408232",
+      "published_at": "2026-11-30T05:43:18+00:00",
+      "text": "🚨 За ночь над регионами РФ сбит 161 украинский БПЛА, сообщили в МО.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -175,138 +303,183 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350699",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350699",
-      "published_at": "2026-11-30T04:49:01+00:00",
-      "text": "Российские войска поразили радиолокационную станцию и пусковую установку ЗРК NASAMS в Харьковской области, сообщили в Минобороны. В Виннице также ударили по предприятию \"НПО Форт\", выпускавшему стрелковое оружие и боеприпасы. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "tass_agency/408231",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408231",
+      "published_at": "2026-11-30T05:36:01+00:00",
+      "text": "❄️ Температура в Москве и Подмосковье в первую неделю зимы будет ниже климатической нормы, сообщили ТАСС в Гидрометцентре. Наиболее морозными днями могут стать 30 ноября и 1 декабря. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv",
-        "strike"
+        "moscow"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408227",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408227",
-      "published_at": "2026-11-30T04:48:25+00:00",
-      "text": "❗️ ВС РФ поразили предприятие \"НПО Форт\" в Виннице, производившее стрелковое оружие и боеприпасы, сообщили в Минобороны.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408226",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408226",
-      "published_at": "2026-11-30T04:46:43+00:00",
-      "text": "❗️ ВС РФ поразили РЛС и пусковую установку ЗРК NASAMS в населенном пункте Петровское Харьковской области, сообщили в Минобороны.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408225"
-      ],
-      "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117660",
+      "id": "donbassr/117664",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117660",
-      "published_at": "2026-11-30T04:45:14+00:00",
-      "text": "☂️ Погода на Юге России утром 30 ноября: ☁️ В Донецке -6°, пасмурно. ☁️ В Луганске -5°, пасмурно. ⛅️ В Ростове-на-Дону: -5°, облачно с прояснениями. ☀️ В Херсоне -6°, ясно. 🌤 В Запорожье -5°, малооблачно. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117664",
+      "published_at": "2026-11-30T05:32:01+00:00",
+      "text": "Москва рассчитывает, что новый раунд переговоров России, США и Украины состоится до конца года , заявил пресс-секретарь президента России Дмитрий Песков. ✔️ Стороны пока не согласовали сроки. Ранее Песков сообщил, что Москва рассматривает Абу-Даби как площадку для переговоров. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "donetsk",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350698",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350698",
-      "published_at": "2026-11-30T04:23:43+00:00",
-      "text": "Мужчина погиб в Калуге при атаке БПЛА на предприятие, еще один человек ранен. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199701",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199701",
-      "published_at": "2026-11-30T04:22:12+00:00",
-      "text": "🇦🇲 💬 🇷🇺 Armenia sees no need for the continued presence of a Russian military base on its territory. This was stated by the Prime Minister of the republic Nikol Pashinyan in an interview with \"Public Television of Armenia.\" Pashinyan emphasized that he himself has never initiated discussions about the closure of the base in Gyumri. According to him, the issue was raised by the President of Russia Vladimir Putin after a meeting of the leaders in Bishkek. \"If Russia wants to have a base here, that's one situation, if not, it's another. The question is only that,\" Pashinyan said. The Prime Minister added that the status of the military presence will be a topic of his upcoming negotiations during his visit to Russia. He also noted that Yerevan would not object if the decision to withdraw the troops is made by the Russian side itself. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
+        "moscow",
         "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408224",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408224",
-      "published_at": "2026-11-30T04:20:45+00:00",
-      "text": "❗️ В Калуге в результате атаки БПЛА на промышленное предприятие погиб мужчина, еще один человек ранен, сообщил губернатор региона.",
+      "id": "dva_majors/102732",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102732",
+      "published_at": "2026-11-30T05:30:50+00:00",
+      "text": "Куда наши били ночью. Минобороны России: ▪️ предприятие «НПО Форт» в городе Винница, осуществлявшее производство стрелкового оружия и боеприпасов; ▪️ место сборки и хранения БПЛА в населенном пункте Корюковка Черниговской области и цеха по сборке БПЛА Ан-196 «Лютый» в городе Сумы; ▪️ радиолокационная станция и пусковая установка ЗРК «Насамс» в населенном пункте Петровское Харьковской области; ▪️ электроподстанции 330 кВ «Сумы-Северная» в районе города Сумы и 110 кВ в населенном пункте Сарны Ровенской области, обеспечивающие работу предприятий ВПК Украины. 🔥 Кроме того, в акватории Черного моря юго-западнее Одессы поражено морское судно типа «сухогруз», доставлявшее грузы двойного назначения в интересах ВСУ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
+        "kharkiv",
+        "odesa"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/donbassr/117663"
+      ]
+    },
+    {
+      "id": "DDGeopolitics/199705",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199705",
+      "published_at": "2026-11-30T05:25:06+00:00",
+      "text": "🇪🇸 Pedro Sánchez has conceded defeat in Spain's snap election, acknowledging the victory of Alberto Núñez Feijóo's People's Party. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199704",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199704",
+      "published_at": "2026-11-30T05:20:57+00:00",
+      "text": "🇺🇸 🇺🇦 Oh, rly, NOW you're concerned..? 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350700",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350700",
+      "published_at": "2026-11-30T05:19:30+00:00",
+      "text": "Спасатели помогли лисе выбраться из бетонной емкости в Хабаровском крае. \"Опустили вниз лестницу, лиса почувствовав скорое освобождение, забралась на нее\", - рассказали в МЧС. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38706",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38706",
+      "published_at": "2026-11-30T05:18:02+00:00",
+      "text": "⚡️ Фронтовая сводка на утро 30.11.26 ⚡️ Запорожский фронт На Каменском направлении продолжаются сражения за Приморское и Степногорск. Сообщается, что ВС РФ зашли в Юрковку и закрепляются в населенном пункте. (Рис. 1.1) На Гуляйпольском направлении войска РФ наступают в районе Горькое – Верхняя Терса. МО РФ сообщило об освобождении села Коломийцы, выше по фронту, в 7 километрах к северо-западу от Покровского. (Рис. 1.2) Донецкий фронт На Добропольском направлении ВС РФ продвигаются в районе Новофёдоровки. Сообщается, что войска РФ вошли в Криворожье. (Рис. 2.1) На Константиновском направлении есть продвижение у Райского. Идут городские бои в Константиновке, продолжаются столкновения в районах Долгой Балки, Степановки и Николайполья. На Краснолиманском направлении идут бои в районе Колодезей и на подступах к Красному Лиману, сообщается о боестолкновениях в районе Заречного. (Рис. 2.2) Харьковский фронт На Купянском направлении ВС РФ производят зачистку городских кварталов в Купянске-Узловом. Есть успехи в районе Петропавловки, продолжаются бои в районе Радьковки и Кондрашовки. (Рис. 3.1) На Волчанском направлении войска РФ занимают новые позиции в районах Бугаевки и Шевченково Первого. ВС РФ расширяют зону контроля у Новой Казачьей. (Рис. 3.2; 3.3) Сумской фронт Идут бои в районе Груновки и Хотени. Продолжается продвижение ВС РФ в сторону Коренька. (Рис. 4) Смотрите ежедневные сводки от аналитического отдела проекта @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kharkiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117663",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117663",
+      "published_at": "2026-11-30T05:15:40+00:00",
+      "text": "ВС России атаковали радиолокационную станцию и пусковую установку ЗРК NASAMS в Харьковской области, сообщили в Минобороны. ◾️ В Виннице, по данным ведомства, удар нанесли по предприятию «НПО Форт», выпускавшему стрелковое оружие и боеприпасы; ◾️ Поражено место сборки и хранения БПЛА в населенном пункте Корюковка Черниговской области и цеха по сборке БПЛА Ан-196 «Лютый» в городе Сумы; ◾️ электроподстанции 330 кВ «Сумы-Северная» в районе города Сумы и 110 кВ в населенном пункте Сарны Ровенской области, обеспечивающие работу предприятий ВПК Украины. ◾️ Кроме того, в акватории Черного моря юго-западнее Одессы поражено морское судно типа «сухогруз», доставлявшее грузы двойного назначения в интересах ВСУ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kharkiv",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/dva_majors/102732"
+      ]
+    },
+    {
+      "id": "bricsnews/19898",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19898",
+      "published_at": "2026-11-30T05:11:59+00:00",
+      "text": "JUST IN: 🇷🇺 🇬🇧 Russia's Dmitry Medvedev calls for former UK Prime Minister Boris Johnson to be hanged. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235183",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235183",
+      "published_at": "2026-11-30T05:07:01+00:00",
+      "text": "Фронтовые медики работают 24/7 с краткими перерывами на сон и кофе. У них важнейшая боевая задача: ежедневно спасать жизни тех, кто защищает Родину. • Хирург Артур Касакян жил и трудился в Оренбургской области, но принял для себя решение: ехать на СВО. Режим работы здесь экстремальный, но когда любишь свою профессию, держаться не так уж и сложно, — говорит врач. • Его коллега Денис Иванов приехал из Хакасии. Служба в составе передовой медицинской группы дает ему опыт и навыки, которые не получишь на гражданке. • Операционный медбрат с позывным «Искандер» прибыл из Подмосковья. Он своими глазами видел случаи, когда воля к жизни и упорство помогала бойцам поправиться даже после самых сложных ранений. 🇷🇺 Это герои, о которых рассказал наш проект. Подписывайтесь",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117662",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117662",
+      "published_at": "2026-11-30T05:03:46+00:00",
+      "text": "🟥 День в истории Донбасса 30 ноября 1874 года. Старобешевская волость вошла в Мариупольский уезд Екатеринославской губернии ▪️ История поселка Бешево, впоследствии Старобешево, и близлежащих сел берет свое начало от указа императрицы Екатерины II от 21 мая 1779 года, данного греческим переселенцам из Крыма. ▪️ На этой территории сразу возникло три больших греческих села, носящих название крымских сел. ▪️ Кроме Бешево это Большая Каракуба, которое сейчас стало Раздольным, а также Стыла. ▪️ Греческие поселения формировались по госпроектам, с четкой планировкой – главная улица, от которой под прямым углом отходили второстепенные. ▪️ В середине ХIХ века на территории волости ряд сел основали дворяне, которые получали тут земли и «выводили» крестьян из других губерний. ▪️ К концу позапрошлого века во всем Мариупольском уезде проживало почти 255 тысяч человек, из них в самом городе – не более 31 тысячи. ▪️ 16 апреля 1920 года Мариупольский уезд вошел в состав Донецкой губернии УССР. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea",
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38705",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38705",
+      "published_at": "2026-11-30T05:02:36+00:00",
+      "text": "Мужчина погиб при атаке на промышленное предприятие в Калуге Сегодня утром в Калуге в результате атаки беспилотников на промышленное предприятие погиб мужчина. Ещё один человек получил ранения – его доставили в областную больницу, состояние оценивается как средней тяжести. Об этом сообщил губернатор Калужской области Владислав Шапша. Накануне, 29 ноября, губернатор сообщал об отражении массированной атаки на регион: силы ПВО уничтожили 65 беспилотников. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199700",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199700",
-      "published_at": "2026-11-30T04:16:37+00:00",
-      "text": "🇷🇺 🐯 Amur tigers posing for the camera installed in the \"Call of the Tiger\" National Park in Primorye 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408223",
+      "id": "tass_agency/408230",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408223",
-      "published_at": "2026-11-30T04:14:01+00:00",
-      "text": "❗️ Землетрясение магнитудой 7,5 произошло на Аляске, объявлена угроза цунами, сообщила Геологическая служба США.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235182",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235182",
-      "published_at": "2026-11-30T04:02:01+00:00",
-      "text": "РАДИОПЕРЕХВАТ с Сумского направления: в 104 обр ТрО ВСУ сложилась тяжёлая обстановка на ЛБС, вызванная преступными приказами командиров, которые отправляют личный состав на убой. Как следует из перехвата, военнослужащие бригады, попавшие в окружение, сталкиваются с угрозами со стороны собственного командования. При этом командование отказывает подчинённым в эвакуации, обрекая их на гибель. Солдаты ВСУ, на фронте Вас ждёт лишь смерть. Если вы хотите избежать гибели - пишите на аккаунт https://t.me/FREE_SOLDIER_2025 , там Вам помогут остаться в живых и вернуться домой к семье. @frontline_pvt",
+      "url": "https://t.me/tass_agency/408230",
+      "published_at": "2026-11-30T05:00:50+00:00",
+      "text": "Главные новости к этому часу: ▪️ Лавров назвал безумием слова Рютте о том, что странам НАТО надо готовить общество к войне. ▪️ Экс-генпрокурор Молдавии Стояногло победил на выборах главы Гагаузии. ▪️ И.о. премьера Испании признал победу консерваторов на выборах. ▪️ На Аляске произошло землетрясение магнитудой 7,5. ▪️ Израиль подписал соглашение о статусе международных сил в секторе Газа. ▪️ Минюст утвердил новый порядок оформления нетрезвых водителей, сообщила \"Российская газета\". ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
