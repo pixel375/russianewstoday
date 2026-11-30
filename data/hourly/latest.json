@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-30T01",
-  "generated_at_utc": "2026-11-30T02:03:37.551530+00:00",
-  "window_start_utc": "2026-11-30T01:00:00+00:00",
-  "window_end_utc": "2026-11-30T02:00:00+00:00",
+  "hour_id": "2026-11-30T03",
+  "generated_at_utc": "2026-11-30T04:05:19.292911+00:00",
+  "window_start_utc": "2026-11-30T03:00:00+00:00",
+  "window_end_utc": "2026-11-30T04:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 7
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -105,148 +105,175 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 11,
+    "raw_posts": 13,
     "relevant_posts": 1,
-    "editorial_pool_posts": 11,
-    "retained_without_keyword_match": 10,
+    "editorial_pool_posts": 13,
+    "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 11,
-    "candidate_posts": 11
+    "deduplicated_posts": 13,
+    "candidate_posts": 13
   },
   "posts": [
     {
-      "id": "AussieCossack/53629",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53629",
-      "published_at": "2026-11-30T01:52:15+00:00",
-      "text": "❗️ Man charged with assault and predatory driving after this road rage incident in Western Sydney. The man attacked a muslim women but got bashed himself by an asian good samaritan. After getting back into his car the man rammed the asian driver's audi. He was taken to Liverpool Police Station and charged with attempting to stalk or intimidate with intent to cause fear of harm, two counts of common assault, predatory driving, dangerous driving and failing to exchange particulars with another driver. The asian driver and the muslim woman were not charged. The attack unfolded about 5pm on Sunday when a 35-year-old woman was driving behind a Hyundai i45 on Homepride Avenue in Warwick Farm. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408212",
+      "id": "tass_agency/408222",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408212",
-      "published_at": "2026-11-30T01:49:14+00:00",
-      "text": "🚨 Над Ленинградской областью сбиты шесть БПЛА, сообщил губернатор.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408211",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408211",
-      "published_at": "2026-11-30T01:49:01+00:00",
-      "text": "Проекты USAID использовались для отмывания денег и взяточничества, заявил Илон Маск. Он добавил, что \"именно поэтому мошенники так расстроены сокращением выглядевших бессмысленными программ\".",
+      "url": "https://t.me/tass_agency/408222",
+      "published_at": "2026-11-30T03:55:01+00:00",
+      "text": "Экс-мэра Владивостока Владимир Николаева заочно арестовали по делу о покушении на убийство, сообщил ТАСС адвокат Андрей Костюченко. По данным прокуратуры Приморского края, в 1998 году трое местных жителей, одним из которых был бывший мэр Владивостока, избили предпринимателя, вымогая $300 тыс. Один из нападавших выстрелил в бизнесмена из ружья, но тот выжил. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350694",
+      "id": "tass_agency/408221",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408221",
+      "published_at": "2026-11-30T03:51:01+00:00",
+      "text": "Обвиняемые в убийстве двух граждан РФ в Паттайе — 43-летний Тхана Кыттхонг и 39-летний Тхонгчай Синин — полностью признали вину в суде, сообщает Manager Online.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350697",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350694",
-      "published_at": "2026-11-30T01:33:55+00:00",
-      "text": "Семья \"смеющихся\" тигров попала на фото в нацпарке Приморья. \"Взрослая тигрица и один из тигрят ответственно подошли к фотографированию, а второй котенок засмущался и решил в камеру не смотреть\", - рассказали в центре \"Амурский тигр\". 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408210",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408210",
-      "published_at": "2026-11-30T01:32:01+00:00",
-      "text": "▶️ Истерика Зеленского в истории с \"тайной тюрьмой\" объясняется тем, что она вскрыла систему издевательств под видом мобилизации. Об этом в разговоре с ТАСС заявил Родион Мирошник. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/rian_ru/350697",
+      "published_at": "2026-11-30T03:43:57+00:00",
+      "text": "Москва рассчитывает, что трехсторонние переговоры возобновятся до конца года, заявил Песков. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "mobilization"
+        "moscow",
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408209",
+      "id": "tass_agency/408220",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408209",
-      "published_at": "2026-11-30T01:18:01+00:00",
-      "text": "Ким Чен Ын в ближайшее время посетит Китай по приглашению Си Цзиньпина, сообщило ЦТАК.",
+      "url": "https://t.me/tass_agency/408220",
+      "published_at": "2026-11-30T03:43:01+00:00",
+      "text": "▶️ 74 человека задержаны после драки на футбольном матче \"Торпедо\" — \"СКА-Хабаровск\" в Москве. Проводится проверка, сообщили ТАСС в МВД. Среди зрителей началась потасовка, которая переросла в драку, предварительно, с участием более 20 человек. Видео: LiveResult.…",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "moscow"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53628",
+      "id": "AussieCossack/53632",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53628",
-      "published_at": "2026-11-30T01:14:09+00:00",
-      "text": "❗️ One Nation has replaced Warren Pickering as Victorian party leader after he failed to win a seat at the election. Former Liberal Colleen Harkin will replace Pickering the new Victorian One Nation leader after Ms Harkin secured a seat in the Legislative Council representing the South-Eastern Metropolitan Region. @AussieCossack",
+      "url": "https://t.me/AussieCossack/53632",
+      "published_at": "2026-11-30T03:34:35+00:00",
+      "text": "❗️ Russia wants peace, and Putin is open to negotiations for a settlement, and is open to contacts, including with Europeans, Peskov told the \"First Informational\" television channel. According to him, Europeans have said that they do not want to talk to the Russian Federation in a bilateral format and are only willing to engage in a trilateral format. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "negotiation"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/19894",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19894",
-      "published_at": "2026-11-30T01:13:34+00:00",
-      "text": "JUST IN: 🇰🇵 🇨🇳 North Korean leader Kim Jong Un to visit China for talks with Chinese President Xi Jinping. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408208",
+      "id": "tass_agency/408219",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408208",
-      "published_at": "2026-11-30T01:05:01+00:00",
-      "text": "▶️ На сумском направлении идут тяжелые стрелковые бои, рассказал в беседе с ТАСС начальник разведки спецназа \"Ахмат\" с позывным Аид. Видео: Алена Хлевнюк/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408219",
+      "published_at": "2026-11-30T03:33:01+00:00",
+      "text": "📹 Кадры установления контроля над населенным пунктом Коломийцы. Его освобождение позволит создать плацдарм для дальнейшего продвижения российских войск, сообщили ТАСС в российских силовых структурах. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235174",
+      "id": "rian_ru/350696",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350696",
+      "published_at": "2026-11-30T03:29:33+00:00",
+      "text": "Землетрясение магнитудой 7,5 произошло у берегов Аляски, объявлена угроза цунами. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53631",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53631",
+      "published_at": "2026-11-30T03:28:46+00:00",
+      "text": "❗️ Kim Jong-un will soon visit China at the invitation of Xi Jinping, according to the Korean Central News Agency. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408218",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408218",
+      "published_at": "2026-11-30T03:24:07+00:00",
+      "text": "❗️ Землетрясение магнитудой 7,5 произошло на Аляске, объявлена угроза цунами, сообщила Геологическая служба США.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408217",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408217",
+      "published_at": "2026-11-30T03:22:01+00:00",
+      "text": "📸 Семья \"смеющихся\" амурских тигров попала в объектив фотоловушки, установленной в национальном парке \"Зов тигра\" в Приморье, сообщили в пресс-службе Центра \"Амурский тигр\". Фото: Telegram-канал Центра \"Амурский тигр\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408216",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408216",
+      "published_at": "2026-11-30T03:10:01+00:00",
+      "text": "▶️ Обещание Парижа передать Киеву 100 истребителей Rafale в течение 10 лет невыполнимо, заявил ТАСС экс-офицер ВС Франции Ксавье Моро. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350695",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350695",
+      "published_at": "2026-11-30T03:09:16+00:00",
+      "text": "\"Мышление у ребенка может атрофироваться\" Чем опасно для школьников использование ИИ в учебе, объяснила психолог. Существует вполне конкретный риск: самостоятельное критическое мышление у ребенка может атрофироваться или остаться неразвитым. Недавние исследования показывают, что ученики, использующие ИИ как замену собственному мышлению, лучше справляются с типовыми заданиями, где важно знание формата, но показывают результаты хуже в заданиях, требующих понимания сути, когда помощь технологий отсутствует. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235181",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235174",
-      "published_at": "2026-11-30T01:03:01+00:00",
-      "text": "Очередная подборка видео с усилившейся могилизацией населения Украины",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53627",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53627",
-      "published_at": "2026-11-30T01:00:29+00:00",
-      "text": "❗️ 9/10 nurses in the UK are unvaccinated. They knew. @AussieCossack",
+      "url": "https://t.me/boris_rozhin/235181",
+      "published_at": "2026-11-30T03:04:01+00:00",
+      "text": "Зарисовки из \"Щервудского леса\". Весна 2022. @GorInformburo",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
