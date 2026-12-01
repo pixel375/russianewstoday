@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-01T04",
-  "generated_at_utc": "2026-12-01T05:04:30.196501+00:00",
-  "window_start_utc": "2026-12-01T04:00:00+00:00",
-  "window_end_utc": "2026-12-01T05:00:00+00:00",
+  "hour_id": "2026-12-01T05",
+  "generated_at_utc": "2026-12-01T06:09:36.150595+00:00",
+  "window_start_utc": "2026-12-01T05:00:00+00:00",
+  "window_end_utc": "2026-12-01T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "bricsnews",
@@ -51,7 +51,7 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -63,13 +63,13 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
@@ -99,125 +99,123 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 5
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 15,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 15,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 22,
+    "relevant_posts": 5,
+    "editorial_pool_posts": 22,
+    "retained_without_keyword_match": 17,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "tass_agency/408411",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408411",
-      "published_at": "2026-12-01T04:59:43+00:00",
-      "text": "Главные новости к этому часу: ◾️ Путин подписал закон о федеральном бюджете на 2027 год. ◾️ Эстонские КПП на границе с Россией прекратили пропуск людей, сообщил телеканал ERR. ◾️ ВС России освободили 101 населенный пункт за осеннюю кампанию, следует из подсчетов ТАСС. ◾️ У Киева осталось несколько ракет-перехватчиков для Patriot, сообщила газета The Daily Telegraph. ◾️ Минобрнауки изменило порядок приема в вузы. ◾️ Оксфордский словарь назвал \"слопаганду\" словом года. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117718",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117718",
-      "published_at": "2026-12-01T04:55:10+00:00",
-      "text": "ПВО сбила 51 украинский БПЛА над Ленинградской областью за ночь , сообщил губернатор Александр Дрозденко. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408410",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408410",
-      "published_at": "2026-12-01T04:53:01+00:00",
-      "text": "Запрет на продажу вейпов введен уже в 53 субъектах России, еще в 21 идет работа над соответствующими законами. Об этом сообщил председатель Госдумы Вячеслав Володин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117717",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117717",
-      "published_at": "2026-12-01T04:45:16+00:00",
-      "text": "☂️ Погода на Юге России утром 1 декабря: ☀️ В Донецке - 8°, ясно. ☀️ В Луганске - 8°, ясно. 🌤 В Ростове-на-Дону: - 8°, малооблачно. ☁️ В Херсоне - 7°, пасмурно. ☀️ В Запорожье - 7°, ясно. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19919",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19919",
-      "published_at": "2026-12-01T04:41:08+00:00",
-      "text": "JUST IN: 🇮🇹 🇷🇺 🇺🇦 Italian Prime Minister Meloni says she is ready for talks with Russia and Ukraine. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98875",
+      "id": "intelslava/98877",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98875",
-      "published_at": "2026-12-01T04:39:44+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Ukraine is experiencing a critical shortage of Patriot air defense missiles, with only a limited number of interceptors reportedly remaining to counter Russian ballistic missile attacks. According to The Telegraph, approximately 60 US-manufactured interceptors, which have already been funded by European nations, are currently awaiting approval from the Pentagon for delivery. US supply rates have decreased to approximately 12 missiles per month, representing roughly one-quarter of the previous rate under the Biden administration, whereas Russia is estimated to produce around 144 ballistic missiles monthly. The escalating global demand for Patriot interceptors, driven in part by the war in the Middle East, is further intensifying Ukraine’s supply deficit. @Intelslava",
+      "url": "https://t.me/intelslava/98877",
+      "published_at": "2026-12-01T05:57:23+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Morning K iev after drone attacks on enemy targets. @Intelslava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile",
+        "drone",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408409",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408409",
-      "published_at": "2026-12-01T04:37:01+00:00",
-      "text": "Исламабад и Москва работают над ростом поставок российских энергоресурсов, заявил ТАСС министр энергетики Пакистана Аваис Легари.",
+      "id": "dva_majors/102803",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102803",
+      "published_at": "2026-12-01T05:53:38+00:00",
+      "text": "▶ РЫБАРЬ ПОЯСНЯЕТ: ПОБЕДНЫЕ РЕЛЯЦИИ, КОТОРЫХ НЕТ В новом выпуске «Рыбарь поясняет» разбираемся, почему об отражении украинских наступлений предпочитают не рассказывать и как заявления о постоянном сохранении инициативы мешают освещать реальные успехи российских войск. Приятного просмотра! #пояснение #эфиры ✉ MAX 💸 Поддержать нас",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117723",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117723",
+      "published_at": "2026-12-01T05:52:01+00:00",
+      "text": "В Харьковской области расчеты самоходных гаубиц «Мста-С» группировки «Север» уничтожили замаскированные пункты управления БПЛА, опорные пункты, укрепленные позиции и живую силу подразделений ВСУ. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "moscow"
+        "drone",
+        "kharkiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199811",
+      "id": "dva_majors/102802",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102802",
+      "published_at": "2026-12-01T05:51:14+00:00",
+      "text": "Куда наши били ночью. Минобороны России: ▪️ электроподстанции 330 кВ в городе Павлоград и населенном пункте Вольногорск Днепропетровской области, обеспечивавшие работу предприятий ВПК Украины; ▪️ два железнодорожных локомотива в городе Запорожье, задействованные для перевозки вооружения и военной техники; ▪️ склад с горюче-смазочными материалами в населенном пункте Августовка Одесской области, предназначенными для обеспечения ВСУ. Кроме того, в акватории Черного моря юго-западнее Одессы поражено морское судно типа «сухогруз», доставлявшее грузы двойного назначения в интересах ВСУ. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408417",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408417",
+      "published_at": "2026-12-01T05:49:03+00:00",
+      "text": "💲 Состояние богатейших россиян за год сократилось на $20,97 млрд , следует из опубликованного агентством Bloomberg \"Индекса миллиардеров\": ▪️ Наибольшее снижение зафиксировано у президента \"Норникеля\" Владимира Потанина — на $8,71 млрд, до $20,9 млрд; ▪️ Состояние Михаила Прохорова сократилось на $5,09 млрд, до $10,5 млрд; ▪️ Состояние Михаила Фридмана уменьшилось на $3,95 млрд, до $10,4 млрд; ▪️ Капитал сооснователя \"Еврохима\" и СУЭК Андрея Мельниченко сократился на $2,52 млрд, до $15,8 млрд; ▪️ Председатель совета директоров НЛМК Владимир Лисин потерял $1,71 млрд, его состояние снизилось до $21 млрд; ▪️ Состояние сооснователя Telegram Павла Дурова* сократилось на $1,35 млрд, до $12,1 млрд. Наибольший прирост состояния за год зафиксирован у основателя \"Северстали\" Алексея Мордашова — его капитал вырос на $1,6 млрд, до $27,2 млрд. * Внесен в перечень террористов и экстремистов Росфинмониторинга ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98876",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98876",
+      "published_at": "2026-12-01T05:46:22+00:00",
+      "text": "🇵🇱 🇷🇺 ⚡️ — \"The DNA of the West and Russians differs. Russians are uniquely evil due to their Mongolian DNA, which makes them unsuitable for Western society,\" - Polish Foreign Minister Sikorski. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117722",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117722",
+      "published_at": "2026-12-01T05:41:01+00:00",
+      "text": "❗️ Железнодорожные локомотивы в Запорожье и сухогруз у берегов Одессы уничтожены минувшей ночью ВС РФ , сообщили в Минобороны. Кроме того поражены: ▪️ Склад с горюче-смазочными материалами в Одесской области, предназначенными для обеспечения ВСУ. ▪️ Две электроподстанции 330 кВ в Днепропетровской области, обеспечивавшие работу предприятий ВПК Украины. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199813",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199811",
-      "published_at": "2026-12-01T04:36:52+00:00",
+      "url": "https://t.me/DDGeopolitics/199813",
+      "published_at": "2026-12-01T05:34:48+00:00",
       "text": "🇺🇦 💥 Kiev, Ukrainian channels report that warehouses were the likely target 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
@@ -227,80 +225,132 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408408",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408408",
-      "published_at": "2026-12-01T04:32:01+00:00",
-      "text": "Премьер Италии Джорджа Мелони заявила, что готова сесть за стол переговоров с Россией по украинскому урегулированию. Ее слова приводит газета Il Sole — 24 ore. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350755",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350755",
-      "published_at": "2026-12-01T04:25:42+00:00",
-      "text": "Первая ночь календарной зимы в Москве стала самой холодной с начала осени, температура опустилась до минус 7,8 градусов. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199810",
+      "id": "DDGeopolitics/199812",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199810",
-      "published_at": "2026-12-01T04:18:45+00:00",
-      "text": "🇧🇷 🇷🇺 Brazil is set to deepen its strategic partnership with Russia during Luiz Inacio Lula da Silva’s fourth presidential term in the spheres of energy, agriculture, science and culture, the Brazilian Foreign Ministry announced in a statement to TASS. “We expect to expand our cooperation in areas of mutual interest, such as agriculture, energy, fertilizers, science, technology, space and culture,” the statement reads. The Brazilian Foreign Ministry added that a meeting at a level of political consultations in early 2027 would be “the first in the framework of the plan to develop political dialogue until 2029,” which was agreed upon by Foreign Minister Mauro Vieira and his Russian counterpart Sergey Lavrov. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/199812",
+      "published_at": "2026-12-01T05:34:09+00:00",
+      "text": "🇷🇺 🔹 Russian forces struck two 330 kV electrical substations in the Dnepropetrovsk Region overnight, the Defense Ministry said. In addition, Russian strikes hit two locomotives in the city of Zaporozhye, a fuel depot supplying the Ukrainian army in the Odessa Region, and a dry cargo ship carrying dual-use goods for the Ukrainian military in the Black Sea. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy"
+        "odesa",
+        "strike",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408407",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408407",
-      "published_at": "2026-12-01T04:18:06+00:00",
-      "text": "🚨 Над территорией Ленинградской области сбиты 37 БПЛА, сообщил губернатор региона.",
+      "id": "donbassr/117721",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117721",
+      "published_at": "2026-12-01T05:33:01+00:00",
+      "text": "❗️ За минувшую неделю ВСУ нанесли по городу — спутнику ЗАЭС Энергодару 790 ударов дронами, сообщил руководитель корпорации Росатом Алексей Лихачев. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "drone",
+        "energy",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408406",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408406",
-      "published_at": "2026-12-01T04:14:19+00:00",
-      "text": "✈️ Аэропорт Пулково обслуживает рейсы по согласованию, сообщили в Росавиации.",
+      "id": "bricsnews/19920",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19920",
+      "published_at": "2026-12-01T05:27:27+00:00",
+      "text": "JUST IN: 🇷🇺 Russia publishes 272-page nuclear survival manual. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235297",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235297",
-      "published_at": "2026-12-01T04:02:01+00:00",
-      "text": "Китай теснит Филиппины Военно-воздушные и военно-морские силы НОАК провели совместное боевое патрулирование в акватории Южно-Китайского моря и в воздушном пространстве над островом Хуанъянь/риф Скарборо. Привлекались два бомбардировщика Хун-6J с противокорабельными ракетами воздушного базирования Инцзы-12 на четырех узлах подвески, истребители сопровождения и прикрытия Цзянь-16 и учебно-боевые самолёты Цзяолянь-10. С моря им оказывали противовоздушную и противокорабельную оборону ракетный эсминец «Ланьчжоу» Тип 052С, фрегаты «Тунляо» и «Хэншуй» Тип 054А. Транспорт пополнения запасом кораблей «Цинхайху» Тип 908 привлекался к обеспечению отряда кораблей. Филиппинские патрульные тихоходные самолеты С-208, NC-212 были фактически взяты под прицел и незамедлительно покинули район острова. Таким образом, Пекин демонстрирует готовность контролировать спорные акватории военной силой и не оставлять Маниле пространства для манёвра. @china3army",
+      "id": "tass_agency/408416",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408416",
+      "published_at": "2026-12-01T05:26:45+00:00",
+      "text": "ВС РФ поразили в Черном море сухогруз, доставлявший грузы двойного назначения в интересах ВСУ, сообщает МО.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408415",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408415",
+      "published_at": "2026-12-01T05:26:27+00:00",
+      "text": "❗️ Ночью поражен склад с горюче-смазочными материалами в Одесской области, предназначенными для обеспечения ВСУ, сообщает МО. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408414",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408414",
+      "published_at": "2026-12-01T05:25:16+00:00",
+      "text": "ВС РФ ночью поразили два железнодорожных локомотива в городе Запорожье, сообщает МО.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408413",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408413",
+      "published_at": "2026-12-01T05:24:59+00:00",
+      "text": "❗️ ВС РФ поразили две электроподстанции 330 кВ в Днепропетровской области, сообщает МО. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350757",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350757",
+      "published_at": "2026-12-01T05:24:40+00:00",
+      "text": "Российские войска поразили подстанции в Днепропетровской области, используемые ВСУ, сообщили в Минобороны. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408412",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408412",
+      "published_at": "2026-12-01T05:24:15+00:00",
+      "text": "США грозит банкротство, если не будет решен вопрос с потолком госдолга, заявил Трамп. В интервью Fox News американский лидер отметил, что \"такого раньше никогда не происходило\", а также добавил, что у США \"не должно быть этого ограничения\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117720",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117720",
+      "published_at": "2026-12-01T05:17:01+00:00",
+      "text": "Гиперзвуковой \"Циркон\" получит сухопутную модификацию. \"Сначала отработали \"Циркон\" в рамках учений, поставили его на вооружение на надводные корабли, поставили на вооружение на подводные корабли. Я уверен, что следующий этап — наземная установка\", — рассказал ведущий программы \"Военная приемка\" Алексей Егоров. В ноябре \"Цирконами\" оснастили подлодку \"Пермь\" проекта \"Ясень-М\". Такие крейсеры могут скрытно действовать в любой точке мирового океана. ✔️ Скорость гиперзвуковой ракеты достигает 2 800 м/с, высота полета — 28 км. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -309,15 +359,59 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199808",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199808",
-      "published_at": "2026-12-01T04:00:28+00:00",
-      "text": "🇨🇦 Canadian government says its networks were under an AI-assisted cyberattack 🔴 @DDGeopolitics",
+      "id": "wargonzo/38727",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38727",
+      "published_at": "2026-12-01T05:08:02+00:00",
+      "text": "⚡️ Фронтовая сводка на утро 01.12.26 ⚡️ Запорожский фронт На Каменском направлении продолжаются ожесточённые бои за Приморское и Степногорск. На Ореховском направлении ВС РФ расширяют плацдарм в районе Юрковки. (Рис. 1) На Гуляйпольском направлении ВС РФ увеличивают зону контроля западнее Горького. Сообщается, что войска РФ восстановили позиции южнее Верхней Терсы. (Рис. 2) Донецкий фронт На Добропольском направлении войска РФ развивают наступление, продвигаясь в районе Криворожья, Новофёдоровки, Новогришино. (Рис. 3.1) На Константиновском направлении идут бои в Николайполье и в самой Константиновке. На Краснолиманском направлении продолжаются сражения в районе Заречного. На Северском участке есть успехи в Диброве. Идут бои в районе Ореховатки и Николаевки. (Рис. 3.2) Харьковский фронт На Купянском направлении ВС РФ занимают новые позиции в центральной части Новоосиново. (Рис. 3.1) На Волчанском направлении продолжается продвижение в районе Бугаевки и Шевченково Первого. Не стихают бои у Казачьей Лопани. (Рис. 3.2) Сумской фронт Идут бои за Юнаковку. (Рис. 4) Смотрите ежедневные сводки от аналитического отдела проекта @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kharkiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117719",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117719",
+      "published_at": "2026-12-01T05:03:17+00:00",
+      "text": "🟥 День в истории Донбасса 1 декабря 1926 года. В Сталино (Донецке) открылась городская библиотека. ▪️ Фонд нового книгохранилища состоял из книжных собраний клуба имени Энгельса, делового клуба и коммунистической библиотеки. Всего насчитывалось около 18 тысяч экземпляров изданий. ▪️ Библиотеку возглавил ответственный секретарь клуба имени Энгельса Борис Соломонович Абугов. ▪️ Работало учреждение только в вечерние часы с 17:00 до 21:00, в среднем в день его посещало от полутора до двухсот читателей. ▪️ В декабре 1927 года клуб Энгельса в Сталино посетил классик американской литературы Теодор Драйзер. Заглянул он и в библиотеку. ▪️ К тому времени фонд библиотеки насчитывал уже 20 тысяч книг, росло и число читателей. ▪️ В 1933 году стал вопрос о строительстве нового здания, которое началось спустя два года – по проекту архитектора Эммануила Львовича Гамзе. ▪️ Большую помощь и поддержку местным властям и администрации библиотеки в начале строительства оказала заместитель Наркома просвещения РСФСР Н. К. Крупская. В 1936-м библиотеке было присвоено ее имя. ▪️ Во время Великой Отечественной войны фонды и здание сильно пострадали, но обслуживание читателей было возобновлено вскоре после освобождения – в 1943 году. ▪️ Ремонтные работы здания велись до 1955 года. На фасаде были созданы горельефы работы скульпторов Наума Абрамовича Гинзбурга и Павла Павловича Гевеке. ▪️ В 1966–1967 годах библиотека была перепрофилирована из массовой в научную. Ее ежедневно посещали сотни читателей. ▪️ 28 декабря 1983 зданию библиотеки был присвоен статус памятника архитектуры местного значения. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235298",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235298",
+      "published_at": "2026-12-01T05:03:01+00:00",
+      "text": "Как запускают ФАБы с борта фронтового истребителя-бомбардировщика Су-34 ВКС России.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350756",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350756",
+      "published_at": "2026-12-01T05:02:42+00:00",
+      "text": "Взрывы гремят в Киеве и Виннице на фоне воздушной тревоги. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
       "possible_duplicate_urls": []
     }
   ]
