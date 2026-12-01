@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-30T23",
-  "generated_at_utc": "2026-12-01T00:10:58.575022+00:00",
-  "window_start_utc": "2026-11-30T23:00:00+00:00",
-  "window_end_utc": "2026-12-01T00:00:00+00:00",
+  "hour_id": "2026-12-01T00",
+  "generated_at_utc": "2026-12-01T01:03:28.036748+00:00",
+  "window_start_utc": "2026-12-01T00:00:00+00:00",
+  "window_end_utc": "2026-12-01T01:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 7
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -105,139 +105,153 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 10,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 10,
-    "retained_without_keyword_match": 7,
+    "raw_posts": 11,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 10,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 10,
-    "candidate_posts": 10
+    "deduplicated_posts": 11,
+    "candidate_posts": 11
   },
   "posts": [
     {
-      "id": "tass_agency/408389",
+      "id": "rian_ru/350750",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350750",
+      "published_at": "2026-12-01T00:57:03+00:00",
+      "text": "\"Слопаганда\" Оксфордский словарь английского языка выбрал слово года, им стало существительное \"слопаганда\" (slopaganda). Этим словом обозначают низкокачественную пропаганду, созданную при помощи генеративного ИИ, она широко распространена в сети, особенно в соцсетях. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408396",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408389",
-      "published_at": "2026-11-30T23:53:01+00:00",
-      "text": "В Швейцарии закрыли дело наемника, убившего раненого российского бойца в Донбассе, сообщила газета Blick. Гражданин страны Йона Найдхарт вопреки действующему в конфедерации запрету отправился воевать на стороне ВСУ. Инцидент произошел в мае прошлого года. В том же году уроженец Цюриха вернулся на родину и сдался правоохранительным органам. Было возбуждено дело по подозрению в совершении военных преступлений.",
+      "url": "https://t.me/tass_agency/408396",
+      "published_at": "2026-12-01T00:43:01+00:00",
+      "text": "Оксфордский словарь назвал \"слопаганду\" (slopaganda) словом 2026 года, сообщила вещательная корпорация Би-би-си. Значение слова, составленного из слов slop (шлак, помои) и propaganda, определено издательством как \"низкокачественная пропаганда, произведенная при помощи технологий генеративного ИИ и широко распространяемая онлайн особенно посредством соцсетей\".",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199805",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199805",
-      "published_at": "2026-11-30T23:42:43+00:00",
-      "text": "🇰🇵 🇨🇳 Kim Jong Un left Pyongyang on Monday evening aboard his private train for a state visit to China at Xi Jinping's invitation. He has been to China several times before, including for the Beijing military parade in September 2025, but this is his first visit with full state honors. He is accompanied by his wife Ri Sol Ju, senior party secretary Jo Yong Won, Foreign Minister Choe Son Hui and other top officials. Xi will host a welcome ceremony, talks and a banquet, and Kim is expected back home on December 3. The talks are expected to cover economic cooperation, the Korean Peninsula and the international situation, possibly including the results of the US-China-Russia meeting in Shenzhen last month. Beijing says relations have entered a \"new historic phase.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408388",
+      "id": "tass_agency/408395",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408388",
-      "published_at": "2026-11-30T23:42:01+00:00",
-      "text": "Мошенники в домовых чатах предлагают вступить в группу для оперативного устранения возможных аварий. Об этом сообщил ТАСС член Общественной палаты РФ Евгений Машаров. Он уточнил, что в случае перехода по ссылке на устройство начинает автоматически закачиваться вредоносное ПО, собирающее личные и банковские данные гражданина по умолчанию.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199804",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199804",
-      "published_at": "2026-11-30T23:35:41+00:00",
-      "text": "🇺🇸 House report: the CIA spied on Oswald for years before JFK's assassination, then lied about it A House Oversight Committee report released on Monday, based on JFK files declassified after Trump's January 2025 executive order, accuses the CIA of a decades-long cover-up over what it knew about Lee Harvey Oswald. The main findings: ➡️ Starting four years before the assassination, the CIA collected at least 180 pages of intelligence on Oswald and read his mail through an illegal interception program. None of this came out in the 11 previous investigations. ➡️ Three senior CIA officials, counterintelligence chief James Angleton, Director Richard Helms and officer George Joannides, gave investigators false or misleading information. The Warren Commission \"was only told part of the story.\" ➡️ The CIA described Oswald to investigators as an \"unknown quantity,\" which the task force says propped up the \"lone gunman\" narrative, and it destroyed related documents. The report doesn't claim the CIA was involved in the killing. According to CBS News, lawmakers are also calling for an audit of the National Archives to check whether other documents are still being withheld. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235291",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235291",
-      "published_at": "2026-11-30T23:31:01+00:00",
-      "text": "Тегеран формирует «силовой экономический кабинет»: зачем Мохсен Резаи стягивает в Совбез управленцев эпохи Раиси Кадровые решения секретаря Высшего совета национальной безопасности (ВСНБ) Ирана Мохсена Резаи — это структурная пересборка системы управления. В секретариате ВСНБ создается мощный экономический и инфраструктурный контур, укомплектованный кадрами из бывшего правительства Эбрахима Раиси и выходцами из структур, тесно связанных с КСИР. Новая «экономическая обойма» Мохсена Резаи: — Сейед Мохсен Дехнави (замсекретаря по «экономике сопротивления») — экс-глава студенческого движения «Басидж» университета Шариф. Переход Дехнави из Совета по определению политической целесообразности (где он работал в связке с Резаи) означает установление прямого надзора за исполнением стратегических экономических директив. — Мехди Дусти (замсекретаря по инфраструктуре) — выходец из строительного штаба КСИР «Хатам аль-Анбия» и нефтегазового сектора. Экс-губернатор стратегической провинции Хормозган при Раиси, сумевший встроиться в МВД при Пезешкиане, теперь переводит инфраструктурную повестку под крыло Совбеза. — Али Акбар Мехрабиан (помощник по энергетике) — тяжеловес, возглавлявший Минэнерго при Раиси и Минпром при Ахмадинежаде. Его приход фиксирует факт перехода вопросов энергетики в Иране в плоскость национальной безопасности. — Алиреза Пейманпак (глава Штаба продовольственной безопасности) — ключевой торговый управленец эпохи Раиси, прошедший школу экономического комплекса «Астан-е Кудс-е Разави». Специалист по обходу санкций и регулированию рынков. — Али Ахмади (замсекретаря по правовым вопросам и делам парламента) — опытный депутат из комиссии по нацбезопасности, отвечающий за синхронизацию решений Совбеза с меджлисом. Что стоит за этими переперестановка — Аппаратный реванш и усиление Резаи. Бывший командующий КСИР и экономист-консерватор последовательно превращает секретариат ВСНБ в серьезный центр принятия решений. Резаи собирает проверенных фигур из администрации покойного Раиси, возвращая в большую игру силовиков-технократов, отодвинутых на второй план после прихода кабинета Масуда Пезешкиана. — Внешнеэкономический и транзитный контур. Назначение выходца из «Хатам аль-Анбия» и экс-главы Хормозгана Мехди Дусти, а также торгового стратега Пейманпака имеет прямую проекцию на внешние проекты. Логистика Персидского залива, развитие портовой инфраструктуры и транспортные артерии (включая коридор «Север — Юг» и торговлю с ЕАЭС) переводятся под прямой контроль силового блока. Для Москвы и Минска это сигнал: ключевые инфраструктурные и торговые решения будут замыкаться на людей с мандатом от Совбеза. — Секьюритизация базовых отраслей. Перевод энергетики, продовольствия и инфраструктуры в контур ВСНБ означает переход к мобилизационному, ручному управлению. В условиях жесткого санкционного давления и внутреннего дефицита ресурсов силовой блок берет на себя роль антикризисного штаба, формируя институциональный противовес экономическому блоку правительства Пезешкиана без вступления с ним в открытый конфликт, что важно для ираннской бюрократии. Секретариат ВСНБ окончательно выходит за рамки чисто военно-дипломатического органа. Мохсен Резаи выстраивает закрытый, лояльный силовым структурам «теневой кабмин КСИР», который берет под контроль критическую инфраструктуру, внутренние рынки и стратегические внешнеторговые коридоры Ирана. @analitika_iranista",
+      "url": "https://t.me/tass_agency/408395",
+      "published_at": "2026-12-01T00:33:01+00:00",
+      "text": "📹 Европа \"отложила в сторону\" идею стратегического поражения РФ, однако новой переговорной позиции у нее нет. Об этом в интервью ТАСС заявил сенатор Келин. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "mobilization",
-        "moscow",
-        "sanctions"
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199803",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199803",
-      "published_at": "2026-11-30T23:28:12+00:00",
-      "text": "🇧🇫 🇲🇱 🇳🇪 TIME puts the Sahel's anti-colonial leaders on its cover: \"Sovereign\" TIME Africa's November cover features Burkina Faso's Ibrahim Traoré, Mali's Assimi Goïta and Niger's Abdourahamane Tiani, the leaders of the Alliance of Sahel States, under the headline \"Sovereign: Three nations, one alliance, and a new path for the Sahel.\" The cover story credits the three with expelling French troops, tearing up colonial-era deals and taking back control of their resources. ➡️ Burkina Faso nationalized two gold mines, ended a tax agreement with France and raised CFA125 billion (about $224 million) through a diaspora bond. ➡️ Mali retook Kidal from Tuareg insurgents with Russian help, renegotiated its mining contracts and is building a gold refinery with Russia. According to ACLED data cited in the article, violent deaths fell from a peak of about 4,863 to 515. ➡️ Niger cancelled French nuclear giant Orano's uranium contract and is growing at around 7%. The alliance was founded in 2023 and became a confederation in 2024. It commits its members to defend one another, including with armed force, and is working on a joint military force and its own development bank. Russia is its key security partner. A few years ago, Western media called these men putschists and Russian puppets. Now one of the West's flagship magazines is calling them sovereign. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408385",
+      "id": "tass_agency/408394",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408385",
-      "published_at": "2026-11-30T23:25:10+00:00",
-      "text": "Жуков убедил Сталина пересмотреть тактику под Сталинградом. Об этом сообщается в историческом проекте Минобороны \"Там, где Жуков — там Победа\". Фото: Минобороны России/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408394",
+      "published_at": "2026-12-01T00:28:02+00:00",
+      "text": "✈️ Аэропорт Пулково обслуживает рейсы по согласованию, сообщили в Росавиации.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199802",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199802",
-      "published_at": "2026-11-30T23:23:17+00:00",
-      "text": "🇵🇱 Sikorski: Russians are a \"post-Mongol civilization\" with \"the logic of Genghis Khan\" Mr. Applebaum has been sharing his theory of civilizations. In an interview with Wirtualna Polska, Polish Foreign Minister Radosław Sikorski explained that the West is a \"merchant civilization\" with trade in its \"DNA\" and an instinct for \"mutually beneficial solutions.\" On the other side is a \"post-Mongol civilization\" following \"the logic of Genghis Khan: who dominates whom, and how can I manipulate and deceive someone.\" If that sounds familiar, it should. \"Asiatic-Mongol hordes\" was a staple of Nazi propaganda against the Soviet Union, used to paint Russians as subhumans from the East. Eighty years later, Poland's top diplomat is reading from the same script. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408384",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408384",
-      "published_at": "2026-11-30T23:09:01+00:00",
-      "text": "✈️ Россия обсуждает возможность начала прямого авиасообщения с Малайзией, сообщил в интервью ТАСС глава Минтранса РФ Дмитрий Ядров. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235289",
+      "id": "boris_rozhin/235293",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235289",
-      "published_at": "2026-11-30T23:03:01+00:00",
-      "text": "1. Боевая работа подразделений 36 гвардейской омсбр 29 А группировки \"Восток\" На этих кадрах — дроновый террор против авто-мототехники и гексакоптеров ВСУ, а также работа наших МОГов. 2. Методичное уничтожение целей противника на участке 5 армии группировки войск \"Восток\" Подборкой кадров своей работы за период с октября по ноябрь поделились операторы БпЛА из отряда \"А.Б.Х.З.\" 218 гвардейского танкового полка. На данном участке противник менее активен, чем на правом фланге группировки \"Восток\", и преимущественно окапывается, так что наши беспилотчики сосредоточены на создании условий для дальнейшего продвижения штурмовых групп. @voin_dv",
+      "url": "https://t.me/boris_rozhin/235293",
+      "published_at": "2026-12-01T00:23:01+00:00",
+      "text": "ПЕРЕДАЛИ РАЗВЕДЧИКАМ «ИНКУБАТОР 3.0»! Военнослужащие подразделения разведки благодарят соратников Фонд \"Время выбрало нас\" и подписчиков Телеграм-канала «Colonelcassad» за помощь в приобретении усилителя сигнала БПЛА «Инкубатор 3.0»! Огромное спасибо всем, кто принял участие в сборе! Поддержать закупку необходимого фронту оборудования: СБП: 8-981-007-99-97 (Сбер, Тинькофф, ВТБ, Альфа, «Озон» — Артур З.). Этот же номер — для связи через Telegram и MAX.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "procurement"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408393",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408393",
+      "published_at": "2026-12-01T00:18:01+00:00",
+      "text": "Вакцинацию от гриппа в РФ прошли свыше 45,4 млн человек, сообщили в пресс-службе Роспотребнадзора. При этом заболеваемость ОРВИ и гриппом в России выросла после школьных каникул, говорится в сообщении ведомства.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408392",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408392",
+      "published_at": "2026-12-01T00:15:08+00:00",
+      "text": "Число случаев ОРВИ, гриппа и COVID-19 в России за неделю составило 804 тыс., сообщили в Роспотребнадзоре.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350749",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350749",
+      "published_at": "2026-12-01T00:12:59+00:00",
+      "text": "Какие специалисты будут востребованы в 2027-м, рассказал эксперт. Лидерами баланса в 2027 году будут специалисты на стыке цифровых технологий и реального производства. ▪️ Кибербезопасность - от 180 до 350+ тысяч рублей. ▪️ Автоматизированные системы управления технологическими процессами - от 150 до 370 тысяч рублей. ▪️ Числовое программное управление - от 150 до 320+ тысяч рублей. ▪️ Сборка БПЛА и электроники - от 140 до 280+ тысяч рублей. Такие профессионалы максимально защищены от замены ИИ, так как работают с физическим оборудованием или критической инфраструктурой. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408391",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408391",
+      "published_at": "2026-12-01T00:10:01+00:00",
+      "text": "▶️ Россия в ходе СВО выполняет нормы международного гуманитарного права, но это не значит, что террористы уйдут безнаказанными, заявил ТАСС Родион Мирошник. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408390",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408390",
+      "published_at": "2026-12-01T00:04:01+00:00",
+      "text": "Сервис по поиску места для захоронения запустили на портале \"Госуслуги\". Он будет доступен с 1 декабря в 21 регионе страны, следует из паспорта ведомственной программы цифровой трансформации Минцифры на 2026-2028 годы, с которым ознакомился ТАСС. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235292",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235292",
+      "published_at": "2026-12-01T00:03:01+00:00",
+      "text": "🤑 Когда жизнь имеет конкретную цену 🤠 Киев требует от украинцев выполнить свой долг перед государством. А кто спросит с тех, кому государство доверило решать их судьбу? ⏺ Для одних повестка это путь в один конец, для других способ подзаработать. И за последний год последних стало на порядок больше. Всплывают все новые резонансные скандалы на просторах Незалежной, а фигуранты в этих делах — врачи медкомиссий и ТЦКшники, которые решили поживиться на чужом горе. 🩸 Система прогнивает изнутри и на всех уровнях, а народ вынужден прогибаться под нее, зная, что в этот момент кто-то набивает карманы, пока их мужья, дети и сыновья живут в постоянном страхе за свою жизнь, которая может оборваться в тот момент, когда кто-то из власть имеющих захочет подзаработать. ✅ Подписывайтесь на нас в MAX @btr80",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     }
