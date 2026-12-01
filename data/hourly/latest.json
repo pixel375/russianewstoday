@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-01T01",
-  "generated_at_utc": "2026-12-01T02:06:16.376033+00:00",
-  "window_start_utc": "2026-12-01T01:00:00+00:00",
-  "window_end_utc": "2026-12-01T02:00:00+00:00",
+  "hour_id": "2026-12-01T04",
+  "generated_at_utc": "2026-12-01T05:04:30.196501+00:00",
+  "window_start_utc": "2026-12-01T04:00:00+00:00",
+  "window_end_utc": "2026-12-01T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 6
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -99,68 +99,208 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 8,
-    "relevant_posts": 1,
-    "editorial_pool_posts": 8,
-    "retained_without_keyword_match": 6,
+    "raw_posts": 15,
+    "relevant_posts": 6,
+    "editorial_pool_posts": 15,
+    "retained_without_keyword_match": 9,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 7,
-    "candidate_posts": 7
+    "deduplicated_posts": 15,
+    "candidate_posts": 15
   },
   "posts": [
     {
-      "id": "tass_agency/408401",
+      "id": "tass_agency/408411",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408401",
-      "published_at": "2026-12-01T01:54:01+00:00",
-      "text": "Мошенники выманивают деньги под предлогом компенсации за якобы некачественный товар. Это следует из материалов МВД, с которыми ознакомился ТАСС. Аферисты звонят потенциальной жертве, выдают себя за работников компании и предлагают приобрести товар. После того, как человек соглашается и оплачивает его, мошенники говорят, что отправляет его по почте. Затем с жертвой связывается уже другой человек, который говорит, что в компании выявлены нарушения в обслуживании клиентов, поэтому ему полагается выплата Заинтересовав этим жертву, они убеждают заплатить комиссию, затем налог и прочее.",
+      "url": "https://t.me/tass_agency/408411",
+      "published_at": "2026-12-01T04:59:43+00:00",
+      "text": "Главные новости к этому часу: ◾️ Путин подписал закон о федеральном бюджете на 2027 год. ◾️ Эстонские КПП на границе с Россией прекратили пропуск людей, сообщил телеканал ERR. ◾️ ВС России освободили 101 населенный пункт за осеннюю кампанию, следует из подсчетов ТАСС. ◾️ У Киева осталось несколько ракет-перехватчиков для Patriot, сообщила газета The Daily Telegraph. ◾️ Минобрнауки изменило порядок приема в вузы. ◾️ Оксфордский словарь назвал \"слопаганду\" словом года. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350752",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350752",
-      "published_at": "2026-12-01T01:41:28+00:00",
-      "text": "Путин по традиции примет участие в акции \"Елка желаний\", сообщил Песков. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408400",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408400",
-      "published_at": "2026-12-01T01:37:48+00:00",
-      "text": "🚨 Над Ленинградской областью сбиты шесть БПЛА, сообщил губернатор региона.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408398"
+      "event_signals": [
+        "kyiv",
+        "missile"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117718",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117718",
+      "published_at": "2026-12-01T04:55:10+00:00",
+      "text": "ПВО сбила 51 украинский БПЛА над Ленинградской областью за ночь , сообщил губернатор Александр Дрозденко. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
       "event_signals": [
         "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408399",
+      "id": "tass_agency/408410",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408399",
-      "published_at": "2026-12-01T01:31:01+00:00",
-      "text": "Неизвестный горящий объект над Читой мог быть ступенью ракеты-носителя Zhuque-2E из Китая. Об , этом сообщил ТАСС руководитель обсерватории Университета Решетнева Сергей Веселков. Ранее в СМИ появилась информация, что рано утром 1 декабря жители Забайкалья на небе наблюдали неизвестный горящий объект, который напоминал метеор. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408410",
+      "published_at": "2026-12-01T04:53:01+00:00",
+      "text": "Запрет на продажу вейпов введен уже в 53 субъектах России, еще в 21 идет работа над соответствующими законами. Об этом сообщил председатель Госдумы Вячеслав Володин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117717",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117717",
+      "published_at": "2026-12-01T04:45:16+00:00",
+      "text": "☂️ Погода на Юге России утром 1 декабря: ☀️ В Донецке - 8°, ясно. ☀️ В Луганске - 8°, ясно. 🌤 В Ростове-на-Дону: - 8°, малооблачно. ☁️ В Херсоне - 7°, пасмурно. ☀️ В Запорожье - 7°, ясно. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19919",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19919",
+      "published_at": "2026-12-01T04:41:08+00:00",
+      "text": "JUST IN: 🇮🇹 🇷🇺 🇺🇦 Italian Prime Minister Meloni says she is ready for talks with Russia and Ukraine. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98875",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98875",
+      "published_at": "2026-12-01T04:39:44+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — Ukraine is experiencing a critical shortage of Patriot air defense missiles, with only a limited number of interceptors reportedly remaining to counter Russian ballistic missile attacks. According to The Telegraph, approximately 60 US-manufactured interceptors, which have already been funded by European nations, are currently awaiting approval from the Pentagon for delivery. US supply rates have decreased to approximately 12 missiles per month, representing roughly one-quarter of the previous rate under the Biden administration, whereas Russia is estimated to produce around 144 ballistic missiles monthly. The escalating global demand for Patriot interceptors, driven in part by the war in the Middle East, is further intensifying Ukraine’s supply deficit. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408409",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408409",
+      "published_at": "2026-12-01T04:37:01+00:00",
+      "text": "Исламабад и Москва работают над ростом поставок российских энергоресурсов, заявил ТАСС министр энергетики Пакистана Аваис Легари.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199811",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199811",
+      "published_at": "2026-12-01T04:36:52+00:00",
+      "text": "🇺🇦 💥 Kiev, Ukrainian channels report that warehouses were the likely target 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408408",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408408",
+      "published_at": "2026-12-01T04:32:01+00:00",
+      "text": "Премьер Италии Джорджа Мелони заявила, что готова сесть за стол переговоров с Россией по украинскому урегулированию. Ее слова приводит газета Il Sole — 24 ore. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350755",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350755",
+      "published_at": "2026-12-01T04:25:42+00:00",
+      "text": "Первая ночь календарной зимы в Москве стала самой холодной с начала осени, температура опустилась до минус 7,8 градусов. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199810",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199810",
+      "published_at": "2026-12-01T04:18:45+00:00",
+      "text": "🇧🇷 🇷🇺 Brazil is set to deepen its strategic partnership with Russia during Luiz Inacio Lula da Silva’s fourth presidential term in the spheres of energy, agriculture, science and culture, the Brazilian Foreign Ministry announced in a statement to TASS. “We expect to expand our cooperation in areas of mutual interest, such as agriculture, energy, fertilizers, science, technology, space and culture,” the statement reads. The Brazilian Foreign Ministry added that a meeting at a level of political consultations in early 2027 would be “the first in the framework of the plan to develop political dialogue until 2029,” which was agreed upon by Foreign Minister Mauro Vieira and his Russian counterpart Sergey Lavrov. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408407",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408407",
+      "published_at": "2026-12-01T04:18:06+00:00",
+      "text": "🚨 Над территорией Ленинградской области сбиты 37 БПЛА, сообщил губернатор региона.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408406",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408406",
+      "published_at": "2026-12-01T04:14:19+00:00",
+      "text": "✈️ Аэропорт Пулково обслуживает рейсы по согласованию, сообщили в Росавиации.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235297",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235297",
+      "published_at": "2026-12-01T04:02:01+00:00",
+      "text": "Китай теснит Филиппины Военно-воздушные и военно-морские силы НОАК провели совместное боевое патрулирование в акватории Южно-Китайского моря и в воздушном пространстве над островом Хуанъянь/риф Скарборо. Привлекались два бомбардировщика Хун-6J с противокорабельными ракетами воздушного базирования Инцзы-12 на четырех узлах подвески, истребители сопровождения и прикрытия Цзянь-16 и учебно-боевые самолёты Цзяолянь-10. С моря им оказывали противовоздушную и противокорабельную оборону ракетный эсминец «Ланьчжоу» Тип 052С, фрегаты «Тунляо» и «Хэншуй» Тип 054А. Транспорт пополнения запасом кораблей «Цинхайху» Тип 908 привлекался к обеспечению отряда кораблей. Филиппинские патрульные тихоходные самолеты С-208, NC-212 были фактически взяты под прицел и незамедлительно покинули район острова. Таким образом, Пекин демонстрирует готовность контролировать спорные акватории военной силой и не оставлять Маниле пространства для манёвра. @china3army",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -169,45 +309,15 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408397",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408397",
-      "published_at": "2026-12-01T01:05:01+00:00",
-      "text": "▶️ Россия в ходе СВО выполняет нормы международного гуманитарного права, но это не значит, что террористы уйдут безнаказанными, заявил ТАСС Родион Мирошник. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "DDGeopolitics/199808",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199808",
+      "published_at": "2026-12-01T04:00:28+00:00",
+      "text": "🇨🇦 Canadian government says its networks were under an AI-assisted cyberattack 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350751",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350751",
-      "published_at": "2026-12-01T01:04:25+00:00",
-      "text": "Госдолг США достиг нового антирекорда в $40,8 триллиона. При нынешних темпах роста до установленного законом ограничения и угрозы дефолта осталось несколько недель. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235294",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235294",
-      "published_at": "2026-12-01T01:02:01+00:00",
-      "text": "Двойной удар по Москве и Тегерану Сегодня вечером президент Азербайджана Алиев вылетает в Вашингтон на переговоры с Трампом, а происходит это на фоне очередного громкого демарша Еревана в отношении России. Напомним, что накануне премьер-министр Армении Пашинян заявил, что российская военная база в Гюмри стране «больше не нужна». Синхронность этих событий наглядно показывает темпы перекройки Южного Кавказа, где стержнем новой архитектуры безопасности становится проект TRIPP. Так, 23 ноября США и Армения дали старт практической реализации проекта, а 26 ноября Ереван утвердил соглашение управляющей компании TRIPP Development Company. Отметим, что реальным хозяином «артерии» становится Вашингтон: через структуру корпорации DFC американцы получают 74% акций и 3 из 5 мест в совете директоров на 49 лет. Армении достаются 26% и право вето, которое армянская оппозиция уже назвала ширмой для сдачи суверенитета. Между тем, в Баку намерены закрепить статус полноправного соавтора проекта, который изначально активно пролоббировала Турция ради прямого сухопутного коридора к Каспию и в ЦА. Попутно речь идёт о решении сразу трёх задач: наполнить контрактами февральскую Хартию о стратегическом партнёрстве (поставки оружия, энергетика, ИИ), дожать Ереван по изменению конституции для подписания мирного договора и согласовать участие Баку в декабрьском саммите G20 в Майами. В целом геополитический расклад в регионе на текущий момент таков: — принимая во внимание отказ Еревана от статуса стратегического союзника с РФ и заявления Пашиняна о ненужности базы в Гюмри (накануне его визита в Москву 3 декабря), Запад и Ереван пытаются окончательно демонтировать российское присутствие в регионе; — ослабленный санкциями и конфликтом с США Тегеран пока ограничивается предупреждениями о «красных линиях», но главная угроза для него – появление у северных рубежей американских подрядчиков, ЧВК и активов США; вопреки штампам западной прессы, TRIPP не мешает китайскому проекту «Один пояс – один путь», а якобы достраивает «Средний коридор» в обход России – реальный удар наносится по российско-иранскому маршруту «Север – Юг». источник",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "moscow",
-        "negotiation",
-        "sanctions",
-        "strike"
-      ],
       "possible_duplicate_urls": []
     }
   ]
