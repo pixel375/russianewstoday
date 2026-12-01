@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-11-30T21",
-  "generated_at_utc": "2026-11-30T22:02:26.221871+00:00",
-  "window_start_utc": "2026-11-30T21:00:00+00:00",
-  "window_end_utc": "2026-11-30T22:00:00+00:00",
+  "hour_id": "2026-11-30T23",
+  "generated_at_utc": "2026-12-01T00:10:58.575022+00:00",
+  "window_start_utc": "2026-11-30T23:00:00+00:00",
+  "window_end_utc": "2026-12-01T00:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 8
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -105,327 +105,139 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 25,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 25,
-    "retained_without_keyword_match": 15,
+    "raw_posts": 10,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 10,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 23,
-    "candidate_posts": 23
+    "deduplicated_posts": 10,
+    "candidate_posts": 10
   },
   "posts": [
     {
-      "id": "tass_agency/408373",
+      "id": "tass_agency/408389",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408373",
-      "published_at": "2026-11-30T21:54:02+00:00",
-      "text": "Минобороны к 130-летию со дня рождения маршала Жукова запустило новый исторический проект на сайте ведомства \"Там, где Жуков — там Победа\". Фото: Минобороны России/ТАСС",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408367"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350747",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350747",
-      "published_at": "2026-11-30T21:49:24+00:00",
-      "text": "Взрывы гремят в Киеве на фоне воздушной тревоги. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408372",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408372",
-      "published_at": "2026-11-30T21:41:01+00:00",
-      "text": "Министр внешней торговли Боснии и Герцеговины Сташа Кошарац на заседании Совета министров Энергетического сообщества в Вене проголосовал против отказа от российского газа. Об этом сообщило агентство СРНА. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408371",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408371",
-      "published_at": "2026-11-30T21:35:01+00:00",
-      "text": "❗️ ВС РФ освободили 101 населенный пункт в период с 1 сентября по 30 ноября, следует из подсчетов ТАСС на основе данных Минобороны. 47 населенных пунктов было освобождено в Харьковской области, 23 — в Запорожской, 22 — в Донецкой Народной Республике, 7 — в Сумской области и 2 — в Днепропетровской области. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408364"
-      ],
-      "event_signals": [
-        "donetsk",
-        "kharkiv",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199794",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199794",
-      "published_at": "2026-11-30T21:34:58+00:00",
-      "text": "💻 Anthropic's AI reportedly breaks \"quantum-proof\" encryption AI company Anthropic is about to announce that it has found a way to break ML-KEM, an encryption standard designed to withstand future quantum computers, The Guardian reports. The US National Institute of Standards and Technology approved ML-KEM in 2024, and Signal, Amazon, VPN providers and even the US National Security Agency already use it. Cryptographer Nadim Kobeissi, who says he has seen the paper, calls the result \"very significant\" and says it seems to have been found entirely by prompting Anthropic's chatbot, Claude. The paper reportedly also affects other lattice-based standards, Falcon and ML-DSA. Anthropic has not yet confirmed the report. 🔴 @DDGeopolitics",
+      "url": "https://t.me/tass_agency/408389",
+      "published_at": "2026-11-30T23:53:01+00:00",
+      "text": "В Швейцарии закрыли дело наемника, убившего раненого российского бойца в Донбассе, сообщила газета Blick. Гражданин страны Йона Найдхарт вопреки действующему в конфедерации запрету отправился воевать на стороне ВСУ. Инцидент произошел в мае прошлого года. В том же году уроженец Цюриха вернулся на родину и сдался правоохранительным органам. Было возбуждено дело по подозрению в совершении военных преступлений.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199791",
+      "id": "DDGeopolitics/199805",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199791",
-      "published_at": "2026-11-30T21:34:44+00:00",
-      "text": "🇷🇺 To mark the 130th anniversary of the birth of Soviet Marshal Georgy Zhukov, Russia’s Ministry of Defence has launched a new historical project on its official website titled “Where Zhukov Is, Victory Is.” The project commemorates Zhukov’s military career and his role in major Soviet victories during the Second World War, highlighting his contribution to the defeat of Nazi Germany. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/199805",
+      "published_at": "2026-11-30T23:42:43+00:00",
+      "text": "🇰🇵 🇨🇳 Kim Jong Un left Pyongyang on Monday evening aboard his private train for a state visit to China at Xi Jinping's invitation. He has been to China several times before, including for the Beijing military parade in September 2025, but this is his first visit with full state honors. He is accompanied by his wife Ri Sol Ju, senior party secretary Jo Yong Won, Foreign Minister Choe Son Hui and other top officials. Xi will host a welcome ceremony, talks and a banquet, and Kim is expected back home on December 3. The talks are expected to cover economic cooperation, the Korean Peninsula and the international situation, possibly including the results of the US-China-Russia meeting in Shenzhen last month. Beijing says relations have entered a \"new historic phase.\" 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/199790",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199790",
-      "published_at": "2026-11-30T21:31:19+00:00",
-      "text": "🇺🇦 Ukraine is reportedly running critically low on interceptor missiles for its US-supplied Patriot air defence systems. According to The Daily Telegraph , Ukraine has only a limited number of Patriot interceptor missiles remaining. Estimates based on open-source data suggest that the proportion of incoming targets intercepted by Ukrainian air defences has fallen from approximately 40% in June to just 8% this autumn. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98873",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98873",
-      "published_at": "2026-11-30T21:30:32+00:00",
-      "text": "🇺🇸 ⚡️ — The American artificial intelligence company Anthropic is reportedly preparing to announce that it has found a way to break ML-KEM, a post-quantum cryptographic standard designed to protect encryption against attacks from quantum computers. ML-KEM is used by major companies and organizations, including Signal, Amazon, and the U.S. National Security Agency (NSA). The standard is integrated into Amazon's infrastructure and the Signal messaging app, among other services. It is also used by Google Chrome and Cloudflare for hybrid HTTPS encryption, Apple for iMessage, and OpenSSH to secure connections. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199788",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199788",
-      "published_at": "2026-11-30T21:26:17+00:00",
-      "text": "🇺🇦 Strikes in Kharkov 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408366",
+      "id": "tass_agency/408388",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408366",
-      "published_at": "2026-11-30T21:25:26+00:00",
-      "text": "У Украины осталось несколько ракет-перехватчиков для Patriot, сообщила газета The Daily Telegraph. Из-за того, что запасы ракет-перехватчиков почти исчерпаны, доля перехваченных целей, по оценкам, сделанным на основе данных из открытых источников, снизилась с 40% в июне до 8% нынешней осенью, говорится в статье. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408388",
+      "published_at": "2026-11-30T23:42:01+00:00",
+      "text": "Мошенники в домовых чатах предлагают вступить в группу для оперативного устранения возможных аварий. Об этом сообщил ТАСС член Общественной палаты РФ Евгений Машаров. Он уточнил, что в случае перехода по ссылке на устройство начинает автоматически закачиваться вредоносное ПО, собирающее личные и банковские данные гражданина по умолчанию.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235285",
+      "id": "DDGeopolitics/199804",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199804",
+      "published_at": "2026-11-30T23:35:41+00:00",
+      "text": "🇺🇸 House report: the CIA spied on Oswald for years before JFK's assassination, then lied about it A House Oversight Committee report released on Monday, based on JFK files declassified after Trump's January 2025 executive order, accuses the CIA of a decades-long cover-up over what it knew about Lee Harvey Oswald. The main findings: ➡️ Starting four years before the assassination, the CIA collected at least 180 pages of intelligence on Oswald and read his mail through an illegal interception program. None of this came out in the 11 previous investigations. ➡️ Three senior CIA officials, counterintelligence chief James Angleton, Director Richard Helms and officer George Joannides, gave investigators false or misleading information. The Warren Commission \"was only told part of the story.\" ➡️ The CIA described Oswald to investigators as an \"unknown quantity,\" which the task force says propped up the \"lone gunman\" narrative, and it destroyed related documents. The report doesn't claim the CIA was involved in the killing. According to CBS News, lawmakers are also calling for an audit of the National Archives to check whether other documents are still being withheld. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235291",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235285",
-      "published_at": "2026-11-30T21:25:19+00:00",
-      "text": "Сотрудничество с Россией и Китаем позволяет КНДР сохранять самостоятельность на мировой арене, считает военный эксперт Борис Рожин Комментируя первый государственный визит Ким Чен Ына в Китай , Рожин отметил, что в экономическом плане Пхеньян во многом опирается на Пекин, а взаимодействие с Москвой играет важную роль в развитии военного потенциала КНДР. Такая политика позволяет Корее избегать чрезмерной зависимости от одного из партнёров. Полную версию смотрите в ВК и RUTUBE 📌 Подписаться на Радио Sputnik в МАКС",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19918",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19918",
-      "published_at": "2026-11-30T21:25:12+00:00",
-      "text": "JUST IN: 🇰🇵 🇨🇳 Supreme Leader Kim Jong Un officially departs North Korea to visit China. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350746",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350746",
-      "published_at": "2026-11-30T21:24:50+00:00",
-      "text": "Россияне теперь могут выбрать место на кладбище через \"Госуслуги\". Сервис по поиску места для захоронения стал доступен на портале с 1 декабря в 21 регионе страны. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98872",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98872",
-      "published_at": "2026-11-30T21:20:03+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — The aftermath of yesterday's airstrike on Sloviansk. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199787",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199787",
-      "published_at": "2026-11-30T21:18:50+00:00",
-      "text": "🇺🇸 🇮🇷 US Treasury Secretary Scott Bessent \"congratulated\" the IRGC and Iranian politicians after the rial passed 3 million to the dollar, calling it \"a milestone.\" The only event marked on his chart is Treasury's \"Operation Economic Outcast,\" launched on August 24 to \"sever every economic lifeline.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98868",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98868",
-      "published_at": "2026-11-30T21:17:50+00:00",
-      "text": "⚡ 🇲🇽 An earthquake of magnitude 6.8 occurred in Mexico. Videos show the aftermath. @MedmanNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199786",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199786",
-      "published_at": "2026-11-30T21:12:43+00:00",
-      "text": "🇰🇵 North Korean Su-25s spotted carrying copies of the US Hellfire missile A photo from Kim Jong Un's recent visit to an air base of the Korean People's Army Air Force's 1st Guards Air Division shows a Su-25K ground attack jet armed with North Korean copies of the American AGM-114 Hellfire air-to-ground missile. The missile was reportedly developed for the Saetbyol-9, North Korea's copy of the US MQ-9 Reaper drone, which matches the original in both looks and function. This is the first time the weapon has been seen on a Su-25. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408365",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408365",
-      "published_at": "2026-11-30T21:12:01+00:00",
-      "text": "Неизбежная победа России в СВО должна стать основой для активного развития государства и повышения благосостояния его граждан. Об этом написал Дмитрий Медведев в статье, опубликованной в \"Известиях\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199785",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199785",
-      "published_at": "2026-11-30T21:10:13+00:00",
-      "text": "🇪🇺 🇷🇺 France, Spain and Italy blocked an EU visa ban on Russians, says Estonia's former president Toomas Hendrik Ilves, former president of Estonia, told Euronews that France, Spain and Italy have blocked the latest push to restrict visas for Russian citizens. The proposal came from Danish Prime Minister Mette Frederiksen after an alleged assassination plot in Denmark that Copenhagen blamed on Russian intelligence. She wanted the EU to stop issuing tourist visas to Russians and stop recognizing non-biometric Russian passports. Ilves complained that Europe is failing to act against alleged Russian \"sabotage\" and said Estonia is one of the few countries that has actually done anything. Tallinn closes its road border crossings with Russia on Tuesday over an alleged GRU arson attempt on an Estonian drone manufacturer. Moscow denies involvement. The Kremlin said the closure will cause hardship for people on both sides of the border. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235284",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235284",
-      "published_at": "2026-11-30T21:09:55+00:00",
-      "text": "В Ормузском проливе Иран обездвижил очередной танкер, который хотел под покровом ночи проскочить без уведомления КСИР.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408363",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408363",
-      "published_at": "2026-11-30T21:06:01+00:00",
-      "text": "▶️ Основная цель ВСУ при ударах по Энергодару — заставить Запорожскую АЭС прекратить работу, заявил ТАСС Мирошник. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/boris_rozhin/235291",
+      "published_at": "2026-11-30T23:31:01+00:00",
+      "text": "Тегеран формирует «силовой экономический кабинет»: зачем Мохсен Резаи стягивает в Совбез управленцев эпохи Раиси Кадровые решения секретаря Высшего совета национальной безопасности (ВСНБ) Ирана Мохсена Резаи — это структурная пересборка системы управления. В секретариате ВСНБ создается мощный экономический и инфраструктурный контур, укомплектованный кадрами из бывшего правительства Эбрахима Раиси и выходцами из структур, тесно связанных с КСИР. Новая «экономическая обойма» Мохсена Резаи: — Сейед Мохсен Дехнави (замсекретаря по «экономике сопротивления») — экс-глава студенческого движения «Басидж» университета Шариф. Переход Дехнави из Совета по определению политической целесообразности (где он работал в связке с Резаи) означает установление прямого надзора за исполнением стратегических экономических директив. — Мехди Дусти (замсекретаря по инфраструктуре) — выходец из строительного штаба КСИР «Хатам аль-Анбия» и нефтегазового сектора. Экс-губернатор стратегической провинции Хормозган при Раиси, сумевший встроиться в МВД при Пезешкиане, теперь переводит инфраструктурную повестку под крыло Совбеза. — Али Акбар Мехрабиан (помощник по энергетике) — тяжеловес, возглавлявший Минэнерго при Раиси и Минпром при Ахмадинежаде. Его приход фиксирует факт перехода вопросов энергетики в Иране в плоскость национальной безопасности. — Алиреза Пейманпак (глава Штаба продовольственной безопасности) — ключевой торговый управленец эпохи Раиси, прошедший школу экономического комплекса «Астан-е Кудс-е Разави». Специалист по обходу санкций и регулированию рынков. — Али Ахмади (замсекретаря по правовым вопросам и делам парламента) — опытный депутат из комиссии по нацбезопасности, отвечающий за синхронизацию решений Совбеза с меджлисом. Что стоит за этими переперестановка — Аппаратный реванш и усиление Резаи. Бывший командующий КСИР и экономист-консерватор последовательно превращает секретариат ВСНБ в серьезный центр принятия решений. Резаи собирает проверенных фигур из администрации покойного Раиси, возвращая в большую игру силовиков-технократов, отодвинутых на второй план после прихода кабинета Масуда Пезешкиана. — Внешнеэкономический и транзитный контур. Назначение выходца из «Хатам аль-Анбия» и экс-главы Хормозгана Мехди Дусти, а также торгового стратега Пейманпака имеет прямую проекцию на внешние проекты. Логистика Персидского залива, развитие портовой инфраструктуры и транспортные артерии (включая коридор «Север — Юг» и торговлю с ЕАЭС) переводятся под прямой контроль силового блока. Для Москвы и Минска это сигнал: ключевые инфраструктурные и торговые решения будут замыкаться на людей с мандатом от Совбеза. — Секьюритизация базовых отраслей. Перевод энергетики, продовольствия и инфраструктуры в контур ВСНБ означает переход к мобилизационному, ручному управлению. В условиях жесткого санкционного давления и внутреннего дефицита ресурсов силовой блок берет на себя роль антикризисного штаба, формируя институциональный противовес экономическому блоку правительства Пезешкиана без вступления с ним в открытый конфликт, что важно для ираннской бюрократии. Секретариат ВСНБ окончательно выходит за рамки чисто военно-дипломатического органа. Мохсен Резаи выстраивает закрытый, лояльный силовым структурам «теневой кабмин КСИР», который берет под контроль критическую инфраструктуру, внутренние рынки и стратегические внешнеторговые коридоры Ирана. @analitika_iranista",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "energy",
-        "strike",
-        "zaporizhzhia"
+        "mobilization",
+        "moscow",
+        "sanctions"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235283",
+      "id": "DDGeopolitics/199803",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199803",
+      "published_at": "2026-11-30T23:28:12+00:00",
+      "text": "🇧🇫 🇲🇱 🇳🇪 TIME puts the Sahel's anti-colonial leaders on its cover: \"Sovereign\" TIME Africa's November cover features Burkina Faso's Ibrahim Traoré, Mali's Assimi Goïta and Niger's Abdourahamane Tiani, the leaders of the Alliance of Sahel States, under the headline \"Sovereign: Three nations, one alliance, and a new path for the Sahel.\" The cover story credits the three with expelling French troops, tearing up colonial-era deals and taking back control of their resources. ➡️ Burkina Faso nationalized two gold mines, ended a tax agreement with France and raised CFA125 billion (about $224 million) through a diaspora bond. ➡️ Mali retook Kidal from Tuareg insurgents with Russian help, renegotiated its mining contracts and is building a gold refinery with Russia. According to ACLED data cited in the article, violent deaths fell from a peak of about 4,863 to 515. ➡️ Niger cancelled French nuclear giant Orano's uranium contract and is growing at around 7%. The alliance was founded in 2023 and became a confederation in 2024. It commits its members to defend one another, including with armed force, and is working on a joint military force and its own development bank. Russia is its key security partner. A few years ago, Western media called these men putschists and Russian puppets. Now one of the West's flagship magazines is calling them sovereign. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408385",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408385",
+      "published_at": "2026-11-30T23:25:10+00:00",
+      "text": "Жуков убедил Сталина пересмотреть тактику под Сталинградом. Об этом сообщается в историческом проекте Минобороны \"Там, где Жуков — там Победа\". Фото: Минобороны России/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/199802",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/199802",
+      "published_at": "2026-11-30T23:23:17+00:00",
+      "text": "🇵🇱 Sikorski: Russians are a \"post-Mongol civilization\" with \"the logic of Genghis Khan\" Mr. Applebaum has been sharing his theory of civilizations. In an interview with Wirtualna Polska, Polish Foreign Minister Radosław Sikorski explained that the West is a \"merchant civilization\" with trade in its \"DNA\" and an instinct for \"mutually beneficial solutions.\" On the other side is a \"post-Mongol civilization\" following \"the logic of Genghis Khan: who dominates whom, and how can I manipulate and deceive someone.\" If that sounds familiar, it should. \"Asiatic-Mongol hordes\" was a staple of Nazi propaganda against the Soviet Union, used to paint Russians as subhumans from the East. Eighty years later, Poland's top diplomat is reading from the same script. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408384",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408384",
+      "published_at": "2026-11-30T23:09:01+00:00",
+      "text": "✈️ Россия обсуждает возможность начала прямого авиасообщения с Малайзией, сообщил в интервью ТАСС глава Минтранса РФ Дмитрий Ядров. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235289",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235283",
-      "published_at": "2026-11-30T21:01:01+00:00",
-      "text": "Анимированная схема ударов по территории Украины 07:30 29 ноября 2026 – 07:30 30 ноября 2026 года.",
+      "url": "https://t.me/boris_rozhin/235289",
+      "published_at": "2026-11-30T23:03:01+00:00",
+      "text": "1. Боевая работа подразделений 36 гвардейской омсбр 29 А группировки \"Восток\" На этих кадрах — дроновый террор против авто-мототехники и гексакоптеров ВСУ, а также работа наших МОГов. 2. Методичное уничтожение целей противника на участке 5 армии группировки войск \"Восток\" Подборкой кадров своей работы за период с октября по ноябрь поделились операторы БпЛА из отряда \"А.Б.Х.З.\" 218 гвардейского танкового полка. На данном участке противник менее активен, чем на правом фланге группировки \"Восток\", и преимущественно окапывается, так что наши беспилотчики сосредоточены на создании условий для дальнейшего продвижения штурмовых групп. @voin_dv",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98867",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98867",
-      "published_at": "2026-11-30T21:00:29+00:00",
-      "text": "🇮🇷 ❌ 🇺🇸 - Tonight has been far busier than previous nights. Over the past few hours, Iran has launched countless UAVs and Missiles targeting U.S. Aircraft, USAF UAVs and Vessels in the Strait of Hormuz. ⚡️ Launches towards the Strait of Hormuz were also reported over 5 times from Jask, with reports of Fighter Jet activity above Jask and majority of the Hormozgan Province too. ⚡️ In Khuzestan and Khermanshah, multiple USAF UAVs were reportedly spotted and engaged by Iranian Anti-Air Squadrons. ⚡️ In Omideyeh, multiple Iranian UAVs were launched. ⚡️ Additionally, reports emerged of a U.S. Strike on Chabahar. However, the Governor of Chabahar claimed that the explosion was caused by a roadside bomb placed by the group Jaish al-Adl.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "strike"
+        "drone"
       ],
       "possible_duplicate_urls": []
     }
