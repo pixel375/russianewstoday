@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-01T22",
-  "generated_at_utc": "2026-12-01T23:04:20.186280+00:00",
-  "window_start_utc": "2026-12-01T22:00:00+00:00",
-  "window_end_utc": "2026-12-01T23:00:00+00:00",
+  "hour_id": "2026-12-02T01",
+  "generated_at_utc": "2026-12-02T02:02:36.497944+00:00",
+  "window_start_utc": "2026-12-02T01:00:00+00:00",
+  "window_end_utc": "2026-12-02T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "rian_ru",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,209 +105,77 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 15,
-    "relevant_posts": 5,
-    "editorial_pool_posts": 15,
-    "retained_without_keyword_match": 10,
+    "raw_posts": 5,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 5,
+    "retained_without_keyword_match": 4,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 5,
+    "candidate_posts": 5
   },
   "posts": [
     {
-      "id": "rian_ru/350825",
+      "id": "rian_ru/350829",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350825",
-      "published_at": "2026-12-01T22:52:17+00:00",
-      "text": "Новогодний стол в этом году обойдется россиянам в 11,6 тысячи рублей. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/350829",
+      "published_at": "2026-12-02T01:46:42+00:00",
+      "text": "Возможность продления детского возраста до 21 года обсуждают в ВОЗ, сообщил эксперт Минздрава Юрий Зинченко. По его словам, такой вопрос мировое сообщество ставит в связи с растущей цифровизацией. При этом сам Зинченко отметил, что не является сторонником…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408578",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408578",
-      "published_at": "2026-12-01T22:49:05+00:00",
-      "text": "Бизнес в эстонском городе Нарва потеряет около €1,5 млн из-за закрытия границы с РФ, заявил мэр Яан Тоотс. Он рассказал, что два кафе уже сообщили о приостановке своей работы. Власти города передали данные министру регионального развития и сельского хозяйства.",
+      "id": "AussieCossack/53701",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53701",
+      "published_at": "2026-12-02T01:41:34+00:00",
+      "text": "❗️ Trump diplomat Jared Kushner announces MAJOR progress is being made to end the Russia-Ukraine war and that a \"post-war security architecture\" is being drawn up now. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/19935",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19935",
-      "published_at": "2026-12-01T22:39:35+00:00",
-      "text": "JUST IN: 🇨🇳 Restricted Nvidia chips found at Chinese companies linked to Alice Huang. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235395",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235395",
-      "published_at": "2026-12-01T22:32:45+00:00",
-      "text": "Ливия. В социальных сетях распространяется информация о предполагаемой ликвидации двух украинских военных представителями племени Варфалла в городе Адждабия. Как утверждается, причиной стала месть за гибель двух военнослужащих ВМС Ливии в результате украинской атаки на порт Бенгази 22 ноября. В подтверждение распространяются фотографии тел и их удостоверений. @channel_white_uncles",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408577",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408577",
-      "published_at": "2026-12-01T22:32:36+00:00",
-      "text": "Зампред Совфеда РФ Косачев цитатой Черчилля прокомментировал слова Туска о Балтийском море. \"Как метко сформулировал Уинстон Черчилль лет 80 назад, \"Польша — это страна, в которой храбрейшими из храбрых руководят гнуснейшие из гнусных\", — заявил он, отметив, что за это время ничего не изменилось. Ранее Туск перед заседанием Совета министров назвал Балтийское море польским из-за находящихся там портов и ветряных электростанций. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78482",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78482",
-      "published_at": "2026-12-01T22:25:07+00:00",
-      "text": "Сразу две новости от \"Калашникова\", на которых я обратил внимание за сутки. 1. Концерн полностью выполнил контракты на изготовление и передал госзаказчику зенитные управляемые ракеты (ЗУР) 9М333 для ЗРК \"Стрела\", которые активно применяются в СВО. Высокоточная ЗУР 9М333 для \"Стрелы\" — неплохая, в серии — с 2021 г. Поражает в любое время суток воздушные цели в условиях применения сбрасываемых, парашютируемых и модулированных организованных оптических помех, в т.ч. БпЛА и крылатых ракет. Головка самонаведения ракеты работает в нескольких режимах: фотоконтрастном, инфракрасном и помеховым. Средняя скорость — 550 м/с, поражает цели на высоте 10-3500 м. 2. Идет модернизация линейки пистолетов Лебедева (ПЛ), в серии — с 2022 г. Изменения коснутся ударно-спускового механизма, прицельных приспособлений, конструкции магазина. На затворе появятся посадочные места для коллиматорного прицела. Изменения повысят тактические возможности, удобство использования и применения, упростят их обслуживание без использования дополнительного инструмента. Доработка идет на основе обратной связи с пользователями, в т.ч. в СВО. Сейчас на предприятии проходят типовые испытания модернизированных модульного и компактного пистолетов. Они включают в себя полный цикл проверок, в т.ч. в затрудненных условиях эксплуатации. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408576",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408576",
-      "published_at": "2026-12-01T22:24:01+00:00",
-      "text": "Зарубежные авиакомпании заинтересованы в полетах в Россию. Однако РФ прагматично подходит к участию в авиаперевозках из страны иностранных компаний, заявил в интервью ТАСС глава Минтранса Ядров. По его словам, сейчас в РФ выполняют рейсы порядка 60 иностранных компаний из 30 стран, что наглядно подтверждает интерес к российскому рынку.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350824",
+      "id": "rian_ru/350828",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350824",
-      "published_at": "2026-12-01T22:15:09+00:00",
-      "text": "Литва перебрасывает войска к границе с Калининградской областью, сообщил президент Науседа. Он также без каких-либо доказательств заявил о возможности провокаций в этом районе. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/350828",
+      "published_at": "2026-12-02T01:28:47+00:00",
+      "text": "Слово \"робот-пухосос\" войдет в словарь неологизмов. \"Робот-пухосос\" - это не только мем, но и слово, которого не было еще в прошлом году\", - рассказали в Институте лингвистических исследований РАН. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/98941",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98941",
-      "published_at": "2026-12-01T22:14:53+00:00",
-      "text": "🇮🇷 ⚡️ — The IRGC Navy launched two anti-ship cruise missiles from the Iranian coast towards the Strait of Hormuz. @OSINTWarfare",
+      "id": "tass_agency/408588",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408588",
+      "published_at": "2026-12-02T01:14:10+00:00",
+      "text": "⚖️ Семейная пара из Москвы осуждена за контрабанду устройств для сброса авиационных грузов, применяемых на вертолетах. Бывшего педагога колледжа московского транспорта приговорили к 10 годам колонии строгого режима, а его супругу — к 9 годам. Как говорится в имеющихся у ТАСС материалах дела, никто из супругов вину не признал.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile"
+        "moscow"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/98940",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98940",
-      "published_at": "2026-12-01T22:11:58+00:00",
-      "text": "🇺🇸 🇨🇺 ⚡️ — ABC reports that the Pentagon is developing several military options against Cuba in the event that regime change cannot be achieved through negotiations. Among the options reportedly being considered is the deployment of the 101st Airborne Division to the island to establish control over key facilities. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199983",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199983",
-      "published_at": "2026-12-01T22:10:19+00:00",
-      "text": "🇷🇺 ⚔️ 🇺🇦 Russian fiber-optic drones are now reaching central Kharkov, local channels report. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/98939",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/98939",
-      "published_at": "2026-12-01T22:03:11+00:00",
-      "text": "🇪🇺 🇷🇺 ⚡️ — EU forces boarded a tanker presumably was carrying Russian oil in the Arabian Sea, EU foreign policy chief Kaja Kallas said. “EU naval operation EUNAVFOR ATALANTA today conducted its first-ever boarding of a suspected Russian shadow fleet tanker in the Arabian Sea,” she wrote on X. According to Kallas, the vessel “was sailing flagless.” No further details were provided. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/199982",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/199982",
-      "published_at": "2026-12-01T22:01:49+00:00",
-      "text": "🇺🇸 🇮🇶 Trump has publicly ordered Iraqi Prime Minister Ali al-Zaidi to \"bring all weapons under the exclusive control of the state,\" a clear reference to disarming Iraq's resistance factions. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78481",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78481",
-      "published_at": "2026-12-01T22:01:11+00:00",
-      "text": "В ближайшие часы противник намеревается снова \"щупать\" московскую ПВО. Со стороны государственной границы фиксируется большое количество вражеских БпЛА. Одновременно с этим под массированной атакой украинских беспилотников находится Мелитополь. Идет активная…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235394",
+      "id": "boris_rozhin/235409",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235394",
-      "published_at": "2026-12-01T22:01:01+00:00",
-      "text": "Общие потери личного состава Вооружённых сил Украины за ноябрь 2026 года по сводкам МО РФ составили 33760 человек. - Суммарные потери ВСУ с начала 2026 года по сводкам составляют 424745 человек ранеными и убитыми. - В прошлом году общие потери личного состава противника за ноябрь составили по сводкам 39580 человек, за аналогичный период 2024 года в зоне СВО — 52037 человек. Следует учитывать, что Министерство обороны отражает в сводках приблизительные потери противника только на линии боевого соприкосновения, не считая военнослужащих, погибших в результате применения российского высокоточного оружия большой дальности и авиации в глубине украинской территории. @divgen",
+      "url": "https://t.me/boris_rozhin/235409",
+      "published_at": "2026-12-02T01:04:55+00:00",
+      "text": "⠀ 🔴 Свидетельства вернувшихся из плена о зверствах украинских неонацистов. Смотреть на Rutube Смотреть предыдущие свидетельства Наш Международный общественный трибунал по преступлениям украинских неонацистов (председатель — М. С. Григорьев ) из представителей гражданского общества 35 стран мира продолжает сбор свидетельств преступлений киевского режима. Часть 1 Часть 2. Российский военнослужащий с позывным \"Кость\": 00:00 \"Неподалёку слышалось взрывы. После того как меня допросил следователь, пленный, который был со мной, вернулся мокрый. 00:23 Рядом были выкопаны окопы. Его туда скинули и заставили бегать, а сами бросали туда гранаты. Потом его поставили вместо мишени. Заставляли держать на вытянутых руках бутылки и тарелки и стреляли по ним. Ему прострелили колено из дробовика. 00:57 После допроса нас увезли в другое место. Нас снова начали допрашивать. Там тоже избивали. До этого нам не давали ни пить, ни есть. 01:31 Во время повторного допроса снова били, если в ответах что-то не совпадало. Меня били палкой и душили\". Проект реализуется при поддержке Леонида Слуцкого, Бориса Рожина, Армена Гаспаряна, Олега Матвейчева, Дмитрия Пучкова, Игоря Коротченко, Сергея Котькало, Егора Холмогорова, Игоря Скурлатова, Александра Малькевича, Михаила Онуфриенко . Прошу сделать репост и распространять данную информацию — важно, чтобы и у нас, и за рубежом знали правду. #МеждународныйОбщественныйТрибунал #Донбасс #СВО #ОПРФ #ПреступленияКиевскогоРежима #ПреступленияВСУ #ЦентрИсторииСВО #Безсрокадавности #ХранитьВечно Подписаться на канал в МАХ Подписаться на канал в ТГ Подписаться на канал в Rutube",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "kyiv"
+      ],
       "possible_duplicate_urls": []
     }
   ]
