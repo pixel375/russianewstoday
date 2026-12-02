@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-02T01",
-  "generated_at_utc": "2026-12-02T02:02:36.497944+00:00",
-  "window_start_utc": "2026-12-02T01:00:00+00:00",
-  "window_end_utc": "2026-12-02T02:00:00+00:00",
+  "hour_id": "2026-12-02T02",
+  "generated_at_utc": "2026-12-02T03:05:30.014091+00:00",
+  "window_start_utc": "2026-12-02T02:00:00+00:00",
+  "window_end_utc": "2026-12-02T03:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,19 +15,19 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 9
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -105,76 +105,192 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 5,
-    "relevant_posts": 1,
-    "editorial_pool_posts": 5,
-    "retained_without_keyword_match": 4,
+    "raw_posts": 14,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 14,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 5,
-    "candidate_posts": 5
+    "deduplicated_posts": 14,
+    "candidate_posts": 14
   },
   "posts": [
     {
-      "id": "rian_ru/350829",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350829",
-      "published_at": "2026-12-02T01:46:42+00:00",
-      "text": "Возможность продления детского возраста до 21 года обсуждают в ВОЗ, сообщил эксперт Минздрава Юрий Зинченко. По его словам, такой вопрос мировое сообщество ставит в связи с растущей цифровизацией. При этом сам Зинченко отметил, что не является сторонником…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53701",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53701",
-      "published_at": "2026-12-02T01:41:34+00:00",
-      "text": "❗️ Trump diplomat Jared Kushner announces MAJOR progress is being made to end the Russia-Ukraine war and that a \"post-war security architecture\" is being drawn up now. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350828",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350828",
-      "published_at": "2026-12-02T01:28:47+00:00",
-      "text": "Слово \"робот-пухосос\" войдет в словарь неологизмов. \"Робот-пухосос\" - это не только мем, но и слово, которого не было еще в прошлом году\", - рассказали в Институте лингвистических исследований РАН. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408588",
+      "id": "tass_agency/408597",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408588",
-      "published_at": "2026-12-02T01:14:10+00:00",
-      "text": "⚖️ Семейная пара из Москвы осуждена за контрабанду устройств для сброса авиационных грузов, применяемых на вертолетах. Бывшего педагога колледжа московского транспорта приговорили к 10 годам колонии строгого режима, а его супругу — к 9 годам. Как говорится в имеющихся у ТАСС материалах дела, никто из супругов вину не признал.",
+      "url": "https://t.me/tass_agency/408597",
+      "published_at": "2026-12-02T02:59:01+00:00",
+      "text": "В МВД РФ рассказали ТАСС о типичных формулировках телефонных мошенников: ▪️ фразы \"код из СМС\", \"безопасный счет\", \"данные карты\", \"необходимо перевести/передать деньги\"; ▪️ если разговор сводится к деньгам, на вас давят, торопят или запугивают, — это явный признак обмана; ▪️ кроме того, сотрудники МВД и ФСБ никогда по телефону не предлагают принять участие в операциях по задержанию преступников.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350830",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350830",
+      "published_at": "2026-12-02T02:57:54+00:00",
+      "text": "США не намерены отказываться от усилий по прекращению конфликта на Украине, заявил Кушнер. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408596",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408596",
+      "published_at": "2026-12-02T02:52:24+00:00",
+      "text": "Европейцы по-детски обрушились с критикой на Уиткоффа и Кушнера за их высказывания, заявила в интервью ТАСС экс-министр иностранных дел Австрии Кнайсль. При этом, решающее значение имеет то, что США действительно включились в процесс урегулирования украинского…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19937",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19937",
+      "published_at": "2026-12-02T02:49:32+00:00",
+      "text": "JUST IN: 🇨🇳 President Xi Jinping says China's development and global cooperation will bring stability to the world. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408595",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408595",
+      "published_at": "2026-12-02T02:44:01+00:00",
+      "text": "▶️ Британия будет уговаривать Украину быть пожестче с РФ на переговорах и пытаться склонить Москву к каким-либо уступкам, заявил в интервью ТАСС сенатор и экс-посол РФ в Великобритании Келин. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "moscow",
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235409",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235409",
-      "published_at": "2026-12-02T01:04:55+00:00",
-      "text": "⠀ 🔴 Свидетельства вернувшихся из плена о зверствах украинских неонацистов. Смотреть на Rutube Смотреть предыдущие свидетельства Наш Международный общественный трибунал по преступлениям украинских неонацистов (председатель — М. С. Григорьев ) из представителей гражданского общества 35 стран мира продолжает сбор свидетельств преступлений киевского режима. Часть 1 Часть 2. Российский военнослужащий с позывным \"Кость\": 00:00 \"Неподалёку слышалось взрывы. После того как меня допросил следователь, пленный, который был со мной, вернулся мокрый. 00:23 Рядом были выкопаны окопы. Его туда скинули и заставили бегать, а сами бросали туда гранаты. Потом его поставили вместо мишени. Заставляли держать на вытянутых руках бутылки и тарелки и стреляли по ним. Ему прострелили колено из дробовика. 00:57 После допроса нас увезли в другое место. Нас снова начали допрашивать. Там тоже избивали. До этого нам не давали ни пить, ни есть. 01:31 Во время повторного допроса снова били, если в ответах что-то не совпадало. Меня били палкой и душили\". Проект реализуется при поддержке Леонида Слуцкого, Бориса Рожина, Армена Гаспаряна, Олега Матвейчева, Дмитрия Пучкова, Игоря Коротченко, Сергея Котькало, Егора Холмогорова, Игоря Скурлатова, Александра Малькевича, Михаила Онуфриенко . Прошу сделать репост и распространять данную информацию — важно, чтобы и у нас, и за рубежом знали правду. #МеждународныйОбщественныйТрибунал #Донбасс #СВО #ОПРФ #ПреступленияКиевскогоРежима #ПреступленияВСУ #ЦентрИсторииСВО #Безсрокадавности #ХранитьВечно Подписаться на канал в МАХ Подписаться на канал в ТГ Подписаться на канал в Rutube",
+      "id": "tass_agency/408594",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408594",
+      "published_at": "2026-12-02T02:39:01+00:00",
+      "text": "Самыми популярными предметами ЕГЭ 2027 года по выбору стали профильная математика, обществознание и биология. Наименьшее число школьников собираются сдавать литературу и географию, свидетельствуют результаты исследования онлайн-школы \"Умскул\", которые есть у ТАСС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408593",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408593",
+      "published_at": "2026-12-02T02:32:01+00:00",
+      "text": "⚖️ Мосгорсуд приговорил к 25 годам лишения свободы главаря таганской ОПГ Игоря Жирноклеева. Он признан виновным в организации убийства криминального авторитета Аслана Усояна, известного как Дед Хасан, и иных особо тяжких преступлениях. Об этом сообщает корреспондент…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408592",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408592",
+      "published_at": "2026-12-02T02:24:01+00:00",
+      "text": "▶️ Танкисты \"Южной\" создали землеройную машину для прокладки подземных коммуникаций, сообщили в МО РФ. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408591",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408591",
+      "published_at": "2026-12-02T02:17:01+00:00",
+      "text": "Типичные мошенники на рынке недвижимости России имеют возраст от 30 до 50 лет, используют чужие фотографии и часто не имеют работы, но выглядят как \"опытные специалисты\". Эксперты рассказали ТАСС о признаках фальшивых объявлений: ▪️ аферисты размещают их в открытых и закрытых группах, предлагают квартиры по ценам значительно ниже рыночных, при этом самих объектов зачастую вообще не существует; ▪️ фотографии берутся из интернета, поэтому изображения могут противоречить реальным характеристикам дома; ▪️ мошенник переводит общение в личные сообщения, сообщает о большом количестве желающих и требует срочно внести предоплату, поскольку квартиру практически сдали или продали; ▪️ в ипотечном сегменте мошенники могут пообещать помочь с одобрением кредита за предоплату, после получения денег прекращают общение. ▪️ иногда за такими схемами стоят бывшие риелторы, сотрудники банков, застройщиков или кадастровые инженеры.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19936",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19936",
+      "published_at": "2026-12-02T02:15:47+00:00",
+      "text": "JUST IN: 🇨🇳 China to impose restrictions on robot exports. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235410",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235410",
+      "published_at": "2026-12-02T02:11:00+00:00",
+      "text": "Уничтожение дронов типа «Баба Яга» ВСУ отрядом «Охотник» Операторы 58 гвардейского ордена республики отдельного батальона специального назначения \"ОХОТНИК\" 51 гвардейской общевойсковой армии обнаружили и уничтожили дроны ВСУ. Точные и оперативные действия позволили нейтрализовать угрозу, не дав противнику применить эти средства. @nm_dnr",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/98944",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/98944",
+      "published_at": "2026-12-02T02:09:01+00:00",
+      "text": "🇺🇸 🇵🇸 🇮🇱 Secretary of State Marco Rubio declines to say whether the US will reinstate sanctions on violent Israeli settlers following attacks on Catholic churches and an Orthodox monastery in the West Bank. “The last thing the world needs is another flashpoint in the region,” Rubio tells reporters at Joint Base Andrews. Asked whether the administration would restore the settler sanctions revoked by President Trump on his first day back in office, Rubio responds, “I don’t have any policy announcements for you today.” 📎 AF Post",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "sanctions",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408590",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408590",
+      "published_at": "2026-12-02T02:09:01+00:00",
+      "text": "Франция, Испания и Италия выступили против визовых ограничений для россиян, заявил в интервью Euronews бывший президент Эстонии Тоомас Хендрик Ильвес. Ранее Reuters со ссылкой на официальное сообщение проинформировало, что Дания предложила правительствам…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408589",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408589",
+      "published_at": "2026-12-02T02:02:56+00:00",
+      "text": "▶️ Кадры взятия под контроль Соснового Бора в Харьковской области. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv"
       ],
       "possible_duplicate_urls": []
     }
