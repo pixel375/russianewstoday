@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-03T21",
-  "generated_at_utc": "2026-12-03T22:09:38.366777+00:00",
-  "window_start_utc": "2026-12-03T21:00:00+00:00",
-  "window_end_utc": "2026-12-03T22:00:00+00:00",
+  "hour_id": "2026-12-03T22",
+  "generated_at_utc": "2026-12-03T23:05:09.636198+00:00",
+  "window_start_utc": "2026-12-03T22:00:00+00:00",
+  "window_end_utc": "2026-12-03T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "nab_ukraine",
@@ -105,128 +105,22 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 11,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 11,
-    "retained_without_keyword_match": 5,
+    "raw_posts": 10,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 10,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
     "deduplicated_posts": 10,
     "candidate_posts": 10
   },
   "posts": [
     {
-      "id": "DDGeopolitics/200243",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200243",
-      "published_at": "2026-12-03T21:56:31+00:00",
-      "text": "🇷🇺 🇪🇪 Russia expands military infrastructure along the Estonian border Russia is reportedly expanding its military infrastructure in the Leningrad Oblast, close to the Estonian border, according to satellite imagery analysed by the Shells and Steel project and published on December 2. The reported developments include clearing forested areas, constructing new roads, restoring an abandoned military airfield and establishing fortified positions along the Narva River. Land clearance reportedly began towards the end of 2025, with new road networks appearing during 2026. Some routes extend up to 50 km in length and 120 metres in width, connecting railway lines with highways and smaller settlements. Activity has resumed at the Smurayevo military airfield near Gdov, which was officially decommissioned in 2010. Containers that had reportedly remained at the site for more than a decade have also been removed. In April, Russian forces cleared forested areas opposite Estonia’s Piirissaar island. In May, following NATO exercises focused on Estonia’s defence, Russian military personnel reportedly conducted unscheduled live-fire drills in the area. During the summer, fortified positions were reportedly established along the Russian bank of the Narva River, opposite three Estonian villages. Satellite imagery also indicates changes to sections of the riverbank. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350956",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350956",
-      "published_at": "2026-12-03T21:54:46+00:00",
-      "text": "Задержание российского журналиста в Вашингтоне - это провокация с целью подорвать сотрудничество России и США, считает Дмитриев. Провокация со стороны сил, стремящихся подорвать российско-американское сотрудничество и действующих в духе политики цензуры и…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408919",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408919",
-      "published_at": "2026-12-03T21:51:01+00:00",
-      "text": "❗️ В МИД РФ рекомендовали Бернэму и Макрону прокомментировать суть их беседы вместо того, чтобы списывать все на так называемые фейки.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408918",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408918",
-      "published_at": "2026-12-03T21:41:01+00:00",
-      "text": "Кирилл Дмитриев назвал задержание российского журналиста Михаила Акинченко в США провокацией и стремлением подорвать сотрудничество между Вашингтоном и Москвой. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350955",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350955",
-      "published_at": "2026-12-03T21:35:01+00:00",
-      "text": "❗️ Корреспондента Первого канала задержали в Вашингтоне, сообщили в российском посольстве. Дипмиссия направила в госдеп ноту и потребовала немедленно освободить журналиста. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408917",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408917",
-      "published_at": "2026-12-03T21:33:34+00:00",
-      "text": "🚨 В Херсонской области нарушено энергоснабжение в результате массированной атаки БПЛА, сообщил Сальдо.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408916"
-      ],
-      "event_signals": [
-        "drone",
-        "energy",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408915",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408915",
-      "published_at": "2026-12-03T21:19:01+00:00",
-      "text": "Реакция американских СМИ на задержание корреспондента Михаила Акинченко покажет их реальное отношение к свободе слова, заявили в посольстве РФ в США. \"Выступит ли хоть одно из основных американских СМИ в защиту свободы слова и своего коллеги, \"вина\" которого…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99062",
+      "id": "intelslava/99068",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99062",
-      "published_at": "2026-12-03T21:02:06+00:00",
-      "text": "🇷🇺 ⚡ An assault infantry training in the Zaporozhye Region. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235666",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235666",
-      "published_at": "2026-12-03T21:01:01+00:00",
-      "text": "Применение Центра «Рубикон» по плану начальника Генерального Штаба с 1 по 30 ноября 2026 года. Выполнено 100 076 боевых вылетов. Поражены: Живая сила - 1311 Танки - 4 ББМ, БМП - 227 Бронетранспортеры - 44 САО - 20 Букс. арт. оруд. - 13 РСЗО - 3 РЛС, РЭР, РЭБ - 214 Системы связи - 1 520 Пункты управления БПЛА - 236 ПВД / ОП - 524 Инженерные сооружения - 771 Склады БК / ГСМ - 65 Средства жизнеобесп. - 379 Инженерная тех. - 19 Мототехника - 83 Автомобильная тех. - 672 Минометы - 0 Фортификационные сооружения - 1 303 Огневые средства - 15 Макеты - 16 БПЛА - 5 212 Баба-Яга - 2 406 Наземные дроны - 1 639 Также системами РЭБ было подавлено 3 089 вражеских дронов. Общая статистика за все время: Бронетехника - 5 355 Артиллерия - 1 350 Беспилотные средства - 193 115 Средства связи, РЭБ - 35 042 Средства обеспечения - 50 066 Огневые позиция - 22 536 Транспорт - 16366 Живая сила - 17 995 @icpbtrubicon",
+      "url": "https://t.me/intelslava/99068",
+      "published_at": "2026-12-03T22:56:44+00:00",
+      "text": "🇮🇷 🇧🇭 🇺🇸 ⚡️ — According to The New York Times, Iran destroyed a Patriot air defense radar in Bahrain using a kamikaze drone on 21 November. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -235,19 +129,126 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "MFARussia/33807",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33807",
-      "published_at": "2026-12-03T21:00:50+00:00",
-      "text": "🎙 Russian Foreign Minister Sergey Lavrov's answer to a media question regarding the leaked recording of a telephone conversation between the British Prime Minister and the French President (December 3, 2026) ❓ Question: Everyone is discussing the recording of a telephone conversation between Andy Burnham and Emmanuel Macron that surfaced online yesterday. What can you say about this? 💬 Sergey Lavrov: Indeed, a recording of the October 16 telephone conversation between British Prime Minister Andy Burnham and French President Emmanuel Macron surfaced yesterday. The two are now trying to make excuses , claiming that the recording may not even be genuine. However, we have every reason to believe that it is authentic . ☝️ Emmanuel Macron insists that they must do everything in their power to keep Ukraine actively engaged in the conflict until at least 2029. <...> The French President goes on to say that if negotiations do take place, they must be dragged out until the Europeans themselves are in a position to dictate the terms . The British PM agrees, adding that they must work together to ensure that the Germans remain on their side. Apparently, there are still people in Berlin, other than Chancellor Merz, who show some glimmers of reason . Andy Burnham also says that without German funding, they will be unable to expand their influence. So that is what they need the Germans for, it turns out. He goes on to insist that Ukraine must keep fighting until 2029 under any circumstances. <...> Emmanuel Macron argues that Russia must be led to believe that the Europeans are willing to discuss peace , because it is Europe (Britain, France and Germany) that must determine the outcome. The Russians, meanwhile, will always remain Asians, as he claims they have been since the days of Ivan the Terrible. Allegedly, Russians have always gravitated towards Europe – towards the French, the British and the Germans – because we have never had a culture of our own . Emmanuel Macron cited the example of Russian peasants who donated their money to clergy. In other words, the sanctity of Orthodox Christianity and religious faith have become the subject of such conversations. Andy Burnham responds that the Europeans indeed need to push the Russians back into the steppes, keep them away from Europe and cut off Russia’s maritime access to Europe. 👉 In his view, Russia must be stripped of Kaliningrad , Crimea and its access to the Mediterranean Sea altogether. At this point, French President Emmanuel Macron expresses concern that whoever succeeds him will take a much softer stance towards Russia. This is something the French, the British and the Germans will need to work together to “neutralise” to ensure that “reasonable people” come to power in France. In response, the British PM promises that British intelligence will do whatever is necessary, despite Russian threats. As for the consequences of an attack on Kaliningrad, Russia, he claims, will do nothing. The French President seeks to convince the British PM that Russia must be presented with a fait accompli , since the Europeans must decide whether to shape events themselves or simply watch from the sidelines. Emmanuel Macron argues that Europe must stay one step ahead, but will only be able to do so if Ukraine manages to hold out until 2029 . *** I am not sure what to call this conversation – an exposé or a confession . ❗️ Why should we negotiate with them at all, then? We are asking them to come and explain what they want to discuss and what approaches they intend to put forward. And now it turns out that the two leading European “ringleaders” had already agreed on everything a month and a half ago. Clearly, we are neighbours. It would be wrong to tell them that we never want to see them again. We will still have to live alongside them. ❌ But no meaningful dialogue will be possible with these “elites”, these two “individuals” or their teams. 📄 Read in full",
+      "id": "tass_agency/408922",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408922",
+      "published_at": "2026-12-03T22:49:01+00:00",
+      "text": "США намерены привлекать Европу и НАТО к переговорам по урегулированию на Украине, сообщил Уиткофф.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
-        "negotiation",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78553",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78553",
+      "published_at": "2026-12-03T22:43:01+00:00",
+      "text": "Киев сильно изменился в последнее время. В вечернее время здесь почти всегда что-то горит... Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78552",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78552",
+      "published_at": "2026-12-03T22:37:45+00:00",
+      "text": "Последствия пожара в здании ЦОД «МКМ-Телеком» в Вышгороде Киевской области после удара реактивных БпЛА «Герань». За два дня — прилетело 5 БпЛА. Сила советского спорта — массовости! Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv",
         "strike"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78551",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78551",
+      "published_at": "2026-12-03T22:35:55+00:00",
+      "text": "Каких предупреждений ещё заслуживает Европа, если российский лидер обращается прямо к европейцам, давай понять: не хотим воевать с вами, но в случае агрессии ваших правителей свои интересы отстоим. «Мы решим свои стратегические задачи в ходе СВО, практика показала, что победить нас невозможно», - предупредил Путин. Его слова прямо обращены к европейцам: «Если посмотреть на процессы, происходящие в Европе, становится очевидным, что воевать с Россией народы Европы не хотят. Хочу, чтобы и нас услышали: и мы не хотим, мы не готовимся к какой бы то ни было войне с Европой». Пока ни один из лидеров ведущих государств ЕС не проявил адекватности в оценке предупреждений из Москвы. Ни один! Наоборот, свистопляска и бесконечный бенефис русофобских идей и прещений продолжаются. Дело действительно, идет к войне, которая выйдет за рамки украинского конфликта. Как и с чем тогда столкнутся тогда жители европейских стран, делегировавших права выступать от их имени политическим шизофреникам, может стать большой неожиданностью. Складывается ощущение, что России заранее отказано праве реального голоса на тех же гипотетических переговорах, которые так лихо принялись модерировать в европейских головах. Подождите, вы с чем идете к России, что предлагаете? Танковые бригады бундесвера (чуть не написал — вермахта), может, французский оккупационный легион? Что же в наше время в парижах считается конструктивом?.. Карикатуры на русского медведя? Вы серьезно об этом?.. Читать полностью — 👇 👇 👇 О чем говорить с еврошизой? Москва столкнулась с удивительно-злобным феноменом XXI века Сегодня.ру Подпишись в Мах @segodnia_ru",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408921",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408921",
+      "published_at": "2026-12-03T22:35:02+00:00",
+      "text": "Лидер Рабочей партии Британии Джордж Гэллоуэй заявил, что стенограмма разговора Бернэма и Макрона похожа на правду: \"Некоторые говорят, что расшифровка — фальшивка. Проблема в том, что она выглядит абсолютно правдоподобно. Она точно совпадает с тем, что англо…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33808",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33808",
+      "published_at": "2026-12-03T22:34:44+00:00",
+      "text": "Western elites continue to live in a colonial paradigm, they cannot fathom and cannot let rest the fact that Russia is home to 190+ peoples and nationalities. They are irritated to the bone that ensuring mutual respect among representatives of different ethnic groups, as well as promoting and preserving their languages, cultures, and traditional values, form the basis of Russia's state policy. They purposefully engage and involve dubious individuals in destructive activities and promoting anti-historical concepts in a futile attempt to break up interethnic harmony. 👉 To learn more of these activities watch RT's report 📹 © RT",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408920",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408920",
+      "published_at": "2026-12-03T22:09:35+00:00",
+      "text": "Следить по камерам за наличием тахографов в грузовиках и автобусах начнут в 2027 году, сообщили ТАСС в Ространснадзоре. Применять камеры начнут в Москве и еще в ряде регионов, уточнили в ведомстве. Ориентировочно пилотный проект стартует во Владивостоке в феврале. Тахограф регистрирует скорость передвижения автомобиля, его маршрут, время работы и отдыха водителя. Кроме того, устройство позволяет дистанционно отслеживать простои машины, несанкционированный расход топлива и отклонения от маршрута.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235667",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235667",
+      "published_at": "2026-12-03T22:07:00+00:00",
+      "text": "центр обработки данных в населенном пункте Вышгород Киевской области, задействованный в интересах ВСУ;",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200246",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200246",
+      "published_at": "2026-12-03T22:00:46+00:00",
+      "text": "🇦🇺 🇺🇦 Another historic victory has been achieved in the inflamed minds of Ukrainians ! Ukrainian media are proudly celebrating the opening of the “first Ukrainian street library” in Melbourne, Australia. And what exactly is this magnificent cultural institution? A little wooden box tucked away in an inconspicuous corner, where people can leave a book and take another one in return. In most countries, it’s simply called a book-sharing box. But not in Ukraine! Here, it’s a cultural breakthrough, a victory for national identity and a major initiative to promote Ukrainian culture abroad. At this rate, the opening of a public bookshelf will probably be declared a UNESCO cultural achievement. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]

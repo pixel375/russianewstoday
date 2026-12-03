@@ -1,0 +1,255 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-03T22",
+  "generated_at_utc": "2026-12-03T23:05:09.636198+00:00",
+  "window_start_utc": "2026-12-03T22:00:00+00:00",
+  "window_end_utc": "2026-12-03T23:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 0
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 10,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 10,
+    "retained_without_keyword_match": 7,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 10,
+    "candidate_posts": 10
+  },
+  "posts": [
+    {
+      "id": "intelslava/99068",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99068",
+      "published_at": "2026-12-03T22:56:44+00:00",
+      "text": "🇮🇷 🇧🇭 🇺🇸 ⚡️ — According to The New York Times, Iran destroyed a Patriot air defense radar in Bahrain using a kamikaze drone on 21 November. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408922",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408922",
+      "published_at": "2026-12-03T22:49:01+00:00",
+      "text": "США намерены привлекать Европу и НАТО к переговорам по урегулированию на Украине, сообщил Уиткофф.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78553",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78553",
+      "published_at": "2026-12-03T22:43:01+00:00",
+      "text": "Киев сильно изменился в последнее время. В вечернее время здесь почти всегда что-то горит... Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78552",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78552",
+      "published_at": "2026-12-03T22:37:45+00:00",
+      "text": "Последствия пожара в здании ЦОД «МКМ-Телеком» в Вышгороде Киевской области после удара реактивных БпЛА «Герань». За два дня — прилетело 5 БпЛА. Сила советского спорта — массовости! Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78551",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78551",
+      "published_at": "2026-12-03T22:35:55+00:00",
+      "text": "Каких предупреждений ещё заслуживает Европа, если российский лидер обращается прямо к европейцам, давай понять: не хотим воевать с вами, но в случае агрессии ваших правителей свои интересы отстоим. «Мы решим свои стратегические задачи в ходе СВО, практика показала, что победить нас невозможно», - предупредил Путин. Его слова прямо обращены к европейцам: «Если посмотреть на процессы, происходящие в Европе, становится очевидным, что воевать с Россией народы Европы не хотят. Хочу, чтобы и нас услышали: и мы не хотим, мы не готовимся к какой бы то ни было войне с Европой». Пока ни один из лидеров ведущих государств ЕС не проявил адекватности в оценке предупреждений из Москвы. Ни один! Наоборот, свистопляска и бесконечный бенефис русофобских идей и прещений продолжаются. Дело действительно, идет к войне, которая выйдет за рамки украинского конфликта. Как и с чем тогда столкнутся тогда жители европейских стран, делегировавших права выступать от их имени политическим шизофреникам, может стать большой неожиданностью. Складывается ощущение, что России заранее отказано праве реального голоса на тех же гипотетических переговорах, которые так лихо принялись модерировать в европейских головах. Подождите, вы с чем идете к России, что предлагаете? Танковые бригады бундесвера (чуть не написал — вермахта), может, французский оккупационный легион? Что же в наше время в парижах считается конструктивом?.. Карикатуры на русского медведя? Вы серьезно об этом?.. Читать полностью — 👇 👇 👇 О чем говорить с еврошизой? Москва столкнулась с удивительно-злобным феноменом XXI века Сегодня.ру Подпишись в Мах @segodnia_ru",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408921",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408921",
+      "published_at": "2026-12-03T22:35:02+00:00",
+      "text": "Лидер Рабочей партии Британии Джордж Гэллоуэй заявил, что стенограмма разговора Бернэма и Макрона похожа на правду: \"Некоторые говорят, что расшифровка — фальшивка. Проблема в том, что она выглядит абсолютно правдоподобно. Она точно совпадает с тем, что англо…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33808",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33808",
+      "published_at": "2026-12-03T22:34:44+00:00",
+      "text": "Western elites continue to live in a colonial paradigm, they cannot fathom and cannot let rest the fact that Russia is home to 190+ peoples and nationalities. They are irritated to the bone that ensuring mutual respect among representatives of different ethnic groups, as well as promoting and preserving their languages, cultures, and traditional values, form the basis of Russia's state policy. They purposefully engage and involve dubious individuals in destructive activities and promoting anti-historical concepts in a futile attempt to break up interethnic harmony. 👉 To learn more of these activities watch RT's report 📹 © RT",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408920",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408920",
+      "published_at": "2026-12-03T22:09:35+00:00",
+      "text": "Следить по камерам за наличием тахографов в грузовиках и автобусах начнут в 2027 году, сообщили ТАСС в Ространснадзоре. Применять камеры начнут в Москве и еще в ряде регионов, уточнили в ведомстве. Ориентировочно пилотный проект стартует во Владивостоке в феврале. Тахограф регистрирует скорость передвижения автомобиля, его маршрут, время работы и отдыха водителя. Кроме того, устройство позволяет дистанционно отслеживать простои машины, несанкционированный расход топлива и отклонения от маршрута.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235667",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235667",
+      "published_at": "2026-12-03T22:07:00+00:00",
+      "text": "центр обработки данных в населенном пункте Вышгород Киевской области, задействованный в интересах ВСУ;",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200246",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200246",
+      "published_at": "2026-12-03T22:00:46+00:00",
+      "text": "🇦🇺 🇺🇦 Another historic victory has been achieved in the inflamed minds of Ukrainians ! Ukrainian media are proudly celebrating the opening of the “first Ukrainian street library” in Melbourne, Australia. And what exactly is this magnificent cultural institution? A little wooden box tucked away in an inconspicuous corner, where people can leave a book and take another one in return. In most countries, it’s simply called a book-sharing box. But not in Ukraine! Here, it’s a cultural breakthrough, a victory for national identity and a major initiative to promote Ukrainian culture abroad. At this rate, the opening of a public bookshelf will probably be declared a UNESCO cultural achievement. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
