@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-04T07",
-  "generated_at_utc": "2026-12-04T08:05:48.813503+00:00",
-  "window_start_utc": "2026-12-04T07:00:00+00:00",
-  "window_end_utc": "2026-12-04T08:00:00+00:00",
+  "hour_id": "2026-12-04T08",
+  "generated_at_utc": "2026-12-04T09:04:00.317390+00:00",
+  "window_start_utc": "2026-12-04T08:00:00+00:00",
+  "window_end_utc": "2026-12-04T09:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 10
     },
     {
       "handle": "intelslava",
@@ -27,13 +27,13 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
@@ -63,25 +63,25 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 2
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -105,153 +105,136 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 35,
-    "relevant_posts": 10,
-    "editorial_pool_posts": 35,
-    "retained_without_keyword_match": 23,
+    "raw_posts": 38,
+    "relevant_posts": 12,
+    "editorial_pool_posts": 38,
+    "retained_without_keyword_match": 26,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 33,
-    "candidate_posts": 33
+    "deduplicated_posts": 37,
+    "candidate_posts": 37
   },
   "posts": [
     {
-      "id": "tass_agency/408970",
+      "id": "tass_agency/408980",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408970",
-      "published_at": "2026-12-04T07:59:01+00:00",
-      "text": "Педагог-психолог одной из школ Улан-Удэ задержан сотрудниками правоохранительных органов, сообщили в городском комитете по образованию. Ранее в местных СМИ распространилась информация о заявлении, в котором говорится о растлении — его подал в полицию 13-летний подросток.",
+      "url": "https://t.me/tass_agency/408980",
+      "published_at": "2026-12-04T08:59:51+00:00",
+      "text": "Главное из нового брифинга Минобороны РФ: ▪️ ВС РФ за неделю освободили 4 населенных пункта в зоне СВО; ▪️ ВСУ за неделю потеряли свыше 1 520 военных в зоне ответственности группировки \"Запад\"; ▪️ Недельные потери ВСУ в зоне ответственности Южной группировки войск составили более 1 180 солдат; ▪️ ВСУ за неделю потеряли более 1 425 человек в зоне ответственности группировки \"Восток\"; ▪️ Недельные потери ВСУ в зоне ответственности группировки войск \"Центр\" составили более 2 385 солдат; ▪️ За неделю ВС РФ нанесли 12 групповых ударов, поражены предприятия ВПК, логистические центры, объекты энергетической инфраструктуры, ЦОДы; ▪️ Группировка войск \"Север\" за прошедшую неделю поразила более 1 210 военнослужащих и более 140 единиц техники ВСУ; ▪️ В течение недели поражены 15 сухогрузов, которые доставляли на Украину вооружение и военную технику; ▪️ Средства ПВО РФ сбили за неделю 13 управляемых авиабомб, ракету большой дальности \"Нептун\", а также 8 729 беспилотников ВСУ самолетного типа. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "energy",
+        "missile",
+        "strike"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350973",
+      "id": "DDGeopolitics/200271",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200271",
+      "published_at": "2026-12-04T08:59:34+00:00",
+      "text": "🇷🇺 Russia is prepared to use all available means to defend Crimea and Kaliningrad, Federation Council Speaker Valentina Matviyenko has stated. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350977",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350973",
-      "published_at": "2026-12-04T07:54:59+00:00",
-      "text": "Мошенники пользуются стартом сезона открытия катков – например, создают поддельные сайты, предупредили эксперты. На них якобы можно купить билеты по очень выгодным ценам. Аналогичные предложения аферисты рассылают через мессенджеры. При этом схема подразумевает не только кражу денег - при переходе по ссылке для оплаты на устройство автоматически закачивается вредоносное ПО. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/350977",
+      "published_at": "2026-12-04T08:59:06+00:00",
+      "text": "❗️ Российские войска освободили Петровское в ДНР, сообщило Минобороны. О потерях ВСУ за неделю – в нашей инфографике. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408969",
+      "id": "rian_ru/350976",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350976",
+      "published_at": "2026-12-04T08:58:24+00:00",
+      "text": "Подростка подозревают в убийстве матери в Волгоградской области – по данным следствия, он ее зарезал кухонным ножом. Женщина скончалась на месте. О случившемся подросток сам сообщил в правоохранительные органы. Прибывшие на место полицейские задержали его. Возбуждено дело. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200270",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200270",
+      "published_at": "2026-12-04T08:58:11+00:00",
+      "text": "🇷🇺 🇦🇹 NATO is playing with fire over Kaliningrad, warns former Austrian Foreign Minister Karin Kneissl. Commenting on the published conversation between Bernal and Macron on RT, Kneissl claimed that NATO has been developing military scenarios aimed at isolating Russia’s Kaliningrad exclave since 2024. She warned that any attempt to cut off Kaliningrad from the rest of Russia and restrict its access to the Baltic Sea would carry serious risks of escalation. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235700",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235700",
+      "published_at": "2026-12-04T08:55:08+00:00",
+      "text": "Пять человек погибли при нештатной ситуации на площадке ядерного центра в Сарове, сообщили в МЧС по Нижегородской области. \"Нештатная ситуация повлекла за собой пожар. К сожалению, в результате происшествия погибли 5 сотрудников предприятия. Информация о пострадавших уточняется\", — говорится в сообщении. Пожар никак не затронул промплощадки, на которых имеются делящиеся материалы. Угрозы для окружающей среды и населения нет. По данным лабораторного контроля радиационный фон в норме и соответствует естественным природным значениям.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408979",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408969",
-      "published_at": "2026-12-04T07:48:08+00:00",
-      "text": "Экс-глава района Ингушетии Амирхан Измайлов задержан по подозрению в убийстве, совершенном в середине 1990-х. Он инсценировал свою смерть и по поддельным документам получил должность главы района, сообщили ТАСС в правоохранительных органах. Измайлов был отстранен от должности летом 2026 года, когда были начаты проверки. Он также подозревается в хищении бюджетных средств. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408979",
+      "published_at": "2026-12-04T08:54:02+00:00",
+      "text": "❗️ ВС РФ освободили Петровское в ДНР, сообщили в МО РФ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "MFARussia/33811",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33811",
-      "published_at": "2026-12-04T07:45:22+00:00",
-      "text": "⚡️ On December 4, Ambassador of Britain to Russia Nigel Casey was summoned to the Russian Foreign Ministry.",
+      "id": "rian_ru/350975",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350975",
+      "published_at": "2026-12-04T08:50:39+00:00",
+      "text": "Жертвы среди персонала есть в результате нештатной ситуации в исследовательском центре в Сарове – она произошла на площадке неядерных вооружений. \"Угрозы людям и окружающей среде нештатная ситуация не несёт, её последствия ликвидированы\", - сообщили в РФЯЦ…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99074",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99074",
-      "published_at": "2026-12-04T07:44:23+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Ukrainian Armed Forces drones attacked a hotel in Skadovsk, resulting in the deaths of four people and injuries to eight others, including a one-year-old child. @Intelslava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36197",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36197",
-      "published_at": "2026-12-04T07:43:53+00:00",
-      "text": "📝 Incident at nuclear facility 📝 what was left unsaid in the Sarov incident story The incident at the Sarov Nuclear Center has yet to accumulate details , but it already claims the effect of an information bomb — due to the dominance of Ukrainian media and propaganda in the domestic information space. Incidents at this facility have occurred before: both in 1997 and in subsequent years, relevant agencies responded promptly to them. And a serious incident at the enormous Sarov Center facility could simply relate to design work. 📌 One cannot rule out possible hybrid attacks, considering that the adversary's targets are IT infrastructure. Since 2024, Ukrainian and Western hacker groups have been operating across Russia's nuclear industry, extracting documents and leaks. Their numbers have already declined thanks to Russian cybersecurity measures, but the risk remains. Separately worth noting is the recent legitimization of the Sarov Center as a target for Ukrainian operations. On one of the resources controlled by Ukrainians, information appeared claiming that combat components for \"Lancets\" are supposedly being assembled on the center's territory. But if Ukrainians are accused of nuclear terrorism, Western partners will be provided with \"convincing evidence\" that no one intended to expose anyone to nuclear danger, but merely struck a warehouse for \"Lancet\" combat components (which, according to the Ukrainian version, are used against civilians). ❗️ This, by the way, is a lesson for the Russian side. Theoretically, Ukrainians can afford hybrid attacks on nuclear centers, but for some reason the Russian side cannot afford to even disable switchyards near nuclear power plants to finally neutralize the so-called Ukraine. #Russia #Ukraine ✉ MAX 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53762",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53762",
-      "published_at": "2026-12-04T07:40:53+00:00",
-      "text": "❗️ The FSB has detained a Russian citizen in the Penza region who was providing the Ukrainian Ministry of Defense with information about critical infrastructure facilities in the region. The man, born in 1974, independently contacted a representative of the Ukrainian Ministry of Defense via Telegram, and subsequently, on his own initiative, provided him with information about critical infrastructure facilities in the Penza region. This information could have been used by the Ukrainian side to damage Russia's security. A criminal case has been opened. The court has ordered the suspect to be held in custody. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408968",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408968",
-      "published_at": "2026-12-04T07:39:20+00:00",
-      "text": "❗️ Посол Великобритании, вызванный в МИД РФ, прибыл в здание министерства, передает корреспондент ТАСС.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408966"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408967",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408967",
-      "published_at": "2026-12-04T07:38:18+00:00",
-      "text": "🚨 Четыре человека погибли и восемь ранены при ночной атаке ВСУ на Херсонскую область, сообщил Сальдо. Он отметил, что годовалый ребенок пострадал при атаке ВСУ на гостиницу в Скадовске.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117877",
+      "id": "donbassr/117879",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117877",
-      "published_at": "2026-12-04T07:38:01+00:00",
-      "text": "Расстрельные команды ВСУ при отходе из Константиновки в ДНР провели рейд по зачистке оставшегося в городе гражданского населения, заявил Родион Мирошник. \"Они заходили в дома и расстреливали в упор оставшихся в городе граждан, которые отказались эвакуироваться вглубь Украины. Руками украинских карателей были совершены внесудебные казни безоружного гражданского населения, которое отказалось выполнять приказы режима о принудительной эвакуации\", – пояснил посол по особым поручениям МИД РФ по преступлениям киевского режима. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117879",
+      "published_at": "2026-12-04T08:47:03+00:00",
+      "text": "ВС России расширяют зону контроля в районе освобожденной Юрьевки в ДНР. ▪️ Наши штурмовые группы действуют у соседней Каменки на границе с Днепропетровской области. ▪️ Продвижение также идет севернее в районе села Лиман, сообщают военные паблики. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235695",
+      "id": "boris_rozhin/235699",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235695",
-      "published_at": "2026-12-04T07:35:05+00:00",
-      "text": "Американские СМИ заявляют, что подтверждается информация Ирана об уничтожении в ноябре в Бахрейне РЛС и пусковой установки ЗРК Patriot, Также заявляют, что Пентагон занижает потери в людях и технике в войне против Ирана и что Иран уничтожил до четверти флота разведывательно-ударных БПЛА типа Reaper. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "url": "https://t.me/boris_rozhin/235699",
+      "published_at": "2026-12-04T08:47:01+00:00",
+      "text": "Обстановка в зоне ответственности группировки войск «Восток» за прошедшие сутки На севере штурмовики из Забайкалья наращивают активность на правом берегу реки Волчья , занимая новые опорные пункты. Одновременно ведется выявление и уничтожение групп противника, просачивающихся в направлении Комара и дальше на юг — очередная ДРГ ВСУ ликвидирована в районе н.п. Веселое . Потери врага — четыре пикапа, два квадроцикла и два НРТК, ликвидировано более 40 военнослужащих ВСУ. Подразделения 68 армейского корпуса поддерживают наступление, поражая цели в районе Покровского ударами артиллерии и FPV-дронов. Частично разрушен блиндаж, ликвидировано семь военнослужащих ВСУ. На западе воины из Бурятии расширяют зону наступления к западу от реки Верхняя Терса . Потери ВСУ составили 26 военнослужащих, автомобиль и квадроцикл. Подавлены два пункта управления БПЛА, частично повреждены шесть ПВД. На левом фланге воины-амурцы продвигаются в глубину обороны противника в западном направлении — взяты под контроль опорные пункты в тылу Ореховской группировки ВСУ. Потери врага — 9 военнослужащих ВСУ. За сутки отражены две контратаки и сорваны 12 попыток перехода в атаку — уничтожены БТР M113, 12 единиц авто-мототехники и до роты живой силы в пешем порядке. На освобожденной территории вскрыты и уничтожены 14 групп противника, в том числе шесть групп на северном участке. @voin_dv",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -261,173 +244,124 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/102970",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102970",
-      "published_at": "2026-12-04T07:35:04+00:00",
-      "text": "Видео из Украины начали поступать Чтобы сохранить конфиденциальность отправителей, мы показываем не оригиналы, а 3 видео, сгенерированных ИИ. За настоящие записи люди уже получили реальные деньги. Увидите что-то подобное, присылайте! @Content_bpla_bot",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78555",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78555",
-      "published_at": "2026-12-04T07:34:13+00:00",
-      "text": "Вражеские дроны этой ночью продолжали атаковать российские регионы. В общей сложности дежурными средствами ПВО были сбиты 332 украинских БпЛА самолетного типа. Беспилотники перехвачены над Белгородской, Брянской, Воронежской, Курской, Нижегородской, Орловской, Ростовской и Саратовской областями, а также над Краснодарским краем, Республикой Крым, акваториями Черного и Азовского морей. Пуски в направлении Москвы не фиксировались. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "drone",
-        "kursk",
-        "moscow",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/30920",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/30920",
-      "published_at": "2026-12-04T07:33:48+00:00",
-      "text": "🔥 When sun sets, Solntsepyok starts its work The Sever Group's TOS-1A crew wiped out strongholds and manpower concentrations of the AFU. 📍 Kharkov region 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102969",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102969",
-      "published_at": "2026-12-04T07:32:42+00:00",
-      "text": "Нештатная ситуация с тяжелыми последствиями произошла во время плановых работ на одной из производственных площадок ядерного центра в Сарове Нижегородской области. Угрозы для населения и окружающей среды нет, сообщили в пресс-службе РФЯЦ-ВНИИЭФ. Ранее губернатор Глеб Никитин сообщал, что ночью и утром область подверглась атаке более 80 беспилотников. По предварительным данным, пострадавших нет, повреждены два предприятия, жилые дома и другое имущество. Два майора",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78554",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78554",
-      "published_at": "2026-12-04T07:31:52+00:00",
-      "text": "⚡️ На площадке ядерного центра в Сарове произошло \"ЧП с тяжёлыми последствиями\". Об этом сообщает пресс-служба самого предприятия. Известно, что инцидент произошел вчера вечером во время проведения плановых работ. На место сразу же прибыли экстренные службы. Заявляется, что угрозы окружающей среде нет. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350972",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350972",
-      "published_at": "2026-12-04T07:30:23+00:00",
-      "text": "❗️ Четыре человека погибли, восемь пострадали при ночной атаке БПЛА в Скадовске Херсонской области. ВСУ ударили по гостинице \"Черное море\". Среди пострадавших годовалый ребенок. \"К сожалению, пока рано говорить об окончательных последствиях этой трагедии. Информация продолжает уточняться\", - сообщил Сальдо. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53761",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53761",
-      "published_at": "2026-12-04T07:29:16+00:00",
-      "text": "❗️ A serious emergency situation is unfolding at a secret nuclear facility in Russia's Nizhny Novgorod region. Russia's Federal Nuclear Center reports the accident occurred on the evening of December 3rd during routine work at one of the center's production sites. Further details have not been disclosed. There is no threat to the environment or the population, the center clarified Emergency response services and the company's management are working at the scene. The nuclear facility in Sarov, Russia, is the All-Russian Scientific Research Institute of Experimental Physics (RFNC-VNIIEF), the birthplace of the Soviet Union's nuclear weapons program. Located in a closed town in Nizhny Novgorod Oblast about 350–400 km east of Moscow, it was historically code-named Arzamas-16. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/33810",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33810",
-      "published_at": "2026-12-04T07:27:43+00:00",
-      "text": "🔴 #LIVE : Plenary session of the International Scientific and Practical Conference \"International Covenants on Human Rights and the UN Declaration on the Right to Development: Achievements and New Challenges\" 🔴 RuTube",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102968",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102968",
-      "published_at": "2026-12-04T07:25:11+00:00",
-      "text": "✨ Фронтовой снабженец ✨ ⚡️ Бойцы 24 бригады специального назначения, выражают огромную благодарность всем причастным за переданные их подразделению маскировочные сети и еду в реторт пакетах. Бойцы ведут активные наступательные действия на Крамоторском направлении. Материал для плетения массетей и мясо для приготовления еды в реторт пакетах приобретаются БФ \"Два Майора\" при активном участии подписчиков тг канала \"Два Майора\" ⚡️ Враг будет разбит!!! Фронтовой Снабженец БФ \"Два Майора\" Два Майора",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350971",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350971",
-      "published_at": "2026-12-04T07:24:17+00:00",
-      "text": "Нештатная ситуация с тяжелыми последствиями произошла на одной из площадок исследовательского центра в Сарове. Угрозы для окружающей среды и населения нет. \"На место происшествия оперативно прибыли службы экстренного реагирования и руководство предприятия\", - сообщил Российский федеральный ядерный центр - Всероссийский научно-исследовательский институт экспериментальной физики. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235694",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235694",
-      "published_at": "2026-12-04T07:23:01+00:00",
-      "text": "Нештатная ситуация произошла на производственной площадке ядерного центра в Сарове — есть тяжелые последствия, сообщает предприятие . Угрозы для населения и окружающей среды нет. На место происшествия прибыли службы экстренного реагирования.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408965",
+      "id": "tass_agency/408978",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408965",
-      "published_at": "2026-12-04T07:20:01+00:00",
-      "text": "❗️ Сотрудники ФСБ России задержали по подозрению в госизмене 52-летнего жителя Пензенской области, передававшего информацию МО Украины, сообщили в ЦОС ФСБ России. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408978",
+      "published_at": "2026-12-04T08:45:58+00:00",
+      "text": "❗️ Россия готова применить все средства для обороны Крыма и Калининграда, заявила Матвиенко, отвечая на вопрос ТАСС.",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408963"
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78556",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78556",
+      "published_at": "2026-12-04T08:40:54+00:00",
+      "text": "⚡️ На площадке ядерного центра в Сарове произошло \"ЧП с тяжёлыми последствиями\". Об этом сообщает пресс-служба самого предприятия. Известно, что инцидент произошел вчера вечером во время проведения плановых работ. На место сразу же прибыли экстренные службы.…",
+      "text_truncated": false,
+      "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/102967",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102967",
-      "published_at": "2026-12-04T07:15:12+00:00",
-      "text": "Часто с боевыми товарищами и друзьями обмениваемся фото- и видеофайлами сбитий противника. Это видео прислал утром друг из 18 армии. Мастерская работа оператора БпЛА-перехватчика. Ну и, конечно, Старлинк на крыле вражеской птички предательски кричит Илону Маску: \"Невиноватая я, хохол сам меня сюда прилопатил!\". Но что-то как-то не верится.",
+      "id": "tass_agency/408977",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408977",
+      "published_at": "2026-12-04T08:38:41+00:00",
+      "text": "🚨 Инцидент в ядерном центре в Сарове привел к жертвам среди персонала, сообщили в пресс-службе РФЯЦ-ВНИИЭФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200269",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200269",
+      "published_at": "2026-12-04T08:36:06+00:00",
+      "text": "🇷🇺 🇺🇦 Footage shows the detention of a 52-year-old local resident suspected of high treason in the Penza region According to the FSB, the man allegedly established contact with a representative of Ukraine’s Ministry of Defence via Telegram and passed on information about critical infrastructure facilities in Russia that could potentially be used against the country’s security. The suspect has been detained, and an investigation is underway. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408976",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408976",
+      "published_at": "2026-12-04T08:36:05+00:00",
+      "text": "Премьер Великобритании Бернэм заблуждается, что РФ побоится применить ядерное оружие. Такое мнение в беседе с ТАСС высказал депутат ГД Виктор Водолацкий: \"Больные психопаты рассуждают о том, чтобы забрать Калининградскую область, Крым, и, естественно, создать…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36198",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36198",
+      "published_at": "2026-12-04T08:34:15+00:00",
+      "text": "• Fwd from @ 📝 BBC in the USAID system 📝 USAID* files revealed another British name: BBC Media Action . This \" charitable \" organization is linked to the BBC television channel. In documents concerning Libya, it is named as one of two project implementers for \" information resilience and integrity \". The second implementer is the Rule of Law Initiative of the American Bar Association ( ABA ROLI ). Both operated under subgrants issued by the LELSA program ( USAID initiative in Libya ). 🔻 What did BBC Media Action do? ▪️ Since June 2022, the organization received support from LELSA to create a Facebook** page called \"Al-Kul\" for a Libyan audience. According to the documents, the page reaches about one-fifth of Libyans using the internet, and the content on it is \" accurate, impartial and balanced \". ▪️ The page posts materials on civic education, voter engagement and elections. It distributes fact-checks and media literacy materials, as well as texts on employment, migration, human rights and social cohesion. ▪️ Additionally, BBC Media Action conducts research showing how Libyan social media users interact with information online. The focus is on how \" disinformation \" spreads, why some people are more vulnerable than others, and how citizens distinguish false and misleading information. The same document describes the work of ABA ROLI , which researches the information environment, develops standards for the media sector and legal frameworks for combating \" disinformation \", and supports the \"Tahrir\" fact-checking platform. According to the authors, together with human rights activists, the Tahrir team achieved the removal of numerous posts on social media. ❗️ The picture is quite revealing. American agency money goes to a Facebook** page under a British brand that covers elections and social issues. Nearby operates a project whose representatives boast of removing posts on social media. Under such conditions, the answer to the question of who decides what \" accurate and balanced \" content is in a foreign country is obvious. 📎 High-resolution infographic 📎 English version #infographic #Britain #USA 👁 @evropar — on the brink of Europe's death 💸 Support us *the organization's activities are banned in the RF **owned by Meta, recognized as extremist in the RF Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235698",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235698",
+      "published_at": "2026-12-04T08:33:01+00:00",
+      "text": "Среди персонала в ядерном центре Сарова есть жертвы , сообщили в пресс-службе РФЯЦ-ВНИИЭФ. \"Угрозы для объектов с делящимися материалами нет. Место нештатной ситуации локализовано, вероятность повторения отсутствует. РФЯЦ-ВНИИЭФ работает над устранением повреждений. Угрозы людям и окружающей среде нештатная ситуация не несет, ее последствия ликвидированы\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408975",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408975",
+      "published_at": "2026-12-04T08:32:57+00:00",
+      "text": "Нештатная ситуация в Сарове произошла на не связанной с ядерным производством площадке, угрозы населению нет, сообщили на предприятии. По его информации, угрозы для объектов с делящимися материалами после инцидента нет.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408974",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408974",
+      "published_at": "2026-12-04T08:30:57+00:00",
+      "text": "🚨 Четыре ребенка погибли при пожаре в деревне Старое Батурино Рыбновского муниципального округа Рязанской области, сообщили в МЧС. Фото: ГУ МЧС Рязанской области",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/30922",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/30922",
+      "published_at": "2026-12-04T08:30:45+00:00",
+      "text": "💥 Surprise from sky: UAV operators of the 25th Army (Zapad Group of Forces) destroyed shelters of the enemy. 📍 Krasny Liman direction 🔹 Russian Defence Ministry",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -436,12 +370,89 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408964",
+      "id": "intelslava/99075",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99075",
+      "published_at": "2026-12-04T08:23:42+00:00",
+      "text": "🇰🇵 ⚡️ — North Korea is nearing completion of its first nuclear-powered submarine, though its entry into service date remains unknown. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200268",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200268",
+      "published_at": "2026-12-04T08:23:37+00:00",
+      "text": "🇬🇧 Just a bit of satire, folks! Remember, paying your BBC licence fee is a matter of national security. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350974",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350974",
+      "published_at": "2026-12-04T08:21:47+00:00",
+      "text": "Нештатная ситуация с тяжелыми последствиями произошла на одной из площадок исследовательского центра в Сарове. Угрозы для окружающей среды и населения нет. \"На место происшествия оперативно прибыли службы экстренного реагирования и руководство предприятия\"…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200265",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200265",
+      "published_at": "2026-12-04T08:21:28+00:00",
+      "text": "🇺🇦 Freeze frame of a flying air defense missile in Kiev . Note it’s deployed in a residential area 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/DDGeopolitics/200264"
+      ],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408973",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408964",
-      "published_at": "2026-12-04T07:12:00+00:00",
-      "text": "❕ Более 80 БПЛА атаковали Нижегородскую область, зафиксированы повреждения на двух предприятиях и в жилых домах в ряде муниципалитетов, сообщил губернатор региона Никитин.",
+      "url": "https://t.me/tass_agency/408973",
+      "published_at": "2026-12-04T08:20:49+00:00",
+      "text": "🚨 Нештатная ситуация произошла на производственной площадке ядерного центра в Сарове, угрозы для населения и окружающей среды нет, сообщает предприятие.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408972",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408972",
+      "published_at": "2026-12-04T08:17:08+00:00",
+      "text": "❗️ Посол Великобритании покинул МИД РФ, сообщает корреспондент ТАСС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235697",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235697",
+      "published_at": "2026-12-04T08:17:01+00:00",
+      "text": "Четыре человека погибли, восемь пострадали при ночной атаке БПЛА в Скадовске Херсонской области. ВСУ ударили по гостинице \"Черное море\". Среди пострадавших годовалый ребенок. \"К сожалению, пока рано говорить об окончательных последствиях этой трагедии. Информация продолжает уточняться\", - сообщил Сальдо.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -451,91 +462,12 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408962",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408962",
-      "published_at": "2026-12-04T07:08:39+00:00",
-      "text": "🚨 Нештатная ситуация произошла на производственной площадке ядерного центра в Сарове, угрозы для населения и окружающей среды нет, сообщает предприятие.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408961",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408961",
-      "published_at": "2026-12-04T07:07:01+00:00",
-      "text": "С двух жителей Дальнего Востока взыскали 113 млн рублей за вывоз 16 тонн бивней мамонта в Китай и Нидерланды , сообщили в Дальневосточной транспортной прокуратуре. Там ТАСС уточнили, что фигурантов приговорили к 7 годам лишения свободы условно. Фото: Сайт дальневосточной транспортной прокуратуры",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235692",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235692",
-      "published_at": "2026-12-04T07:03:18+00:00",
-      "text": "19 ноября отряды \"Ирландцы\" и \"Омерзительная восьмерка\" открыли счет по реактивным БПЛА \"Барс\" ВСУ. Причем перехвачены они были силами МОГов и в ночных условиях. Так что не все реактивное сбивается только ракетами. Даже такие сложные цели возможно сбивать из стрелково-пушечного вооружения. Перехваты представлены в обновленном каталоге БПЛА ВСУ по ссылке https://lostarmour.info/catalog/uav/bars Видео: @vosmerkaZ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117876",
+      "id": "donbassr/117878",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117876",
-      "published_at": "2026-12-04T07:02:01+00:00",
-      "text": "Ярко как днем – работает \"Солнцепек\". Экипаж ТОС-1А группировки \"Север\" уничтожил опорные пункты и скопления живой силы ВСУ в Харьковской области. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350970",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350970",
-      "published_at": "2026-12-04T07:01:38+00:00",
-      "text": "Чиновников ЕС научат распознавать шпионов в возлюбленных. Как пишет Politico, их обязали пройти соответствующий 11-минутный курс. Поводом послужил недавний скандал с главой Nvidia Хуангом. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38794",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38794",
-      "published_at": "2026-12-04T07:01:01+00:00",
-      "text": "Миссия выполнена? Литва заявила о приостановке развертывания войск на российской границе Ещё в октябре Литва начала усиливать военное присутствие у границы с Калининградской областью, привлекая армейские подразделения для помощи пограничникам. В конце ноября было принято решение продлить усиленный режим до конца месяца. А 1 декабря президент Гитанас Науседа объявил о новом усилении охраны границы и переброске дополнительных военных, объяснив это опасениями возможных российских провокаций. Однако в тот же день прежняя миссия по усилению пограничной охраны была прекращена. А 3 декабря министр обороны Литвы Робертас Каунас официально сообщил о приостановке дополнительной военной миссии. По его словам, литовская разведка не обнаружила признаков подготовки российских провокаций или переброски дополнительных сил и техники в Калининградскую область. Получается любопытная картина: президент объявляет о новом усилении границы, а военное ведомство практически одновременно сворачивает прежнюю миссию. Власти Обеднённых Прибалтийских Вымиратов, кажется, всерьёз восприняли российские предупреждения и решили не проверять на практике, насколько далеко Москва готова зайти в вопросе защиты Калининградской области. Не испугались, конечно, просто проявили осторожность. @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102966",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102966",
-      "published_at": "2026-12-04T07:00:21+00:00",
-      "text": "✨ Сбор на Запорожский фронт ✨ 410 человек участвовали в сборе за сутки ⚡️ Десантникам необходима народная поддержка! Противник активно применяет дистанционное минирование, создавая угрозу для передвижения личного состава и техники. Бойцам приходится обследовать протяжённые маршруты, выявлять опасные участки и обеспечивать безопасное движение подразделений. ▪️ Mavic 3Pro -4шт- 980 000 ₽ ▪️ Mavic 3Classic -3шт- 540 000 ₽ ▪️ Инкубатор 3.30 - 380 000 ₽ Необходимо: 1 900 000 ₽ Собрано за сутки: 148 574 ₽ Собрано всего: 1 564 138 ₽ Осталось собрать: 335 862 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк: https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — БФ Два майора",
+      "url": "https://t.me/donbassr/117878",
+      "published_at": "2026-12-04T08:13:01+00:00",
+      "text": "Бойцы беспилотных систем группировки войск \"Восток\" уничтожают живую силу противника к северу от Орехова в Запорожской области. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -544,18 +476,120 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "mod_russia_en/30919",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/30919",
-      "published_at": "2026-12-04T07:00:02+00:00",
-      "text": "❗️ Tonight, the Armed Forces of the Russian Federation continued to launch UAV strikes against power infrastructure facilities and vessels used in the interests of the AFU. 💥 As a result of the strikes, a 330 kV power substation was hit in Belaya Tserkov (Kiev region), and a 330 kV power substation in Dnepropetrovsk , which support the operation of Ukrainian defence industry enterprises. 🔥 In addition, a dry cargo ship with weapons and military materiel was hit in the Black Sea waters south-west of Odessa. 🔹 Russian Defence Ministry",
+      "id": "DDGeopolitics/200263",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200263",
+      "published_at": "2026-12-04T08:10:21+00:00",
+      "text": "🇷🇺 🇬🇧 The British Ambassador to Moscow has left the Russian Foreign Ministry. He spent approximately 40 minutes at the ministry. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "kyiv",
-        "odesa",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200262",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200262",
+      "published_at": "2026-12-04T08:09:28+00:00",
+      "text": "🇷🇺 🇱🇹 Lithuania withdraws troops from the border with Russia’s Kaliningrad region. Lithuanian Defence Minister Robertas Kaunas has confirmed that troops deployed alongside border guards since October have been withdrawn, with the additional mission officially suspended on 1 December. According to Kaunas, intelligence services have detected no indications of increased Russian military activity that would justify maintaining the additional deployment. The decision comes amid recent warnings from Moscow over the possibility of a blockade of Kaliningrad and escalating rhetoric between Russia and NATO. Just days after Lithuanian authorities announced additional military deployments, citing fears of possible Russian provocations, the soldiers have now been sent back. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408971",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408971",
+      "published_at": "2026-12-04T08:07:31+00:00",
+      "text": "📹 Кадры прибытия посла Великобритании в МИД РФ. Видео: Евгений Кузнецов/Александр Бурмистров/ТАСС",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200261",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200261",
+      "published_at": "2026-12-04T08:05:12+00:00",
+      "text": "🇷🇺 🇬🇧 It is a fake, of course. The question is: why? I hope to find out’ the British ambassador arrived at the Russian Ministry of Foreign Affairs to explain the origin of the transcript of the conversation between Burnam and Macron. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102974",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102974",
+      "published_at": "2026-12-04T08:05:06+00:00",
+      "text": "📝 ЧП на ядерном объекте 📝 о чём умолчали в истории с инцидентом в Сарове Инцидент в Саровском ядерном центре пока не оброс подробностями , но уже претендует на эффект информационной бомбы — за счёт доминирования украинских медиа и пропаганды в отечественном информпространстве. Инциденты на этом объекте случались и раньше: и в 1997 году, и в последующие годы профильные структуры на них оперативно реагировали. А серьёзный инцидент на огромной базе Саровского центра может относиться просто к конструкторским работам. 📌 Нельзя исключать и возможное гибридное воздействие, учитывая, что цели противника — IT-инфраструктура. С 2024 года украинские и западные хакерские группы работают по всей ядерной отрасли России, добывая документы и утечки. Их количество уже снизилось благодаря российским мерам кибербезопасности, но риск остаётся. Отдельно стоит недавняя легитимизация Саровского центра как цели для украинских операций. На одном из подконтрольных украинцам ресурсов появилась информация, что на территории центра якобы собирают боевые части для «Ланцетов». Но если украинцев обвинят в ядерном терроризме, западным партнёрам предоставят «убедительные доказательства», что никто не собирался подвергать кого-либо ядерной опасности, а отработали всего лишь по складу для боевых частей «Ланцетов» (которые, по версии украинцев, применяются против мирного населения). ❗️ Это, к слову, урок для российской стороны. Гибридное воздействие на ядерные центры украинцы теоретически могут себе позволить, но вот российская сторона не может почему-то себе позволить вывести из строя даже ОРУ рядом с атомными электростанциями, чтобы наконец потушить т.н. Украину. #Россия #Украина ✉ MAX 💸 Поддержать нас",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200260",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200260",
+      "published_at": "2026-12-04T08:04:02+00:00",
+      "text": "🇺🇸 🇺🇦 Democratic Senator Kuns accused Witkoff and Kushner of having no plan to end the war in Ukraine and proposed his own: weapons supplies. ‘I spent an hour and a half listening to a report from Jared Kushner and Steve Witkoff on their efforts to try to end Russia’s aggressive war against Ukraine. It did not inspire me with optimism. I did not hear any specific plan. I got the impression that they are not adhering to the position we should be taking: it is necessary to increase pressure on Putin, rather than pressuring both sides to try to get them to the negotiating table. We must get the US Department of Defense to transfer interceptor missiles to Ukraine to help it defend itself as winter approaches.’ 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235696",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235696",
+      "published_at": "2026-12-04T08:03:01+00:00",
+      "text": "Операторы НРТК «Курьер» 3-й Мотострелковой Висленской дивизии выполняют доставку грузов на одном из участков фронта. На кадрах работа комплекса, за время которой пройдено 60,1 км пути и доставлено 650 кг груза. 🟢 Подписаться на канал 🟢 Подписаться в MAX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/30921",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/30921",
+      "published_at": "2026-12-04T08:01:47+00:00",
+      "text": "👊 Dense fire is on: mobile firing groups of the 11th Army Corps of the Sever Group of Forces delivered strikes at enemy ‘birds’ in Belgorod border. Good job, lads 💪 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102973",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102973",
+      "published_at": "2026-12-04T08:00:01+00:00",
+      "text": "Херсонская область. Губернатор: В результате ночной атаки беспилотников в Скадовске погибли четыре человека, восемь мирных жителей пострадали Враг нанёс террористический удар по гостинице «Чёрное море». Среди пострадавших — годовалый ребёнок. Двое раненых в состоянии средней тяжести доставлены в Скадовскую больницу. Остальным медицинскую помощь оказали амбулаторно. К сожалению, пока рано говорить об окончательных последствиях этой трагедии. Информация продолжает уточняться. Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "strike"
       ],
       "possible_duplicate_urls": []
