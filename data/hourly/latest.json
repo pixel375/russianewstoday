@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-04T04",
-  "generated_at_utc": "2026-12-04T05:08:20.709086+00:00",
-  "window_start_utc": "2026-12-04T04:00:00+00:00",
-  "window_end_utc": "2026-12-04T05:00:00+00:00",
+  "hour_id": "2026-12-04T05",
+  "generated_at_utc": "2026-12-04T06:01:28.469677+00:00",
+  "window_start_utc": "2026-12-04T05:00:00+00:00",
+  "window_end_utc": "2026-12-04T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -27,13 +27,13 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
@@ -51,25 +51,25 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
@@ -99,218 +99,308 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 5
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 16,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 16,
+    "raw_posts": 21,
+    "relevant_posts": 9,
+    "editorial_pool_posts": 21,
     "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 21,
+    "candidate_posts": 21
   },
   "posts": [
     {
-      "id": "tass_agency/408945",
+      "id": "tass_agency/408951",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408945",
-      "published_at": "2026-12-04T04:57:25+00:00",
-      "text": "❗️ ВС РФ ночью поразили две электроподстанции 330 кВ в Белой Церкви в Киевской области и в Днепропетровске, сообщили в Минобороны.",
+      "url": "https://t.me/tass_agency/408951",
+      "published_at": "2026-12-04T05:55:09+00:00",
+      "text": "Эстония оплатила исследование о возможном конфликте с РФ , которое содержит благоприятный для нее военный прогноз, пишет Bloomberg. МИД страны перечислил €86,5 тыс. В отчете рассматривается \"гипотетический сценарий нападения России в 2029 году через реку Нарву, по которой проходит восточная граница Эстонии\".",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/408944"
-      ],
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53759",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53759",
+      "published_at": "2026-12-04T05:55:00+00:00",
+      "text": "❗️ Zelensky: Unfortunately, we are still waiting for the Pentagon’s signature regarding interceptors against ballistic missiles. Unfortunately, some of the packages we discussed with our partners have still not been implemented. Please accelerate defense deliveries. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350966",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350966",
-      "published_at": "2026-12-04T04:56:01+00:00",
-      "text": "Российские войска ударили по электроподстанциям в Белой Церкви и Днепропетровске, сообщили в Минобороны. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "dva_majors/102962",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102962",
+      "published_at": "2026-12-04T05:54:52+00:00",
+      "text": "Минобороны России расчеты мобильных огневых групп 11-го армейского корпуса группировки «Север» отработали по «птицам» врага в белгородском приграничье ⚡️ ✨ Приятно видеть адекватное угрозам оборудование и вооружение, насколько это возможно в условиях необходимости полной автоматизации процессов защиты неба. Но и пикапы с турелью, тепляком и иными техническими средствами показывают свой процент эффективности. ✨ ⭐️ Надеемся увидеть в эфире эффективную работу не только подразделений МО, но иных ведомств. В приграничье-то . Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117873",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117873",
+      "published_at": "2026-12-04T05:53:10+00:00",
+      "text": "Два мирных жителя Горловки ранены в результате прямого удара дрона украинских террористов по многоквартирному дому в Центрально-Городском районе, сообщил глава города Иван Приходько. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "drone",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117868",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117868",
-      "published_at": "2026-12-04T04:50:12+00:00",
-      "text": "Более 80 беспилотников уничтожены в четырех районах Ростовской области, сообщил губернатор региона Юрий Слюсарь. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53757",
+      "id": "AussieCossack/53758",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53757",
-      "published_at": "2026-12-04T04:44:25+00:00",
-      "text": "❗️ Lithuania has just suspended troop deployment near the Kaliningrad region. \"Today, assessing the current situation and taking into account information received from intelligence, we have suspended the mission and are evaluating these statements by Russia,\" - Lithuanian Minister of Defence. At the same time, the minister acknowledged the absence of threats from Russia, referring to the movement of military equipment, the transfer of soldiers, and other similar actions. @AussieCossack",
+      "url": "https://t.me/AussieCossack/53758",
+      "published_at": "2026-12-04T05:52:32+00:00",
+      "text": "❗️ Germany will soon deliver additional IRIS-T SLM air defense missiles to Ukraine, the German Ministry of Defense announced. According to the ministry, the missiles will be supplied from the Bundeswehr's stockpiles. The exact quantity has not been specified. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350968",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350968",
+      "published_at": "2026-12-04T05:48:52+00:00",
+      "text": "Москвичей предупредили о 9-балльных пробках сегодня из-за снега. В столичном департаменте транспорта советуют использовать городской транспорт. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408950",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408950",
+      "published_at": "2026-12-04T05:47:02+00:00",
+      "text": "Судебные приставы начали принудительно взыскивать с Елены Блиновской почти 588 млн рублей. Это следует из судебных материалов, с которыми ознакомился ТАСС. Также за ней значится исполнительное производство о налоговых взыскиваниях на почти 1,2 млрд рублей.…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117867",
+      "id": "intelslava/99072",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99072",
+      "published_at": "2026-12-04T05:46:55+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — A Ukrainian Air Force Mirage 2000-5F fighter jet pursuing a Russian cruise missile, identified as a \"Geran-5 K5-K,\" somewhere in the Kiev region. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117872",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117867",
-      "published_at": "2026-12-04T04:39:58+00:00",
-      "text": "☂️ Погода на Юге России утром 4 декабря: ❄️ В Донецке - 7°, небольшой снег. ☁️ В Луганске - 5°, пасмурно. ☁️ В Ростове-на-Дону: - 3°, пасмурно. ⛅️ В Херсоне - 1°, облачно с прояснениями. ❄️ В Запорожье - 3°, пасмурно. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117872",
+      "published_at": "2026-12-04T05:44:01+00:00",
+      "text": "В течение ночи сбиты 332 украинских беспилотника над регионами РФ, сообщили в Минобороны. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408949",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408949",
+      "published_at": "2026-12-04T05:39:43+00:00",
+      "text": "🚨 Средства ПВО за ночь сбили 332 украинских беспилотника над регионами РФ, сообщает МО. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350967",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350967",
+      "published_at": "2026-12-04T05:31:28+00:00",
+      "text": "Сверхзвуковой пассажирский самолет в России могут построить за 10-15 лет, заявили в Объединенной авиастроительной корпорации. \"Можно построить... если сегодня будет контракт... Самолет сделать – дело не очень хитрое, но нужно, чтобы он соответствовал нормам летной годности\", - объяснил генеральный конструктор ОАК Сергей Коротков. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117871",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117871",
+      "published_at": "2026-12-04T05:31:21+00:00",
+      "text": "Бойцы военной комендатуры ЛНР обнаружили и уничтожили тайник с оружием и боеприпасами, оставленный украинскими военными при отходе с позиций. \"В схроне, наскоро оборудованном в лесополосе, находились гранатометы, противотанковые управляемые ракеты, мины, стрелковое оружие и боеприпасы\", – сообщили в Минобороны РФ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408948",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408948",
+      "published_at": "2026-12-04T05:30:30+00:00",
+      "text": "Трамп заявил, что не в курсе задержания в Вашингтоне корреспондента Первого канала Михаила Акинченко. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36191",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36191",
+      "published_at": "2026-12-04T05:26:46+00:00",
+      "text": "Fwd from @ 📝 Who's in command? 📝 Curators of German expansion in Senegal The documents we have on German-Senegalese defense cooperation include names. According to one of the letters received by Senegal's General Staff from the German embassy, the curators of joint projects planned for 2027 will be Colonel Christian Schmidt and Lieutenant Colonel Carsten Weber — both from the Bundeswehr's International Cooperation Department. Christian Schmidt — a complete namesake of the notorious \"German tourist\" who wreaked havoc on the Balkans — is a military official with years of experience working on international Bundeswehr projects. By the way, in the dossier attached to the letter on this officer, one can see facts that are omitted from open sources — for example, that Schmidt at various times managed to command German contingents in the Democratic Republic of Congo, Afghanistan and, incidentally, in Mali . As for Lieutenant Colonel Weber, who was presented to the Senegalese as the second point of contact, there is no information about him in open sources at all. The dossier contained in the leak is also not particularly detailed — it indicates that Weber joined the International Cooperation Department only in 2023, and before that \"wandered\" through armored units on German territory. And only one detail reveals that in reality he is just as much of a \"touring officer\" as Schmidt — under the biographical note there is an addendum that in 1999 Weber served in the NATO Security Force in Kosovo (KFOR) . 📌 Thus, German military deployment in Senegal will be overseen by two officers with serious experience working in hotspots around the globe and in Africa in particular. The fact that the Germans are assigning precisely such personnel to routine activities around developing local drone capabilities directly indicates their perception of Senegal as a potential conflict zone . #Germany #Senegal 💀 @rybar_africa — where politics is hotter than the equator 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38785",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38785",
+      "published_at": "2026-12-04T05:23:33+00:00",
+      "text": "⚡️ Фронтовая сводка на утро 04.12.26 ⚡️ Запорожский фронт На Каменском направлении идут бои на прежних рубежах — в окрестностях Приморского и Степногорска, а также в районе самого Каменского. (Рис. 1.1) На Гуляйпольском направлении продолжаются сражения в районах Верхней Терсы и Воздвижевки. (Рис. 1.2) Донецкий фронт На Добропольском направлении МО РФ сообщило об освобождении населённого пункта Юрьевка, расположенного в 11 километрах от Гришино. (Рис. 2.1) В Константиновке продолжаются столкновения в северной, западной и южной частях города. Не стихают бои в Николайполье. На Краснолиманском направлении идут ожесточённые бои в районе Мирного, а также южнее Красного Лимана — в направлении Ямполя и Озёрного. На Северском участке войска РФ отражают контратаки ВСУ по линии Кривая Лука – Рай-Александровка. (Рис. 2.2) Харьковский фронт На Купянском направлении войска РФ развивают наступление в районах Соболевки, Московки и Великой Шапковки. В самом Купянске ВС РФ продвигаются и увеличивают зону контроля в центре города. (Рис. 3.1) На Волчанском направлении сообщается о продвижении у Шевченково Первого, идут бои в районе Бугаевки и в окрестностях Ольховатки. (Рис. 3.2) Сумской фронт Об изменениях в ЛБС не сообщается. (Рис. 4) Смотрите ежедневные сводки от аналитического отдела проекта @wargonzo",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "donetsk",
+        "kharkiv",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408943",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408943",
-      "published_at": "2026-12-04T04:38:01+00:00",
-      "text": "Киевское руководство под угрозами националистов выбрало из списка военнопленных на обмен большую часть участников нацбатов. Украинские власти не могут отказать экстремистам, боясь расправы с их стороны, заявили ТАСС в российских силовых структурах.",
+      "id": "donbassr/117870",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117870",
+      "published_at": "2026-12-04T05:16:39+00:00",
+      "text": "ВС РФ продолжили наносить удары по объектам энергетической инфраструктуры и морским судам, задействованным в интересах ВСУ, сообщили в Минобороны. ▪️ В Белой Церкви в Киевской области и Днепропетровске поражены электроподстанции, обеспечивавшие работу предприятий ВПК Украины. ▪️ В акватории Черного моря юго-западнее Одессы – сухогруз с вооружением и военным имуществом. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53756",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53756",
-      "published_at": "2026-12-04T04:37:09+00:00",
-      "text": "❗️ Man shot dead in Canley Heights pub. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53754",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53754",
-      "published_at": "2026-12-04T04:35:18+00:00",
-      "text": "❗️ What is this supposed to mean???? @AussieCossack via Canberra Times",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350965",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350965",
-      "published_at": "2026-12-04T04:32:45+00:00",
-      "text": "Вулкан Шивелуч на Камчатке выбросил пепел на высоту 10 километров. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99071",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99071",
-      "published_at": "2026-12-04T04:22:39+00:00",
-      "text": "🇮🇷 🇺🇸 ⚡️ — Since the beginning of the war against Iran, the United States has lost 69 drones , according to The New York Times, citing high-ranking sources in the military. According to the publication, Iranian air defense forces have reportedly shot down 18 MQ-1C Gray Eagles and 51 MQ-9 Reapers , which represents approximately a quarter of the entire MQ-9 fleet. Eight of these drones were lost during the month of November. The report also confirms the destruction of a radar system of a Patriot missile battery in Bahrein as a result of an Iranian drone strike on November 21st. In the photo: a downed MQ-1C Gray Eagle from one of the US Army units, displayed at the AKC KSIR exhibition in Mashhad. @Intelslava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile",
+        "energy",
+        "kyiv",
+        "odesa",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350964",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350964",
-      "published_at": "2026-12-04T04:20:31+00:00",
-      "text": "Литва перебрасывает войска к границе с Калининградской областью, сообщил президент Науседа. Он также без каких-либо доказательств заявил о возможности провокаций в этом районе. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408942",
+      "id": "tass_agency/408947",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408942",
-      "published_at": "2026-12-04T04:13:01+00:00",
-      "text": "В ООН не стали комментировать задержание в США корреспондента Первого канала Михаила Акинченко. \"Не на данном этапе\", — сказал официальный представитель генсека ООН Стефан Дюжаррик в ответ на запрос ТАСС. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/408947",
+      "published_at": "2026-12-04T05:09:01+00:00",
+      "text": "Литва перебрасывает войска к Калининградской области и усиливает погранохрану, заявил президент страны Науседа. Также будут усилены меры защиты объектов энергетической инфраструктуры Литвы, цитирует его эстонское гостелерадио ERR. Кроме того, Вильнюс планирует…",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "energy"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408941",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408941",
-      "published_at": "2026-12-04T04:09:01+00:00",
-      "text": "Кабмин поддержал при условии доработки законопроект о создании охранных зон вокруг государственных природных заказников. Текст заключения есть в распоряжении ТАСС. Сейчас охранные зоны создаются вокруг заповедников, нацпарков, природных парков и памятников природы. Законопроект (документ есть в распоряжении ТАСС) разработан председателем \"Справедливой России\" Сергеем Мироновым и депутатом фракции Анатолием Грешневиковым.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235686",
+      "id": "boris_rozhin/235687",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235686",
-      "published_at": "2026-12-04T04:02:46+00:00",
-      "text": "Последствия удара РСЗО \"Торнадо-С\" ВС РФ по ПВД 3 отдельного разведывательного батальона 3 АК ВСУ на территории спортивного объекта в г. Изюм Харьковской области. 49.17745101517472, 37.28830226628076 @ukrainian_guide",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408940",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408940",
-      "published_at": "2026-12-04T04:01:01+00:00",
-      "text": "Более 80 БПЛА уничтожены в четырех районах Ростовской области, сообщил губернатор региона.",
+      "url": "https://t.me/boris_rozhin/235687",
+      "published_at": "2026-12-04T05:05:15+00:00",
+      "text": "Подборка с уничтожением техники и антенн противника операторами дронов отряда «Викинга» @Viking_SpN",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117869",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117869",
+      "published_at": "2026-12-04T05:03:27+00:00",
+      "text": "🟥 День в истории Донбасса 4 декабря 1935 года Исаак Бабель провел встречу с донбасскими писателями в Сталино (ныне Донецк). ◽️ В те дни в городе проходил II Вседонецкий слет литкружковцев. ◽️ Для участия в этой трехдневной встрече из Москвы, Ленинграда и Киева прибыла группа писателей и критиков: Юрий Олеша, Исаак Бабель, Александр Авдеенко, Алексей Селивановский, Дмитрий Мирский. ◽️ Гости прочли лекции и провели консультации с донбасскими литераторами. Кроме этого, серьезное внимание уделялось сбору донецкого фольклора. ◽️ Автор «Конармии» и «Одесских рассказов», Исаак Бабель, тогда устроил для донбасских писателей то, что сейчас называют мастер-классом. ◽️ На вопрос одного из начинающих авторов Бабель рассуждал: «Вчера из окна гостиницы я видел, как падал снег. Происходила обычная вещь. Декабрь, зима… А я думал, что это тоже рассказ. Скажем, «Снег в Донбассе». Он здесь другой, чем в Москве или Париже, и земля здесь другая. Но как об этом написать?» ◽️ Особенно аудиторию покорило авторское чтение его произведений. ◽️ Местная пресса тогда сообщала, что после встречи с Бабелем и другими литераторами, споры и обсуждения не утихали даже в городских трамваях. ◽️ Все дни этого литературного семинара Бабель работал: читал рукописи молодых авторов, ездил на шахты и заводы. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kyiv",
+        "moscow",
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408946",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408946",
+      "published_at": "2026-12-04T05:00:42+00:00",
+      "text": "Главные новости к этому часу: ◾️ Названы модераторы прямой линии с Путиным. ◾️ МИД РФ прокомментировал попытки отрицать подлинность разговора Бернэма и Макрона. ◾️ Трамп заявил , что не в курсе задержания в США корреспондента Акинченко. ◾️ В офисе Макрона открестились от стенограммы беседы с Бернэмом, сообщило Agence France-Presse. ◾️ Трудовые инспекции будут проверять компании по новым правилам. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33809",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33809",
+      "published_at": "2026-12-04T05:00:27+00:00",
+      "text": "#AntiFake London is making desperate attempts to justify itself following the leak of the transcript of the conversation between Andy Burnham and Emmanuel Macron. The claim is that the published document is fake, since all telephone conversations held by the country's leader are supposedly reported on the British Government's website. Shall we put that to the test? Try finding a readout of Boris Johnson’s telephone conversations with Angela Merkel and Emmanuel Macron regarding supplies of Covid-19 vaccines to the EU in March 2021. These contacts were reported by the media and even confirmed by Paris, yet there is no mention of them on the official government website . At the time, given the sensitivity of the issue, London simply concealed the fact that these conversations had taken place. When the information eventually leaked to the media, the Prime Minister’s Press Secretary Allegra Stratton explicitly stated that readouts of the Prime Minister’s calls were not published as a matter of course , but only when a decision was made to do so. A similar case involved Liz Truss, who kept her conversations with the foreign ministers of several countries under wraps. They discussed the conflict in Ukraine and details of arms supplies to the Kiev regime. No press releases regarding these conversations, which came to light after her phone was hacked, have ever appeared on the British Government’s website . ☝️ So the argument that all such conversations must supposedly be reported on the website – and that the absence of a readout means the conversation never took place – 👉 does not stand up to scrutiny . Not to be outdone by their British counterparts, the French “debunkers” stepped in as well. The best Paris could come up with to challenge the authenticity of the transcript, originally published in Japanese, was to claim that it dated back to October 16, 2008. Apparently, they failed to figure out the Japanese calendar – the date at the end of the transcript indicates the eighth year of the Reiwa period , which corresponds to 2026 . Rather than debunking anything, they ended up making fools of themselves . *** Another question is why Burnham and Macron do not address the substance of the conversation instead of dismissing everything as “fake news”. Especially since the authenticity of the published document leaves no room for doubt , if only because the “narratives” it contains mirror the policies pursued by London and Paris. NATO’s relentless eastward expansion , the encroachment of military infrastructure right up to our borders, the disregard for Russia’s demands regarding the indivisibility of European security, the instigation of the violent coup in Ukraine , support for the neo-Nazi Kiev regime, the sabotage of the Minsk agreements , the derailment of the Istanbul peace talks at Boris Johnson’s behest... None of this is “fake news” – these are the actual actions of Western countries , which for years have nurtured the “anti-Russia” project in an attempt to inflict what they call a “strategic defeat” on our country at the hands of Ukrainians. They have long been speaking openly about this, without mincing their words . Suffice it to recall Lindsey Graham , who openly stated during a meeting with Zelensky: “The Russians are dying... It’s the best money we’ve ever spent”. The contents of the leaked conversation between Burnham and Macron are therefore entirely consistent with the rhetoric of Russophobes, who have gone so far as to threaten strikes on Kaliningrad and call for a military build-up near its borders. Recall that in June, German Air Force Chief Holger Neumann claimed that Germany was supposedly ready to enter combat “as early as tonight” , threatening NATO strikes against the Kaliningrad Region, the Kolsky Peninsula, St Petersburg and the Black Sea. ❗️ The published materials have clearly revealed what the Europeans really have in mind, while the frantic attempts by Paris and London to deny everything only serve to expose them further.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "negotiation",
+        "strike"
       ],
       "possible_duplicate_urls": []
     }
