@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-03T22",
-  "generated_at_utc": "2026-12-03T23:05:09.636198+00:00",
-  "window_start_utc": "2026-12-03T22:00:00+00:00",
-  "window_end_utc": "2026-12-03T23:00:00+00:00",
+  "hour_id": "2026-12-03T23",
+  "generated_at_utc": "2026-12-04T00:06:12.113751+00:00",
+  "window_start_utc": "2026-12-03T23:00:00+00:00",
+  "window_end_utc": "2026-12-04T00:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "bricsnews",
@@ -27,13 +27,13 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 6
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,35 +105,57 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 10,
+    "raw_posts": 14,
     "relevant_posts": 3,
-    "editorial_pool_posts": 10,
-    "retained_without_keyword_match": 7,
+    "editorial_pool_posts": 14,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 10,
-    "candidate_posts": 10
+    "deduplicated_posts": 14,
+    "candidate_posts": 14
   },
   "posts": [
     {
-      "id": "intelslava/99068",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99068",
-      "published_at": "2026-12-03T22:56:44+00:00",
-      "text": "🇮🇷 🇧🇭 🇺🇸 ⚡️ — According to The New York Times, Iran destroyed a Patriot air defense radar in Bahrain using a kamikaze drone on 21 November. @IntelSlava",
+      "id": "DDGeopolitics/200250",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200250",
+      "published_at": "2026-12-03T23:55:52+00:00",
+      "text": "🇱🇧 Hezbollah calls for a nationwide \"Friday of Popular Anger\" Hezbollah's Media Relations Department is calling on supporters to hold sit-ins outside mosques and in towns across Lebanon after Friday prayers. The statement says the protests are meant to condemn the \"political and judicial aggression\" against the Resistance and its people. It also rejects the decisions of an authority it says \"is run from embassies\" and targets its own people. The call comes after days of clashes between Hezbollah supporters and the army in Beirut. They began when Nawaf Salam's government referred the Dahr al-Baidar explosives case to the Judicial Council, a move Washington immediately welcomed. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/408922",
+      "id": "tass_agency/408928",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/408922",
-      "published_at": "2026-12-03T22:49:01+00:00",
+      "url": "https://t.me/tass_agency/408928",
+      "published_at": "2026-12-03T23:52:01+00:00",
+      "text": "Экс-подрядчику NASA грозит до 10 лет тюрьмы за кражу колеса от лунохода за $40 тыс., сообщила прокуратура по Южному округу американского штата Техас. 28-летний Кристофер Гарсия признал себя виновным в хищении. В июне 2025 года он выставил колесо на продажу в интернете, оценив его в $2 тыс.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200249",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200249",
+      "published_at": "2026-12-03T23:51:11+00:00",
+      "text": "🇱🇧 Lebanese soldiers beat a young Hezbollah supporter during the crackdown on protests in Beirut. The Lebanese Army is useless at defending its homeland, yet very effective at cracking down on its own people. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408927",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408927",
+      "published_at": "2026-12-03T23:39:01+00:00",
       "text": "США намерены привлекать Европу и НАТО к переговорам по урегулированию на Украине, сообщил Уиткофф.",
       "text_truncated": false,
       "related_urls": [],
@@ -143,81 +165,62 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78553",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78553",
-      "published_at": "2026-12-03T22:43:01+00:00",
-      "text": "Киев сильно изменился в последнее время. В вечернее время здесь почти всегда что-то горит... Подпишись в MAX @voenkorKotenok",
+      "id": "intelslava/99070",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99070",
+      "published_at": "2026-12-03T23:38:59+00:00",
+      "text": "🇱🇧 ❌ 🇱🇧 - Lebanon on the brink of internal crisis: Government moves against Hezbollah as protests erupt in Beirut ➡️ Major escalation between the Lebanese government and Hezbollah following a judicial move targeting the Iran-backed organisation, triggering protests, road blockades, and fears of instability. ➡️ Trigger: On December 1, the Cabinet referred 13 individuals accused of smuggling explosives for Hezbollah to the Judicial Council, a special court for major state-security cases with no ordinary appeal. ➡️ Background: On October 5, authorities intercepted ~780kg of explosives (C-4, TNT) on the Dahr Al-Baidar road east of Beirut. Hezbollah claimed ownership, stating it was for operations against Israeli forces in southern Lebanon. ➡️ Hezbollah’s response: Secretary-General Naim Qassem condemned the decision as treason, accusing Beirut of serving US and Israeli interests. Two Hezbollah-nominated ministers withdrew from the Cabinet session. The organisation demanded the return of seized explosives and release of detained members. ➡️ Protests: Hezbollah supporters blocked roads, burned tyres, and confronted security forces in Beirut on December 1–2. The Army reinforced deployments. One soldier was killed by a vehicle; authorities said the driver was fleeing an unrelated arrest warrant. ➡️ Significance: The conflict extends beyond the explosives case. President Joseph Aoun and PM Nawaf Salam seek to restore state authority and monopoly over weapons. In March 2026, the government banned Hezbollah’s military activities after it opened fire on Israel during the US-Israeli war against Iran. ➡️ Israeli factor: The June 2026 ceasefire failed to resolve the conflict. Israeli forces occupy parts of southern Lebanon. Hezbollah refuses to disarm while Israel is present, creating a deadlock: Beirut faces pressure to disarm, while Hezbollah argues disarmament under occupation leaves Lebanon vulnerable. ➡️ Regional implications: Washington supports the judicial move and the Lebanese Armed Forces. Iran seeks to preserve Hezbollah’s capabilities. Saudi Arabia and other regional actors favor stronger Lebanese state institutions and reduced Iranian influence. ⚠️ What comes next? ➡️ Immediate concern: Whether Hezbollah’s mobilisation leads to sustained nationwide unrest or armed confrontation. Dismantling its military infrastructure could trigger internal conflict; renewed Israeli escalation could further destabilise the country. ➡️ Lebanon faces a fundamental struggle over control of security and military decisions: the state or Hezbollah. With Israeli forces in the south and regional tensions high, consequences may extend beyond Beirut. @GeoPWatch",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78552",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78552",
-      "published_at": "2026-12-03T22:37:45+00:00",
-      "text": "Последствия пожара в здании ЦОД «МКМ-Телеком» в Вышгороде Киевской области после удара реактивных БпЛА «Герань». За два дня — прилетело 5 БпЛА. Сила советского спорта — массовости! Подпишись в MAX @voenkorKotenok",
+      "id": "rian_ru/350957",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350957",
+      "published_at": "2026-12-03T23:36:45+00:00",
+      "text": "Почему козье молоко полезнее коровьего, объяснил ученый. В козьем молоке кальция содержится примерно 143 миллиграмма на 100 миллилитров, в коровьем - 120. Он нужен для прочности костей и зубов, для нормальной работы мышц, нервов и свертывания крови. Также это молоко богато нужным сердцу калием, магнием, который требуется для мышц и нервов, фосфором, медью и марганцем, играющими роль в кроветворении и обмене веществ. В козьем молоке чуть меньше лактозы, чем в коровьем, поэтому люди с легкой лактазной недостаточностью переносят его лучше. В нем больше и белка бета-казеина, который в желудке образует рыхлый сгусток, что облегчает работу ЖКТ. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408926",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408926",
+      "published_at": "2026-12-03T23:36:01+00:00",
+      "text": "Приглашения на корпоративы, подтверждение премии, выбор подарка и согласование сметы с ивент-агентством стали уловками мошенников в \"новогодних\" атаках на российские организации, сообщили ТАСС в ИБ-компании UserGate. От таких рассылок страдают HR-отделы, административные отделы и бухгалтеры. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "kyiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78551",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78551",
-      "published_at": "2026-12-03T22:35:55+00:00",
-      "text": "Каких предупреждений ещё заслуживает Европа, если российский лидер обращается прямо к европейцам, давай понять: не хотим воевать с вами, но в случае агрессии ваших правителей свои интересы отстоим. «Мы решим свои стратегические задачи в ходе СВО, практика показала, что победить нас невозможно», - предупредил Путин. Его слова прямо обращены к европейцам: «Если посмотреть на процессы, происходящие в Европе, становится очевидным, что воевать с Россией народы Европы не хотят. Хочу, чтобы и нас услышали: и мы не хотим, мы не готовимся к какой бы то ни было войне с Европой». Пока ни один из лидеров ведущих государств ЕС не проявил адекватности в оценке предупреждений из Москвы. Ни один! Наоборот, свистопляска и бесконечный бенефис русофобских идей и прещений продолжаются. Дело действительно, идет к войне, которая выйдет за рамки украинского конфликта. Как и с чем тогда столкнутся тогда жители европейских стран, делегировавших права выступать от их имени политическим шизофреникам, может стать большой неожиданностью. Складывается ощущение, что России заранее отказано праве реального голоса на тех же гипотетических переговорах, которые так лихо принялись модерировать в европейских головах. Подождите, вы с чем идете к России, что предлагаете? Танковые бригады бундесвера (чуть не написал — вермахта), может, французский оккупационный легион? Что же в наше время в парижах считается конструктивом?.. Карикатуры на русского медведя? Вы серьезно об этом?.. Читать полностью — 👇 👇 👇 О чем говорить с еврошизой? Москва столкнулась с удивительно-злобным феноменом XXI века Сегодня.ру Подпишись в Мах @segodnia_ru",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408921",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408921",
-      "published_at": "2026-12-03T22:35:02+00:00",
-      "text": "Лидер Рабочей партии Британии Джордж Гэллоуэй заявил, что стенограмма разговора Бернэма и Макрона похожа на правду: \"Некоторые говорят, что расшифровка — фальшивка. Проблема в том, что она выглядит абсолютно правдоподобно. Она точно совпадает с тем, что англо…",
+      "id": "DDGeopolitics/200248",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200248",
+      "published_at": "2026-12-03T23:33:39+00:00",
+      "text": "🇺🇸 🇯🇴 Two U.S. soldiers died in a “non-tactical vehicle accident” at an American base in Jordan. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "MFARussia/33808",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33808",
-      "published_at": "2026-12-03T22:34:44+00:00",
-      "text": "Western elites continue to live in a colonial paradigm, they cannot fathom and cannot let rest the fact that Russia is home to 190+ peoples and nationalities. They are irritated to the bone that ensuring mutual respect among representatives of different ethnic groups, as well as promoting and preserving their languages, cultures, and traditional values, form the basis of Russia's state policy. They purposefully engage and involve dubious individuals in destructive activities and promoting anti-historical concepts in a futile attempt to break up interethnic harmony. 👉 To learn more of these activities watch RT's report 📹 © RT",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/408920",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/408920",
-      "published_at": "2026-12-03T22:09:35+00:00",
-      "text": "Следить по камерам за наличием тахографов в грузовиках и автобусах начнут в 2027 году, сообщили ТАСС в Ространснадзоре. Применять камеры начнут в Москве и еще в ряде регионов, уточнили в ведомстве. Ориентировочно пилотный проект стартует во Владивостоке в феврале. Тахограф регистрирует скорость передвижения автомобиля, его маршрут, время работы и отдыха водителя. Кроме того, устройство позволяет дистанционно отслеживать простои машины, несанкционированный расход топлива и отклонения от маршрута.",
+      "id": "AussieCossack/53752",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53752",
+      "published_at": "2026-12-03T23:29:47+00:00",
+      "text": "❗️ Prime minister Albanese again lashed out at Russian President Vladimir Putin telling the National Press club in Canberra that Russia must not win. Security agencies have warned that Moscow is deputising social media influencers to peddle propaganda in Australia and sowing chaos in Europe by spreading false stories, particularly on immigration. \"I am realistic about what weight Australia carries as a middle power, but every nation has a duty to speak up, to face this dictator and make him hear the truth,\" the prime minister said. Source : Canberra Times",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -226,29 +229,66 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235667",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235667",
-      "published_at": "2026-12-03T22:07:00+00:00",
-      "text": "центр обработки данных в населенном пункте Вышгород Киевской области, задействованный в интересах ВСУ;",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200246",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200246",
-      "published_at": "2026-12-03T22:00:46+00:00",
-      "text": "🇦🇺 🇺🇦 Another historic victory has been achieved in the inflamed minds of Ukrainians ! Ukrainian media are proudly celebrating the opening of the “first Ukrainian street library” in Melbourne, Australia. And what exactly is this magnificent cultural institution? A little wooden box tucked away in an inconspicuous corner, where people can leave a book and take another one in return. In most countries, it’s simply called a book-sharing box. But not in Ukraine! Here, it’s a cultural breakthrough, a victory for national identity and a major initiative to promote Ukrainian culture abroad. At this rate, the opening of a public bookshelf will probably be declared a UNESCO cultural achievement. 🔴 @DDGeopolitics",
+      "id": "tass_agency/408925",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408925",
+      "published_at": "2026-12-03T23:27:01+00:00",
+      "text": "Лидер КНДР Ким Чен Ын прибыл в Пекин, сообщает Xinhua.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408924",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408924",
+      "published_at": "2026-12-03T23:21:01+00:00",
+      "text": "USAID в 2023 году передало Украине более $16 млрд, что почти в два раза превышает совокупные расходы на следующие девять государств в первой десятке. Это следует из данных об американской международной помощи, с которыми ознакомился корреспондент ТАСС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99069",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99069",
+      "published_at": "2026-12-03T23:05:49+00:00",
+      "text": "🇺🇸 🇯🇴 ⚡️ — The Pentagon announced that two U.S. service members were killed in a vehicle-related accident in Jordan. Their identities have not yet been disclosed. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/408923",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/408923",
+      "published_at": "2026-12-03T23:05:01+00:00",
+      "text": "▶️ Женщина-медик причастна к пыткам российских военнопленных в 92-й отдельной десантно-штурмовой бригаде ВСУ, рассказал в беседе с ТАСС экс-солдат бригады Евгений Фомишин. Видео: Галина Зверева/Игорь Романенков/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235672",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235672",
+      "published_at": "2026-12-03T23:02:01+00:00",
+      "text": "Китай представил модернизированный танк VT-4B На выставку в Чжухае доставлен экспортный основной боевой танк VT-4B, получивший ряд улучшений. На машине установлен более мощный двигатель, повысивший динамику и скорость с дополнительными комплектами брони. На бортах корпуса появилась новая динамическая защита, усилены элементы решётчатой брони и противоминной защиты. На крыше башни смонтирован дистанционно управляемый боевой модуль с пушкой калибра 30 мм вместо 12,7-мм пулемета на VT-4A. Рядом размещены антенны станции РЭБ для подавления FPV-дронов. Круговой обзор обеспечивают панорамные камеры, дающие экипажу полную картину обстановки вокруг машины. В кормовой части башни сохранена пусковая установка для запуска возвращаемого дрона с вертикальным взлётом. Кроме того, танк способен вести стрельбу из основной 125-мм пушки барражирующим боеприпасом . После выстрела у дрона-камикадзе раскрываются крылья и включаются электродвигатели для совершения полета, разведки и нанесения удара по целям за пределами прямой видимости. @china3army",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
       "possible_duplicate_urls": []
     }
   ]
