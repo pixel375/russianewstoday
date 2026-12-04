@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-04T14",
-  "generated_at_utc": "2026-12-04T15:04:31.722884+00:00",
-  "window_start_utc": "2026-12-04T14:00:00+00:00",
-  "window_end_utc": "2026-12-04T15:00:00+00:00",
+  "hour_id": "2026-12-04T15",
+  "generated_at_utc": "2026-12-04T16:09:42.042763+00:00",
+  "window_start_utc": "2026-12-04T15:00:00+00:00",
+  "window_end_utc": "2026-12-04T16:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
-      "pages": 2,
-      "raw_count": 12
+      "pages": 1,
+      "raw_count": 6
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
@@ -27,13 +27,13 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 11
+      "raw_count": 6
     },
     {
       "handle": "rian_ru",
@@ -57,31 +57,31 @@
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "nab_ukraine",
@@ -93,7 +93,7 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "donbassr",
@@ -105,46 +105,125 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 45,
-    "relevant_posts": 18,
-    "editorial_pool_posts": 45,
-    "retained_without_keyword_match": 27,
+    "raw_posts": 33,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 33,
+    "retained_without_keyword_match": 29,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 45,
-    "candidate_posts": 45
+    "deduplicated_posts": 33,
+    "candidate_posts": 33
   },
   "posts": [
     {
-      "id": "DDGeopolitics/200320",
+      "id": "tass_agency/409054",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409054",
+      "published_at": "2026-12-04T15:59:51+00:00",
+      "text": "❗️ ВС РФ днем поразили сухогруз с грузами двойного назначения для ВСУ в акватории Черного моря, сообщает Минобороны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99090",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99090",
+      "published_at": "2026-12-04T15:56:23+00:00",
+      "text": "🇺🇸 🇪🇺 ⚡️ — Lockheed Martin is expanding the PAC-3 family with three variants: the combat-proven PAC-3 MSE, the cheaper PAC-3 ACE (less than half the MSE's cost), and the future PAC-3 Edge, designed to counter advanced missile threats, including hypersonic weapons. The company plans to increase annual MSE production from 600 to 2,000 missiles. The ACE's first flight and Edge's initial testing are expected in 2027, with Edge deliveries planned before 2031. Lockheed Martin is also expanding European maintenance capabilities, including plans for a regional PAC-3 repair center in Poland involving the US, Germany, the Netherlands, and Sweden. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409053",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409053",
+      "published_at": "2026-12-04T15:50:19+00:00",
+      "text": "IBSF продлила отстранение российских бобслеистов в соревнованиях среди двоек и четверок, сообщил президент Федерации бобслея России Анатолий Пегов. Также IBSF оставила в силе решение об участии российских спортсменов в турнирах по скелетону и монобобу в нейтральном…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350995",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350995",
+      "published_at": "2026-12-04T15:49:21+00:00",
+      "text": "Российских спортсменов допустили к командным дисциплинам бобслея - они выиграли арбитраж в апелляционном трибунале Международной федерации бобслея и скелетона, сообщил Дегтярев. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200328",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200320",
-      "published_at": "2026-12-04T14:59:25+00:00",
-      "text": "🇱🇧 Lebanese soldiers beat a young Hezbollah supporter during the crackdown on protests in Beirut. The Lebanese Army is useless at defending its homeland, yet very effective at cracking down on its own people. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200328",
+      "published_at": "2026-12-04T15:47:55+00:00",
+      "text": "🇱🇧 Scenes from Beirut's airport road a short while ago, on the \"Friday of Popular Anger.\" 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409046",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409046",
-      "published_at": "2026-12-04T14:58:19+00:00",
-      "text": "Послам Британии и Франции была выражена глубокая обеспокоенность России в связи с содержанием стенограммы разговора Макрона и Бернэма, заявили в МИД. РФ потребовала от послов Франции и Британии опровергнуть или подтвердить достоверность записи разговора Макрона…",
+      "id": "boris_rozhin/235751",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235751",
+      "published_at": "2026-12-04T15:47:01+00:00",
+      "text": "Правительство поддержало штрафы для охранников компаний и ведомств, пресекающих атаки дронов. Для охраны банков, ЦБ и Росинкаса предложили ввести штрафы. В июне 2026 года они получили право самостоятельно пресекать атаки беспилотников. Составлять протоколы о нарушениях предлагается поручить Росгвардии. Штрафовать предлагают за работу без ежегодной проверки на наркотические и психотропные вещества, профподготовки или проверки навыков обращения с оружием и спецсредствами, а также за отсутствие формы, удостоверения или жетона. Штрафы за эти нарушения могут составить от 5000 до 10 тыс. рублей для граждан, от 20 тыс. до 50 тыс. рублей для должностных лиц и от 40 тыс. до 100 тыс. рублей для организаций. @banksta - цинк Для борьбы с имитацией МОГов или халатной их организацией. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103010",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103010",
+      "published_at": "2026-12-04T15:45:13+00:00",
+      "text": "💬 OSINT — будущее разведки 💬 Но только при правильной реализации Два Майора подняли вопрос легализации OSINT -подразделений в российском правовом поле. Да, как оказалось, проблемы в этой тематике до сих пор есть. Подобные структуры сейчас становятся особенно популярными как в вооружённых силах, так и в частных предприятиях, где стараются не отставать от трендов и создавать собственные аналитические отделы. ▪️ В тех же Штатах частные разведывательные компании существуют уже давно, и они обладают широкими полномочиями и доступом к определённой развединформации, что расширяет их возможности. Но хотели бы добавить, что в России в условиях малой развитости этой сферы пока очень много нюансов в виде максимально сырых «аналитиков», которые слишком полагаются на ИИ. Сделал промпт в иишку и состряпал доклад на коленке. И это не шутка: во многих подразделениях сейчас только так и выстраивается работа, что логично бьёт по качеству представляемой информации. ❗️ Осинтеры и геоинтеры в наше время очень нужны, но только качественные и квалифицированные, которые могут отделить зерна от плевел и не будут просто выдавать нейрослоп за великий аналитический труд. А для того чтобы это хоть как-то контролировалось, их надо готовить и учить. Следовательно без государственного утверждения таких специальностей или же хотя законодательного урегулирования не обойтись. 🤙 Архангел Спецназа ! ❗️ 🤙 Если не грузит видео - смотрите у нас в MAX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409045",
+      "id": "voenkorKotenok/78583",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78583",
+      "published_at": "2026-12-04T15:41:03+00:00",
+      "text": "Мост, который ВКС РФ накрыли в Запорожской области, в той части, которая оккупирована украинскими нацистами. Кадры со стороны противника. Территориально это район Новониколаевки. От ЛБС по прямой — порядка 7 км. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409052",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409045",
-      "published_at": "2026-12-04T14:57:48+00:00",
-      "text": "❗️ Москва оставляет за собой право на ответные действия в случае продолжения эскалационной линии Лондоном и Парижем, заявили в МИД РФ.",
+      "url": "https://t.me/tass_agency/409052",
+      "published_at": "2026-12-04T15:41:01+00:00",
+      "text": "В Московском регионе из-за тумана и изморози объявили желтый уровень опасности, сообщили ТАСС в Гидрометцентре. Ночью в Москве ожидается небольшой снег при температуре от минус 10 до минус 8 градусов. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -153,529 +232,63 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53765",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53765",
-      "published_at": "2026-12-04T14:57:36+00:00",
-      "text": "The Embassy took note of the remarks made by Prime Minister of Australia Anthony Albanese in his address at the C.E.W. Bean Foundation Dinner, honouring the work of war correspondents, on 3 December 2026. The speech in its large part was built around deeply anti-Russian narratives and unsubstantiated accusations against our country, reproducing the propaganda claims of the neo-Nazi Kiev regime , whose declared policy has for years been aimed at eradicating everything Russian – the Russian language, culture, identity and historical heritage. By the time Russia launched its special military operation in February 2022, Ukrainian attacks had already claimed the lives of more than 8,300 civilians in the Donetsk and Lugansk regions and injured over 24,000 others. Wasn’t it the duty of a middle power to face the “democratic” Ukrainian leaders of the time and make them hear the truth, tell them to immediately end the war? Conspicuously absent from the Prime Minister’s account were the facts that provide the essential context for understanding the origins of the conflict . Russia is fighting for its national security, against the neo-Nazi regime and its West-supported military machine, which chooses to launch its air defence missiles over residential areas of Kiev, leading to civilian casualties. The speech overlooked the numerous documented cases of human rights violations by the Kiev authorities , as well as the war crimes committed by Ukrainian armed formations . No mention was made of the existence of “ secret prisons ” operated by the Ukrainian security services, where Russian prisoners of war are subjected to torture, humiliation, and physical and psychological abuse, or the persecution and murders by Ukrainian militants of dozens of Russian and international journalists simply because they sought to report the truth. Don’t their lives and professional commitment deserve the same recognition that the Prime Minister so readily extended to journalists covering the Ukrainian side of the conflict? There was also no reference to the atrocities committed by Ukrainian militants during their incursion into Russia’s Kursk Region , including accounts from local residents of murders, rape, brutal beatings and other acts of violence against civilians. It is worth noting that Australian journalists illegally entered the area alongside Ukrainian invaders, yet chose to turn a blind eye to the horrific actions against the local population. Most telling was Mr Albanese’s invoking the case of Bucha , ignoring the substantial evidence of the falsification of events there and the staged performances orchestrated by the Ukrainian regime to advance its anti-Russian propaganda campaign. The concerns expressed by European leaders regarding Russia were also mentioned. This appears totally groundless in light of the recently surfaced recording of a conversation between French President Emmanuel Macron and the British Prime Minister Andy Burnham, which confirms that those European leaders have no genuine intention of bringing the conflict to an end . Considering the anti-Russian context of the speech, its transition from the Ukrainian conflict to references to Hitler is deeply disturbing. Historical analogies of this nature are profoundly inappropriate, insulting and unacceptable to Russia. Our country paid an immeasurable price for the defeat of Nazism . Meanwhile, it is being glorified and spread in Ukraine today . Ultimately, one cannot escape the impression that the Prime Minister’s speechwriters have confused the countries they were writing about . Much of what Mr Albanese attributed to Russia bears a striking resemblance to the actions of the Kiev regime and its Western handlers. ❗️ Let us be clear: as President of Russia Vladimir Putin has pointed out, it wasn’t us who started the war . We are simply trying to bring it to an end.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "kursk",
-        "kyiv",
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350992",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350992",
-      "published_at": "2026-12-04T14:56:54+00:00",
-      "text": "❗️ Послов Франции и Британии вызвали в МИД России после появления стенограммы беседы Макрона и Бернема, сообщила Мария Захарова РИА Новости. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409044",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409044",
-      "published_at": "2026-12-04T14:56:27+00:00",
-      "text": "▶️ Посол Франции Николя де Ривьер назвал профессиональным состоявшийся в МИД РФ разговор. Он, как и ранее Найджел Кейси, стал отвергать подлинность стенограммы. Также посол выступил с утверждением, что Европа хочет участвовать в переговорах по украинскому…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200319",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200319",
-      "published_at": "2026-12-04T14:55:51+00:00",
-      "text": "🇵🇱 🇷🇺 Polish MiG-29s from Malbork escorted a Russian Il-20M reconnaissance aircraft over international waters of the Baltic Sea on December 1, about 50 km north of Ustka, and again on December 2, about 40 km north of Łeba. Poland's Defense Ministry says the plane was spotted again today. Warsaw complains the Il-20 flew without a transponder or flight plan, but admits it never entered Polish airspace. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200318",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200318",
-      "published_at": "2026-12-04T14:53:44+00:00",
-      "text": "🇱🇧 No.1 enemy of Tom Barrack's Lebanese Army. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200317",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200317",
-      "published_at": "2026-12-04T14:49:13+00:00",
-      "text": "🇸🇾 🇸🇦 🇾🇪 Head of Jolani's navy killed at Saudi naval base Four senior Syrian officers were killed at a Saudi naval base on Thursday, among them Syria's navy commander, Brigadier General Mohammed al-Saud. Seven others were wounded. According to Sham TV, the…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409043",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409043",
-      "published_at": "2026-12-04T14:49:01+00:00",
-      "text": "Трамп уверен, что Россия и Китай будут представлены на саммите G20 во Флориде. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200312",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200312",
-      "published_at": "2026-12-04T14:46:05+00:00",
-      "text": "🇱🇧 Protests are under way in cities across Lebanon on the \"Friday of Popular Anger.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235744",
+      "id": "boris_rozhin/235750",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235744",
-      "published_at": "2026-12-04T14:45:10+00:00",
-      "text": "«Би-би-си» в системе USAID В файлах USAID* нашлось ещё одно британское имя: BBC Media Action . Эта « благотворительная » структура связана с телеканалом « Би-би-си ». В документах , касающихся Ливии, она названа одним из двух исполнителей проекта по «информационной устойчивости и целостности ». Вторым исполнителем указана Инициатива по верховенству права Американской ассоциации юристов ( ABA ROLI ). Оба работали по субгрантам, которые выдавала программа LELSA ( инициатива USAID в Ливии ). 🔻 Что делала BBC Media Action? ▪️ С июня 2022 года организация получала от LELSA поддержку на создание фейсбук**- страницы «Аль-Куль» для ливийской аудитории. Согласно документам, страница охватывает около пятой части ливийцев, пользующихся интернетом, а контент на ней « точный, беспристрастный и сбалансированный ». ▪️ На странице выкладывают материалы по гражданскому образованию, вовлечению избирателей и по выборам. Через неё распространяют проверки фактов и материалы по медиаграмотности, а также тексты о занятости, миграции, правах человека и социальной сплочённости. ▪️ Кроме того, BBC Media Action проводит исследование, которое показывает, как ливийские пользователи соцсетей взаимодействуют с информацией в интернете. В центре внимания то, как распространяется «дезинформация» , почему одни люди уязвимее других и как граждане отличают ложное и вводящее в заблуждение. Тот же документ описывает и работу ABA ROLI , которая занимается исследованием информационной среды, подготовкой стандартов для медиасектора и правовой базы борьбы с «дезинформацией», а также поддерживает платформу проверки фактов «Тахра». По словам авторов, вместе с правозащитниками команда «Тахры» добилась удаления множества постов в социальных сетях. Картина получается показательной. Деньги американского агентства идут на фейсбук**-страницу под британским брендом, которая освещает выборы и социальные темы. Рядом действует проект, представители которого сами хвалятся удалением постов в соцсетях. В таких условиях ответ на вопрос о том, кто решает, что такое « точный и сбалансированный» контент в чужой стране, очевиден. @rybar",
+      "url": "https://t.me/boris_rozhin/235750",
+      "published_at": "2026-12-04T15:35:08+00:00",
+      "text": "«В случае продолжения британской и французской сторонами проводимой в настоящее время эскалационной линии российская сторона оставляет за собой право на ответные действия, которые сочтет необходимыми в складывающихся условиях» (с) МИД РФ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409042",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409042",
-      "published_at": "2026-12-04T14:43:02+00:00",
-      "text": "❗️ Россия готова применить все средства для обороны Крыма и Калининграда, заявила Матвиенко, отвечая на вопрос ТАСС.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200311",
+      "id": "DDGeopolitics/200326",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200311",
-      "published_at": "2026-12-04T14:40:36+00:00",
-      "text": "🇺🇸 Congress passes a new Epstein files bill, and Trump points the finger at the Democrats The House passed the Epstein Files Transparency Act II 419-4, and the Senate passed it unanimously the next day. It would let Epstein's victims, state attorneys general and members of Congress sue the Justice Department to force out the files it is still holding back. That's roughly half of the six million pages. Asked whether he'd veto it, Trump said it \"has nothing to do with me\" and that he's \"not involved with Epstein in any way, shape or form.\" Then he started naming names. \"I don't want to involve Bill Clinton. I like Bill Clinton, believe it or not... But he was in there many, many times.\" He added that they \"found a lot on Democrats like Reid Hoffman,\" and that \"it's a Democrat problem, not a Republican problem.\" If the files are full of Democrats, it's hard to see why Trump's own Justice Department is still sitting on three million pages and why it took a 419-4 vote to pry them loose. The man who promised to release everything now needs Congress to sue his government to make it happen. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200326",
+      "published_at": "2026-12-04T15:35:02+00:00",
+      "text": "🇪🇺 EU-funded \"disinformation\" busters can't read a date EUvsDisinfo, the EU's official anti-disinformation account, has now posted twice mocking the allegedly leaked Macron–Burnham transcript for being dated \"October 16, 2008.\" The original transcript is in Japanese and dated 令和8年10月16日. Japan counts years by imperial era, and the Reiwa era began in 2019, so Reiwa 8 is 2026. An English translation turned \"year 8\" into 2008, and EUvsDisinfo ran with the typo without ever looking at the original document they were \"debunking.\" EUvsDisinfo is run by the East StratCom Task Force of the European External Action Service, the EU's diplomatic service, which is headed by Kaja Kallas. Donald Tusk and Federica Mogherini set it up in 2015, and member states funded it voluntarily until 2018, when it got its own line in the EU budget. The EEAS's anti-disinformation budget has grown every year since, from €1.1 million in 2018 to €11.1 million in 2021 and €14.6 million in 2023. In 2018, three Dutch media outlets sued the EU for libel after the task force wrongly branded them as Kremlin disinformation. The Dutch parliament voted to cut its funding, and the task force quietly deleted the articles. Today its bio says \"Not official EU position,\" so the EU pays for it, staffs it with its own diplomats, and takes no responsibility for what it posts. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78570",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78570",
-      "published_at": "2026-12-04T14:38:33+00:00",
-      "text": "\"Карта Русского\" - для создания грамотной программы репатриации этнически русских из-за рубежа в Россию, отделив их от потока мигрантов не коренной национальности, можно не выдумывать велосипед, а взять лучшие мировые практики. На карточках к посту я собрал вам примеры лучших программ репатриации соотечественников со всего мира. Там описано, по какому принципу определяют национальность репатрианта и что дает ему участие в программе репатриации. Подписаться MAX TIKTOK TG ДЗЕН VK ☺",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409041",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409041",
-      "published_at": "2026-12-04T14:38:05+00:00",
-      "text": "Минюст РФ расширил список иноагентов . В него попали: ▪️ президент фонда \"Свободная Россия\"* Наталия Арно; ▪️ активистка Наталья Ригвава; ▪️ публицист Андрей Прошаков; ▪️ политический проект \"Бок о бок\". * Признан в РФ нежелательным ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99089",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99089",
-      "published_at": "2026-12-04T14:36:04+00:00",
-      "text": "🇺🇸 🇷🇺 🇨🇳 ⚡️ — U.S. President Donald Trump said that Russian President Vladimir Putin and Chinese President Xi Jinping are unlikely to attend the G20 summit in Miami on December 14–15, but both countries will send high-level delegations. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200307",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200307",
-      "published_at": "2026-12-04T14:36:04+00:00",
-      "text": "🇱🇧 Tom Barrack's army was out in Lebanon again today, doing the only thing it's good at, harassing its own people. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235743",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235743",
-      "published_at": "2026-12-04T14:35:07+00:00",
-      "text": "Стык Запорожской и Днепропетровской области . Наши воины вернули под контроль ряд нп., таких как Заречное, Песчаное, Герасимовка. Продолжаются атаки на нп. Андреевка .",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/30929",
+      "id": "mod_russia_en/30930",
       "channel": "mod_russia_en",
       "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/30929",
-      "published_at": "2026-12-04T14:35:01+00:00",
-      "text": "In warm and friendly atmosphere 🤝 Deputy Minister of Defence of the Russian Federation Vasily Osmakov met Ambassador Extraordinary and Plenipotentiary of the Republic of the Philippines to the Russian Federation Igor Bailen. ▫️ The sides discussed the state and prospects of Philippines-Russia relations, with a focus on topical issues of bilateral military cooperation of mutual interest. 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409040",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409040",
-      "published_at": "2026-12-04T14:33:01+00:00",
-      "text": "❗️ Траур объявлен 5, 6 и 7 декабря в Скадовском округе Херсонской области из-за удара ВСУ по гостинице, сообщают власти.",
+      "url": "https://t.me/mod_russia_en/30930",
+      "published_at": "2026-12-04T15:33:21+00:00",
+      "text": "Striking power of Proryv 💥 The Vostok Group's T-90M tank crews delivered a series of strikes against the AFU's positions in Zaporozhye region. 🔹 Russian Defence Ministry",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38799",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38799",
-      "published_at": "2026-12-04T14:32:31+00:00",
-      "text": "Нигерийские флэшбэки: Что общего у Новороссии с Африкой Во время перемещений дорогами Новороссии и Донбасса меня периодически посещают, как я впоследствии это назвал, «нигерийские флэшбэки». Обрывки поблекших воспоминаний о давних путешествиях на небольшом «пароходике» по великой реке Нигер, в центр Африканского континента.И раз уж мне выпало быть носителем столь экзотического вида дежавю, стоит рассказать о нём подробнее. На первый взгляд, между Нигерией и Новороссией нет ничего общего, но для меня это не совсем так... 👉🏻 Читать полностью на ДЗЕН Моряк запаса, специально для проекта @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/350991",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350991",
-      "published_at": "2026-12-04T14:32:07+00:00",
-      "text": "Жителям Украины предложили самим выполнять функции ПВО. С инициативой выступил экс-замглавы генштаба ВСУ Романенко. Очевидно, что государство не справляется с таким валом ударов с воздуха, поэтому к обороне должны приобщаться сами граждане Романенко уверен, что людям придется устанавливать системы ПВО на крышах домов, а власти должны предоставить вооружение и обеспечить обучение. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117896",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117896",
-      "published_at": "2026-12-04T14:31:49+00:00",
-      "text": "За счет средств бюджета ЛНР отремонтируют бесхозяйное жилье для детей-сирот и тех, кто остался без попечения родителей, – сообщили в правительстве региона. Там уточнили, что такое жилье, перешедшее в госсобственность республики, можно будет включать в специализированный жилищный фонд для указанных категорий. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99088",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99088",
-      "published_at": "2026-12-04T14:28:02+00:00",
-      "text": "🇯🇵 🇷🇺 ⚡️ — Japan’s Joint Staff reported that a Russian naval helicopter flew near the Senkaku Islands on December 4. According to the statement, the helicopter took off from the Russian Navy’s Steregushchiy-class frigate Geroy Rossiyskoy Federatsii Aldar Tsydenzhapov (hull number 339, Hero of the Russian Federation Aldar Tsydenzhapov) and flew through the contiguous zone between Kuba Island and Taisho Island. In response, fighter jets from the Japan Air Self-Defense Force’s Southwestern Air Defense Force were scrambled. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409039",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409039",
-      "published_at": "2026-12-04T14:26:54+00:00",
-      "text": "Посол Франции после вызова в МИД РФ заявил, что Европа хочет участвовать в переговорах по Украине. Он также назвал профессиональным состоявшийся в дипведомстве разговор.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200306",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200306",
-      "published_at": "2026-12-04T14:26:35+00:00",
-      "text": "🇩🇪 🇪🇺 🇺🇦 Berlin wants to make sure that even voters can't stop the money going to Kiev Friedrich Merz's government, one of the most unpopular in Germany and Europe, has a new idea. Germany wants to lock in long-term funding for Ukraine in the EU's 2028–2034 budget, tens of billions of euros a year on top of the €100 billion already set aside. It also wants to scrap the unanimity rule for releasing that money, so a single country can no longer block it. The target is obvious. Marine Le Pen has said that if she wins next year's presidential election, France will stop funding Ukraine because of its debt. So Berlin is trying to rig the rules now, before French voters get a say. At a meeting of EU ambassadors on Wednesday, Italy objected to funding Ukraine without limits on time or money and to dropping unanimity, according to a document seen by Euronews. Slovakia, Hungary, the Czech Republic and Bulgaria backed Rome. The Netherlands, the Nordic countries and the European Commission support Berlin, and Spain, Poland and the Baltics are expected to join them. Merz can't win over his own voters, so he's trying to make sure no other European government can say no either. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235742",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235742",
-      "published_at": "2026-12-04T14:25:05+00:00",
-      "text": "Иран сообщил, что еще 3 танкера за прошедшую ночь поражены в Ормузском проливе. В среднем в сутки атакует и подрывается на минах 2-3 танкера. Цена на страховку продолжают расти. Попытки проскочить продолжаются.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38797",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38797",
-      "published_at": "2026-12-04T14:23:02+00:00",
-      "text": "Дорогие друзья! Рады сообщить, что Центром АСТ изданы две новые книги — «Война на море в XXI в.» и «Воюющее царство» . «Война на море в XXI в.» — книга посвящена современным тенденциям развития военно-морских сил и изменениям характера войны на море в XXI веке. На основе анализа данных показано, как цифровые технологии, беспилотники, кибероперации и новое ракетное оружие меняют (и могут менять в дальнейшем) облик морских битв. «Воюющее царство: военные победы России XVI–XVII веков» — книга ведущих исследователей военной истории России о десяти крупнейших победах русской армии в войнах XVI–XVII в. за становление Российского государства. На примерах сражений с Польшей и Литвой, Крымским ханством, Швецией и Османской империей авторы показывают, как менялись военное дело, стратегия и тактика русских полководцев. Книга богата иллюстрирована, в том числе схемами военных кампаний и боёв. Издания уже доступны для предзаказа. До конца 2026 г. на них действует скидка 50 % : «Война на море в XXI в.» стоит 2 000 руб. (с 2027 г. — 4 000 руб.). «Воюющее царство» стоит 3 000 руб. (с 2027 г. — 6 000 руб.). Оформить предзаказ можно в нашем интернет-магазине cast-store.ru . Отправка предзаказанных книг начнётся 12 января 2027 г .",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19975",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19975",
-      "published_at": "2026-12-04T14:18:44+00:00",
-      "text": "JUST IN: 🇮🇷 🇺🇸 Iran says it is ready for talks with the United States. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200305",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200305",
-      "published_at": "2026-12-04T14:14:33+00:00",
-      "text": "🇺🇸 ✈️ 🇵🇱 A US military transport aircraft flying from Ramstein Air Base reportedly declared an emergency while in Polish airspace before changing course and heading back, according to media reports. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200304",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200304",
-      "published_at": "2026-12-04T14:13:13+00:00",
-      "text": "🇷🇺 🇺🇦 A Ukrainian DARTS-2 suicide drone became lodged in the rear seat of a passenger car in Russia’s Rostov Region but failed to detonate. Incredible luck saved the life of a civilian in what could have been a deadly incident. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409038",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409038",
-      "published_at": "2026-12-04T14:12:02+00:00",
-      "text": "🚨 Четыре человека, в том числе ребенок, пострадали при атаке ВСУ на Курск, сообщил Хинштейн. Фото: Официальный канал губернатора Курской области Хинштейна в \"Максе\" ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kursk",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200301",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200301",
-      "published_at": "2026-12-04T14:11:21+00:00",
-      "text": "🇮🇹 Police charge students protesting rearmament in Florence Police charged a student march in central Florence on Friday as protesters tried to reach Piazza della Signoria. At least one protester was detained. The march was part of a national strike day. It was organized by Self-Organized Students of Florence (SAF) and collectives from the city's schools, and it was aimed at rising living costs and Italy's spending on rearmament. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200300",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200300",
-      "published_at": "2026-12-04T14:08:26+00:00",
-      "text": "🇷🇺 🇫🇷 The French Ambassador to Russia called the transcript of the conversation between Macron and Burnham regarding the Russian Federation a fake. “The French government is absolutely certain that this is a fake,” stated Nicolas de Rivière. He also described the conversation that took place at the diplomatic mission as professional and stated that Europe wants to participate in the negotiations on Ukraine. The transcript of the conversation between the French president and the British prime minister appeared on the internet on December 2. They discussed dragging out the negotiations and the intention to prolong the conflict in Ukraine until 2029. In addition, the seizure of Kaliningrad and Crimea, as well as depriving Russia of access to the Mediterranean Sea, were discussed. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/102993",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/102993",
-      "published_at": "2026-12-04T14:04:17+00:00",
-      "text": "Дружковское направление Гвардейцы 33-го мотострелкового полка вновь делятся кадрами боевой работы операторов БПЛА. Примечателен первый эпизод ролика. Ранее мы неоднократно встречали в сети кадры со стороны противника, на которых наши военнослужащие замирали на месте, рассчитывая остаться незамеченными оператором FPV-дрона. ✨ На представленных кадрах военнослужащий ВСУ поступил аналогичным образом: присел и замер среди растительности, рассчитывая слиться с окружающей местностью. Однако запись велась с FPV-дрона, оснащённого тепловизионной камерой, на которой фигура военнослужащего оставалась отчётливо различимой. ⭐️ Приглашаем наших читателей поделиться в комментариях своим мнением о том, как в данной ситуации можно было бы повысить шансы на выживание и грамотно противодействовать FPV-дрону. Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409037",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409037",
-      "published_at": "2026-12-04T14:04:00+00:00",
-      "text": "✈ Военно-транспортный самолет США, летевший с авиабазы Рамштайн, подал сигнал тревоги на борту в воздушном пространстве Польши. После этого он взял курс обратно, сообщил ТАСС источник в авиадиспетчерских службах.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99087",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99087",
-      "published_at": "2026-12-04T14:03:29+00:00",
-      "text": "🇵🇱 🇷🇺 ⚡️ — The Polish Air Force escorted a Russian Il-20M surveillance aircraft operating in the airspace over the Baltic Sea. Poland's Ministry of Defence stated that the Il-20 was detected on December 1, 2 and 4. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235741",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235741",
-      "published_at": "2026-12-04T14:03:01+00:00",
-      "text": "Из-за обстрелов энергообъектов без света осталась часть потребителей в Днепропетровской, Запорожской, Сумской и Харьковской областях, — УкроМинэнерго Наиболее сложная ситуация — в Днепропетровске, Днепропетровском и Запорожском регионах. Из-за повреждения оборудования в Днепропетровской области также действуют сетевые ограничения. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kharkiv",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/33816",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33816",
-      "published_at": "2026-12-04T14:02:34+00:00",
-      "text": "#KievRegimeCrimes ⚡️ Ambassador-at-Large of the Russian Ministry of Foreign Affairs Rodion Miroshnik : On December 4, Ukrainian militants carried out a large-scale attack on a hotel sheltering refugees in the Kherson Region . ▪️ Four people were killed and eight were injured, including a one-year-old child. According to local authorities , Ukrainian forces struck the Black Sea Hotel in Skadovsk during the night. Most of those staying there had been evacuated from Alyoshki and Golaya Pristan. Two people with moderately serious injuries were taken to hospital in Skadovsk. Rescue workers are clearing the rubble as they search for the bodies of those killed and for anyone who may still be alive. Ukrainian drones have repeatedly attacked rescue workers and EMERCOM crews , hampering the evacuation. Investigators are gathering evidence and taking statements from victims. ☝️ The attack bears the same “Ukrainian hallmarks” we saw in the strikes on a hotel in Khorly in the Kherson Region and a sanatorium in Kirillovka in the neighbouring Zaporozhye Region. The strikes came at night as people slept peacefully in their rooms. There was no indication that the site was a military facility. What makes this attack particularly cynical is that it deliberately targeted a temporary shelter for people who had already been evacuated to escape Ukrainian strikes . The Russian Foreign Ministry is closely monitoring the situation . Once the evidence has been gathered and verified, it will be passed to Russia’s representatives at major international organisations so they can confront Kiev with the evidence of its actions and draw international attention to the crimes the Kiev regime is committing with the backing of its European sponsors. 📹 © Tavria TV",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv",
         "strike",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/350990",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/350990",
-      "published_at": "2026-12-04T14:02:16+00:00",
-      "text": "Россия и Китай будут представлены на саммите G20 в Майами, заявил Трамп. При этом он не ожидает, что Путин приедет на мероприятие. \"Не думаю. Я считаю, что он будет представлен высокопоставленным лицом\", - ответил Трамп на вопрос, приедет ли российский лидер. Сам Путин ранее отмечал, что решение о своей поездке в Майами он будет принимать исходя из ситуации в России. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "dva_majors/103000",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103000",
+      "published_at": "2026-12-04T15:31:03+00:00",
+      "text": "Рубрика «Будни солдата». Разбавим ленту фронтовыми котиками! — Фронтовики, можете присылать нам фотографии/видео вашего быта: @media_front_bot , и мы их опубликуем (и отредактируем). Два майора ✨ Два майора в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "sap_gov_ua/4613",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4613",
-      "published_at": "2026-12-04T14:02:07+00:00",
-      "text": "➡️ День 4 антикорупційного адвент-календаря. Справа екскерівника Офісу Президента У травні підозру у легалізації понад 556 млн грн отримали колишній керівник Офісу Президента та ще шість осіб. Значна частина цих коштів була отримана за рахунок схем, реалізованих злочинною організацією у справі «Мідас». Відмивали гроші через будівництво елітного котеджного містечка у селищі Козин на Київщині. Проєкт «Династія» передбачав зведення чотирьох приватних маєтків із господарськими спорудами та окремої резиденції загального користування. ➡ ️Більше про справу 🎬 Відео #адвенткалендар #результати",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117895",
+      "id": "donbassr/117898",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117895",
-      "published_at": "2026-12-04T14:02:01+00:00",
-      "text": "С армянским колоритом: в художественном музее «Арт-Донбасс» открылась выставка донецкой художницы Лилии Агабекян. Вместе с мужем, художником Меликом Агабекяном, она переехала в Донецк из Армении в 1989 году после Спитакского землетрясения. Работы обеих мастеров находятся в музеях и частных коллекциях России, Украины, Армении, Израиля, Италии, США и других стран. Как отметила директор музея Елена Гусакова, эта персональная выставка – самая большая. На ней представлено 145 работ. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117898",
+      "published_at": "2026-12-04T15:30:01+00:00",
+      "text": "В столице ДНР состоялось награждение в ежегодном городском конкурсе «Трудовая доблесть Донецка‑2026». В числе награжденных – представители самых разных профессий: педагоги, деятели культуры и искусства, водители общественного транспорта, военнослужащие, предприниматели. « Их добросовестный труд делает город комфортнее и привлекательнее для жизни. Именно в этом многообразии профессий и кроется сила города – в ежедневной, порой незаметной, но очень важной работе каждого », – отметил глава Донецка Алексей Кулемзин. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -684,31 +297,241 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36205",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36205",
-      "published_at": "2026-12-04T14:00:12+00:00",
-      "text": "• Fwd from @ 📝 Armenian USAID Training Ground 📝 Pashinyan's protection after a lost war In files by Elon Musk about USAID activities, there was a place for Armenia, which turned out to be one of the priority directions. In the report Democratic Openings Country List from January 2023, Armenia is named a country of \"democratic breakthrough\" after the \"Velvet Revolution\" of 2018 and Nikol Pashinyan's rise to power. It is noted that the new leadership has insufficient experience, and the 2020 defeat by Azerbaijan they call \"humiliating\": public trust in the authorities plummeted sharply, and the invasions of 2021-2022 discredited it even further. But the main problem for USAID was not Armenia's weakening and Azerbaijani aggression, but the strengthening of pro-Russian forces against the backdrop of Pashinyan's military defeat, which becomes the justification for financing the country. ➡️ This agenda is promoted in a review by the British NGO Global Disinformation Index (GDI), which worked in tandem with USAID to influence local media. In 2022, Armenia is named a priority country in the \"Middle East and Eurasia\" region. And the escalation in Karabakh is considered a problem only in light of the possible spread of \"undesirable\" narratives in Russia. 🔻 Fighting unwanted media and traces of Pentagon employees: ▪️ On June 10, 2022, a person whose name is hidden in the release, writes to the heads of British GDI Danny Rogers and Claire Melford introducing Johnny Walsh, deputy assistant administrator of the bureau for democracy, human rights and governance at USAID (DRG), whose \"team is building a portfolio to counter disinformation.\" Walsh adds to the correspondence Vera Zakem — senior advisor on technology and democracy and head of the bureau for information manipulation (MDM). Then, he passes to GDI a list of \"countries of democratic openings that need help before they roll back.\" ▪️ GDI prepared a concept note on \"three countries of interest to USAID: Moldova, Zambia and Armenia\". ⚡️ Ratings of unwanted publications were transmitted secretly to USAID, then a defund, downrank, deplatform strategy was applied to them — cutting off advertising, lowering in search engines, blocking through Meta* and Google.",
+      "id": "DDGeopolitics/200325",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200325",
+      "published_at": "2026-12-04T15:29:02+00:00",
+      "text": "LIVESTREAM ALERT: Join Danny Haiphong at LIVE 12pm eastern 6pm CET TODAY December 4th w/ Col . Lawrence Wilkerson and Patrick Henningsen! Europe has exposed itself for planning future attacks on Russia's Kaliningrad region that cross Putin's nuclear red line. Col. Lawrence Wilkerson and Patrick Henningsen discuss what NATO ramping up against Russia really means for the geopolitical landscape. Plus, Iran takes another step in its campaign to break the blockade and much more is discussed in this must watch show. Watch here: https://www.youtube.com/watch?v=uuDiFfuF5iY",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19976",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19976",
+      "published_at": "2026-12-04T15:25:50+00:00",
+      "text": "JUST IN: 🇩🇪 🇮🇱 Germany expected to approve over $1,000,000,000 in weapons exports to Israel by the end of 2026. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409036",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409036",
-      "published_at": "2026-12-04T14:00:00+00:00",
-      "text": "Главные новости к этому часу: ▪ Посол Франции покинул МИД РФ спустя 35 минут. ▪ С учетом содержания разговора Макрона и Бернэма проблематично говорить о целесообразности участия европейцев в переговорах, заявил ТАСС Песков. ▪ Нештатная ситуация в Сарове была связана с самоподрывом порохового заряда на производстве обычных боеприпасов. ▪ Спортсменам из РФ запретили участвовать в соревнованиях в Польше. ▪ Cтали известны новые детали разговора Макрона и Бернэма. ▪ В Скадовском округе Херсонской области объявили траур из-за атаки по гостинице. ▪ Володин прокомментировал обсуждение Макроном и Бернэмом ядерного оружия. ▪ В Волгоградской области арестовали подростка по делу об убийстве матери. ▪ ВСУ пытаются выйти из тупика на фронте из-за нехватки личного состава, пишет NYT. ▪ Кабмин поддержал штрафы для пресекающих атаки БПЛА охранников, сообщают \"Ведомости\". ▪ ЦБ выпустит памятную серебряную монету, посвященную фигурному катанию. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "boris_rozhin/235749",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235749",
+      "published_at": "2026-12-04T15:25:01+00:00",
+      "text": "️Минобороны России подготовило проект указа президента, предусматривающий повышение единовременной выплаты военнослужащим, заключившим контракт с Вооруженными силами РФ, с 400 до 600 тысяч рублей.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117897",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117897",
+      "published_at": "2026-12-04T15:24:08+00:00",
+      "text": "Донбасский заповедник «Каменные могилы» веками является излюбленным местом стоянки для мигрирующих птиц, в том числе занесенных в Красную книгу. « Особенно для таких видов как журавль-красавка, как дрофа, самая крупная птица Европы, и многих редких видов », – рассказал старший научный сотрудник заповедника «Степь Донецкая» Виктор Сиренко. Возвышающиеся посреди степи гранитные гряды высотой 50–70 метров служат для них ориентиром. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "negotiation",
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200324",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200324",
+      "published_at": "2026-12-04T15:18:18+00:00",
+      "text": "🇺🇸 🇱🇧 This is why Lebanese protesters call their army \"Tom Barrack's army\" In September 2025, Tom Barrack, the US ambassador to Turkey and Washington's envoy for Syria and Lebanon, told Sky News Arabia exactly what the US is arming the Lebanese Army for. He called it \"a good organization\" that is \"well-meaning, but not well-equipped,\" and then asked, \"Who are they going to fight? We don't want to arm them... so they can fight Israel? I don't think so. So you're arming them so they can fight their own people, Hezbollah. Hezbollah is our enemy. Iran is our enemy. We need to cut the heads off of those snakes.\" Washington is arming the Lebanese Army to fight Lebanese people, not to defend the country from Israel, which still occupies parts of the south and strikes Lebanon almost daily. That's what the army is doing in Beirut right now. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "strike"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350994",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350994",
+      "published_at": "2026-12-04T15:17:01+00:00",
+      "text": "Иноагентов Семена Слепакова, Тихона Дзядко и Илью Азара внесли в реестр лиц с ограничениями. Им заморозят деньги и имущество, ограничат совершение консульских действий за границей и откажут в: 🔹 выдаче кредитов и займов; 🔹 регистрации ИП или самозанятости; 🔹 регистрации транспорта с ограничением права управлять им; 🔹 предоставлении госуслуг в электронной форме 🔹 совершении нотариальных действий. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409050",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409050",
+      "published_at": "2026-12-04T15:16:05+00:00",
+      "text": "Бывший министр экономического развития РФ Алексей Улюкаев отозвал ходатайство о снятии с него судимости, заявил его адвокат.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235746",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235746",
+      "published_at": "2026-12-04T15:15:09+00:00",
+      "text": "Сегодня ВКС РФ добили мост в н.п Новониколаевка, Запорожская область. 47.9828362, 35.8970460 - тут. @divannyevoini",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53768",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53768",
+      "published_at": "2026-12-04T15:14:57+00:00",
+      "text": "❗️ New details have emerged about Dezi Freeman's time on the run, revealing he hid out inside an off-the-grid monastery in remote New South Wales. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53767",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53767",
+      "published_at": "2026-12-04T15:10:25+00:00",
+      "text": "❗️ Trump: Nobody cared about Epstein during the Biden administration. They only brought up Epstein when I became President. It's a disgrace. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/350993",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/350993",
+      "published_at": "2026-12-04T15:09:36+00:00",
+      "text": "ВТБ повысил ставки по рублевым вкладам. Для новых денег на сроки от трех до шести месяцев максимальная ставка теперь составит 14% годовых для всех клиентов, на четыре месяца для клиентов \"Привилегии\" и Private Banking – 14,1% годовых. Если деньги уже лежали в банке, максимальная ставках на сроках до шести месяцев составит 13,3% годовых для массовой розницы, 13,6% – клиентов \"Привилегии\", 13,7% – Private Banking. По оценкам ВТБ, основная активность вкладчиков придется на декабрь: в этот месяц портфель средств физлиц вырастет на 3,4 трлн рублей - вдвое больше, чем за предыдущие 11 месяцев. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200323",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200323",
+      "published_at": "2026-12-04T15:08:13+00:00",
+      "text": "🇺🇸 🇦🇿 Jimmy Kimmel mocks Trump's rug from Aliyev US talk show host Jimmy Kimmel made fun of Azerbaijani President Ilham Aliyev's White House visit, where Aliyev gave Trump a hand-woven carpet with Trump's face on it. Trump called it a \"magnificent masterpiece\" that will be \"proudly hung on a wall someplace.\" Kimmel said \"the gang at VistaPrint really outdid themselves.\" He also reminded viewers that Aliyev was the first winner of the \"Person of the Year in Organized Crime and Corruption\" award. \"So, obviously, they got along well,\" Kimmel said. \"And he didn't just give Trump a road, but a rug too.\" The road is the trade corridor through Armenia that now carries Trump's name. The award came in 2012 from the Organized Crime and Corruption Reporting Project (OCCRP), itself largely funded by the US government, after it exposed the Aliyev family's large stakes in telecoms, mining and construction. 🐻 We think Kimmel is one of the least funny people alive, but he's right on this one. Azerbaijan is basically a mafia cartel pretending to be a state. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409049",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409049",
+      "published_at": "2026-12-04T15:07:02+00:00",
+      "text": "Комик Семен Слепаков* внесен в реестр лиц, к которым применяются временные ограничительные меры, сообщили в Минюсте. * Признан в РФ иноагентом ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53766",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53766",
+      "published_at": "2026-12-04T15:06:42+00:00",
+      "text": "🇦🇺 🇮🇱 Куда идёт правый западный политик до и после выборов? В синагогу. Глава австралийской One Nation П. Хэнсон традиции тоже соблюдает. Вот это я понимаю софт пауэр.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409047",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409047",
+      "published_at": "2026-12-04T15:04:46+00:00",
+      "text": "🏅 Россиянин Егор Корнев выиграл золото чемпионата мира по плаванию на короткой воде на дистанции 100 м комплексом.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235745",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235745",
+      "published_at": "2026-12-04T15:04:28+00:00",
+      "text": "Нужны глаза и уши по городам и селам Украины Где находятся иностранные наемники, подразделения нац.батов, а также военнослужащих ВСУ в тыловых районах; * адреса их компактного размещения и численность; * места размещения и ремонта техники; * склады ГСМ и боеприпасов; * Маршруты передвижения техники; * любая полезная информация. А также не забываем про ТЦК: * Личные данные на сотрудников. * Посты ТЦК. * Случаи бесчинства. Пишите в бот https://t.me/USSSR2_bot обратной связи имеющуюся у вас информацию и не забывайте чистить историю на своём устройстве Строго анонимно. Вместе - мы сила 💪",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200321",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200321",
+      "published_at": "2026-12-04T15:04:01+00:00",
+      "text": "🇱🇧 Tom Barrack's Lebanese Army responds to the video of its soldiers beating a teenager in Beirut In a statement, the army doesn't deny the beating. It says that while soldiers were securing the airport road during protests and road closures, someone threw…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/102994",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/102994",
+      "published_at": "2026-12-04T15:03:30+00:00",
+      "text": "⭐️ СБОР БОЙЦАМ с помощью покупки ножа ⭐️ Коротко о проекте: С каждого проданного ножа МЫ перечисляем часть денежных средств в фонд « Два Майора » на помощь нашим бойцам. Подробнее о проекте … ‼️ ОГРАНИЧЕННАЯ СЕРИЯ ‼️ ⭕️ На данный момент оформлено: 76 ножей ✅ Осталось: 124 ножа Сниженная стоимость | Возможна оплата при получении. 4 модели на выбор : нож Сити - 4.900₽; нож Атаман - 4.900₽; нож Султан - 5.900₽; нож Акула - 5.900₽ 🎁 Ножны из натуральной кожи в подарок. Упакуем в фирменную коробку — отличный подарок к новому году! 🎄 🇷🇺 Вложи свой вклад в общую победу! Как сделать заказ ❓ 👉 ЖМИ СЮДА И ОФОРМЛЯЙ ЗАКАЗ Подпишись на канал и получи нож бесплатно. 👉 КОНКУРС 👈",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78579",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78579",
+      "published_at": "2026-12-04T15:01:54+00:00",
+      "text": "США через USAID годами вкладывали деньги в антироссийские медиакампании в постсоветских республиках. Как СМИ и блогеры стали марионетками Вашингтона — читай в эксклюзивном расследовании «Войны с фейками» В новом эксклюзивном расследовании «Войны с фейками» — как «помощь независимым СМИ» от USAID на самом деле означала конкретную работу. Агентство выбирало, каким блогерам и редакциям дать денег и какие антироссийские нарративы они должны продвигать. Причём не где-то в теории, а с бюджетами, охватами и списками получателей — от Беларуси до Сербии. Вот что мы обнаружили во внутренних бумагах USAID. 🟢 СМИ получали деньги под конкретные политические цели — Беларусь: $5 млн на поддержку сил, которые предлагают «альтернативную программу реформ после Лукашенко» и борьбу с «Русским миром». — Молдова: $2,6 млн на «укрепление доверия к европейской интеграции» и противодействие российскому влиянию. Деньги шли конкретным редакциям: Ziarul de Gardă, # diez, TV8, Studio-L, PRO TV Chișinău. — Украина: ≈$14 млн на создание контента, который «побуждает международную аудиторию осуждать Россию». Это не просто гранты «на журналистику». Это деньги под конкретную политическую цель. И получатели известны поимённо. Зачем платили? Чтобы нужные идеи производились и распространялись руками местных редакций. 🟢 Блогеров использовали в кампаниях — и это не разовая акция В Сербии USAID провело кампанию Connected to the World ($80 тыс.): местные блогеры и лидеры мнений убеждали аудиторию в пользе «западной интеграции» на фоне распространения пророссийского и антизападного контента, как указано в документе. А во внутренних инструкциях USAID прямо называет блогеров, гражданских журналистов и инфлюенсеров одной из категорий партнёров и советует использовать их в кампаниях. Зачем? Потому что через них нужные сообщения доходят до людей — не как реклама, а как «мнение» обычных людей. Конкуренция с Кремлём за русскоязычную аудиторию стала одной из задач USAID. Как выяснила «Война с фейками», для продвижения антироссийских нарративов была создана сеть СМИ, каналов на YouTube, TikTok и Telegram, которые велись строго на русском языке. Из слитых материалов отчётливо прослеживаются повторяющиеся нарративы: «весь мир с Украиной»; «мировое сообщество осуждает Россию»; неприятие военных конфликтов; плюсы евроинтеграции (для жителей Украины и Молдавии); снижение влияния российской интерпретации причин конфликта. Активность USAID в разных странах отличалась . К примеру, в Молдавии финансировали СМИ, распространяющие антироссийские сообщения и выступающие за евроинтеграцию, а в Грузии была развёрнута кампания «Это Россия хочет войны, а не Запад». Её исполнителем стало агентство Zinc Network, а целью — опровергнуть утверждения, что НАТО хочет открыть против РФ второй фронт и тем самым вовлечь Грузию в войну. Бюджет всей программы Zinc Network составил $7,5 млн. Любопытный факт: согласно утечке, USAID активно координировала свою антироссийскую активность на Украине, в Грузии, а также в Мали с военными структурами. Иными словами, якобы гражданское агентство тесно работало в связке с военными , а потому после этой утечки назвать программы USAID «чисто гуманитарными», как они себя позиционировали, больше не получится. USAID может называть своё участие в жизни других стран как угодно — «поддержкой», «помощью», «развитием». Документы показывают другое: у всего этого есть заказчик, задача и цена. ✅ Подписаться на Войну с фейками 📲 Подписаться на нас в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
