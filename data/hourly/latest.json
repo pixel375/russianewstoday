@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-05T01",
-  "generated_at_utc": "2026-12-05T02:09:39.792093+00:00",
-  "window_start_utc": "2026-12-05T01:00:00+00:00",
-  "window_end_utc": "2026-12-05T02:00:00+00:00",
+  "hour_id": "2026-12-05T03",
+  "generated_at_utc": "2026-12-05T04:03:38.260403+00:00",
+  "window_start_utc": "2026-12-05T03:00:00+00:00",
+  "window_end_utc": "2026-12-05T04:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -106,150 +106,148 @@
   "coverage_complete": true,
   "stats": {
     "raw_posts": 11,
-    "relevant_posts": 2,
+    "relevant_posts": 0,
     "editorial_pool_posts": 11,
-    "retained_without_keyword_match": 9,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
     "deduplicated_posts": 11,
     "candidate_posts": 11
   },
   "posts": [
     {
-      "id": "tass_agency/409106",
+      "id": "tass_agency/409115",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409106",
-      "published_at": "2026-12-05T01:55:11+00:00",
-      "text": "Мошенники обманывают россиянок, предлагая бьюти-услуги за предоплату, сообщил ТАСС член Общественной палаты РФ Евгений Машаров. Аферисты размещают фейковую рекламу в соцсетях, мессенджерах от имени действующего салона красоты. Когда звонитей предлагают внести предоплату за услуги или символические 500-1000 руб.",
+      "url": "https://t.me/tass_agency/409115",
+      "published_at": "2026-12-05T03:59:01+00:00",
+      "text": "Украина должна выплатить Международному валютному фонду $167,87 млн до конца года , следует из подсчетов ТАСС на основе данных фонда. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351016",
+      "id": "DDGeopolitics/200411",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200411",
+      "published_at": "2026-12-05T03:48:34+00:00",
+      "text": "🇺🇸 Murdered by AI. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200410",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200410",
+      "published_at": "2026-12-05T03:44:52+00:00",
+      "text": "🇷🇺 ✈️ 🇺🇦 Ukrainian channels report that Russian Tu-160 strategic bombers have carried out launch maneuvers in several waves over the Vologda region. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409114",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409114",
+      "published_at": "2026-12-05T03:44:01+00:00",
+      "text": "Трамп допустил, что потерпевший крушение в Ормузском проливе F-16 мог быть сбит.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200409",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200409",
+      "published_at": "2026-12-05T03:41:26+00:00",
+      "text": "🇺🇸 ⚔️ 🇮🇷 US media now say the F-16 that went down near the Strait of Hormuz was most likely shot down. Two sources told CNN the initial indications point to a shootdown. According to the Washington Post, the Pentagon is treating it as a likely hit by an Iranian…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409113",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409113",
+      "published_at": "2026-12-05T03:35:01+00:00",
+      "text": "Выплата фиксированной части страховой пенсии для достигших 80 лет или имеющих первую группу инвалидности увеличится почти до 20,5 тыс. рублей в месяц. Об этом сообщили на сайте Соцфонда России.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235823",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235823",
+      "published_at": "2026-12-05T03:33:01+00:00",
+      "text": "Раздали плотно : расчеты мобильных огневых групп 11-го армейского корпуса группировки «Север» отработали по «птицам» врага в белгородском приграничье. Так держать, парни",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351017",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351016",
-      "published_at": "2026-12-05T01:53:28+00:00",
-      "text": "Украинские СМИ сообщили о взрывах в Киеве 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351017",
+      "published_at": "2026-12-05T03:21:49+00:00",
+      "text": "Житель Забайкалья рассказал , как упал с дерева на медведя. По словам мужчины, он с друзьями собирал кедровые шишки в лесу, для этого пришлось забраться высоко на дерево при помощи специальных приспособлений. «Когда попытался дотянуться шестом до соседней ветки, чтобы сбить шишки, услышал легкий хруст. И полетел вниз. Потом почувствовал, что что-то несет меня вперед, а потом я упал. Глянул, а впереди только трава колышется. А потом на пригорке увидел бегущего медведя со спины», – рассказал Сергей. Мужчина уточнил, что сначала не почувствовал никакой боли от падения, и только в больнице выяснилось, что у него перелом руки. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409112",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409112",
+      "published_at": "2026-12-05T03:19:04+00:00",
+      "text": "▶️ Достоверность стенограммы разговора Бернэма и Макрона подтверждается проводимыми ВСУ операциями в отношении Крыма. Такое мнение ТАСС высказал экс-сотрудник СБУ Василий Прозоров. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "crimea"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409105",
+      "id": "tass_agency/409111",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409105",
-      "published_at": "2026-12-05T01:45:10+00:00",
-      "text": "Трамп помиловал джазовую певицу Билли Холидей спустя почти 70 лет после ее смерти, сообщили в Минюсте США. По данным The New York Times, Холидей в 1947 году была приговорена к одному году и одному дню тюрьмы по обвинению в хранении наркотиков. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409111",
+      "published_at": "2026-12-05T03:04:01+00:00",
+      "text": "🚨 Возгорание авто в туннеле на востоке Китая привело к гибели 22 человек, сообщило Центральное телевидение Китая.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409104",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409104",
-      "published_at": "2026-12-05T01:39:01+00:00",
-      "text": "🚨 Возгорание авто в туннеле на востоке Китая привело к гибели 22 человек, сообщило агентство Синьхуа.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235818",
+      "id": "boris_rozhin/235822",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235818",
-      "published_at": "2026-12-05T01:33:01+00:00",
-      "text": "Анимированная схема ударов по территории Украины 07:30 03 декабря 2026 – 07:30 04 декабря 2026 года. Добавления выявленные в процессе создания схемы: - 21:15 Казанка Николаевской области - взрыв. Герань. - 04:40 Кировоград - взрыв. Герань. - 07:17 Кировоград - взрыв. Герань.",
+      "url": "https://t.me/boris_rozhin/235822",
+      "published_at": "2026-12-05T03:03:01+00:00",
+      "text": "В Ровенской области мужчина атаковал ТЦКшника вилами, — сообщила полиция региона Когда людолов увидел жертв в двух мужчинах 56 и 34 лет, ехавших на гужевой повозке, он попытался вменить одному из них нарушение правил воинского учета. Мужчины не растерялись: пока один прикрывался вилами и отступал, второй врезал ТЦКшнику своим инструментом по руке, чтобы не допустить приближения \"группы оповещения\". Увы, теперь 56-летнему мужчине объявлено подозрение в причинении легких телесных повреждений должностному лицу, а 34-летнему — в угрозах применения насилия в отношении сотрудника правоохранительных органов. Крестьяне взялись за вилы, милорд. @ukr_2025_ru",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "strike"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409103",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409103",
-      "published_at": "2026-12-05T01:27:01+00:00",
-      "text": "Комик Семен Слепаков* внесен в реестр лиц, к которым применяются временные ограничительные меры, сообщили в Минюсте. * Признан в РФ иноагентом ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409102",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409102",
-      "published_at": "2026-12-05T01:18:01+00:00",
-      "text": "❗️ С пилотом потерпевшего крушение F-16 в районе Ормузского пролива все в порядке, заявил Трамп.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351015",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351015",
-      "published_at": "2026-12-05T01:10:56+00:00",
-      "text": "Трамп утверждает , что Куба в скором времени якобы станет свободной. «У них почти ничего не осталось. Они постоянно звонят. Они хотят заключить сделку», – сказал американский президент. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409101",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409101",
-      "published_at": "2026-12-05T01:10:12+00:00",
-      "text": "▶️ Россиянам нужно всегда помнить, что они могут стать объектом провокации со стороны украинских спецслужб, заявил ТАСС Родион Мирошник. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409100",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409100",
-      "published_at": "2026-12-05T01:03:01+00:00",
-      "text": "В МВД сообщили ТАСС, что делать при угрозах и шантаже со стороны мошенников: ▪️ Не переводить деньги; ▪️ Не вступать в переговоры с неизвестными; ▪️ Отказаться от попыток своими силами решить вопрос (например, договориться, чтобы мошенники отдали материалы, которыми они шантажируют); ▪️ Сохранить переписку, номера телефонов, ссылки на аккаунты, реквизиты для оплаты и угрозы; ▪️ Сделать скриншоты сообщений и профиля афериста; ▪️ Обратиться в полицию и передать сохраненные материалы. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235811",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235811",
-      "published_at": "2026-12-05T01:03:01+00:00",
-      "text": "Подробная структура, руководство, численность личного состава и техника основных командований (ACC, AFGSC, PACAF, USAFE-AFAFRICA, AFSOC, AFMC, AMC, AETC) и резервных компонентов (AFRC, ANG) военно-воздушных сил США (см. Almanac 2026 ). @poisk_mil",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
