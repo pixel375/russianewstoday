@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-05T04",
-  "generated_at_utc": "2026-12-05T05:03:55.690720+00:00",
-  "window_start_utc": "2026-12-05T04:00:00+00:00",
-  "window_end_utc": "2026-12-05T05:00:00+00:00",
+  "hour_id": "2026-12-05T05",
+  "generated_at_utc": "2026-12-05T06:05:06.168627+00:00",
+  "window_start_utc": "2026-12-05T05:00:00+00:00",
+  "window_end_utc": "2026-12-05T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -99,44 +99,28 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 19,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 19,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 9,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 9,
+    "retained_without_keyword_match": 6,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 16,
-    "candidate_posts": 16
+    "deduplicated_posts": 9,
+    "candidate_posts": 9
   },
   "posts": [
     {
-      "id": "tass_agency/409122",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409122",
-      "published_at": "2026-12-05T04:54:36+00:00",
-      "text": "ВС РФ сегодня ночью нанесли массированный удар высокоточным оружием по объектам на Украине, сообщили в Минобороны.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/409121"
-      ],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117912",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117912",
-      "published_at": "2026-12-05T04:54:21+00:00",
-      "text": "ВС РФ ночью нанесли массированный удар высокоточным оружием по объектам на Украине, сообщили в Минобороны. ▪️ Поражены объекты ВПК в Киеве и Черкасской области и энергоинфраструктура в Одесской, Харьковской, Волынской и Сумской областях. Донбасс решает в MАX",
+      "id": "boris_rozhin/235827",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235827",
+      "published_at": "2026-12-05T05:57:02+00:00",
+      "text": "Сегодня ночью Вооруженными Силами Российской Федерации нанесен массированный удар высокоточным оружием наземного, воздушного базирования и ударными беспилотными летательными аппаратами. - В результате удара поражены объекты военно-промышленного комплекса и транспортной инфраструктуры в городе Киеве и Черкасской области, а также объекты энергетической инфраструктуры в Одесской, Харьковской, Волынской и Сумской областях.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -146,195 +130,112 @@
         "odesa",
         "strike"
       ],
-      "possible_duplicate_urls": [
-        "https://t.me/rian_ru/351019"
-      ]
-    },
-    {
-      "id": "rian_ru/351019",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351019",
-      "published_at": "2026-12-05T04:53:29+00:00",
-      "text": "Российские войска ударили по объектам энергетики в Одесской, Харьковской, Волынской и Сумской областях, сообщили в Минобороны. Также поражены объекты ВПК и транспортной инфраструктуры в Киеве и Черкасской области. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kharkiv",
-        "kyiv",
-        "odesa",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/donbassr/117912"
-      ]
-    },
-    {
-      "id": "intelslava/99116",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99116",
-      "published_at": "2026-12-05T04:50:29+00:00",
-      "text": "🇨🇺 ⚡️ Yesterday, an unidentified light aircraft appeared over Havana and was distributing leaflets with anti-government content. It was doing this directly over the Havana Capitol building. There is video footage from both the streets and the cockpit. The air defense system did not offer any resistance. The leaflets contained a \"Declaration of Independence of the Cuban People.\" They call for free elections, a change in the political system, and so on. There is also a Google Translate watermark at the top of the leaflet, which the editors either forgot or didn't bother to remove. This suggests that the authors' native language is likely Spanish. The President of Cuba, Miguel Díaz-Canel, condemned the violation of the country's airspace. In general, this is a repeat of events from 1996, 30 years later: when foreign light aircraft violated Cuban airspace and distributed leaflets. They were not shot down. This year, a Florida court issued an arrest warrant for Raúl Castro because of it. And now, a remake... @Intelslava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200413",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200413",
-      "published_at": "2026-12-05T04:50:16+00:00",
-      "text": "🏁 NATO is preparing a system to counter drones near Russia's borders, and its source code is already available on GitHub. The system is planned to be launched in 2027. In the initial phase, it will cover eight countries: Finland, Estonia, Latvia, Lithuania, Poland, Slovakia, Romania, and Bulgaria, with the potential to expand to all 32 member states of the alliance. The project is based on a unified digital network that will enable the exchange of data between drone detection and interception systems, as well as electronic warfare complexes, according to Defense News. Deputy Chief of Staff for Technology Integration at USAREUR-AF Theodore Kleisner proudly stated that anyone can view the network's source code. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409120",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409120",
-      "published_at": "2026-12-05T04:45:05+00:00",
-      "text": "Слова \"краш\" и \"нейронка\" вошли в новый выпуск \"Толкового словаря русской разговорной речи\". Об этом сообщила ТАСС один из авторов словаря Анна Пестова. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/409119"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117911",
+      "id": "donbassr/117916",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117911",
-      "published_at": "2026-12-05T04:40:18+00:00",
-      "text": "☂️ Погода на Юге России утром 5 декабря: ❄️ В Донецке - 5°, небольшой снег. ❄️ В Луганске - 4°, небольшой снег. ❄️ В Ростове-на-Дону: - 3°, пасмурно, снег. ☁️ В Херсоне +1°, пасмурно. ❄️ В Запорожье 0°, снег с дождем. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/117916",
+      "published_at": "2026-12-05T05:51:58+00:00",
+      "text": "Нелетная \"погода\": расчеты 152-мм САУ \"Мста-С\" группировки \"Восток\" уничтожили вражеские пункты управления беспилотниками и площадки их запуска в Запорожской области. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "donetsk",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235825",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235825",
-      "published_at": "2026-12-05T04:33:01+00:00",
-      "text": "Операторы Центра \"Рубикон\" поразили свыше 4000 НРТК ВСУ На протяжении 1,5 лет наблюдается отчетливая тенденция масштабирования применения роботизированных наземных платформ для выполнения различных (прежде всего логистических) боевых задач на ЛБС. Операторы Центра \"Рубикона\" к исходу осени 2026 года вышли на темп поражения свыше 500 НРТК ВСУ в месяц. Особенно эффективным оказался тактический прием дистанционного минирования против НРТК. В ноябре 2026 свыше 35% пораженных \"Рубиконом\" НРТК противник потерял на заминированных логистических маршрутах. @lost_armour",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53774",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53774",
-      "published_at": "2026-12-05T04:29:14+00:00",
-      "text": "❗️ Michael Waltz the current United States ambassador to the United Nations is the new White House press secretary. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99115",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99115",
-      "published_at": "2026-12-05T04:27:20+00:00",
-      "text": "⚡ 🇺🇸 BTC crashes to lows of 41k, levels last seen on 2023. @medmannews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200412",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200412",
-      "published_at": "2026-12-05T04:27:03+00:00",
-      "text": "🇺🇸 😂 Trump finally got a new Press Secretary - we'll soon find out if Mike had to dye his hair blond 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409118",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409118",
-      "published_at": "2026-12-05T04:26:34+00:00",
-      "text": "Постпред США при ООН Майкл Уолтц может стать новым пресс-секретарем Белого дома, сообщил журналист Fox News Брет Байер. Ранее Трамп заявил, что Уолтц вскоре может занять новый пост, однако не раскрыл, какой.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/409117"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351018",
+      "id": "rian_ru/351020",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351018",
-      "published_at": "2026-12-05T04:23:11+00:00",
-      "text": "Уолтц станет пресс-секретарем Белого дома 1 января, сообщил Трамп. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351020",
+      "published_at": "2026-12-05T05:51:46+00:00",
+      "text": "Мошенники отправляют ссылки на фишинговые сайты под видом сообщений о ДТП, предупредили в Совфеде. Аферисты рассылают автовладельцам сообщения о якобы задетой на парковке машине и ссылки на фейковые записи с видеорегистратора, рассказал сенатор Артем Шейкин. Когда человек переходит по такой ссылке, видео не открывается. Затем потенциальной жертве звонят под видом представителей «Госуслуг» и сообщают, что данные попали к посторонним. Сенатор рекомендовал не открывать такие ссылки и осматривать машину самостоятельно. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409116",
+      "id": "donbassr/117915",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117915",
+      "published_at": "2026-12-05T05:46:01+00:00",
+      "text": "Российская ПВО сбила за ночь 92 украинских беспилотника над регионами РФ, сообщили в Минобороны. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409124",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409116",
-      "published_at": "2026-12-05T04:11:02+00:00",
-      "text": "🚗 Биполярное расстройство и клиническая депрессия вошли в перечень медицинских противопоказаний к управлению автомобилем. Об этом сообщил ТАСС депутат Госдумы Алексей Куринный. Однако прав водителя могут лишить только в тяжелых случаях — при хронических и затяжных расстройствах с тяжелыми стойкими или часто обостряющимися проявлениями. С 1 марта 2027 года заработает новый алгоритм реагирования на состояние здоровья водителя. При выявлении противопоказаний его направят на внеочередное медосвидетельствование, на которое отводится три месяца.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235824",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235824",
-      "published_at": "2026-12-05T04:03:01+00:00",
-      "text": "Мобильные огневые группы бригады «Волки» Добровольческого корпуса сбивают вражеские дроны в небе над Донбассом. ВСУ круглосуточно кошмарят дороги и в прифронтовых районах, и в глубоком тылу, открыв охоту на гражданский транспорт. Парни из МОГов обеспечивают безопасность на трассах, патрулируя участки между стационарными огневыми группами. @DobroKor",
+      "url": "https://t.me/tass_agency/409124",
+      "published_at": "2026-12-05T05:42:49+00:00",
+      "text": "За ночь сбиты 92 украинских БПЛА над Архангельской, Брянской, Смоленской областями и Крымом, сообщает МО РФ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "crimea",
         "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103015",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103015",
-      "published_at": "2026-12-05T04:01:54+00:00",
-      "text": "День волонтера в России впервые отметили в 2017 году. Тогда, 27 ноября, Верховный подписал указ об установлении Дня добровольца (волонтера). Датой празднования выбрали 5 декабря. ✨ Низкий поклон тем, кто снабжает фронт пятый год подряд, организует народную помощь, жертвует время, силы и деньги. Без народной помощи всё было бы гораздо хуже. Спасибо. Два майора ✨ БФ Два майора",
+      "id": "tass_agency/409123",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409123",
+      "published_at": "2026-12-05T05:42:01+00:00",
+      "text": "📃 Путин подписал закон о введении дополнительных требований для трудовых мигрантов: ▪️ Мигранты должны будут содержать себя и членов семьи, которые проживают в РФ и находятся на иждивении, на уровне не ниже прожиточного минимума, умноженного на региональный…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117914",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117914",
+      "published_at": "2026-12-05T05:22:01+00:00",
+      "text": "Потери ВСУ за сутки составили около 1 115 солдат и офицеров в зоне СВО, следует из сводки Минобороны. В зоне ответственности группировки войск \"Север\" убыль личного состава противника составила 160 военнослужащих, \"Запад\" – до 205, \"Южная\" – 165, \"Центр\" – до 340, \"Восток\" – до 210, \"Днепр\" – до 35 военнослужащих. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117913",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117913",
+      "published_at": "2026-12-05T05:03:33+00:00",
+      "text": "🟥 День в истории Донбасса 5 декабря 1935 года в Макеевке родился Юрий Власов. ◽️ Отец Юрия Петровича обеспечивал связь Москвы с китайским лидером Мао Цзэдуном. ◽️ На открытии Олимпиады-1964 в Токио Юрий Власов нес знамя СССР в вытянутой руке. Шествие с трехкилограммовым стягом длилось почти полчаса. ◽️ Спортивную карьеру совмещал с писательской. Опубликовано несколько книг, очерков, рассказов. ◽️ Он пережил много испытаний: проблемы со здоровьем, потерю любимой жены. ◽️ Был Народным депутатом СССР, депутатом Госдумы России. ◽️ В 1996 году баллотировался на пост президента страны. ◽️ « У нас своя гордость, свои результаты и великая история. Я думаю, нам не стоит ехать на Олимпиаду », – говорил Власов накануне Игр-2016 в Рио-де-Жанейро. ◽️ Скончался в феврале 2021 года. Урна с прахом легендарного спортсмена захоронена в Москве на Новодевичьем кладбище. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235826",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235826",
+      "published_at": "2026-12-05T05:03:01+00:00",
+      "text": "Почему \"Новая почта\" — не менее важный объект, чем обычные склады ВСУ? ТГ-канал \"ГЕРАНЬ: Черный ящик\" публикует очередное подтверждение того, что все киевские мантры о «сугубо гражданском сервисе» — фейк и попытка скрыть очевидное. На видео показан наглядный путь от тылового грузового отделения \"Новой почты\" до пункта приема груза на отчетной точке боевиками ВСУ. Терминалы \"Старлинк\", БПЛА, спальные мешки и другие фронтовые передачки. По словам авторов ТГ-канала, на кадрах запечатлено грузовое отделение компании в Дмитровке Черниговской области. \"Новой почте\", несмотря на название, пора отправиться в каменный век . @ukr_2025_ru",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv"
+      ],
       "possible_duplicate_urls": []
     }
   ]
