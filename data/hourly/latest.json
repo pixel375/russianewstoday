@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-04T23",
-  "generated_at_utc": "2026-12-05T00:06:30.288498+00:00",
-  "window_start_utc": "2026-12-04T23:00:00+00:00",
-  "window_end_utc": "2026-12-05T00:00:00+00:00",
+  "hour_id": "2026-12-05T00",
+  "generated_at_utc": "2026-12-05T01:08:42.520317+00:00",
+  "window_start_utc": "2026-12-05T00:00:00+00:00",
+  "window_end_utc": "2026-12-05T01:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 6
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 8
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,296 +105,213 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 25,
-    "relevant_posts": 1,
-    "editorial_pool_posts": 25,
-    "retained_without_keyword_match": 21,
+    "raw_posts": 16,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 16,
+    "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 22,
-    "candidate_posts": 22
+    "deduplicated_posts": 16,
+    "candidate_posts": 16
   },
   "posts": [
     {
-      "id": "tass_agency/409094",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409094",
-      "published_at": "2026-12-04T23:58:01+00:00",
-      "text": "Кушнер заявил, что он и Уиткофф обсудили с представителями Украины и ЕС недавние консультации с Россией по теме урегулирования конфликта. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200400",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200400",
-      "published_at": "2026-12-04T23:54:50+00:00",
-      "text": "🇺🇸 ⚔️ 🇮🇷 US media now say the F-16 that went down near the Strait of Hormuz was most likely shot down. Two sources told CNN the initial indications point to a shootdown. According to the Washington Post, the Pentagon is treating it as a likely hit by an Iranian…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99114",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99114",
-      "published_at": "2026-12-04T23:54:45+00:00",
-      "text": "For context, a U.S. F-16 fighter crashed near the Strait of Hormuz on Friday, with its pilot rescued by a drone boat.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409093",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409093",
-      "published_at": "2026-12-04T23:50:01+00:00",
-      "text": "США больше не стремятся к заключению соглашения с Ираном о прекращении конфликта, заявил Трамп. Он подчеркнул, что США намерены поддерживать морскую блокаду Ирана столько, \"сколько потребуется\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19983",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19983",
-      "published_at": "2026-12-04T23:49:30+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 US officials believe Iran responsible for shooting down US military F-16 fighter jet. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78608",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78608",
-      "published_at": "2026-12-04T23:45:22+00:00",
-      "text": "Ночью прилетело по н.п. Мерефа Харьковской области. Мощно горит. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200399",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200399",
-      "published_at": "2026-12-04T23:45:12+00:00",
-      "text": "🇺🇸 ⚔️ 🇮🇷 \"He's in great shape. They have him.\" - Trump on the pilot of the F-16 that was shot down near the Strait of Hormuz earlier this evening. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351012",
+      "id": "rian_ru/351014",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351012",
-      "published_at": "2026-12-04T23:43:14+00:00",
-      "text": "Стоимость биткоина упала ниже 45 тысяч долларов впервые с 2024 года, следует из данных торгов. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351014",
+      "published_at": "2026-12-05T00:55:18+00:00",
+      "text": "Трамп утверждает, что Куба в скором времени «станет свободной», а ее власти якобы хотят заключить сделку с США. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409092",
+      "id": "tass_agency/409099",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409092",
-      "published_at": "2026-12-04T23:41:01+00:00",
-      "text": "Пожар в складском помещении в Крыму на площади 3 тыс. кв метров локализован, сообщили в МЧС. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409099",
+      "published_at": "2026-12-05T00:50:06+00:00",
+      "text": "Заболеваемость ОРВИ и гриппом продолжит расти до конца года, пик ожидается в последние недели декабря . Об этом сообщил ТАСС главный внештатный специалист по инфекционным болезням Минздрава Владимир Чуланов.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200406",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200406",
+      "published_at": "2026-12-05T00:48:50+00:00",
+      "text": "🇺🇸 Trump Media, the parent company of Truth Social, had to send $25 million to its crypto lender Blockchain after Bitcoin's crash triggered a margin call, a source told Reuters. Earlier this week, the company borrowed $450 million using Bitcoin as collateral. Coinbase lent $250 million and Blockchain $200 million. The money went to buying back convertible bonds after the company faced a possible cash demand of nearly $1 billion from bondholders. Then Bitcoin collapsed. As the value of the collateral fell, the lender asked for more money to cover the loan. If Bitcoin keeps falling, more margin calls could follow. Trump Media stock has lost about 70% of its value so far this year. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200405",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200405",
+      "published_at": "2026-12-05T00:39:05+00:00",
+      "text": "🇺🇸 Trump says he may move UN Ambassador Mike Waltz to a new position. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235810",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235810",
+      "published_at": "2026-12-05T00:33:01+00:00",
+      "text": "На всех участках в зоне ответственности группировки войск \"Восток\" продолжается работа по нарушению логистики противника — как в интересах наступления, так и обороны. 00:00 — брошенный пикап 00:05 — пикап с живой силой в ходе попытки ротации 00:08 — пикап (живая сила в этот раз успела ускакать) 00:14 — пикап с живой силой при попытке контратаковать 00:20 — пикап, уничтоженный гвардейцами 41 бригады БпС в районе Подгавриловки 00:28 — пикап с материальными средствами 00:34 — пикап с живой силой при попытке контратаковать 00:40 — пикап с живой силой 00:48 — легковой автомобиль с живой силой 00:53 — легковой автомобиль с живой силой Итого: 10 пораженных автомобилей, до 20 боевиков ВСУ убитыми и ранеными. @voin_dv",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409098",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409098",
+      "published_at": "2026-12-05T00:33:01+00:00",
+      "text": "НАТО, ЕС, Украина и пять стран Европы заявили о готовности к переговорам с Россией на уровне посланников по урегулированию украинского кризиса. Об этом говорится в совместном заявлении, опубликованном пресс-службой правительства ФРГ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea"
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200398",
+      "id": "rian_ru/351013",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351013",
+      "published_at": "2026-12-05T00:32:48+00:00",
+      "text": "В Минобрнауки рассказали , какие предметы станут обязательными в вузах. Речь идет о наборе из четырех дисциплин: 🔹 «История России» 🔹 «Философия» 🔹 «Русский язык» 🔹 «Основы российской государственности» Преподаваться они будут по единым рабочим программам, а получаемые знания станут оцениваться по единым контрольно-измерительным материалам. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200404",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200398",
-      "published_at": "2026-12-04T23:36:46+00:00",
-      "text": "🇺🇸 ⚔️ 🇮🇷 US media now say the F-16 that went down near the Strait of Hormuz was most likely shot down. Two sources told CNN the initial indications point to a shootdown. According to the Washington Post, the Pentagon is treating it as a likely hit by an Iranian surface-to-air missile. The pilot landed in the strait and was first picked up by an unmanned surface vessel, then by an Air Force combat search and rescue team. Earlier in the evening, Iranian social media users shared video of an air defense interception. It has not been confirmed that the target was the F-16. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200404",
+      "published_at": "2026-12-05T00:31:52+00:00",
+      "text": "🇨🇦 🇨🇺 Canadian pilot who dropped leaflets over Havana detained in Florida Florida's Monroe County Sheriff's Office has confirmed the pilot is Steven Edwin Mylrea, the 36-year-old from Harrow, Ontario . After the flight over Havana, he belly-landed his plane at a private airstrip in the Florida Keys, with his dog still on board. US Customs and Border Protection detained him, but he hasn't been arrested or charged so far. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200403",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200403",
+      "published_at": "2026-12-05T00:22:45+00:00",
+      "text": "🇺🇸 ⚔️ 🇮🇷 Another video reportedly shows the US F-16 being intercepted by Iranian AD. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19984",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19984",
+      "published_at": "2026-12-05T00:21:09+00:00",
+      "text": "JUST IN: 🇺🇸 🇰🇵 President Trump says he may meet North Korea's Supreme Leader Kim Jong Un soon. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409097",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409097",
+      "published_at": "2026-12-05T00:21:01+00:00",
+      "text": "▶️ Макрон и его команда разорили Францию, заявил в интервью ТАСС военный эксперт Ксавье Моро. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200402",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200402",
+      "published_at": "2026-12-05T00:18:43+00:00",
+      "text": "🇱🇧 Some people bring signs to a protest... Some people bring a PKM. 🤷‍♂️ Airport road, Beirut. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409096",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409096",
+      "published_at": "2026-12-05T00:16:01+00:00",
+      "text": "Еврокомиссия перевела Киеву €1,79 млрд по программе на €90 млрд на ракеты и дроны, говорится в ее заявлении. Деньги передаются только в соответствии с предварительно одобренными ЕК контрактами с европейской военной промышленностью на заказы оружия для Киева.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "drone",
+        "kyiv",
         "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409091",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409091",
-      "published_at": "2026-12-04T23:34:01+00:00",
-      "text": "❗️ Американский истребитель F-16 рухнул в пятницу в районе Ормузского пролива, пилот был спасен, сообщила газета WSJ.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/409087"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235808",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235808",
-      "published_at": "2026-12-04T23:33:01+00:00",
-      "text": "Армянский полигон USAID защита Пашиняна после проигранной войны В файлах Илона Маска о деятельности USAID нашлось место и Армении, которая оказалась одним из приоритетных направлений. В отчёте Democratic Openings Country List от января 2023 г. Армения названа страной «демократического прорыва» после «Бархатной революции» 2018 и прихода к власти Никола Пашиняна . Указано, что новое руководство имеет недостаточно опыта, а поражение 2020 г. от Азербайджана они называют «унизительным»: доверие общества к власти резко упало, а вторжения 2021-2022 гг. её ещё больше дискредитировали. Но главной проблемой для USAID стало не ослабление Армении и азербайджанская агрессия, а усиление пророссийских сил на фоне поражения Пашиняна в войне, что и становится обоснованием финансирования страны. Эта установка продвигается в обзоре британской НКО Global Disinformation Index (GDI), которая работала в связке с USAID по влиянию на местные СМИ. В 2022 г. Армения названа приоритетной страной в регионе «Ближний Восток и Евразия». А эскалация в Карабахе считается проблемой только в свете возможного распространения «нежелательных» нарративов в России. 🔻 Борьба с неугодными СМИ и след сотрудников Пентагона: ▪️ 10 июня 2022 года персона, чьё имя в релизе скрыто, пишет руководителям британской GDI Дэнни Роджерсу и Клэр Мелфорд с представлением Джонни Уолша, зампощника администратора бюро по демократии, правам человека и управлению в USAID (DRG), чья «команда выстраивает портфель по противодействию дезинформации». Уолш добавляет в переписку Веру Закем — старшего советника по технологиям и демократии и руководителя бюро по манипулированию информацией (MDM). Затем, передаёт в GDI список «стран демократических открытий, которым нужна помощь, прежде чем они откатятся назад». ▪️ В GDI подготовили концепт-ноту о «трёх странах, представляющие интерес для USAID: Молдавия, Замбия и Армения». ⚡️ Рейтинг неугодных изданий передавались секретно в USAID, затем к ним применялась стратегия defund, downrank, deplatform — отсечение рекламы, понижение в поисковике, блокировка через Meta* и Google. ▪️ Координацию программы вела руководитель DRG при USAID Мерал Каран, сотрудница агентства Дайана Парзик, прикомандированная к Пентагону , а также Коршнел Харрис, советник USAID по развитию при Командовании спецопераций США (SOCOM). В 2023-м USAID запустили грантовый механизм Media Program in Armenia на $15 млн из бюджета США, рассчитанный на 2023-2028 гг. Деньги распределяла американская НКО Internews через исполнителей — Media Initiatives Center, Yerevan Press Club и Zinc Network . Но программу свернули в 2025 г. при новой администрации, успев потратит $7,5 млн. Документы показывают важность армянского направления для USAID и задействование финансовых и технических инструментов в создании контролируемой медиасреды . Исходя из обоснований медиаопераций, очевидно, что их задача — удержать прозападное правительство Пашиняна у власти в условиях военного поражения от Азербайджана и падения доверия в обществе. Эта логика была заметна и по публичным действиям западных властей, которые фактически продвигали сдачу Карабаха Азербайджану. А главная цель в Армении — сохранить лояльное правительство , которое готово на установление нового порядка в регионе в ущерб собственному суверенитету. Так и работает глобализм. *запрещена на территории в РФ @caucasar",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78607",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78607",
-      "published_at": "2026-12-04T23:26:57+00:00",
-      "text": "⚡️ Эмиратские СМИ сообщают, что в районе Ормузского пролива разбился американский F-16. Пилот был спасен с воды при помощи БЭКа. Идет ли речь о работе иранской ПВО или имела место техническая неисправность — пока непонятно. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/voenkorKotenok/78606"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99113",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99113",
-      "published_at": "2026-12-04T23:25:42+00:00",
-      "text": "#EXCLUSIVE 🇮🇷 ❌ 🇺🇸 ❗️ - A source to the GeoPWatch team familiar with the matter reports that the U.S. F-16 Fighter Jet was indeed shot down by an Iranian SAM. This is a major escalation. @GeoPWatch",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/intelslava/99112"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409090",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409090",
-      "published_at": "2026-12-04T23:24:01+00:00",
-      "text": "▶️ Интернет на борту отечественных самолетов МС-21 может появиться в 2027-2028 годах, сообщил \"НЬЮМ ТАСС\" на полях ВЭФ глава \"Аэрофлота\" Сергей Александровский. Видео: НЬЮМ ТАСС #ВЭФ2026 ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200396",
+      "id": "DDGeopolitics/200401",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200396",
-      "published_at": "2026-12-04T23:23:47+00:00",
-      "text": "🟣 📉 Bitcoin falls below $50,000! Bitcoin has dropped to about $49,200, down 6.7% today and nearly 18% this week, wiping out more than $10,000 per coin in seven days. It follows Bitcoin's worst month since 2022. It lost about 24% in November, while US spot…",
+      "url": "https://t.me/DDGeopolitics/200401",
+      "published_at": "2026-12-05T00:11:05+00:00",
+      "text": "🇸🇦 🚨 Syrian singer Assala Nasri stopped her Riyadh Season concert and left the stage after the early warning system went off in the Saudi capital. The show was halted for several minutes. Once the danger passed, she came back and finished her set. Local reports also mention explosions heard across Riyadh tonight. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409089",
+      "id": "tass_agency/409095",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409089",
-      "published_at": "2026-12-04T23:17:01+00:00",
-      "text": "▶️ Государство должно создать фонд для выплаты алиментов, если родитель уклоняется от такой обязанности. Об этом заявил ТАСС лидер партии \"Справедливая Россия\" Сергей Миронов. Видео: Александра Горошилова/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409095",
+      "published_at": "2026-12-05T00:06:01+00:00",
+      "text": "▶️ Россиянам нужно всегда помнить, что они могут стать объектом провокации со стороны украинских спецслужб, заявил ТАСС Родион Мирошник. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200395",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200395",
-      "published_at": "2026-12-04T23:16:01+00:00",
-      "text": "🇺🇸 ⚔️ 🇮🇷 BREAKING! A US F-16 \"went down\" near Iran on Friday, the Wall Street Journal reports. The pilot was pulled out of the water by an American drone boat. According to WSJ sources, the pilot was flying a mission near the Strait of Hormuz when the jet went down. Washington says it is still working out what caused the crash. The rescue boat was a Saronic Corsair, the same type of uncrewed vessel that picked up the crew of a US Apache helicopter hit by a drone off Oman in June. That makes this the second time in the war that a robot boat has had to save American aircrew. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409088",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409088",
-      "published_at": "2026-12-04T23:12:01+00:00",
-      "text": "Стоимость биткойна опустилась ниже $50 тыс. впервые с 5 августа 2024 года, следует из данных площадки Binance. Капитализация биткойна опустилась ниже $1 трлн.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351011",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351011",
-      "published_at": "2026-12-04T23:05:11+00:00",
-      "text": "Американский истребитель F-16 потерпел крушение в районе Ормузского пролива, пилот спасен, сообщает WSJ. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19981",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19981",
-      "published_at": "2026-12-04T23:04:36+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 US military F-16 fighter jet crashes near Iran, pilot rescued by drone boat. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235807",
+      "id": "boris_rozhin/235809",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235807",
-      "published_at": "2026-12-04T23:03:01+00:00",
-      "text": "\"Умер\" 27 лет назад, а потом стал главой района. Сотрудники ФСБ задержали бывшего главу Назрановского района Ингушетии Амерхана Измайлова. По версии следствия, почти 30 лет назад он инсценировал собственную смерть, чтобы уйти от ответственности за убийство. 1996 год . Следствие считает, что в кафе «Малахит» в Нижней Туре Свердловской области Измайлов открыл стрельбу по троим мужчинам, и один из них погиб. После этого подозреваемый уехал в Ингушетию. 1999 год . В грозненской больнице оформили справку о его смерти от огнестрельного ранения головы. ЗАГС зарегистрировал смерть, полиция прекратила розыск, уголовное дело закрыли. Новая жизнь . Через два года он получил документы на другое имя, занялся бизнесом и купил недвижимость. В 2023 году возглавил Назрановский район. Разоблачение . Настоящую личность установили при проверке для допуска к государственной тайне. При обыске в особняке нашли награды и грамоты на два имени: Амерхан и Амиран. Взятка . Задержали и брата бывшего чиновника: по данным силовиков, он пытался передать сотруднику ФСБ 5 млн рублей. Измайлова собираются этапировать в Свердловскую область. Как говорят в уголовном розыске: у дела об убийстве нет срока давности для совести, а у оперативника — для памяти. @opersvodki",
+      "url": "https://t.me/boris_rozhin/235809",
+      "published_at": "2026-12-05T00:03:01+00:00",
+      "text": "⠀ 🔴 Доказательства зверств киевского режима в г. Красноармейск (ДНР). Смотреть на Rutube Смотреть предыдущие свидетельства Наш Международный общественный трибунал по преступлениям украинских неонацистов (председатель — М. С. Григорьев ) из представителей гражданского общества 35 стран мира продолжает сбор свидетельств преступлений киевского режима. Жительница г. Красноармейск (ДНР) Вера Гелеверя: 00:00 \"Мужчина ехал на своей машине, у него была \"четвёрка\", и на него налетел украинский дрон. Он погиб сразу, ему разбило голову. С ним ехала женщина, её ранило в грудь. 00:56 Дрон появился неожиданно. Сын успел забежать в дом, я задержалась возле калитки — закрывала двери, чтобы собака не выбежала. Поднимаю глаза — дрон летит на меня. Он врезался в дом в полуметре от меня. В калитке пробило отверстие сантиметрах в пятнадцати от моей головы. 01:34 Мы около полутора лет жили в подвале. Украинские дроны летали постоянно. Потом по нашему району начали работать \"Грады\", и мы решили выезжать. 01:56 Украинские военные говорили нам, что у них есть приказ уничтожить город. 02:24 У нас выгорело пол-улицы. Во дворе моего дома был пожар. Там лежали два украинских дрона\". Проект реализуется при поддержке Леонида Слуцкого, Бориса Рожина, Армена Гаспаряна, Олега Матвейчева, Дмитрия Пучкова, Игоря Коротченко, Сергея Котькало, Егора Холмогорова, Игоря Скурлатова, Александра Малькевича, Михаила Онуфриенко . Прошу сделать репост и распространять данную информацию — важно, чтобы и у нас, и за рубежом знали правду. #МеждународныйОбщественныйТрибунал #Донбасс #СВО #ОПРФ #ПреступленияКиевскогоРежима #ПреступленияВСУ #ЦентрИсторииСВО #Безсрокадавности #ХранитьВечно Подписаться на канал в МАХ Подписаться на канал в ТГ Подписаться на канал в Rutube",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "corruption"
+        "drone",
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     }
