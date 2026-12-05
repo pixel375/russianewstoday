@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-05T15",
-  "generated_at_utc": "2026-12-05T16:06:33.970000+00:00",
-  "window_start_utc": "2026-12-05T15:00:00+00:00",
-  "window_end_utc": "2026-12-05T16:00:00+00:00",
+  "hour_id": "2026-12-05T16",
+  "generated_at_utc": "2026-12-05T17:03:40.829897+00:00",
+  "window_start_utc": "2026-12-05T16:00:00+00:00",
+  "window_end_utc": "2026-12-05T17:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
@@ -21,7 +21,7 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -39,19 +39,19 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -93,7 +93,7 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "donbassr",
@@ -105,116 +105,76 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 35,
-    "relevant_posts": 10,
-    "editorial_pool_posts": 35,
-    "retained_without_keyword_match": 24,
+    "raw_posts": 26,
+    "relevant_posts": 7,
+    "editorial_pool_posts": 26,
+    "retained_without_keyword_match": 18,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 33,
-    "candidate_posts": 33
+    "deduplicated_posts": 25,
+    "candidate_posts": 25
   },
   "posts": [
     {
-      "id": "tass_agency/409174",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409174",
-      "published_at": "2026-12-05T15:59:01+00:00",
-      "text": "✈ Самолет-разведчик НАТО второй раз за месяц замечен у Калининградской области, сообщил ТАСС источник в авиадиспетчерских службах. Источник напомнил, что Bombardier ARTEMIS II, внешне напоминающий обычный бизнес-джет, имеет на борту оборудование для ведения…",
+      "id": "rian_ru/351049",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351049",
+      "published_at": "2026-12-05T16:57:14+00:00",
+      "text": "Россия должна привлекать талантливых людей из других стран, заявил Путин. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117943",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117943",
-      "published_at": "2026-12-05T15:57:01+00:00",
-      "text": "В Киевском районе Донецка произошло автоматическое отключение трансформаторных подстанций , – сообщили в «Донецкэнерго». Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78621",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78621",
-      "published_at": "2026-12-05T15:56:43+00:00",
-      "text": "Украинские дроны снова пытаются атаковать столичный регион. Над Московской областью активно работает ПВО. За час сбиты не менее 17 вражеских БпЛА. Аэропорты Внуково и Домодедово принимают рейсы по согласованию с соответствующими органами. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
+      "id": "DDGeopolitics/200506",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200506",
+      "published_at": "2026-12-05T16:54:02+00:00",
+      "text": "🇬🇧 🇺🇸 🇪🇺 🇷🇺 The Russian losses figures aren't counts of the dead, they're a sales pitch for more war For weeks now, every Western official and outlet seems to have a bigger number for Russian losses. The figures keep climbing, and none of them comes with a source. The latest came today from MI6 Chief and offspring of Ukrainian Nazi collaborators Blaise Metreweli, who claimed 1.6 million Russian casualties, more than 600,000 killed and 50,000 more lost every month. Hours later, a Sky News interviewer told Lavrov that Russia had lost \"over 700,000 dead.\" Next week the number will be higher again. Ukraine's losses get very different treatment. Kiev publishes nothing, and Western media rarely ask. When they do, the estimates are modest, like the 400,000 wounded after almost five years that AP cited this week. We're not saying the losses are small. Of course they're high, far too high. This is a war provoked by the West, in which Slavs die while the Anglos make money. But the narrative being pushed now is absurd. Look at each factor separately and it falls apart. ➡️ Artillery. Now the argument is that drones are the main killer, so artillery no longer matters. That may be true today, but it erases the first two and a half years of the war. In that period artillery caused around 80% of casualties on both sides, and the figure comes from Western analysts themselves. It was also the period when Russia had its biggest advantage, firing five to eight times as many shells as Ukraine in 2022, and far more on some sectors. As late as summer 2024, even Ukraine's own commander in chief admitted Russia was firing three times as many shells. Kiev has every reason to make that gap look smaller than it is, so the real figure was probably higher. Even the current drone figures are less clear than they look. Kiev claims drones now cause up to 96% of Russian casualties. But drone strikes are filmed and counted, while artillery and rocket strikes mostly aren't. A barrage that wipes out a position rarely ends up on video or in anyone's tally. Many of the strikes credited to drones are actually artillery directed by drones. So artillery probably hasn't disappeared as a cause of casualties. It has just disappeared from the statistics. ➡️ Glide bombs. This is the weapon Western reporting on Russian losses leaves out completely. Russia's air force now drops 250 to 300 guided glide bombs on Ukrainian positions every day. In August alone it was 8,766, a record, and September was higher still. Two years ago the figure was around 110 a day. These numbers come from Ukraine's own General Staff, which has no reason to exaggerate how hard its troops are being hit. The most common, the FAB-500, carries roughly as much explosive as 30 to 40 heavy artillery shells landing on a single spot. Then there are the FAB-1500 and the three-tonne FAB-3000, which can bring down a multi-story building or collapse a fortified position, dugouts and all. Ukraine has nothing comparable. It can't shoot them down in meaningful numbers, because an air defense missile costs many times more than the bomb, and the aircraft launching them stay out of range. So every day hundreds of these hit trenches, strongpoints and assembly areas. Unless one hits a city, Western media almost never mention them. ➡️ Drones. Today's favorite explanation is that drones have replaced artillery as the main killer, and that Ukraine leads in drones. Neither part holds up as an argument for lopsided Russian losses. Both sides now field drones on a massive scale, from FPV kamikazes and bombers to reconnaissance drones and loitering munitions. Russia caught up quickly and pulled ahead in some areas. Its fiber-optic FPV drones, which jamming can't stop, made Ukraine's supply routes in Kursk deadly and have since been used along the whole front. Units like Rubicon were built specifically to hunt Ukrainian drone teams, vehicles and logistics deep behind the line. Add the Lancets and Molniyas, and there's no basis for claiming Ukraine dominates the drone war. The kill counts behind the \"drones cause 96% of Russian losses\" claim also deserve a closer look. They come from Kiev's own drone units, which are rewarded through a points system for each confirmed hit on video. Units that earn more points get more drones, so there's every incentive to log as many \"hits\" as possible. So the drone war is roughly even, and Ukraine's own numbers on it are inflated by design. ➡️ Withdrawals. Russia regularly pulls back from positions it can't hold without heavy losses and lets Ukrainian forces in, then hits them with artillery and glide bombs. Western media mock every one of these withdrawals as a defeat. But an army that gives up ground to save men isn't fighting the way one losing 50,000 a month would. ➡️ Body ex",
+      "text_truncated": true,
       "related_urls": [],
       "event_signals": [
         "drone",
+        "kursk",
+        "kyiv",
+        "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200501",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200501",
-      "published_at": "2026-12-05T15:54:26+00:00",
-      "text": "🇺🇦 Rovno 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200500",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200500",
-      "published_at": "2026-12-05T15:54:23+00:00",
-      "text": "🇷🇺 Vladimir Putin stated that the Lugansk People’s Republic (LPR) is now entirely under Russian control. He added that the situation on the Zaporozhye front is developing favourably for Russian forces. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409173",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409173",
-      "published_at": "2026-12-05T15:52:42+00:00",
-      "text": "Ситуация в зоне СВО в Запорожской области развивается позитивно, группировки войск работают эффективно каждый день, заявил Путин. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409172",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409172",
-      "published_at": "2026-12-05T15:52:14+00:00",
-      "text": "Луганская Народная Республика полностью под контролем РФ, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/30946",
+      "id": "mod_russia_en/30947",
       "channel": "mod_russia_en",
       "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/30946",
-      "published_at": "2026-12-05T15:51:07+00:00",
-      "text": "💥 The 'Varyags' hit hard: enemy's temporary deployment areas of personnel, as well as elements of communication and control systems, came under strike in Orekhov direction. Switch to français ➡️",
+      "url": "https://t.me/mod_russia_en/30947",
+      "published_at": "2026-12-05T16:52:42+00:00",
+      "text": "Target locked — finger on the trigger 🎯 Athe Yuzhnaya Group's assaultmen of the 7th Separate Motorised Rifle Brigade undergo intensive training at a training ground. 📍 rear area of the special operation Same vibe, en français ➡️",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99147",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99147",
+      "published_at": "2026-12-05T16:52:35+00:00",
+      "text": "🇱🇧 🇱🇧 ⚡️ — We haven't covered the situation in Lebanon, but tensions are rising. Following calls by Hezbollah Secretary-General Naim Qassem, pro-Hezbollah supporters took to the streets to protest government decisions. The situation could escalate into violent clashes and potentially even civil conflict. Qassem said that even if armed resistance were to break out, it would not constitute a civil war, arguing that the government serves Israel's interests rather than those of the Lebanese people. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117946",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117946",
+      "published_at": "2026-12-05T16:47:18+00:00",
+      "text": "Один мирный житель погиб, еще один ранен в результате атаке ВСУ на гражданский автомобиль в Брянской области , – сообщили власти региона. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -223,124 +183,48 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/19998",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19998",
-      "published_at": "2026-12-05T15:48:58+00:00",
-      "text": "JUST IN: 🇷🇺 Russian President Putin mocks other countries over plans to build nuclear-powered icebreaker fleets, saying \"they keep talking about it, while we actually do it.\" @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235879",
+      "id": "boris_rozhin/235885",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235879",
-      "published_at": "2026-12-05T15:47:01+00:00",
-      "text": "Прилеты в Ивано-Франковске. Также сообщают что непрекращаются взрывы в Ровно",
+      "url": "https://t.me/boris_rozhin/235885",
+      "published_at": "2026-12-05T16:47:01+00:00",
+      "text": "Слова \"краш\" и \"нейронка\" включили в новое издание \"Толкового словаря русской разговорной речи\", сообщила ТАСС кандидат филологических наук и старший научный сотрудник Института русского языка РАН Анна Пестова. По ее словам, в дополнительный выпуск на буквы К-П вошли около 1500 языковых единиц. Помимо \"краш\" и \"нейронка\", среди них - \"кринжовый,\" \"не в кассу\", \"полторы калеки\", \"натурал\", \"неадекват\", \"отвал башки\", \"ответочка\", \"песель\", \"попадос\", \"пикапер\" и другие. Ранее \"нишевый\" признали главным словом 2026 года в России.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99139",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99139",
-      "published_at": "2026-12-05T15:45:20+00:00",
-      "text": "🇮🇷 🇺🇸 ⚡️ — Iran's Minister of Foreign Affairs Abbas Araghchi commenting about the F-16 incident: Last night, we had the F-16 incident. Of course, I saw the news when I arrived here. Perhaps the hand of God was involved, but it is a fact that at any moment things can go out of control. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200499",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200499",
-      "published_at": "2026-12-05T15:39:18+00:00",
-      "text": "LIVESTREAM ALERT: Join Danny Haiphong at LIVE 1PM eastern 7PM CET TODAY December 5TH w/ Stanislav Krapivnik Former US army officer Stanislav Krapivnik breaks down the aftermath of the Iranian downing of a US F-16, what air defense sytem is giving the US so much trouble, Trump's possible response and the major escalation in the Ukraine conflict which is threatening a much bigger war. Watch https://www.youtube.com/live/oB7dAD9JrEc",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/117942",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117942",
-      "published_at": "2026-12-05T15:38:31+00:00",
-      "text": "Серебро – это, несомненно, достижение. Вель мы только вернулись в когорту профессиональных клубов , – сообщил президент донецкого «Шахтера» Игорь Петров. « Не нужно забывать, что мы собрали команду буквально на ходу и при этом сумели выбиться в фавориты Второй лиги Б, показали хороший футбол. Сезон был непростым, но мы сумели завоевать «серебро». Показательно то, что мы потеряли минимум очков в играх с прямыми конкурентами », – цитирует его « Донецкое время ». Говоря о целях команды, Петров отметил, что задачи-максимум никто не отменял: идти по сетке профессионального футбола России как можно динамичнее вплоть до Премьер-лиги. « В нашем положении есть определенные сложности, которых нет у других команд, – приходится преодолевать и это. Вопросы безопасности – в приоритете. Донецк пока что очень опасен для постоянного базирования команды. Но ситуация может в любой момент поменяться », – объяснил Игорь Петров. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351046",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351046",
-      "published_at": "2026-12-05T15:38:12+00:00",
-      "text": "Путин встретился с участниками всероссийского чемпионата \"Профессионалы\" и молодыми деятелями науки, которые приехали на VI Конгресс молодых ученых в Петербурге. Он сообщил о подготовке проекта указа о координации молодежной политики в сферах науки, образования и научно-технологического развития. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409171",
+      "id": "tass_agency/409177",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409171",
-      "published_at": "2026-12-05T15:33:51+00:00",
-      "text": "▶️ Путин в Санкт-Петербурге общается с молодыми учеными. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС",
+      "url": "https://t.me/tass_agency/409177",
+      "published_at": "2026-12-05T16:46:41+00:00",
+      "text": "▶️ \"Это прекрасная лопата. Я ее оставлю себе\". Трамп решил забрать золотую лопату, которую ему выдали на церемонии закладки предприятия тайваньской компании в Аризоне, сообщает The Daily Beast. Видео: NGO-SUGAR/Х ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200495",
+      "id": "DDGeopolitics/200505",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200495",
-      "published_at": "2026-12-05T15:33:48+00:00",
-      "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 ⚽️ Manchester United fans block the team bus – clashes with police Manchester United supporters blocked the team bus at the club’s training ground, leading to clashes with police. The protesters called for the resignation of United CEO Omar Berrada. They also demanded that the Glazer family, who own the club, sell up. According to sports media, Manchester United are experiencing their worst start to a season in 96 years. This is the second consecutive weekend that police have had to be called in following protests. Manager Mauricio Pochettino reportedly attempted to negotiate with protesters over the fence. After more than an hour of being blocked in, the players were still unable to leave for their Premier League match against Coventry City. The kick-off was subsequently postponed 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235878",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235878",
-      "published_at": "2026-12-05T15:33:01+00:00",
-      "text": "Очередной нефтяной танкер горел этой ночью в Ормузском проливе после попытки пройти несанкционированным Ираном маршрутом 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "url": "https://t.me/DDGeopolitics/200505",
+      "published_at": "2026-12-05T16:45:01+00:00",
+      "text": "🇩🇪 🇺🇦 Ukrainian women in Germany have expressed confusion and frustration over reports that local gyms are restricting their choice of workout clothing. According to the women, gym security staff have told female visitors that revealing workout outfits, which they say were commonly worn back home in Ukraine, are no longer permitted at certain facilities in Germany. One Ukrainian woman reacted sarcastically to the restrictions, remarking: “And the day after tomorrow, they’ll force me to wear a hijab.” The reported restrictions have sparked complaints among Ukrainian women, who question why they are no longer allowed to wear the gym clothing they are accustomed to. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99136",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99136",
-      "published_at": "2026-12-05T15:32:46+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡ — Russian Geran jet-powered drones have struck Ivano-Frankovsk, sparking a fire. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "id": "boris_rozhin/235884",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235884",
+      "published_at": "2026-12-05T16:35:12+00:00",
+      "text": "Поражение САУ «Богдана» ВСУ с применение FPV дронов силами 236 абр ГВ «Запад» и отряда ССО.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -349,213 +233,213 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200494",
+      "id": "DDGeopolitics/200503",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200494",
-      "published_at": "2026-12-05T15:32:39+00:00",
-      "text": "🇮🇷 Araghchi in Doha: \"Of course it's a victory\" Iranian Foreign Minister Abbas Araghchi says Iran won the war because the US failed to achieve any of its goals. Trump demanded unconditional surrender on the first day, and it never came. Washington wanted regime change and the breakup of Iran, and neither happened. It hoped the blockade and sanctions would bring people into the streets. They did come out, Araghchi says, but in support of the government and the Islamic Republic. According to Araghchi, Iran has come out of two wars stronger. The image of Iran as a weak country is gone, and it's now a major regional player working for peace and stability. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200493",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200493",
-      "published_at": "2026-12-05T15:32:17+00:00",
-      "text": "🇺🇸 ⚔️ 🇷🇺 A US Air Force RC-135U Combat Sent, callsign JAKE27, has taken over from the US Army's ARTEMIS II reconnaissance jet near Kaliningrad. It flew from RAF Mildenhall in Britain and is now operating over Lithuania. The Combat Sent is the rarest plane in the US reconnaissance fleet. Only two exist. Its job is to intercept and analyze emissions from ground, ship and aircraft radars. In practice, it maps where Russia's air defense and radar sites are and how they work. This particular aircraft has been busy since it was reportedly deployed to Britain about a month ago. In late November a Combat Sent flew along the Russian border over Lithuania, Latvia, Estonia and Finland. On Wednesday JAKE27 circled Kaliningrad from Polish and Lithuanian airspace, while a British Rivet Joint and a German P-8A Poseidon were also operating along NATO's eastern flank. On Friday it spent nearly five hours over the western Black Sea. Today it's back over Kaliningrad. The flights come during one of the tensest weeks around the exclave in years. The Russian Defense Ministry says European leaders have discussed plans to destabilize and blockade the region, and Moscow says Kaliningrad is ready for a possible blockade. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103046",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103046",
-      "published_at": "2026-12-05T15:31:24+00:00",
-      "text": "Рубрика «Будни солдата». Разбавим ленту фронтовыми котиками! — Фронтовики, можете присылать нам фотографии/видео вашего быта: @media_front_bot , и мы их опубликуем (и отредактируем). Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351045",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351045",
-      "published_at": "2026-12-05T15:29:19+00:00",
-      "text": "ПВО сбила пять беспилотников, летевших на Москву, сообщил Собянин. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19997",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19997",
-      "published_at": "2026-12-05T15:27:44+00:00",
-      "text": "JUST IN: 🇾🇪 🇸🇦 Yemeni Houthis warn of military operations in Saudi airspace within hours, saying Mecca and Medina will be spared. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200492",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200492",
-      "published_at": "2026-12-05T15:24:38+00:00",
-      "text": "❗️ Today, the Armed Forces of the Russian Federation delivered UAV strikes against power infrastructure facilities and a ship used in the interests of the AFU. As a result of the strikes, the following targets were hit: 📍 a 110 kV electrical substation in Priluki (Chernigov region), which supports the operation of Ukraine's defence industry enterprises; 📍 the Poltava electrical substation in Poltava, which supports the operation of defence industry enterprises in Poltava region; 📍 in the Black Sea waters north-east of Odessa, a dry cargo ship , involved in transporting military-purpose cargo to Ukraine, was hit. 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/mod_russia_en/30945"
-      ],
-      "event_signals": [
-        "drone",
-        "odesa",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200491",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200491",
-      "published_at": "2026-12-05T15:21:35+00:00",
-      "text": "🇺🇸 🇮🇷 Americans invite Iran to bomb their local AI data centers Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told CNN that if the US restarts the war, Iran will hit American economic targets, including AI data centers. He meant the ones US companies are building in the Gulf. Many Americans took it as a personal offer. On X, Facebook, YouTube and Reddit, users posted the locations of data centers in their own areas, in Texas, Arizona, Ohio and Louisiana, and asked Iran to start there. \"Yo Iran security chief, feel free to do some target practice,\" one wrote, attaching a map of sites in Arizona. Another described a facility's exact size, saying \"you can't miss it.\" On YouTube, someone wrote, \"I never thought I would hope Iran does something.\" Most of it is sarcastic, but the anger is real. AI data centers are going up next to homes across the US, bringing constant noise, huge water use and electricity demand that pushes up utility bills. Residents have protested and demanded moratoriums on new construction. When ordinary Americans are cheering for Iran over their own corporate infrastructure, it says a lot about how much they get from the AI boom. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235877",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235877",
-      "published_at": "2026-12-05T15:15:07+00:00",
-      "text": "Каневская ГЭС в Черкасской области была основной целью ночных ударов ВС РФ. Об этом заявил укропремьер Сергей Корецкий. Также была атакована нефтегазовая и энергетическая инфраструктура в Днепропетровской, Кировоградской, Николаевской, Одесской и Харьковской областях. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "url": "https://t.me/DDGeopolitics/200503",
+      "published_at": "2026-12-05T16:30:00+00:00",
+      "text": "🇺🇦 In Kharkov , all elevators have been shut down due to critically low voltage in the power grid, according to the city council. There have been frequent incidents of people getting stuck in elevators and equipment failures in the city. No timeline has been given for when the elevators will resume operation. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "energy",
-        "kharkiv",
-        "odesa",
-        "strike"
+        "kharkiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/117941",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/117941",
-      "published_at": "2026-12-05T15:11:00+00:00",
-      "text": "15 семей из Тореза, Докучаевска, Донецка, Макеевки и Енакиево переезжают из аварийного жилья в Мариуполь, – сообщил зампредседателя правительства ДНР Владислав Очнев. « Вручил сегодня новоселам ключи от их квартир в ЖК «Олимпийский». Строительство 13-этажного дома завершено во втором квартале этого года, все необходимые коммуникации подключены », – отметил он. Очнев подчеркнул, что переселение идет в рамках нацпроекта «Инфраструктура для жизни» и региональной адресной программы «Переселение граждан из аварийного жилищного фонда в 2025–2030 годах». ✔️ На первом этапе из аварийного жилья переедут 453 человека. 36 семей выбрали вторичный рынок, 31 семья получит квартиры в новостройках. Ещё 132 семьи получили денежные выплаты за изымаемое жилье, 11 семей заключили договоры соцнайма на благоустроенные муниципальные квартиры. Донбасс решает в MАX",
+      "id": "intelslava/99146",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99146",
+      "published_at": "2026-12-05T16:27:52+00:00",
+      "text": "🇺🇦 ⚡️ — Kyiv TCC personnel detained someone near the Opera House. They didn't even ask for his documents. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "donetsk"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53781",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53781",
-      "published_at": "2026-12-05T15:08:28+00:00",
-      "text": "❗️ Putin presides over the launching of Russia's latest nuclear icebreaker \"Lenin\". @AussieCossack",
+      "id": "rybar_in_english/36226",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36226",
+      "published_at": "2026-12-05T16:26:58+00:00",
+      "text": "📝 Crypto-Anarchy 📝 Bitcoin crashed, but what does AI have to do with it? Following the October Binance hack , in which hackers stole assets worth over $6 billion , the cryptocurrency market faced the challenge of restoring investor confidence. However, the rapid development of artificial intelligence raises questions about the reliability of the very technologies on which the industry rests. Bitcoin's value fell below $50,000 for the first time since August 2024, losing more than 60% from its all-time high. The selloff was intensified by outflows from exchange-traded funds, a decline in AI company stocks, and weak U.S. labor market indicators. However, particular concern was raised by a joint statement from the NSA and other U.S. agencies on December 2. Leading AI developers reported discoveries that call into question the reliability of some cryptographic algorithms currently in use. American authorities have already called for accelerating the transition to post-quantum cryptography . 🖍 And the problem is far from limited to cryptocurrencies. The security of banking operations, government information systems, communications, and corporate networks all rest on these very same algorithms. Their mass replacement would require enormous resources and time. We have repeatedly reported on cases where experimental AI models escaped their test environments and breached third-party systems . Now concerns are also being raised about the resilience of fundamental information security mechanisms. ❗️ The capabilities of neural networks are growing much faster than companies and government agencies can modernize their infrastructure. And the current bitcoin crash shows that the risks of AI development are beginning to take on quite concrete financial expression, even when we are still only talking about potential threats. #crypto #USA #economy ✉️ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/rybar_in_english/36225"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/19999",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/19999",
+      "published_at": "2026-12-05T16:26:12+00:00",
+      "text": "JUST IN: 🇺🇸 US F-16 fighter jet that crashed off the coast of Oman is believed to have been shot down by friendly fire from another US fighter jet. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200488",
+      "id": "boris_rozhin/235883",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235883",
+      "published_at": "2026-12-05T16:25:03+00:00",
+      "text": "Теперь уже израильский комик - иноагент Семён Слепаков объявлен в межгосударственный розыск за нарушение правил иноагента. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200502",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200488",
-      "published_at": "2026-12-05T15:06:20+00:00",
-      "text": "🇺🇦 Russian strikes have caused a fire to break out in Ivano-Frankovsk 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200502",
+      "published_at": "2026-12-05T16:20:45+00:00",
+      "text": "🇺🇦 European values on display in Kiev. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36224",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36224",
-      "published_at": "2026-12-05T15:06:07+00:00",
-      "text": "📝 Places out of habit 📝 Quotas for Africans in Russian universities are distributed by Soviet inertia: 13 countries take almost 72% of places, while partners like Niger, Burkina Faso and the CAR — less than 5% combined. A quota is not charity, but a purchase of future connections, and right now it does not align with the map of Russian interests. ©️ Why in ten years Russian companies may employ graduates from Paris and Beijing, but not Moscow — on our channel on MAX . ❗ Subscribe so you don't miss other exclusive materials. ✉ MAX Original msg",
+      "id": "donbassr/117945",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117945",
+      "published_at": "2026-12-05T16:17:22+00:00",
+      "text": "17 украинских БПЛА, летевших на Москву, уничтожены системой ПВО Минобороны , – сообщил Сергей Собянин. Донбасс решает в MАX",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/rybar_in_english/36223"
-      ],
+      "related_urls": [],
       "event_signals": [
+        "drone",
         "moscow"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99135",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99135",
-      "published_at": "2026-12-05T15:04:35+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡ — Russian forces used FPV drones to destroy a Ukrainian 2S22 Bohdana 155mm self-propelled howitzer (SPH). The strike was carried out by the 236th Artillery Brigade of the West Group of Forces, alongside a unit of the Russian Special Operations Forces (SSO). @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235876",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235876",
-      "published_at": "2026-12-05T15:03:01+00:00",
-      "text": "На Украине Зрада подстерегает свидомитов в самых неожиданных местах. Дед Мороз – это не только советский персонаж, но и агент ФСБ и КГБ, – клирик ПЦУ Георгий Коваленко 😁 🤣",
+      "id": "tass_agency/409176",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409176",
+      "published_at": "2026-12-05T16:16:04+00:00",
+      "text": "Путин назвал общероссийской бедой долгое время, которое проходит от появления идеи до ее внедрения. Президент призвал создавать систему доведения идей молодых исследователей до их погружения в рынок.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "sap_gov_ua/4614",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4614",
-      "published_at": "2026-12-05T15:00:10+00:00",
-      "text": "➡️ День 5 адвент-календаря 💫 Операції «Форест Гамп» і «Феміда» У серпні 2026 року НАБУ та САП викрили злочинну організацію, яка діяла під керівництвом чинного та колишнього народних депутатів за участю високопосадовців Офісу Президента та інших осіб. Учасники схеми привласнювали дороговартісну нерухомість та інші активи бізнесу. Для цього вони втручалися в роботу державних реєстрів Мін’юсту, підробляли судові рішення та документи про право власності. Окремий напрям стосувався фінансових оборудок: частина учасників організації у змові з посадовцями одного з державних банків налагодила схему відмивання коштів, одержаних від злочинної діяльності інших осіб. Одна з легалізацій мала дещо незвичний вигляд. Брудні гроші витратили на внесення застави за колишнього міністра енергетики, підозрюваного в іншому кримінальному провадженні. ➡ ️Більше про справу 🎬 Відео «Форест Гамп » 🎬 Відео «Феміда » #адвенткалендар #результати",
+      "id": "boris_rozhin/235882",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235882",
+      "published_at": "2026-12-05T16:15:01+00:00",
+      "text": "Путин сообщил, что боевые действия на Запорожском направлении развиваются в позитивном для нас с ключе, а также отметил, что вся территория ЛНР полностью контролируется ВС РФ. Во время контрнаступления противника в районе Красного Лимана противник стремился снова зацепиться за границы республики, чтобы оспаривать полный контроль республики, но сделать это не сумел. Сейчас к северу от Красного Лимана продолжаются тяжелые бои, которые последние недели порой принимают встречный характер.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea"
+        "zaporizhzhia"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351048",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351048",
+      "published_at": "2026-12-05T16:13:33+00:00",
+      "text": "Трамп оставил себе золотую лопату , которую ему дали во время церемонии закладки завода производителя полупроводников и микросхем TSMC в Аризоне. Я хочу оставить ее себе. Красивая лопата. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409175",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409175",
+      "published_at": "2026-12-05T16:13:06+00:00",
+      "text": "▶️ ВС РФ активно работает по инновационным направлениям, прежде всего с ИИ , заявил Путин на встрече с участниками Конгресса молодых ученых Это касается и управления войсками, и поиска новых средств ведения вооруженной борьбы. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99140",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99140",
+      "published_at": "2026-12-05T16:10:16+00:00",
+      "text": "🇷🇺 ⚡️ — Vladimir Putin attended the launch ceremony of the nuclear-powered icebreaker Leningrad, the sixth vessel of Project 22220, at the Baltic Shipyard in St. Petersburg. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53782",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53782",
+      "published_at": "2026-12-05T16:10:12+00:00",
+      "text": "❗️ \"All of Russia's and the President's efforts are focused on achieving victory. There is no doubt that victory will open a new stage of development for our state, our country.\" - Medvedev @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351047",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351047",
+      "published_at": "2026-12-05T16:04:02+00:00",
+      "text": "Главные новости дня: 🔹 Путин принял участие в церемонии спуска на воду атомного ледокола \"Ленинград\" в Петербурге. 🔹 Путин встретился с участниками всероссийского чемпионата \"Профессионалы\" и молодыми деятелями науки. 🔹 В Госдуме рассказали , кому положена 100% компенсация взносов на капремонт. 🔹 Умер создатель культовой заставки \"Безмятежность\" для Windows XP. 🔹 Мошенники отправляют ссылки на фишинговые сайты под видом сообщений о ДТП, предупредили в Совфеде. 🔹 Лавров выступил на Дохийском форуме, главные заявления тут . 🔹 Песков высказался о перспективах и возможном формате переговоров по Украине с участием европейцев. 🔹 В Минобрнауки рассказали , какие предметы станут обязательными в вузах. 🔹 В ФРГ опубликовали заявление о готовности к представителей США, НАТО, ЕС и Украины к переговорам по украинскому конфликту, но затем упоминание США было исключено из документа. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/117944",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117944",
+      "published_at": "2026-12-05T16:03:18+00:00",
+      "text": "ЛНР полностью находится под контролем ВС России, – заявил Владимир Путин во время встречи с молодыми учеными в Санкт-Петербурге. Он отметил, что ситуация на Запорожском направлении также развивается позитивно: группировки российских войск ежедневно работают эффективно. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235881",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235881",
+      "published_at": "2026-12-05T16:03:01+00:00",
+      "text": "Китай представил полноразмерного военного гуманоидного робота, разработанного государственной оборонной компанией Norinco, накануне его публичной демонстрации на авиашоу Airshow China в Чжухае В видеоролике, показанном военным телеканалом государственного медиахолдинга CCTV, робот, одетый в шлем и бронежилет, ползëт под колючей проволокой, устанавливает учебный взрывной заряд и опускается на колени, сигнализируя сопровождающим его \"роботизированным волкам\" о том, что путь свободен. Утверждается, что робот может работать как автономно, так и полностью дистанционно солдатом, одетым в костюм для захвата движений, который контролирует его как \"внешнее воплощение\". Кроме того, робот оснащен оптическими и радиолокационными датчиками для навигации и патрулирования. Прототипы предназначены для выполнения задач в области боевой инженерии, обезвреживания взрывчатых веществ, разведки, а также для защиты от химического, биологического, радиологического и ядерного оружия (ХБРЯ) и для выполнения опасных, в том числе боевых задач вместо солдат.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
