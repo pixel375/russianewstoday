@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-05T00",
-  "generated_at_utc": "2026-12-05T01:08:42.520317+00:00",
-  "window_start_utc": "2026-12-05T00:00:00+00:00",
-  "window_end_utc": "2026-12-05T01:00:00+00:00",
+  "hour_id": "2026-12-05T01",
+  "generated_at_utc": "2026-12-05T02:09:39.792093+00:00",
+  "window_start_utc": "2026-12-05T01:00:00+00:00",
+  "window_end_utc": "2026-12-05T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
@@ -21,7 +21,7 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 7
     },
     {
       "handle": "rian_ru",
@@ -105,82 +105,134 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 16,
-    "relevant_posts": 4,
-    "editorial_pool_posts": 16,
-    "retained_without_keyword_match": 12,
+    "raw_posts": 11,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 9,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 16,
-    "candidate_posts": 16
+    "deduplicated_posts": 11,
+    "candidate_posts": 11
   },
   "posts": [
     {
-      "id": "rian_ru/351014",
+      "id": "tass_agency/409106",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409106",
+      "published_at": "2026-12-05T01:55:11+00:00",
+      "text": "Мошенники обманывают россиянок, предлагая бьюти-услуги за предоплату, сообщил ТАСС член Общественной палаты РФ Евгений Машаров. Аферисты размещают фейковую рекламу в соцсетях, мессенджерах от имени действующего салона красоты. Когда звонитей предлагают внести предоплату за услуги или символические 500-1000 руб.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351016",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351014",
-      "published_at": "2026-12-05T00:55:18+00:00",
-      "text": "Трамп утверждает, что Куба в скором времени «станет свободной», а ее власти якобы хотят заключить сделку с США. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351016",
+      "published_at": "2026-12-05T01:53:28+00:00",
+      "text": "Украинские СМИ сообщили о взрывах в Киеве 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "kyiv"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409099",
+      "id": "tass_agency/409105",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409099",
-      "published_at": "2026-12-05T00:50:06+00:00",
-      "text": "Заболеваемость ОРВИ и гриппом продолжит расти до конца года, пик ожидается в последние недели декабря . Об этом сообщил ТАСС главный внештатный специалист по инфекционным болезням Минздрава Владимир Чуланов.",
+      "url": "https://t.me/tass_agency/409105",
+      "published_at": "2026-12-05T01:45:10+00:00",
+      "text": "Трамп помиловал джазовую певицу Билли Холидей спустя почти 70 лет после ее смерти, сообщили в Минюсте США. По данным The New York Times, Холидей в 1947 году была приговорена к одному году и одному дню тюрьмы по обвинению в хранении наркотиков. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200406",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200406",
-      "published_at": "2026-12-05T00:48:50+00:00",
-      "text": "🇺🇸 Trump Media, the parent company of Truth Social, had to send $25 million to its crypto lender Blockchain after Bitcoin's crash triggered a margin call, a source told Reuters. Earlier this week, the company borrowed $450 million using Bitcoin as collateral. Coinbase lent $250 million and Blockchain $200 million. The money went to buying back convertible bonds after the company faced a possible cash demand of nearly $1 billion from bondholders. Then Bitcoin collapsed. As the value of the collateral fell, the lender asked for more money to cover the loan. If Bitcoin keeps falling, more margin calls could follow. Trump Media stock has lost about 70% of its value so far this year. 🔴 @DDGeopolitics",
+      "id": "tass_agency/409104",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409104",
+      "published_at": "2026-12-05T01:39:01+00:00",
+      "text": "🚨 Возгорание авто в туннеле на востоке Китая привело к гибели 22 человек, сообщило агентство Синьхуа.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200405",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200405",
-      "published_at": "2026-12-05T00:39:05+00:00",
-      "text": "🇺🇸 Trump says he may move UN Ambassador Mike Waltz to a new position. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235810",
+      "id": "boris_rozhin/235818",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235810",
-      "published_at": "2026-12-05T00:33:01+00:00",
-      "text": "На всех участках в зоне ответственности группировки войск \"Восток\" продолжается работа по нарушению логистики противника — как в интересах наступления, так и обороны. 00:00 — брошенный пикап 00:05 — пикап с живой силой в ходе попытки ротации 00:08 — пикап (живая сила в этот раз успела ускакать) 00:14 — пикап с живой силой при попытке контратаковать 00:20 — пикап, уничтоженный гвардейцами 41 бригады БпС в районе Подгавриловки 00:28 — пикап с материальными средствами 00:34 — пикап с живой силой при попытке контратаковать 00:40 — пикап с живой силой 00:48 — легковой автомобиль с живой силой 00:53 — легковой автомобиль с живой силой Итого: 10 пораженных автомобилей, до 20 боевиков ВСУ убитыми и ранеными. @voin_dv",
+      "url": "https://t.me/boris_rozhin/235818",
+      "published_at": "2026-12-05T01:33:01+00:00",
+      "text": "Анимированная схема ударов по территории Украины 07:30 03 декабря 2026 – 07:30 04 декабря 2026 года. Добавления выявленные в процессе создания схемы: - 21:15 Казанка Николаевской области - взрыв. Герань. - 04:40 Кировоград - взрыв. Герань. - 07:17 Кировоград - взрыв. Герань.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409103",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409103",
+      "published_at": "2026-12-05T01:27:01+00:00",
+      "text": "Комик Семен Слепаков* внесен в реестр лиц, к которым применяются временные ограничительные меры, сообщили в Минюсте. * Признан в РФ иноагентом ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409098",
+      "id": "tass_agency/409102",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409098",
-      "published_at": "2026-12-05T00:33:01+00:00",
-      "text": "НАТО, ЕС, Украина и пять стран Европы заявили о готовности к переговорам с Россией на уровне посланников по урегулированию украинского кризиса. Об этом говорится в совместном заявлении, опубликованном пресс-службой правительства ФРГ.",
+      "url": "https://t.me/tass_agency/409102",
+      "published_at": "2026-12-05T01:18:01+00:00",
+      "text": "❗️ С пилотом потерпевшего крушение F-16 в районе Ормузского пролива все в порядке, заявил Трамп.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351015",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351015",
+      "published_at": "2026-12-05T01:10:56+00:00",
+      "text": "Трамп утверждает , что Куба в скором времени якобы станет свободной. «У них почти ничего не осталось. Они постоянно звонят. Они хотят заключить сделку», – сказал американский президент. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409101",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409101",
+      "published_at": "2026-12-05T01:10:12+00:00",
+      "text": "▶️ Россиянам нужно всегда помнить, что они могут стать объектом провокации со стороны украинских спецслужб, заявил ТАСС Родион Мирошник. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409100",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409100",
+      "published_at": "2026-12-05T01:03:01+00:00",
+      "text": "В МВД сообщили ТАСС, что делать при угрозах и шантаже со стороны мошенников: ▪️ Не переводить деньги; ▪️ Не вступать в переговоры с неизвестными; ▪️ Отказаться от попыток своими силами решить вопрос (например, договориться, чтобы мошенники отдали материалы, которыми они шантажируют); ▪️ Сохранить переписку, номера телефонов, ссылки на аккаунты, реквизиты для оплаты и угрозы; ▪️ Сделать скриншоты сообщений и профиля афериста; ▪️ Обратиться в полицию и передать сохраненные материалы. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -189,130 +241,15 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351013",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351013",
-      "published_at": "2026-12-05T00:32:48+00:00",
-      "text": "В Минобрнауки рассказали , какие предметы станут обязательными в вузах. Речь идет о наборе из четырех дисциплин: 🔹 «История России» 🔹 «Философия» 🔹 «Русский язык» 🔹 «Основы российской государственности» Преподаваться они будут по единым рабочим программам, а получаемые знания станут оцениваться по единым контрольно-измерительным материалам. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200404",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200404",
-      "published_at": "2026-12-05T00:31:52+00:00",
-      "text": "🇨🇦 🇨🇺 Canadian pilot who dropped leaflets over Havana detained in Florida Florida's Monroe County Sheriff's Office has confirmed the pilot is Steven Edwin Mylrea, the 36-year-old from Harrow, Ontario . After the flight over Havana, he belly-landed his plane at a private airstrip in the Florida Keys, with his dog still on board. US Customs and Border Protection detained him, but he hasn't been arrested or charged so far. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200403",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200403",
-      "published_at": "2026-12-05T00:22:45+00:00",
-      "text": "🇺🇸 ⚔️ 🇮🇷 Another video reportedly shows the US F-16 being intercepted by Iranian AD. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/19984",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/19984",
-      "published_at": "2026-12-05T00:21:09+00:00",
-      "text": "JUST IN: 🇺🇸 🇰🇵 President Trump says he may meet North Korea's Supreme Leader Kim Jong Un soon. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409097",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409097",
-      "published_at": "2026-12-05T00:21:01+00:00",
-      "text": "▶️ Макрон и его команда разорили Францию, заявил в интервью ТАСС военный эксперт Ксавье Моро. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200402",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200402",
-      "published_at": "2026-12-05T00:18:43+00:00",
-      "text": "🇱🇧 Some people bring signs to a protest... Some people bring a PKM. 🤷‍♂️ Airport road, Beirut. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409096",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409096",
-      "published_at": "2026-12-05T00:16:01+00:00",
-      "text": "Еврокомиссия перевела Киеву €1,79 млрд по программе на €90 млрд на ракеты и дроны, говорится в ее заявлении. Деньги передаются только в соответствии с предварительно одобренными ЕК контрактами с европейской военной промышленностью на заказы оружия для Киева.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200401",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200401",
-      "published_at": "2026-12-05T00:11:05+00:00",
-      "text": "🇸🇦 🚨 Syrian singer Assala Nasri stopped her Riyadh Season concert and left the stage after the early warning system went off in the Saudi capital. The show was halted for several minutes. Once the danger passed, she came back and finished her set. Local reports also mention explosions heard across Riyadh tonight. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409095",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409095",
-      "published_at": "2026-12-05T00:06:01+00:00",
-      "text": "▶️ Россиянам нужно всегда помнить, что они могут стать объектом провокации со стороны украинских спецслужб, заявил ТАСС Родион Мирошник. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235809",
+      "id": "boris_rozhin/235811",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235809",
-      "published_at": "2026-12-05T00:03:01+00:00",
-      "text": "⠀ 🔴 Доказательства зверств киевского режима в г. Красноармейск (ДНР). Смотреть на Rutube Смотреть предыдущие свидетельства Наш Международный общественный трибунал по преступлениям украинских неонацистов (председатель — М. С. Григорьев ) из представителей гражданского общества 35 стран мира продолжает сбор свидетельств преступлений киевского режима. Жительница г. Красноармейск (ДНР) Вера Гелеверя: 00:00 \"Мужчина ехал на своей машине, у него была \"четвёрка\", и на него налетел украинский дрон. Он погиб сразу, ему разбило голову. С ним ехала женщина, её ранило в грудь. 00:56 Дрон появился неожиданно. Сын успел забежать в дом, я задержалась возле калитки — закрывала двери, чтобы собака не выбежала. Поднимаю глаза — дрон летит на меня. Он врезался в дом в полуметре от меня. В калитке пробило отверстие сантиметрах в пятнадцати от моей головы. 01:34 Мы около полутора лет жили в подвале. Украинские дроны летали постоянно. Потом по нашему району начали работать \"Грады\", и мы решили выезжать. 01:56 Украинские военные говорили нам, что у них есть приказ уничтожить город. 02:24 У нас выгорело пол-улицы. Во дворе моего дома был пожар. Там лежали два украинских дрона\". Проект реализуется при поддержке Леонида Слуцкого, Бориса Рожина, Армена Гаспаряна, Олега Матвейчева, Дмитрия Пучкова, Игоря Коротченко, Сергея Котькало, Егора Холмогорова, Игоря Скурлатова, Александра Малькевича, Михаила Онуфриенко . Прошу сделать репост и распространять данную информацию — важно, чтобы и у нас, и за рубежом знали правду. #МеждународныйОбщественныйТрибунал #Донбасс #СВО #ОПРФ #ПреступленияКиевскогоРежима #ПреступленияВСУ #ЦентрИсторииСВО #Безсрокадавности #ХранитьВечно Подписаться на канал в МАХ Подписаться на канал в ТГ Подписаться на канал в Rutube",
+      "url": "https://t.me/boris_rozhin/235811",
+      "published_at": "2026-12-05T01:03:01+00:00",
+      "text": "Подробная структура, руководство, численность личного состава и техника основных командований (ACC, AFGSC, PACAF, USAFE-AFAFRICA, AFSOC, AFMC, AMC, AETC) и резервных компонентов (AFRC, ANG) военно-воздушных сил США (см. Almanac 2026 ). @poisk_mil",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
