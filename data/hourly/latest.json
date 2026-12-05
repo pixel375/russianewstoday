@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-05T21",
-  "generated_at_utc": "2026-12-05T22:06:12.145686+00:00",
-  "window_start_utc": "2026-12-05T21:00:00+00:00",
-  "window_end_utc": "2026-12-05T22:00:00+00:00",
+  "hour_id": "2026-12-05T22",
+  "generated_at_utc": "2026-12-05T23:04:15.925218+00:00",
+  "window_start_utc": "2026-12-05T22:00:00+00:00",
+  "window_end_utc": "2026-12-05T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 4
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -105,82 +105,34 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 12,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 12,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 14,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 14,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 12,
-    "candidate_posts": 12
+    "deduplicated_posts": 13,
+    "candidate_posts": 13
   },
   "posts": [
     {
-      "id": "tass_agency/409198",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409198",
-      "published_at": "2026-12-05T21:52:01+00:00",
-      "text": "🚗 Минюст утвердил приказ, упрощающий порядок оформления документов при задержании нетрезвых водителей и их транспортных средств. Новый порядок вступит в силу 6 декабря, сообщила \"Российская газета\" со ссылкой на документ.",
+      "id": "intelslava/99179",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99179",
+      "published_at": "2026-12-05T22:50:16+00:00",
+      "text": "🇮🇷 ⚡️ — The IRGC Navy released footage showing several vessels engulfed in flames off the coast of Oman after allegedly attempting to use an unauthorized route through the Strait of Hormuz. According to the IRGC, five oil tankers attempting to smuggle crude oil through the Strait's unauthorized southern route, with their AIS transponders switched off, were struck by explosions and caught fire while conducting ship-to-ship (STS) transfers with supertankers in the eastern waters of the Strait of Hormuz. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/235916",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235916",
-      "published_at": "2026-12-05T21:45:03+00:00",
-      "text": "Актуализация данных на Днепропетровском участке Карты: @z_arhiv",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351063",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351063",
-      "published_at": "2026-12-05T21:37:04+00:00",
-      "text": "Ле Пен заявила, что больше не пойдет на выборы, если проиграет в 2027 году. «Да, думаю, могу это спокойно сказать. Надеюсь, что мы не окажемся в этом сценарии», – рассказала она в интервью телеканалу LCI. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235915",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235915",
-      "published_at": "2026-12-05T21:35:08+00:00",
-      "text": "Первое видео американского беспилотного надводного аппарата «Корсар», захваченного Ираном в Ормузском проливе.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20002",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20002",
-      "published_at": "2026-12-05T21:17:27+00:00",
-      "text": "JUST IN: 🇮🇱 Israel's Gadi Eisenkot plans to hold a parliamentary vote next week to remove Prime Minister Netanyahu from power. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/235914",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/235914",
-      "published_at": "2026-12-05T21:15:08+00:00",
-      "text": "Уничтожение воздушных целей противника в зоне ответственности группировки войск \"Восток\" Вражеские дроны уничтожаются не только уже классическими FPV-таранами, но и огнем со стрелкового вооружения силами мобильных огневых групп и постов воздушного наблюдения. @voin_dv",
+      "id": "intelslava/99178",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99178",
+      "published_at": "2026-12-05T22:37:55+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Footage shows the moment a Russian jet-powered drone struck a service center in Rivne. Several cars parked nearby caught fire following the impact. According to the regional military administration, one person was killed and another injured. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -189,77 +141,156 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200567",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200567",
-      "published_at": "2026-12-05T21:14:25+00:00",
-      "text": "🇺🇸 🇺🇦 A former American world champion bit Ukrainian boxer during a fight, apparently in retaliation for being knocked down, according to Sputnik Near Abroad. The incident occurred in the sixth round during a Riyadh Season boxing event in Riyadh. The fight was briefly stopped after American boxer Charles Martin bit his Ukrainian opponent, Vladyslav Sirenko, and dropped his mouthguard. Sirenko subsequently pointed to visible bite marks on his chest.However, Martin was not penalised with a point deduction. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200566",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200566",
-      "published_at": "2026-12-05T21:12:12+00:00",
-      "text": "🇷🇸 🇵🇸 Serbia’s incoming government pledges to halt arms exports to Israel and recognize the genocide against Palestinians. A delegation from the Student Movement met with Palestinian Ambassador Mohamed Al Namour in Belgrade, announcing a major departure from the previous government’s policy. Student List representative Mirza Ramusović outlined several commitments: ▪️ Halt exports of weapons and military equipment to Israel. ▪️ Suspend weapons production intended for the Israeli market. ▪️ Recognize the suffering of the Palestinian people as genocide and work internationally to bring it to an end. ▪️ Expand cultural and educational cooperation with Palestine. Further discussions with Palestine are planned following the formation of the new Serbian government. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200565",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200565",
-      "published_at": "2026-12-05T21:12:01+00:00",
-      "text": "🇱🇹 Lithuanian police are investigating the appearance of anti-Russian graffiti in Vilnius. Law enforcement officials confirmed that a report had been registered concerning inscriptions found on electrical infrastructure in the Salininkai district of the Lithuanian capital, containing calls to cut up Russians. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200564",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200564",
-      "published_at": "2026-12-05T21:10:46+00:00",
-      "text": "🇩🇪 🇺🇦 “Will Ukraine Poison Us All?” was the headline of an article published by the German newspaper Berliner Zeitung. According to the newspaper, once the conflict ends, Ukrainian farmers will begin cultivating land in areas where fighting took place, potentially without waiting for it to be cleared of heavy metals and other hazardous substances. Contaminated crops could subsequently enter the European Union. Although the EU has strict food safety controls, contaminated grain could still reach European markets through third countries. Criminal networks could also circumvent restrictions through corruption and fraudulent practices. The article highlights animal feed as a particular concern. Lead and arsenic can accumulate in livestock over time, potentially entering the human food chain through meat, eggs and dairy products. 🔴 @DDGeopolitics",
+      "id": "boris_rozhin/235925",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235925",
+      "published_at": "2026-12-05T22:33:01+00:00",
+      "text": "Китайский зенитный ракетно-пушечный комплекс FK-3000 получил возможность для размещения трех типов ракет в одной пусковой установке (ПУ), обеспечивая поражение целей разных классов — от малых дронов до более крупных воздушных объектов. Самые компактные ракеты предназначены для борьбы с роями дронов. В ПУ их может разместиться 96 единиц. @china3army",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "corruption"
+        "drone",
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409197",
+      "id": "tass_agency/409202",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409197",
-      "published_at": "2026-12-05T21:09:01+00:00",
-      "text": "Полиция Литвы расследует обстоятельства появления в Вильнюсе русофобских надписей. Правоохранители заявили, что зарегистрировано сообщение из столичного района Салининкай о надписях на объектах электроэнергетики с призывом резать русских.",
+      "url": "https://t.me/tass_agency/409202",
+      "published_at": "2026-12-05T22:32:01+00:00",
+      "text": "🗓 Выходных в январе 2027 года будет больше, чем рабочих дней: россияне будут отдыхать 16 календарных дней из 31.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103061",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103061",
-      "published_at": "2026-12-05T21:02:21+00:00",
-      "text": "«..по грязи, в полной запаре. Что же ты, парень..» Майорский кОртиZол | Чат",
+      "id": "intelslava/99177",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99177",
+      "published_at": "2026-12-05T22:24:07+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — A strike on an energy facility in Pryluky, Chernihiv region, has left parts of the city without electricity. Emergency heating centres have been set up for residents. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409201",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409201",
+      "published_at": "2026-12-05T22:20:01+00:00",
+      "text": "Военная помощь США Украине под угрозой, поскольку Конгресс пока не одобрил запрошенный Пентагоном бюджет в $1,5 трлн на год. Особенно это касается поставок ракет-перехватчиков Киеву, заявил глава военного ведомства Хегсет.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200570",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200570",
+      "published_at": "2026-12-05T22:16:15+00:00",
+      "text": "🇺🇸 BREAKING! US Army executes Fort Hood shooter by firing squad Former Army Major Nidal Hasan, who killed 13 people at Fort Hood, Texas, in 2009, has been executed by firing squad at the base, the Army reports. It is the first execution by the US military…",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/DDGeopolitics/200569"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351064",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351064",
+      "published_at": "2026-12-05T22:12:43+00:00",
+      "text": "ПВО сбила 21 БПЛА, летевший на Москву, сообщил Собянин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99171",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99171",
+      "published_at": "2026-12-05T22:09:27+00:00",
+      "text": "🇱🇧 🇱🇧 ⚡️ — We haven't covered the situation in Lebanon, but tensions are rising. Following calls by Hezbollah Secretary-General Naim Qassem, pro-Hezbollah supporters took to the streets to protest government decisions. The situation could escalate into violent…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409200",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409200",
+      "published_at": "2026-12-05T22:08:01+00:00",
+      "text": "▶️ Некоторые жители Константиновки пропадали без вести после задержания \"Азовом\"*, рассказал ТАСС беженец Игорь Сергеевич. Видео: Данил Деркаев/ТАСС * Запрещенная в РФ террористическая организация ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/235922",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/235922",
+      "published_at": "2026-12-05T22:03:01+00:00",
+      "text": "Китай в октябре предпринял попытку сбить запущенную с Земли ракету с помощью оружия, выпущенного с орбитального спутника, пишет Reuters со ссылкой на трех осведомленных источников. Как отмечает агентство, испытания стали первой публично зафиксированной демонстрацией военных технологий подобного рода. В качестве перехватчика использовался спутник Shiyan-33, выведенный на орбиту в марте 2026 года. Reuters не удалось подтвердить, поразил ли снаряд цель и откуда была запущена ракета-мишень. Источники агентства подчеркивают, что даже в случае неудачного перехвата китайские военные могли получить ценные данные.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200568",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200568",
+      "published_at": "2026-12-05T22:02:35+00:00",
+      "text": "🇺🇸 🔐 Anthropic and OpenAI say their AI models found cracks in the encryption that protects the internet, and they told the NSA before telling anyone else In a joint statement published today , the two American AI companies said researchers at both firms, testing models not yet released to the public, separately discovered weaknesses in some of the cryptography that secures the internet. According to the companies, the flaws sit in the mathematics itself and were always there; the AI just found them. Washington heard about it first. Both companies quickly reported the weaknesses to the US government and have been consulting it on what to make public and when. Access to the findings has been restricted, and the methods and exact timelines of the discoveries are being kept secret. This explains the NSA's surprise move earlier this week. On December 2, the agency told owners, operators and vendors of US National Security Systems to \"immediately accelerate\" their switch to post-quantum cryptography, and said developers of cutting-edge AI, which the US government calls \"Super Intelligence,\" had disclosed findings affecting the security of existing encryption. The companies insist the newer NIST post-quantum standards are unaffected and that there is no immediate threat to the public. Still, they are rushing their own migration, originally planned \"several years out,\" to the first half of 2027, and tightening safeguards so their models can't be used to develop new attacks on widely used encryption. The statement also carries a warning aimed abroad. It notes that AI is moving fast and that American labs aren't the only ones doing this research, an unmistakable nod to China. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409199",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409199",
+      "published_at": "2026-12-05T22:01:48+00:00",
+      "text": "❗️ Число сбитых БПЛА на подлете к Москве достигло 37, следует из подсчетов ТАСС на основе сообщений Собянина. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "moscow"
+      ],
       "possible_duplicate_urls": []
     }
   ]
