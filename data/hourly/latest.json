@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-06T21",
-  "generated_at_utc": "2026-12-06T22:08:31.623130+00:00",
-  "window_start_utc": "2026-12-06T21:00:00+00:00",
-  "window_end_utc": "2026-12-06T22:00:00+00:00",
+  "hour_id": "2026-12-06T22",
+  "generated_at_utc": "2026-12-06T23:06:42.203465+00:00",
+  "window_start_utc": "2026-12-06T22:00:00+00:00",
+  "window_end_utc": "2026-12-06T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 11
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -33,7 +33,7 @@
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
@@ -57,13 +57,13 @@
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -105,307 +105,257 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 24,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 24,
-    "retained_without_keyword_match": 14,
+    "raw_posts": 19,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 19,
+    "retained_without_keyword_match": 17,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 22,
-    "candidate_posts": 22
+    "deduplicated_posts": 19,
+    "candidate_posts": 19
   },
   "posts": [
     {
-      "id": "tass_agency/409288",
+      "id": "tass_agency/409291",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409288",
-      "published_at": "2026-12-06T21:59:01+00:00",
-      "text": "Главком ВСУ призвал усилить мобилизацию на Украине и сократить число отсрочек. Драпатый также признал проблемы со Starlink, отметив, что переговоры с США результатов не приносят.",
+      "url": "https://t.me/tass_agency/409291",
+      "published_at": "2026-12-06T22:59:01+00:00",
+      "text": "Украина хочет, чтобы Британия распространила на ее территорию гарантии ядерной защиты . Об этом Зеленский заявил в интервью The Daily Telegraph. По его словам, Киев не верит договоренностям, закрепленным лишь на бумаге.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "mobilization",
-        "negotiation"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200761",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200761",
-      "published_at": "2026-12-06T21:56:49+00:00",
-      "text": "🇮🇷 🇮🇱 Iranian Foreign Minister Abbas Araghchi says Netanyahu calls for the fall of Iran's system all the time, but when anyone in the region calls for the end of the Zionist occupation, Europe, America and the UN all protest. Araghchi calls Israel an illegal state built on occupation and the killing of Palestinians, which survives only through more bloodshed. He says Iran's plan is a referendum among all of Palestine's original inhabitants, Muslims, Jews and Christians, to create one democratic state. He also says it was Israel that sank the Islamabad memorandum, which could have been the cornerstone of a new peace in the region, and pushed Washington to walk away from it. Netanyahu, a criminal responsible for more than 80,000 deaths in Gaza and more than 10,000 in Lebanon in just a few months, is too small to bring down a civilization thousands of years old. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409287",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409287",
-      "published_at": "2026-12-06T21:54:01+00:00",
-      "text": "🇺🇸 🇷🇺 Прибывший из Риги правительственный самолет США вылетел из Москвы , следует из данных сервиса Flightradar. После вылета Boeing, в частности, следовал через воздушное пространство Швеции.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/dva_majors/103084",
-        "https://t.me/dva_majors/103083"
-      ],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200760",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200760",
-      "published_at": "2026-12-06T21:42:08+00:00",
-      "text": "🇮🇱 Gadi Eisenkot, Yashar party leader and Israel's prime minister-designate, says he will bring an \"emergency government\" to the Knesset for approval, built on the four parties of his bloc, even without a majority deal in place. Eisenkot accuses Netanyahu's caretaker government of using military operations as a bargaining chip, turning law enforcement against political rivals and stalling to drag Israel into another election. He says talks with the ultra-Orthodox parties haven't produced a deal yet, but he won't compromise on immediately expanding the IOF's ranks. His door stays open to Likud, and he plans to broaden the coalition after it's sworn in. He also tells Israelis hoping for a unity government that passes a full conscription law that no such government is possible, and that anyone claiming otherwise \"is knowingly lying.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "mobilization"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99221",
+      "id": "intelslava/99222",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99221",
-      "published_at": "2026-12-06T21:42:07+00:00",
-      "text": "🇪🇺 🇺🇦 🇷🇺 ⚡️ — The European Union is working on a mechanism for lifting the anti-Russian sanctions as part of the Ukraine crisis settlement talks but so far EU countries have not enrolled the United States’ support on this matter, Politico Europe said, citing sources. According to Politico, Europe is working on “the protocols for gradually lifting sanctions on Russia in exchange for compliance with a peace deal.” At the same time, “Brussels officials are drafting a new regime to include the power to reimpose sanctions immediately in response to any violations.” However, the European Union intends to “keep sanctions in place until the war is over.” @IntelSlava",
+      "url": "https://t.me/intelslava/99222",
+      "published_at": "2026-12-06T22:58:43+00:00",
+      "text": "🇱🇧 🇱🇧 ⚡️ — Footage from tonight shows pro-Hezbollah protests against the government taking place across several parts of Lebanon. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200772",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200772",
+      "published_at": "2026-12-06T22:54:56+00:00",
+      "text": "🇺🇸 🇮🇱 Huge menorah glows in front of the White House after National Menorah Lighting ceremony The roughly 30-foot menorah stands on the Ellipse, just south of the White House, and was lit as Hanukkah got underway. Chabad's American Friends of Lubavitch organizes the ceremony every year, a tradition that goes back to 1979. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200771",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200771",
+      "published_at": "2026-12-06T22:50:19+00:00",
+      "text": "🇺🇦 🇬🇧 The Junkie Gnome of Kiev tells British tabloid The Telegraph that Russia hates Britain even more than the US, France or Germany. \"First, Russia hates us, hates me. Second, they hate you,\" Zelensky says. \"For them, it's you. You're an enemy.\" 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "sanctions"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200759",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200759",
-      "published_at": "2026-12-06T21:37:40+00:00",
-      "text": "🇮🇱 Itamar Ben Gvir, Otzma Yehudit party leader, calls Gadi Eisenkot \"a fraud\" and vows to fight his attempt to form a government. Ben Gvir says Eisenkot has no mandate or legitimacy to govern with what he calls \"full-blown supporters of terror,\" meaning the Arab parties. He claims the media and the courts are on Eisenkot's side. 🔴 @DDGeopolitics",
+      "id": "bricsnews/20015",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20015",
+      "published_at": "2026-12-06T22:48:00+00:00",
+      "text": "JUST IN: 🇺🇸 🇮🇷 CIA says Iran's IRGC could overthrow Supreme Leader Mojtaba Khamenei. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200758",
+      "id": "DDGeopolitics/200770",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200758",
-      "published_at": "2026-12-06T21:34:10+00:00",
-      "text": "🇪🇪 🇪🇺 Kaka Kallas has acknowledged growing disagreements between the EU and the US over Russia, criticising Jared Kushner for allegedly supporting “all Russian narratives” and describing Vladimir Putin as a “great master of politics”, Reuters reports. Kallas also criticised Donald Trump for referring to Putin as his friend following the summit in Shenzhen, saying it was “very painful to see” from her perspective. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200770",
+      "published_at": "2026-12-06T22:46:59+00:00",
+      "text": "🇩🇪 🇮🇱 German President Frank-Walter Steinmeier spoke at a farewell meeting with Israeli President Isaac Herzog in Jerusalem. His main points: ➡️ The friendship between Germany and Israel will live on, and Israel and its \"wonderful people\" will always be dear…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36251",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36251",
-      "published_at": "2026-12-06T21:33:40+00:00",
-      "text": "📝 Rybar's Main Points 📝 digest of materials for December 6 Ukrainians were warned about an upcoming total mobilization — exemptions will be lifted from most enterprises not related to defense. ❗️ Read more about these and other topics in our digest. ➡️ Rybar @rybar — we talk about complex things simply. The main resource of our think tank. The most important and interesting materials. ▪️ Tightening of mobilization in so-called Ukraine, new strikes on Ukrainian energy infrastructure ▪️ What the head of British intelligence said in Doha ▪️ Why the CIA director traveled to Moscow ▪️ On the work of Russian OSINT specialists ▪️ The names of the kidnappers from the GUR became known ➡️ ASIABAR @rybar_Pacific Chinese satellites, it turns out, can intercept missiles. Southeast Asia consolidates its status as a USAID beachhead. And in the US they're asking for defense money again. ➡️ AMERICABAR @rybar_america Chuck Schumer decided not to run for Senate again, the US executed a condemned serviceman for the first time in 65 years, and an American F-16 apparently was shot down by their own forces. ➡️ AFRICABAR @rybar_Africa While the Pope tells African ambassadors about dignity, Kyiv searches Africa for drone bases: some secure them with words, others with weapons, but everyone's appetites are the same. ➡️ BALKANBAR @balkanar In Serbia, an idea was floated to stop weapons exports to Israel, but what about defense contracts? Meanwhile, Belgrade authorities didn't receive money from the European budget. ➡️ EUROBAR @evropar We analyzed statements from the MI-6 chief and details of the case about Ukrainian call centers in Bavaria.",
+      "id": "DDGeopolitics/200769",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200769",
+      "published_at": "2026-12-06T22:45:47+00:00",
+      "text": "🇩🇪 🇮🇱 German President Frank-Walter Steinmeier spoke at a farewell meeting with Israeli President Isaac Herzog in Jerusalem. His main points: ➡️ The friendship between Germany and Israel will live on, and Israel and its \"wonderful people\" will always be dear to him. ➡️ He has visited Israel again and again, often in times of great tension and shock. ➡️ German-Israeli friendship proves that \"even the deepest abyss can be overcome\" and that peace and reconciliation are possible after the worst horrors. ➡️ Israel should take German friends' words as honest friendship, \"not as a sign of naivety or even of ill will.\" ➡️ Forces in Germany are growing that want to draw a line under the country's past, and Jews in Germany are more fearful than in many years. ➡️ People distressed by images from Gaza, of flooded tent camps and mothers with infants in the mud, aren't automatically enemies of Israel. ➡️ Calling for more aid and medicine to be let into Gaza doesn't make someone a naive supporter of Islamists. ➡️ He often wished the Israeli government had looked to its friends \"with a little bit more trust.\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236044",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236044",
+      "published_at": "2026-12-06T22:43:02+00:00",
+      "text": "В Израиле в ближайшее время возможно отстранение Нетаньяху от власти. Бывший начальник Генштаба ЦАХАЛ Айзенкот все же смог сформировать кривое коалиционное правительство без Нетаньяху. Впрочем, там вся конструкция очень хилая и даже если Нетаньяху отодвинут с поста, у него еще останутся шансы вернуться после досрочных выборов и развала формируемой коалиции. Так просто от него не избавиться.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409290",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409290",
+      "published_at": "2026-12-06T22:42:01+00:00",
+      "text": "Более половины миллиардеров Кремниевой долины инвестируют в строительство бункеров на случай глобальных катастроф. В их числе — Марк Цукерберг и глава OpenAI Сэм Альтман, пишет Bild. Отмечается, что компании по возведению защищенных убежищ последние годы фиксируют рост спроса на свои услуги на фоне предупреждений об угрозах со стороны ИИ и обострения геополитической обстановки.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200768",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200768",
+      "published_at": "2026-12-06T22:36:38+00:00",
+      "text": "🇱🇧 🇱🇧 The streets of Beirut tonight. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200767",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200767",
+      "published_at": "2026-12-06T22:29:24+00:00",
+      "text": "🇱🇧 🇱🇧 “In defense of existence.” Protesters stencil the slogan onto an overhead road sign in Al-Hazmiyeh as anti-government demonstrations continue in Lebanon tonight. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200766",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200766",
+      "published_at": "2026-12-06T22:22:46+00:00",
+      "text": "🇺🇸 After consulting with Trump, Pentagon spokesman Sean Parnell says the \"Department of War\" is retiring \"friendly fire,\" because \"there is nothing 'friendly' about it.\" From now on it's \"incorrect targeting.\" 🐻 Didn't these demons use \"incorrect targeting\" when talking about how they bombed children in Minab? This may create further confusion. Fog of war and all... 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200765",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200765",
+      "published_at": "2026-12-06T22:22:43+00:00",
+      "text": "🇱🇧 🇱🇧 Beirut’s airport road is now completely blocked and under the control of protesters. This comes ahead of a planned shutdown of all major roads across the Lebanese capital tomorrow morning. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409289",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409289",
+      "published_at": "2026-12-06T22:17:01+00:00",
+      "text": "Украина не входит в Группу двадцати и потому не была приглашена на саммит G20 в Майами, напомнил Зеленскому советник Трампа Брусевиц. Россия же является одним из основателей, ответил он на высказывания Зеленского об отсутствии приглашения Киева на саммит: \"Вместо того, чтобы критиковать президента Трампа в социальных сетях, вам следовало бы работать на благо своего народа, сфокусировавшись на завершении войны\". ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200764",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200764",
+      "published_at": "2026-12-06T22:13:55+00:00",
+      "text": "🇮🇷 Araghchi to the Gulf: We won't forget, and we won't forgive Iranian Foreign Minister Abbas Araghchi says Tehran has a real grievance with its neighbors. They let the US keep military bases in the region, and some even let their territory be used for missile…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200763",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200763",
+      "published_at": "2026-12-06T22:11:05+00:00",
+      "text": "🇮🇷 🇱🇧 Iranian Foreign Minister Abbas Araghchi says the war between Iran and the US and Israel cannot end without the war in Lebanon ending too. Israel attacked Lebanon because of Iran, and Hezbollah was forced to join the fight, he says. That's why the Islamabad…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200762",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200762",
+      "published_at": "2026-12-06T22:09:36+00:00",
+      "text": "🇮🇷 🇱🇧 Iranian Foreign Minister Abbas Araghchi says the war between Iran and the US and Israel cannot end without the war in Lebanon ending too. Israel attacked Lebanon because of Iran, and Hezbollah was forced to join the fight, he says. That's why the Islamabad memorandum's first clause covers all fronts, including Lebanon, and why it requires respect for Lebanon's territorial integrity, meaning occupying forces must withdraw. Any new deal will demand the same, Araghchi says, adding that Israel's occupation of Lebanese, Syrian and Palestinian land must end. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351115",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351115",
+      "published_at": "2026-12-06T22:03:45+00:00",
+      "text": "Продажи туров из России в Китай в 2026-м выросли почти на 40%. Как рассказал эксперт, средний чек уменьшился со 198 до 190 тысяч рублей, а средняя продолжительность тура составила 10 ночей. Ранее Китай продлил безвизовый режим для россиян до конца 2028-го. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236043",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236043",
+      "published_at": "2026-12-06T22:03:04+00:00",
+      "text": "Б8В10‑УВ (индекс 9‑А‑5013) новый модульный пусковой блок для борьбы с БПЛА, принятый на вооружение армейской авиации России. Пришёл на смену 20‑зарядным блокам Б8В20‑А и ставится на ударные и транспортно‑боевые вертолёты. Основное: • Пускает неуправляемые ракеты калибра 80 мм (семейство С‑8), базово их 10 штук. • Емкость наращивается кассетами К8В5‑УВ (+5) и К8В10‑УВ (+10) итого 15, 20 или 25 ракет, в зависимости от задачи и грузоподъёмности вертолёта. • Главный боеприпас С‑8ВЦ: осколочно‑фугасная ракета с программируемым дистанционным подрывом. Оператор задаёт дистанцию срабатывания, и на ней формируется плотное осколочное поле — это эффективно против малоразмерных и манёвренных дронов, при этом вертолёт остаётся на безопасной дистанции. Блок уже работает на Ка‑52М, Ми‑8АМТШ‑В и Ка‑29. Интеграция простая — подвеска и электросхемы унифицированы с семейством С‑8, поэтому переоснащение строевых частей идёт без глубокой доработки бортов. Модульная архитектура позволяет экипажу быстро менять состав подвесок под сценарий — от ПВО передовых позиций до огневой поддержки. @battle_technic",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "energy",
-        "kyiv",
         "missile",
-        "mobilization",
-        "moscow",
         "strike"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409286",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409286",
-      "published_at": "2026-12-06T21:32:01+00:00",
-      "text": "Американский истребитель F-16 мог быть сбит в районе Ормуза в результате \"дружественного огня\", пишет The New York Times со ссылкой на чиновников США. По их сведениям, Центральное командование ВС США рассматривает несколько версий произошедшего. Также не…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236041",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236041",
-      "published_at": "2026-12-06T21:31:41+00:00",
-      "text": "Результат вчерашнего удара Герани по электрической подстанции ПС 110 в н.п Дунаевцы, Хмельницкая область. Местные сообщают об отсутствии электричества и воды. 48.8776962, 26.8327201 - тут. источник",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409285",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409285",
-      "published_at": "2026-12-06T21:27:11+00:00",
-      "text": "Каллас подтвердила разногласия ЕС и США по России , раскритиковав Кушнера за поддержку \"всех российских нарративов\" и за то, что он назвал Путина \"великим мастером политики\". Ее высказывания приводит Reuters. Также она осудила Трампа за то, что он назвал Путина своим другом после саммита в Шэньчжэне, добавив, что ей \"это тоже было очень больно видеть\". Это заявление стало первым после неудачных консультаций ЕС, НАТО, США и Украины по переговорам с РФ 4 декабря.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200757",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200757",
-      "published_at": "2026-12-06T21:26:22+00:00",
-      "text": "🇺🇦 🌲 In Lvov, a drunk man climbed to the top of the city’s main Christmas tree but fell and ended up in hospital. Following the incident, Lvov Mayor Andriy Sadovyi promised to tighten security around the festive tree and hold accountable anyone attempting to become a New Year’s decoration. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200756",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200756",
-      "published_at": "2026-12-06T21:25:15+00:00",
-      "text": "🇷🇺 💥 🇺🇦 🇷🇺 Thermal drone footage shows Russian scouts dropping a munition on a Ukrainian soldier in a forest. He bursts into flames, most likely from ammunition he was carrying. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200755",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200755",
-      "published_at": "2026-12-06T21:24:26+00:00",
-      "text": "🇺🇸 🇮🇱 A US Army band plays Jewish songs at the National Menorah lighting outside the White House, an annual ceremony hosted by the Chabad movement. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99220",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99220",
-      "published_at": "2026-12-06T21:15:21+00:00",
-      "text": "🇺🇸 🇮🇷 ⚡️ — U.S. Central Command (CENTCOM) forces disabled the Angolan-flagged tanker Fogas in the Gulf of Oman on Sunday, striking its engine room with a precision-guided munition. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20014",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20014",
-      "published_at": "2026-12-06T21:13:53+00:00",
-      "text": "JUST IN: 🇺🇸 US military says American F-16 fighter jet shot down near Iran was mistakenly targeted by another US aircraft. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/33851",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33851",
-      "published_at": "2026-12-06T21:03:13+00:00",
-      "text": "On December 4, the Russian Embassy ’s film club in Washington, D.C. hosted a memorial evening in honour of Alexander Nikitich Darchiev, the Russian Ambassador to the United States, who passed away last month. The event was attended by the Russian diplomats and their families, our compatriots, members of the diplomatic corps, journalists, as well as Americans, who knew the Ambassador well. The event marks the launch of a film marathon in the Ambassador's name as he was an enthusiast and a keen admirer of the classics of Soviet / Russian cinema. One of the Ambassador’s favorite films was selected for the first screening — Sergey Bondarchuk’s poignant and truly iconic masterpiece \"They Fought for Their Motherland\". An exhibition of photographs of the Ambassador from different time periods was available for the perusal of the guests at the film club’s lobby. The exhibition featured rare archival shots capturing important milestones in his professional career, negotiations and meetings with partners, and heartwarming moments of interaction with colleagues and compatriots. The evening united those who miss the Ambassador dearly, the participants shared memories of Alexander Darchiev, lending each other support during this difficult time of loss. We will always remember Alexander Nikitich Darchiev! May his memory live on!",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200754",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200754",
-      "published_at": "2026-12-06T21:03:02+00:00",
-      "text": "🇺🇸 🇺🇦 Another Republican lashes out at Zelensky over his G20 complaint US Congresswoman Anna Paulina Luna, a Republican from Florida, called Zelensky's post about not being invited to the G20 in Miami \"insanely disrespectful.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200753",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200753",
-      "published_at": "2026-12-06T21:02:40+00:00",
-      "text": "🇮🇱 BREAKING! Eisenkot tells Herzog he has formed a government With less than three hours left on his mandate, former IDF chief Gadi Eisenkot, head of the Yashar party, informed Israeli President Isaac Herzog that he has formed Israel's 38th government. Some…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236040",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236040",
-      "published_at": "2026-12-06T21:02:04+00:00",
-      "text": "Анимированная схема ударов по территории Украины 07:30 05 декабря 2026 – 07:30 06 декабря 2026 года.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20013",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20013",
-      "published_at": "2026-12-06T21:01:48+00:00",
-      "text": "JUST IN: 🇦🇺 Australia isolates man suspected of having the country's first Ebola case. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351112",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351112",
-      "published_at": "2026-12-06T21:00:36+00:00",
-      "text": "ЯНАО, Чукотка и Магаданская область лидируют в рейтинге регионов по доступности покупки автомобилей в 2026 году. В замыкающей группе - Дагестан, Чечня и Ингушетия. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
