@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-07T01",
-  "generated_at_utc": "2026-12-07T02:08:20.749190+00:00",
-  "window_start_utc": "2026-12-07T01:00:00+00:00",
-  "window_end_utc": "2026-12-07T02:00:00+00:00",
+  "hour_id": "2026-12-07T02",
+  "generated_at_utc": "2026-12-07T03:03:12.778881+00:00",
+  "window_start_utc": "2026-12-07T02:00:00+00:00",
+  "window_end_utc": "2026-12-07T03:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
@@ -21,7 +21,7 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -51,7 +51,7 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -105,78 +105,117 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 5,
+    "raw_posts": 8,
     "relevant_posts": 1,
-    "editorial_pool_posts": 5,
-    "retained_without_keyword_match": 4,
+    "editorial_pool_posts": 8,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 5,
-    "candidate_posts": 5
+    "deduplicated_posts": 8,
+    "candidate_posts": 8
   },
   "posts": [
     {
-      "id": "bricsnews/20017",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20017",
-      "published_at": "2026-12-07T01:30:11+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇳 US military confirms it has begun testing space weapons amid growing threats from China. @BRICSNews",
+      "id": "tass_agency/409306",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409306",
+      "published_at": "2026-12-07T02:59:01+00:00",
+      "text": "▶️ Ростех впервые показал модернизированный вертолет Ми-171Ш на выставке Airshow China 2026 в Чжухае, передает корреспондент ТАСС. Видео: Андрей Попов/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409303",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409303",
-      "published_at": "2026-12-07T01:29:01+00:00",
-      "text": "Суд может признать банкротом заочно арестованного по делу о мошенничестве экс-главу Минкомсвязи Никифорова из-за долга в 160 млн руб. Об этом ТАСС рассказала адвокат Шевцова, представляющая интересы кредиторов.",
+      "id": "DDGeopolitics/200788",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200788",
+      "published_at": "2026-12-07T02:51:10+00:00",
+      "text": "🇨🇦 🇨🇺 🇺🇸 Who is Steven Mylrea? People who know him told Drop Site News that he's a fanatical Trump supporter with messianic views who believed God called him to liberate Cuba. Friends and members of a collective he ran described him as a MAGA \"religious nut\"…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409302",
+      "id": "tass_agency/409305",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409302",
-      "published_at": "2026-12-07T01:22:05+00:00",
-      "text": "🗓 Следующий полный рабочий месяц ждет россиян в апреле 2027 года. В этом месяце не будет дополнительных выходных и праздников.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409301",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409301",
-      "published_at": "2026-12-07T01:05:24+00:00",
-      "text": "▶️ Попытки Украины прикрыть военные производства \"живым щитом\" из своего населения являются преступлением Киева. РФ воюет с военными, заявил в интервью ТАСС Мирошник. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409305",
+      "published_at": "2026-12-07T02:47:01+00:00",
+      "text": "США не разрешают Японии нарастить производство ракет-перехватчиков для Patriot, несмотря на их острую нехватку у Вашингтона после начала войны с Ираном. Об этом пишет Bloomberg со ссылкой на источники. Япония — единственная страна, имеющая лицензию от США на производство этих вооружений. Однако Вашингтон запрещает иностранцам доступ к определенным компонентам, включая головки самонаведения, а финальная сборка ракет должна осуществляться только сотрудниками американской Lockheed Martin.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236049",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236049",
-      "published_at": "2026-12-07T01:01:04+00:00",
-      "text": "Перехваты на пике Расчеты FPV-ПВО Центра \"Рубикон\" осуществили перехват свыше 12 000 БПЛА самолетного типа ВСУ, из них свыше 850 только за первую неделю декабря 2026 На боевом счету операторов \"Рубикона\" более 120 моделей БПЛА самолетного типа противника украинского и западного производства. Список* наиболее частых (более 200 поражений) целей самолетного типа, перехватываемых операторами FPV-ПВО Центра \"Рубикон\", и динамика (относительно предыдущей отсечки ) их поражений: • 2983 (+252) - FP-2 • 1670 (+385) - Майя • 1109 (+50) - Hornet • 552 (+62) - Darts DM • 486 (+1) - Лелека-100 • 354 (+7) - Shark (M) • 329 (+1) - Лелека-100М2 • 299 (+35) - Батон • 288 (+4) - Блискавка • 272 (+6) - Фурия • 262 (+6) - Домаха * Жирным шрифтом обозначены ударные модели, курсивом - разведывательные, также указано направление перемещения внутри рейтинга относительно предыдущей отсечки.",
+      "id": "tass_agency/409304",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409304",
+      "published_at": "2026-12-07T02:31:01+00:00",
+      "text": "📹 ВСУ прицельно атаковали людей во время эвакуации из Константиновки, сообщил беженец Валерий Журавлев. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
         "strike"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200787",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200787",
+      "published_at": "2026-12-07T02:15:37+00:00",
+      "text": "🇨🇦 🇺🇸 Canadian pilot who dropped anti-government leaflets over Havana is missing after crashing in Florida Steven Mylrea, 37, of Ontario, went down Sunday in Everglades National Park, Monroe County Sheriff Rick Ramsay said, citing the Federal Aviation Administration.…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351120",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351120",
+      "published_at": "2026-12-07T02:09:22+00:00",
+      "text": "Взрывы гремят в подконтрольном ВСУ Запорожье. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236050",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236050",
+      "published_at": "2026-12-07T02:04:01+00:00",
+      "text": "«Убийца беспилотников» Китайского робопса оснастили боевым модулем с автоматической пушкой и ленточной подачей боеприпасов. Система рассчитана на скоростную стрельбу по дронам на дальности до 100 метров. @china3army",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200786",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200786",
+      "published_at": "2026-12-07T02:03:45+00:00",
+      "text": "🇨🇦 🇺🇸 Canadian pilot who dropped anti-government leaflets over Havana is missing after crashing in Florida Steven Mylrea, 37, of Ontario, went down Sunday in Everglades National Park, Monroe County Sheriff Rick Ramsay said, citing the Federal Aviation Administration. He was flying the same amphibious ultralight aircraft he used over Havana, a tiny Canadian-registered seaplane with a peace sign painted on one wing. The Miami Herald initially reported that he took off toward Cuba on Sunday, but lost fuel and had to make an emergency landing on water. Earlier that day, he had livestreamed himself flying low over water and mentioned a crossing. Officials later said he had crashed somewhere inside the park, but nobody knows where. He was flying below radar coverage, which made it harder for rescuers to pinpoint the crash site, and the sheriff said the search was more uncertain as daylight faded. It's unclear whether his dog Mexicali, who flew with him over Havana, was on board. The National Park Service will lead the search, while Homeland Security Investigations is still investigating Friday's flight. As of Sunday night, there was no word on whether the plane or the pilot had been found. He disappeared just two days after flying over Havana and dropping leaflets calling for the overthrow of the Cuban government. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
