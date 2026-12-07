@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-07T03",
-  "generated_at_utc": "2026-12-07T04:09:05.441190+00:00",
-  "window_start_utc": "2026-12-07T03:00:00+00:00",
-  "window_end_utc": "2026-12-07T04:00:00+00:00",
+  "hour_id": "2026-12-07T04",
+  "generated_at_utc": "2026-12-07T05:00:59.961451+00:00",
+  "window_start_utc": "2026-12-07T04:00:00+00:00",
+  "window_end_utc": "2026-12-07T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -99,135 +99,116 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 14,
-    "relevant_posts": 4,
-    "editorial_pool_posts": 14,
-    "retained_without_keyword_match": 10,
+    "raw_posts": 12,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 12,
+    "retained_without_keyword_match": 9,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 14,
-    "candidate_posts": 14
+    "deduplicated_posts": 12,
+    "candidate_posts": 12
   },
   "posts": [
     {
-      "id": "tass_agency/409311",
+      "id": "tass_agency/409314",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409311",
-      "published_at": "2026-12-07T03:59:01+00:00",
-      "text": "О том, к каким электронным письмам нужно относиться с подозрением, рассказали ТАСС в МВД. Проверки требуют сообщения с темами про финансы и призывами к действиям (например, \"открой\", \"прочитай\", \"ознакомься\"). Также нужно внимательно относиться к письмам со ссылками, особенно если они длинные или, наоборот, использовались сервисы для их сокращения.",
+      "url": "https://t.me/tass_agency/409314",
+      "published_at": "2026-12-07T04:59:01+00:00",
+      "text": "Главные новости к этому часу: ▪️ Советник Трампа объяснил, почему Украину не пригласили на саммит G20. ▪️ Прилетавший в Москву спецборт Минюста США сел в Лондоне, сообщил ТАСС источник в авиадиспетчерских службах. ▪️ Сооснователи пирамиды \"Финико\" заключили сделку со следствием, сообщили ТАСС правоохранители. ▪️ США подтвердили, что F-16 на Ближнем Востоке сбили \"дружественным огнем\" . ▪️ Зеленский хочет распространения на Украину \"ядерного зонтика\" Британии. ▪️ Каллас подтвердила разногласия ЕС и США по России, сообщает Reuters. ▪️ В ГД назвали ближайший полный рабочий месяц. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "moscow"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351122",
+      "id": "donbassr/117991",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117991",
+      "published_at": "2026-12-07T04:55:13+00:00",
+      "text": "Минувшей ночью над Ростовской областью уничтожили более 70 БПЛА ВСУ, сообщает губернатор Юрий Слюсарь. Воздушную атаку отразили в Таганроге и пяти районах области. Информация о пострадавших и разрушениях не поступала Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99242",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99242",
+      "published_at": "2026-12-07T04:50:13+00:00",
+      "text": "🇷🇺 🇺🇸 🇩🇰 🇬🇱 ⚡️ Russia says it will take measures to protect its Arctic interests and secure its northern border in response to a US-Denmark-Greenland agreement that would expand NATO's military presence and activities in the Arctic. Moscow says the agreement could increase NATO military exercises and intelligence operations in the region while limiting the military activities of non-NATO countries in Greenland. Russia maintains that it poses no threat to other Arctic states and is willing to resolve outstanding disputes through diplomatic talks. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351123",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351122",
-      "published_at": "2026-12-07T03:50:14+00:00",
-      "text": "Как выбрать качественную красную икру, объяснила эксперт. 🔹 Она должна иметь мелкие, однородные и рассыпчатые икринки. 🔹 В составе натурального продукта не может быть никаких добавок, кроме соли. 🔹 Крышка банки не должна быть вздутой или промятой. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351123",
+      "published_at": "2026-12-07T04:49:15+00:00",
+      "text": "Мокрый снег и до нуля градусов прогнозируют в Москве сегодня. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "moscow"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409310",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409310",
-      "published_at": "2026-12-07T03:47:01+00:00",
-      "text": "🚗 Военно-Грузинскую дорогу закрыли для всех видов транспорта до особого распоряжения , сообщается в Telegram-канале управления МЧС по Северной Осетии. Она соединяет РФ с Грузией и другими странами Закавказья. Российский участок трассы проходит по территории Северной Осетии. В зимний период дорогу часто закрывают для транспорта из-за неблагоприятных метеоусловий.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103086",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103086",
-      "published_at": "2026-12-07T03:39:48+00:00",
-      "text": "#Сводка на утро 7 декабря 2026 года ▪️ Ночью в Москву прилетал неизвестный американский самолёт. Официальных комментариев сторон не было, но западная пресса на этом фоне говорит о новом обсуждаемом предложении по урегулированию конфликта. Помимо прекращения огня, предлагается обсуждать территориальные вопросы, снятие антироссийских санкций и будущую архитектуру европейской безопасности. Одновременно в ЕС якобы разрабатывают механизм оперативного восстановления санкций в случае срыва договорённостей ▪️ Ночью в Белгороде прогремели взрывы, распространяются кадры нескольких возгораний. ▪️ ВС России вчера весь день утюжили ТЭЦ-6 в Киеве . По мосту в 🇺🇦 Запорожье прилетело 4 ФАБа. О прилетах сообщали из Харькова. ▪️ В Брянской области в Стародубе при атаке на двигавшийся по предприятию большегруз ранен 54-летний водитель. На дороге между сёлами Воронок и Лужки Стародубского округа ударом БПЛА уничтожен легковой автомобиль, 39-летний водитель госпитализирован. При повторной атаке на предприятие в Стародубе повреждён грузовик. Возле Фоевичей Климовского района повреждена животноводческая ферма, в Петрянке Злынковского района - гараж на территории тракторного стана. ▪️ На Сумском направлении ГрВ \"Север\" сообщают о продолжении ожесточённых боёв в районе Юнаковки и в Шосткинском районе. В Сумском районе ВСУ, доукомплектовав штурмовые группы, готовятся к возобновлению атак на участке Алексеевка — Варачино — Юнаковка . ▪️ В Белгородской области в Старовщине Шебекинского округа тяжело ранена женщина, получившая осколочное ранение поясницы. В Шебекино при обстреле ранены двое мужчин, в Варваровке при атаке на автомобиль мужчина получил осколочные ранения грудной клетки и руки. В Шебекино повреждены девять частных домов, три предприятия, социальный объект и ЛЭП. В Октябрьском повреждены предприятие и жилой дом, в Красной Яруге сгорел автомобиль, повреждены жилые дома и социальный объект. В Графовке, Ржавце, Нежеголи, Борках, Грайвороне, Гора-Подоле, Зозулях, Борисовке, Александровке, Маломихайловке и других населённых пунктах повреждены жилые дома, транспорт и объекты инфраструктуры. В Гремячем загорелось неэксплуатируемое здание. ▪️ На Харьковском направлении ГрВ «Север» сообщила о дальнейшем продвижении на Липцовском и Великобурлукском участках. Рапортуют о нашем продвижении в районе Шевченково Первого на 200 м. ▪️ В ЛНР после ударов ВСУ без электричества остались более 80 тысяч абонентов в Белокуракинском, Новопсковском, Марковском, Меловском, Беловодском, Троицком и Старобельском округах. Начало восстановительных работ осложнялось угрозой повторных атак. ▪️ На Купянском направлении - бои у Купянска-Узлового, у Ковшаровки, а также в западной и центральной частях Купянска. ▪️ На Краснолиманском направлении продолжаются бои возле Ставков, Заречного, Красного Лимана и Ямполя. ▪️ На Краматорском направлении бои сохраняют позиционный характер. Противник пытается действовать севернее Рай-Александровки; западнее села , возле канала Северский Донец - Донбасс. ▪️ На Дружковском направлении бои идут возле Райского, Новогригоровки и Новоандреевки. В Константиновке продолжаются уличные столкновения, противник использует разрушенную застройку для проникновения групп пехоты. ▪️ На Добропольском направлении продолжаются бои у Каменки и на участке Новофёдоровка - Криворожье. ▪️ В ДНР от атак БПЛА ранены женщина в Никитовском районе Горловки и машинист тепловоза в Волновахе. Повреждены жилые дома, гражданские объекты и железнодорожный транспорт. К вечеру 6 декабря из-за отсутствия электричества остановлены 56 котельных «Донбасстеплоэнерго» в Донецке, Макеевке, Горловке, Волновахском, Ясиноватском, Шахтёрском и Тельмановском округах. ▪️ На участке фронта ГрВ «Восток» продолжаются встречные бои. Сообщают о срыве контратаки ВСУ севернее Васиновки: противник выдвигался на двух бронемашинах, по которым работали расчёты FPV. ▪️ На Запорожском направлении противник отметил продвижение наших войск возле Новоданиловки южнее Орехова. ▪️ На Херсонском направлении в Скадовске вчера завершили спасательную операцию в гостинице «Чёрное море», атакованной в ночь на 4 декабря: извлечены тела всех четверых погибших, двое раненых остаются в больнице. Украинские БПЛА пытались атаковать спасателей и технику во время разбора завалов. Сводку составили: Два майора",
+      "id": "donbassr/117990",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/117990",
+      "published_at": "2026-12-07T04:45:11+00:00",
+      "text": "☂️ Погода на Юге России утром 7 декабря: ☁️ В Донецке - 13°, пасмурно. ☁️ В Луганске - 14°, пасмурно. ☁️ В Ростове-на-Дону: - 10°, пасмурно. ⛅️ В Херсоне - 11°, облачно с прояснениями. ☀️ В Запорожье - 14°, ясно. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "donetsk",
-        "drone",
-        "kharkiv",
-        "kyiv",
-        "moscow",
-        "sanctions",
-        "strike",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103085",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103085",
-      "published_at": "2026-12-07T03:39:31+00:00",
-      "text": "Русский Строй - «Рассвет»",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409309",
+      "id": "tass_agency/409313",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409309",
-      "published_at": "2026-12-07T03:39:01+00:00",
-      "text": "▶️ Бойцы \"Южной\" ВС РФ вывели четверых мирных жителей из Константиновки, сообщил ТАСС командир 20-го мотострелкового полка группировки с позывным Яма. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200789",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200789",
-      "published_at": "2026-12-07T03:35:00+00:00",
-      "text": "🇨🇳 Airshow China 2026 kicks off in Zhuhai The 16th Airshow China opened in Zhuhai on December 7 and runs until December 13, marking 30 years since the first show in 1996. It is the largest edition yet, with more than 1,100 companies from nearly 50 countries and over 3,000 exhibits. Around 10% of the exhibits are new. For the first time, the PLA Army, Navy and Air Force are exhibiting together as one integrated force, and the show has a naval section with warships open to the public. Stealth fighters, carrier aviation, drones and robotics are at the center of this year's show. The Russian Knights and the UAE's Al Fursan are flying alongside China's Bayi Aerobatic Team. Delegations from around the world are attending. You can watch the opening day flight display on YouTube 👇 https://www.youtube.com/live/cm1pwTDzNvQ?si=Wx8E9QUpP7XTUc8a 🔴 @DDGeopolitics",
+      "url": "https://t.me/tass_agency/409313",
+      "published_at": "2026-12-07T04:39:01+00:00",
+      "text": "Украине становится сложнее продолжать боевые действия из-за ударов ВС РФ. Ожидается, что в этом году экономика сократится впервые с начала конфликта, пишет The New York Times. По словам Зеленского, Киев получает от союзников в среднем 12 ракет-перехватчиков для американских систем ПВО Patriot в месяц. Указывается, что это менее 10% необходимых боезапасов для успешной защиты критически важных объектов. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "kyiv",
+        "missile",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409308",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409308",
-      "published_at": "2026-12-07T03:33:01+00:00",
-      "text": "Самая низкая стоимость минимальной месячной продуктовой корзины в РФ была зафиксирована в Мордовии и в Пензенской области в октябре 2026 года. Она составила 6 365,2 руб. и 6 572,7 руб. соответственно, сообщили ТАСС в ассоциации \"Руспродсоюз\". В то же время дороже всего продукты стоили на Чукотке — 21 581 руб. и в Камчатском крае — 13 851,8 руб.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53809",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53809",
-      "published_at": "2026-12-07T03:30:05+00:00",
-      "text": "❗️ Ukraine does not have enough personnel to retake all lost territories in 2027–2028, Commander-in-Chief of the Ukrainian Armed Forces Mykhailo Drapatyi said. He is also dissatisfied with the current pace of mobilization and intends to push for stricter conscription rules, including a review of exemptions and deferments. @AussieCossack",
+      "id": "boris_rozhin/236056",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236056",
+      "published_at": "2026-12-07T04:35:16+00:00",
+      "text": "Эстония срочно призвала 245 резервистов на внезапные военные учения. Учения проходят с 3 по 7 декабря и направлены на проверку боевой и мобилизационной готовности вооружённых сил.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -236,66 +217,65 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20018",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20018",
-      "published_at": "2026-12-07T03:28:07+00:00",
-      "text": "JUST IN: 🇺🇦 Ukrainian President Zelensky warns Russian President Putin will try to bring down the UK's financial system. @BRICSNews",
+      "id": "intelslava/99241",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99241",
+      "published_at": "2026-12-07T04:34:44+00:00",
+      "text": "🇲🇾 ⚡️ – Malaysia has resumed the search for Malaysia Airlines Flight MH370 in the southern Indian Ocean, with deep-sea operations restarting on December 6, the Transport Ministry confirmed. The search will run intermittently for a total of 60 days, using the vessel Armada 86-05 in an area identified through technical assessments as having the highest probability of locating the aircraft. This renewed operation follows a 12-month extension of the agreement between Malaysia and the United Kingdom-based exploration firm Ocean Infinity, effective from July 1, 2026, to June 30, 2027. This extension permits the completion of the remaining 7,428.54-square-kilometre search zone under a no-find, no-fee arrangement, with a payment of US$70 million due only upon the discovery of the wreckage. Flight MH370 disappeared on March 8, 2014, while en route from Kuala Lumpur to Beijing, carrying 239 individuals, comprising 227 passengers and 12 crew members. Despite extensive international search efforts, the main wreckage of the aircraft has not been located. The Transport Ministry stated that it will provide further updates as the search progresses. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351121",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351121",
-      "published_at": "2026-12-07T03:20:50+00:00",
-      "text": "Кошка спасла женщину во время пожара в Магадане. Как рассказали в МЧС, 56‑летняя хозяйка проснулась из‑за громких криков питомца. Открыв глаза, она увидела, что огонь стремительно распространяется по стене. Самостоятельно потушить пожар у хозяйки не вышло, она взяла кошку и выбежала на улицу. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53808",
+      "id": "AussieCossack/53811",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53808",
-      "published_at": "2026-12-07T03:19:02+00:00",
-      "text": "❗️ The Pentagon bans the term “friendly fire,” replacing it with “Incorrect Targeting” after a U.S. Air Force F-16 fighter jet was mistakenly targeted by another American aircraft near the Strait of Hormuz. @AussieCossack",
+      "url": "https://t.me/AussieCossack/53811",
+      "published_at": "2026-12-07T04:22:31+00:00",
+      "text": "❗️ Trump posts that he is the greatest President the USA has ever had. Even greater than Lincoln, Washington and Roosevelt. Biden and Obama were labelled as failures. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409307",
+      "id": "tass_agency/409312",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409307",
-      "published_at": "2026-12-07T03:15:11+00:00",
-      "text": "Мошенники в преддверии Нового года могут активнее использовать NFC-технологии для кражи данных банковских карт, а также распространять вредоносные приложения под видом банковских программ. Еще одной угрозой станут поддельные QR-коды на афишах и в объявлениях, сообщила ТАСС замдиректора Аналитического центра ИТ-компании УЦСБ Жукова. Кроме того, аферисты стали звонить от имени оператора или \"Госуслуг\" с предложением снять самозапрет на кредиты или подтвердить личность.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236051",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236051",
-      "published_at": "2026-12-07T03:03:01+00:00",
-      "text": "Редкая британская ББМ \"Снэтч\" стала жертвой дрона Северян В районе Рубежного Харьковской области бойцы 1009 полка группировки \"Север\" выявили позицию ВСУ, куда противник пригнал бронемашину \"Снетч\". Наш дрон, недолго думая, решил заглянуть внутрь редкой ББМ. @warriorofnorth",
+      "url": "https://t.me/tass_agency/409312",
+      "published_at": "2026-12-07T04:14:01+00:00",
+      "text": "Вильнюсский участковый суд разрешил проведение работ по сносу Дома Москвы. Об этом на своем сайте сообщила Государственная строительная инспекция Литвы. \"Судебное решение предоставляет право снести Дом Москвы как неузаконенную постройку\", – отмечается в сообщении.…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "kharkiv"
+        "moscow"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53810",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53810",
+      "published_at": "2026-12-07T04:11:42+00:00",
+      "text": "❗️ Former Australian foreign minister Bob Carr exposes the influence of the Israel Jewish Lobby in Australia. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236052",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236052",
+      "published_at": "2026-12-07T04:02:04+00:00",
+      "text": "F-35 ВВС Нидерландов отработали взлет и посадку с автомобильной дороги в Финляндии, в 170 км от нашей границы. @ZOV_Voevoda",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
