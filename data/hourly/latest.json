@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-07T00",
-  "generated_at_utc": "2026-12-07T01:05:21.506399+00:00",
-  "window_start_utc": "2026-12-07T00:00:00+00:00",
-  "window_end_utc": "2026-12-07T01:00:00+00:00",
+  "hour_id": "2026-12-07T01",
+  "generated_at_utc": "2026-12-07T02:08:20.749190+00:00",
+  "window_start_utc": "2026-12-07T01:00:00+00:00",
+  "window_end_utc": "2026-12-07T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "voenkorKotenok",
@@ -105,204 +105,77 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 15,
-    "relevant_posts": 2,
-    "editorial_pool_posts": 15,
-    "retained_without_keyword_match": 13,
+    "raw_posts": 5,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 5,
+    "retained_without_keyword_match": 4,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 5,
+    "candidate_posts": 5
   },
   "posts": [
     {
-      "id": "intelslava/99238",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99238",
-      "published_at": "2026-12-07T00:59:30+00:00",
-      "text": "🇺🇦 ⚡️ — In Khmelnytskyi, Ukraine, police stopped a man for an identity check, but he threatened them with grenades before fleeing the scene. Officers from the Rapid Operational Response Unit, a special purpose unit of the National Police of Ukraine, were deployed to search for him. They eventually located and surrounded the man, who began throwing grenades at the officers, injuring at least two of them. He was carrying at least 12 F-1 and RGD-5 grenades, a 40mm M203 grenade launcher round, and ammunition. @IntelSlava",
+      "id": "bricsnews/20017",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20017",
+      "published_at": "2026-12-07T01:30:11+00:00",
+      "text": "JUST IN: 🇺🇸 🇨🇳 US military confirms it has begun testing space weapons amid growing threats from China. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351119",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351119",
-      "published_at": "2026-12-07T00:58:45+00:00",
-      "text": "Духовно-нравственную культуру России начнут изучать в школах с 2027-го. \"Знакомство с традиционными ценностями будет показано на примере жизненного пути 83 российских государственных и общественных деятелей, выдающихся представителей отечественной науки и культуры, а также военных, в том числе героев специальной военной операции\", - рассказали в Московском педагогическом государственном университете. Школьники узнают о жизненном пути Александра Невского, Кирилла и Мефодия, Михаила Ломоносова, Александра Пушкина, Льва Толстого, разведчика Рихарда Зорге, летчика Алексея Маресьева, футболиста Льва Яшина и других исторических личностях. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409300",
+      "id": "tass_agency/409303",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409300",
-      "published_at": "2026-12-07T00:49:35+00:00",
-      "text": "Сварщикам, токарям, строителям, медикам и педагогам будет проще всего найти работу в 2027 году, сообщила ТАСС эксперт Президентской Академии Гукасова. При этом начинающим специалистам в юриспруденции, маркетинге, PR и финансовом секторе, а также начинающим IT-специалистам будет сложнее из-за высокой конкуренции и автоматизации базовых процессов.",
+      "url": "https://t.me/tass_agency/409303",
+      "published_at": "2026-12-07T01:29:01+00:00",
+      "text": "Суд может признать банкротом заочно арестованного по делу о мошенничестве экс-главу Минкомсвязи Никифорова из-за долга в 160 млн руб. Об этом ТАСС рассказала адвокат Шевцова, представляющая интересы кредиторов.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99236",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99236",
-      "published_at": "2026-12-07T00:49:16+00:00",
-      "text": "A new variant of Iran's jet-powered Shahed-238 loitering munition has been unveiled. The most noticeable difference from earlier versions is the redesigned air intake. The protruding intake has been replaced with a recessed design integrated into the fuselage to reduce the drone's radar cross-section (RCS). The nose section has also been lengthened and reshaped. These changes point to a revised aerodynamic design, with particular attention given to reducing radar visibility.",
+      "id": "tass_agency/409302",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409302",
+      "published_at": "2026-12-07T01:22:05+00:00",
+      "text": "🗓 Следующий полный рабочий месяц ждет россиян в апреле 2027 года. В этом месяце не будет дополнительных выходных и праздников.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409301",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409301",
+      "published_at": "2026-12-07T01:05:24+00:00",
+      "text": "▶️ Попытки Украины прикрыть военные производства \"живым щитом\" из своего населения являются преступлением Киева. РФ воюет с военными, заявил в интервью ТАСС Мирошник. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236048",
+      "id": "boris_rozhin/236049",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236048",
-      "published_at": "2026-12-07T00:44:01+00:00",
-      "text": "По линии МОО Вече еще одно подразделение, выполняющее задачи в зоне проведения Специальной военной операции получило гуманитарную помощь в виде, продуктов питания, маскировочных сетей, а также другого нужного имущества. Выражаем искреннюю благодарность нашим подписчикам, а также всем, кто поддерживает нашу работу не только рублём, но и репостом. Вместе мы Сила! Враг будут разбит. Победа будет за нами!!! 🔻 РЕКВИЗИТЫ ДЛЯ ОКАЗАНИЯ ПОМОЩИ ВОИНАМ: 📄 Расчетный счет МОО «ВЕЧЕ» Скачать Квитанцию | Код QR 💳 +79037001243 | СБП | (Владимир О.) 💸 4276380166806872 | СБЕР 🔹 41001552182739 | ЮMoney 💳 Перевод по любой карте и СБП https://pay.cloudtips.ru/p/636c0868 По вопросам помощи переводами криптовалютой 💸 BTC ; 💸 ETH ; ⬜ USDT , TRX (TRC20); 🔸 XMR (Monero), и другими, пишите в бот, предоставим одноразовый токен. Для предметной помощи пишите в бот: @veche_feedback_bot . Почта: post@veche-info.ru Отчеты : https://veche-info.ru/reports/ МОО «ВЕЧЕ» | Склад в Москве | Канал @MOOVeche | Сайт",
+      "url": "https://t.me/boris_rozhin/236049",
+      "published_at": "2026-12-07T01:01:04+00:00",
+      "text": "Перехваты на пике Расчеты FPV-ПВО Центра \"Рубикон\" осуществили перехват свыше 12 000 БПЛА самолетного типа ВСУ, из них свыше 850 только за первую неделю декабря 2026 На боевом счету операторов \"Рубикона\" более 120 моделей БПЛА самолетного типа противника украинского и западного производства. Список* наиболее частых (более 200 поражений) целей самолетного типа, перехватываемых операторами FPV-ПВО Центра \"Рубикон\", и динамика (относительно предыдущей отсечки ) их поражений: • 2983 (+252) - FP-2 • 1670 (+385) - Майя • 1109 (+50) - Hornet • 552 (+62) - Darts DM • 486 (+1) - Лелека-100 • 354 (+7) - Shark (M) • 329 (+1) - Лелека-100М2 • 299 (+35) - Батон • 288 (+4) - Блискавка • 272 (+6) - Фурия • 262 (+6) - Домаха * Жирным шрифтом обозначены ударные модели, курсивом - разведывательные, также указано направление перемещения внутри рейтинга относительно предыдущей отсечки.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200785",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200785",
-      "published_at": "2026-12-07T00:40:56+00:00",
-      "text": "🇺🇸 🔐 NSA wants first dibs on any code-breaking AI discovers The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research, Reuters reports, as fears grow that AI can find weaknesses in the encryption that protects banking, communications and the entire digital economy. The proposals include requiring government security clearances for anyone in the AI industry doing sensitive cryptography work, limiting what commercial AI users can do to probe encryption, and letting the NSA get a first look at any major code-breaking findings. Google, OpenAI and Anthropic have already paused their AI cryptography research at the NSA's request. Anthropic has been on hold since October and Google froze its work in November. Foreign researchers working for US companies could end up locked out of their own work once it's classified. It would be the toughest US clampdown on cryptography since the 1990s, when Washington tried and failed to control the use and export of encryption. The news follows last Wednesday's announcement by the NSA and US tech firms that one or more key cryptographic protocols are weaker than previously thought, which sent Bitcoin tumbling. OpenAI and Anthropic pushed back in a joint statement, warning that American labs aren't the only ones in the game and that \"slowing legitimate research will not prevent adversaries from making similar discoveries.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409299",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409299",
-      "published_at": "2026-12-07T00:37:25+00:00",
-      "text": "ВС США подтвердили, что F-16 на Ближнем Востоке был сбит \"дружественным огнем\". По словам СЕНТКОМ, инцидент произошел в условиях \"быстро изменявшейся оперативной обстановки\" в Ормузе. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99232",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99232",
-      "published_at": "2026-12-07T00:28:04+00:00",
-      "text": "🇺🇦 🇺🇸 Kyiv is in talks with three countries over potential alternatives to Starlink's satellite communications services.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409298",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409298",
-      "published_at": "2026-12-07T00:25:01+00:00",
-      "text": "В МВД РФ назвали фразы, выдающие мошенников в схемах с выигрышами и скидками. К ним относятся: \"Вы выиграли приз/квартиру/автомобиль/телефон\", \"Вам положен возврат денег за услуги (переплата, бонус)\". Рекомендуется сразу прекращать разговор, как только эти фразы по телефону произнес неизвестный, сообщили ТАСС в пресс-центре МВД.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409297",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409297",
-      "published_at": "2026-12-07T00:19:01+00:00",
-      "text": "Украина готова принять мирную сделку, предполагающую потерю части бывших территорий, заявил Fox News Зеленский. По его словам, он готов принять план, при котором Киев сохраняет 75% территории страны. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200784",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200784",
-      "published_at": "2026-12-07T00:12:13+00:00",
-      "text": "🇵🇸 Powerful winds tear through Gaza's tent camps, ripping apart the shelters of displaced families. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409296",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409296",
-      "published_at": "2026-12-07T00:07:22+00:00",
-      "text": "▶️ Ситуация с электроснабжением на Украине является последствием обещаний Киева Европе организовать военные производства на своей территории. Об этом заявил ТАСС Мирошник. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200781",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200781",
-      "published_at": "2026-12-07T00:06:12+00:00",
-      "text": "🇵🇸 Gaza journalist Mahmoud Zaki Al-Amoudi documented the last 24 hours in Gaza, as a winter storm batters the strip. Flimsy tents are no match for the wind, rain and bitter cold. Orphans, widows and the elderly are fleeing their flooded tents with soaked mattresses, with nowhere left to go. A child froze to death yesterday, he says, and this morning an Israeli airstrike on an apartment in Gaza City killed three more. In Sheikh Radwan, a pool of rainwater and sewage is rising and threatening to flood the tents around it. \"A Muslim nation of 2 billion and a world of 8 billion can't bring in a single pump to drain it,\" he says. \"We drowned in front of you, burned in front of you, starved in front of you for more than three years, and no one moves. The only constant is death, pain, abandonment and the world's injustice.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351118",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351118",
-      "published_at": "2026-12-07T00:02:44+00:00",
-      "text": "Пятнадцатилетняя девочка погибла в ДТП в Хабаровске. Honda Fit столкнулась с попутным автомобилем, после чего выехала на встречку и вылетела с проезжей части. Несовершеннолетняя пассажирка сидела спереди и не пристегнулась, уточнили в Госавтоинспекции региона. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236047",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236047",
-      "published_at": "2026-12-07T00:02:04+00:00",
-      "text": "🌊 ТАЙНАЯ ВОЙНА ПОД ВОДОЙ: кто охотится за секретами на морском дне? Мы привыкли считать, что главные сражения за контроль над мировыми коммуникациями происходят в космосе, в киберпространстве и на поверхности морей, однако существует ещё один, практически невидимый фронт, значение которого для безопасности государств с каждым годом становится всё более очевидным. Речь идёт о подводных кабелях, по которым проходит около 99% межконтинентального интернет-трафика, обеспечиваются международные финансовые операции, передаются государственные данные и поддерживается связь между континентами. Повреждение нескольких таких линий способно создать серьёзные проблемы для целых регионов, а доступ к передаваемой информации представляет огромный интерес для разведывательных служб. История этой борьбы началась задолго до появления современного интернета. Во время холодной войны американская разведка провела одну из наиболее известных подводных операций под кодовым названием «Ivy Bells». В начале 1970-х годов американские подводные лодки обеспечили доступ к советской военной линии связи на дне Охотского моря, после чего специалисты смогли получать информацию, передававшуюся между советскими военно-морскими объектами. Операция продолжалась несколько лет, пока её секреты не были раскрыты в результате утечки информации сотрудником АНБ Рональдом Пелтоном. Сегодня технические возможности совершенно другие, но стратегический интерес остался прежним: кто контролирует информацию и инфраструктуру её передачи, тот получает серьёзное преимущество в международном противостоянии. Балтийское море стало одним из наиболее напряжённых участков этой борьбы. Повреждения телекоммуникационных кабелей и энергетических соединений в последние годы заставили европейские государства пересмотреть отношение к защите морской инфраструктуры. НАТО усиливает патрулирование, развивает системы подводного наблюдения и объединяет данные спутников, кораблей и беспилотных аппаратов. Евросоюз также принял отдельный план защиты подводных кабелей, предусматривающий мониторинг, быстрое восстановление линий и расследование подозрительных инцидентов. При этом далеко не каждое повреждение является диверсией: причиной могут стать аварии, якоря судов или технические неисправности, поэтому установление обстоятельств и доказательство умысла имеют принципиальное значение. Какую роль в этой борьбе играют спецслужбы? Военная разведка анализирует активность иностранных флотов и исследовательских судов, оценивает интерес потенциальных противников к стратегическим участкам морского дна и собирает информацию о новых подводных технологиях. Контрразведка занимается защитой операторов кабельных систем, портов и обслуживающих компаний от попыток проникновения и получения закрытой информации. Техническая разведка помогает выявлять подозрительную активность, сопоставляя спутниковые данные, радиосигналы и сведения о передвижении судов. Отдельное направление - установление причастности к инцидентам, поскольку в условиях гибридного противостояния недостаточно обнаружить повреждение: необходимо понять, было ли оно случайным, кто мог быть заинтересован в произошедшем и какие последствия это может иметь для национальной безопасности. Именно поэтому морское дно постепенно превращается в новую территорию стратегической конкуренции. Россия, Китай, США и европейские государства заинтересованы в защите собственных коммуникаций и одновременно внимательно изучают возможности потенциальных соперников. Подводная инфраструктура становится таким же важным объектом разведывательного интереса, каким в прошлом были военные базы, линии связи и стратегические транспортные маршруты. В XXI веке для нарушения работы целой отрасли иногда не требуется захватывать территорию или вступать в открытое военное столкновение. Достаточно создать угрозу коммуникациям, от которых зависит экономика и безопасность государства. @GBveshayet",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy"
+        "drone",
+        "strike"
       ],
       "possible_duplicate_urls": []
     }
