@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-07T21",
-  "generated_at_utc": "2026-12-07T22:01:16.764810+00:00",
-  "window_start_utc": "2026-12-07T21:00:00+00:00",
-  "window_end_utc": "2026-12-07T22:00:00+00:00",
+  "hour_id": "2026-12-07T22",
+  "generated_at_utc": "2026-12-07T23:09:05.471499+00:00",
+  "window_start_utc": "2026-12-07T22:00:00+00:00",
+  "window_end_utc": "2026-12-07T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 16
+      "raw_count": 7
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -105,102 +105,136 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 25,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 25,
-    "retained_without_keyword_match": 17,
+    "raw_posts": 16,
+    "relevant_posts": 5,
+    "editorial_pool_posts": 16,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 25,
-    "candidate_posts": 25
+    "deduplicated_posts": 16,
+    "candidate_posts": 16
   },
   "posts": [
     {
-      "id": "DDGeopolitics/200958",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200958",
-      "published_at": "2026-12-07T21:57:21+00:00",
-      "text": "🇮🇷 🇾🇪 Iranian Parliament Speaker Mohammad Bagher Ghalibaf says Ansar Allah must be recognized as the representative of the Yemeni people. Ghalibaf calls Ansar Allah an independent, strong and brave player in the region and says no outside power can interfere in Yemen's affairs or dictate what it must do. The solution, he says, lies in the roadmap that was already agreed, and its commitments must be fulfilled. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200957",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200957",
-      "published_at": "2026-12-07T21:52:53+00:00",
-      "text": "🇮🇱 Smotrich warns Israel is \"on the brink of a national disaster\" as Eisenkot moves to oust Netanyahu Israeli Finance Minister and War Criminal Bezalel Smotrich says a government led by Gadi Eisenkot, the former IDF chief of staff, would do irreparable damage to Israel's security, the settlements, its Jewish identity and its economy. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409438",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409438",
-      "published_at": "2026-12-07T21:46:01+00:00",
-      "text": "Разведка ФРГ будет передавать Киеву координаты целей в РФ и направит специалистов на Украину, сообщает телерадиокомпания WDR. По ее информации, уже создана новая структура, которая специализируется на определении целей для возможных ударов. С 1 января BND…",
+      "id": "intelslava/99321",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99321",
+      "published_at": "2026-12-07T22:59:47+00:00",
+      "text": "⚡️ 🇺🇸 🇮🇷 - A closer look at the numbers reveals an unexpected trend: U.S. Navy vessels deployed for the bulk of 2026 actually experienced fewer suicides and attempts than those still stateside conducting pre-deployment workups. ⚡️ In particular, strike groups actively supporting the Iran campaign , including the George Washington, Gerald R. Ford, and George H.W. Bush , logged lower attempt totals than their non-deployed counterparts. ⚡️ A major weakness in the reporting is that the figures are grouped at the strike group level rather than by individual vessel, making it impossible to distinguish between incidents on the carriers themselves versus their escorting destroyers. ⚡️ Additionally, numerous DDGs are conducting independent operations in the theater outside of any CSG structure, meaning the toll on those crews remains unaccounted for in this dataset. @GeoPWatch",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200956",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200956",
-      "published_at": "2026-12-07T21:43:23+00:00",
-      "text": "🇾🇪 💥 🇸🇦 \"The sound of the explosion was terrifying. The windows shook violently and my children woke up in a panic,\" a woman in eastern Riyadh told AFP. The Saudi-led coalition claims it intercepted a ballistic missile fired by Ansar Allah at the capital, minutes after the explosion echoed across the city. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236175",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236175",
-      "published_at": "2026-12-07T21:42:04+00:00",
-      "text": "Герой России, ветеран СВО и депутат Самарской губернской думы Михаил Тамбовцев зарегистрировался на третий поток программы «Время героев». Михаил убежден: чтобы эффективнее помогать людям и решать их проблемы, необходимо лучше понимать, как устроено государственное управление. О своем жизненном пути, мотивации участия в программе и планах на будущее он рассказал в видеоролике. Подать заявку на участие в отборе можно до 25 января 2027 года. Подробности – на официальном сайте программы. #времягероев #вшгу #ранхигс #президентскаяакадемия 👻 MAX | 💙 ВК",
+      "id": "tass_agency/409442",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409442",
+      "published_at": "2026-12-07T22:52:01+00:00",
+      "text": "Средняя зарплата в России за 20 лет выросла почти в 10 раз , выяснил ТАСС, изучив данные Росстата. В августе 2026 года средняя зарплата составила 103 014 рубля, а в августе 2006 года — 10 853 рубля. Таким образом, сумма выросла более чем на 92 тыс. рублей.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200955",
+      "id": "voenkorKotenok/78665",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78665",
+      "published_at": "2026-12-07T22:51:33+00:00",
+      "text": "В Ормузском проливе все стабильно. Прямо сейчас там горит танкер для перевоза СПГ. В девяти морских милях от берегов Омана по судну прилетел неизвестный снаряд. Ранее КСИР сообщил о подрыве в проливе еще трех кораблей, которые пытались выйти из него без согласования маршрута с Тегераном. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200965",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200955",
-      "published_at": "2026-12-07T21:41:06+00:00",
-      "text": "🇱🇹 🇺🇦 Hackers leak Lithuanian plans to host Ukrainian drone factories The hacker group Beregini has published documents it says came from Lithuania's Foreign Ministry. According to the leak, Vilnius has offered to host Ukrainian drone factories on its territory, and several Ukrainian companies have already been picked for the program. The documents describe 12 land plots set aside for the plants, all near major cities, highways and railways. Lithuania is counting on EU money to fund the project, and production could start early next year. Vilnius hasn't hidden its ambitions. Under the \"Drone Deal\" signed with Kiev in May, Lithuanian Defense Minister Robertas Kaunas has openly promised to move Ukrainian drone production to Lithuania. A joint Lithuanian–Ukrainian factory for electronic warfare systems and drone components is already set to open in 2027. The hackers argue Lithuania is doing this for the money. By cutting off rail transit of Russian and Belarusian goods to its ports, Vilnius lost a major source of income, and now it's trading on Russophobia while waiting for EU funds. They say ordinary Lithuanians aren't thrilled about these \"investments\" and that specialists will find the materials interesting. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200965",
+      "published_at": "2026-12-07T22:42:49+00:00",
+      "text": "🇺🇸 🇺🇦 Trump threatens to halt all aid to Ukraine if Democrats force a government shutdown \"If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World. In addition…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236177",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236177",
+      "published_at": "2026-12-07T22:38:55+00:00",
+      "text": "Белый дом сократит военное присутствие США в Европе и прекратит помощь Киеву, если демократы в Конгрессе устроят шатдаун. Соединенным Штатам придется также вывести войска из Азии, Африки и других частей света (с) Трамп Потеряв контроль над Конгрессом Трамп переходит к методу шантажа демократов, отвечая им той же монетой. На угрозы блокировки правительства Трамп открыто угрожает подорвать участие США в глобалистской военной инфраструктуре.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
         "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200954",
+      "id": "tass_agency/409441",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409441",
+      "published_at": "2026-12-07T22:38:01+00:00",
+      "text": "Белый дом сократит военное присутствие США в Европе и прекратит помощь Киеву, если демократы в Конгрессе устроят шатдаун, заявил Трамп. Он добавил, что Соединенным Штатам придется также вывести войска из Азии, Африки и других частей света.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200964",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200954",
-      "published_at": "2026-12-07T21:40:28+00:00",
-      "text": "🇺🇦 💥 A strike was carried out on Krivoy Rog 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200964",
+      "published_at": "2026-12-07T22:30:24+00:00",
+      "text": "🇺🇸 A US State Department payment system that sends money worldwide was hacked two weeks ago and is still offline, NBC News reports. The department had to shut down SHIFTS, its \"Secure HTTP Internet File Transfer System,\" after the breach. The system pays foreign vendors for schools, rent and everyday living costs for Americans working overseas, and other federal agencies depend on it too. It's the second US government payment system hit in a matter of weeks. In late November, the Department of Agriculture had to take several of its payment applications offline after a cyberattack. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200963",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200963",
+      "published_at": "2026-12-07T22:26:14+00:00",
+      "text": "🇺🇦 🇬🇧 🇳🇱 🇳🇴 The Cocaine Goblin celebrates \"a day of strong decisions\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409440",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409440",
+      "published_at": "2026-12-07T22:23:01+00:00",
+      "text": "Белый лист с надписью Who will be next? (\"Кто будет следующим?\") повесили в Белом доме на так называемой президентской аллее славы. Об этом сообщил пресс-пул. На массивной позолоченной рамке в стиле барокко указаны даты 2029-2033. Это срок нахождения у власти 48-го президента США. По данным New York Post, Дональд Трамп намерен как можно дольше не раскрывать, кого из претендентов от Республиканской партии на участие в гонке за пост президента в 2028 году он намерен поддержать. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200962",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200962",
+      "published_at": "2026-12-07T22:21:05+00:00",
+      "text": "🇺🇸 Doorbell footage shows a woman being punched, kicked and stomped on her own front porch in Middlesex Township, Cumberland County, Pennsylvania. Police say a group of five juveniles and an adult, 35-year-old Shaquana Martin, came to the house on October 8 looking for the woman's son. According to charging documents, Martin threatened to kill the woman and her son. The group followed her onto the porch, refused to leave and kept attacking her after knocking her to the ground. She temporarily lost her sight. Martin and the five minors, whom police say attend schools in the Cumberland Valley School District, have been charged. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -209,229 +243,79 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351163",
+      "id": "DDGeopolitics/200961",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200961",
+      "published_at": "2026-12-07T22:13:11+00:00",
+      "text": "🇮🇱 \"I very much hope that the next government will not extradite me to The Hague.\" - Israeli Finance Minister and War Criminal Bezalel Smotrich 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409439",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409439",
+      "published_at": "2026-12-07T22:08:01+00:00",
+      "text": "Российские штурмовики ради уменьшения потерь с 2023 года работают двойками и тройками, а не большими подразделениями. Об этом в интервью гендиректору ТАСС Андрею Кондрашову сообщил замминистра обороны Юнус-Бек Евкуров. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200960",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200960",
+      "published_at": "2026-12-07T22:07:40+00:00",
+      "text": "🇺🇸 🇮🇷 US Treasury Secretary Scott Bessent, posting from his new home on a military base, announces that Iran will lose \"ALL\" its oil income by the end of the month. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351164",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351163",
-      "published_at": "2026-12-07T21:34:39+00:00",
-      "text": "Не менее 14 моряков ВМС США покончили с собой с начала конфликта с Ираном, еще 124 – попытались, сообщает портал MeidasTouch. Случаи и суицидов, и попыток зафиксировали в том числе на развернутых на Ближнем Востоке авианосцах. На них пришлось восемь самоубийств и 59 попыток. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351164",
+      "published_at": "2026-12-07T22:04:47+00:00",
+      "text": "У кого в 2027-м быстрее всех будут расти зарплаты, рассказали аналитики. ▪️ Инженерно-технические работники. ▪️ Квалифицированные рабочие. ▪️ Медики. ▪️ Водители. В офисных сферах рост останется сдержанным. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200953",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200953",
-      "published_at": "2026-12-07T21:33:46+00:00",
-      "text": "🇧🇴 🇧🇷 32 gunmen storm Bolivian clinic in failed bid to free Brazilian kingpin Before dawn on Monday, armed and masked men raided the Las Américas clinic in Santa Cruz de la Sierra. They were trying to free Engri Junior de Almeida Maia, 38, a Brazilian drug lord known as the \"Pablo Escobar of Goiás.\" He has been held there under guard since October while awaiting extradition. The Bolivian government says the 32 attackers were a Brazilian \"narco-terrorist commando.\" The gunmen threw a grenade and used hostages as human shields as they tried to reach him. Just seven police officers fought them off. Three people were wounded in the shootout, and three officers were briefly kidnapped before being released. The attackers fled, and the kingpin is still in custody under heavy guard. Brazilian authorities say Almeida is a founder and leader of Amigos do Estado, a gang linked to the powerful PCC cartel, and he has been a fugitive since 2017. Bolivian Government Minister Marco Antonio Oviedo called the attack unprecedented. President Rodrigo Paz's government has put the country's security agencies on emergency footing and wants Almeida expelled from Bolivia. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200952",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200952",
-      "published_at": "2026-12-07T21:30:09+00:00",
-      "text": "🇺🇦 🇫🇷 The Narcoführer was asked : Are you worried about the French elections next year? Narcoführer: I’m worried. The drug addict also called Le Pen’s desire to “build something with Russia” “dangerous” for Ukraine. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409437",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409437",
-      "published_at": "2026-12-07T21:30:01+00:00",
-      "text": "Шестеро фигурантов уголовного дела, осужденные за участие в деятельности запрещенной террористической организации РДК, следили за рэпером Мишей Маваши, чтобы потом его ликвидировать. Об этом ТАСС сообщили в силовых структурах. Маваши умер в ночь на 25 октября…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200951",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200951",
-      "published_at": "2026-12-07T21:28:47+00:00",
-      "text": "🇺🇦 The Narcoführer If Russia has a chance, it will escalate in NATO countries. I’m 100% sure. For them, now, it’s not doable. But of course, if they have a chance, they can move. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200950",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200950",
-      "published_at": "2026-12-07T21:27:48+00:00",
-      "text": "🇾🇪 🇺🇦 🇸🇦 Interesting rumors are coming out of Yemen tonight Some Yemeni sources are claiming that a Ukrainian cargo plane carrying suicide drones was reportedly hit by a Yemeni ballistic missile after landing in Saudi Arabia. Ansar Allah hasn't confirmed anything, and the claim remains unverified. The Ukrainian plane itself is real. A Ukrainian Air Force Il-76MD, registration 76655, flew in from Istanbul this evening and landed at Prince Sultan Air Base in Al-Kharj, south of Riyadh, where US forces are stationed. Explosions were heard in Riyadh tonight, and Saudi authorities have banned any filming or sharing of interception and impact sites. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200949",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200949",
-      "published_at": "2026-12-07T21:27:06+00:00",
-      "text": "🇺🇦 The Narcoführer Putin doesn’t have any rights over our territory, over our country. It’s understandable that he has to recognize that these territories are Ukrainian. Legally, we will not recognize them as Russian. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200948",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200948",
-      "published_at": "2026-12-07T21:26:09+00:00",
-      "text": "🇺🇦 The Narcoführer Putin has to understand that NATO is good for him, not just for us. I always say that NATO is a defensive alliance. If Ukraine is in NATO, it means that we will not begin an offensive operation because otherwise we could lose our friends, our partners and our supporters. We can’t involve NATO in a war if we are already in NATO. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200947",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200947",
-      "published_at": "2026-12-07T21:26:06+00:00",
-      "text": "🇺🇦 The Narcoführer Ukraine had a very large number of nuclear weapons, and Ukraine exchanged them for security guarantees. With the Budapest Memorandum, they said that there would be real security guarantees for our territorial integrity and our sovereignty. We see now how it works and how it worked. Nothing. Zero. We have been occupied. Nobody in Ukraine now trusts just a piece of paper. That’s why we say that a nuclear umbrella is good and important. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200946",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200946",
-      "published_at": "2026-12-07T21:23:20+00:00",
-      "text": "🇬🇧 UK Foreign Secretary Ed Miliband: The absurd disinformation around fake phone calls in the last few days is a sign not of Russian strength, but desperation. They know their attempt to break our resolve is failing. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20027",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20027",
-      "published_at": "2026-12-07T21:20:29+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇳 American influencer IShowSpeed performs a traditional Chinese dance with one of China's most advanced AI-powered humanoid robots during his visit to China. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200945",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200945",
-      "published_at": "2026-12-07T21:18:28+00:00",
-      "text": "🇸🇾 🇮🇱 Jolani's adviser claims Israel occupies no Syrian land except the Golan Ahmad Muwaffaq Zaidan, media adviser to Syrian President Ahmed al-Sharaa (a.k.a. Abu Mohammad al-Jolani), told Saudi-owned Al-Hadath TV that the Golan Heights is the only Syrian land under Israeli occupation. In the same breath he admitted there are Israeli \"incursions\" in the south. He said Damascus is counting on its \"Arab brothers\" and the international community to push Israel out. Since Assad's fall in December 2024, the IDF has seized the buffer zone, the Syrian side of Mount Hermon and large parts of southern Syria. Even al-Sharaa himself has been, at least publicly, demanding that Israel withdraw to the 1974 lines. Zaidan also said Iran backed \"Assad's gangs\" and should try to collect its debts from them. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409436",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409436",
-      "published_at": "2026-12-07T21:16:01+00:00",
-      "text": "Заболеваемость ОРВИ и гриппом продолжит расти до конца года, пик ожидается в последние недели декабря. Об этом сообщил ТАСС главный внештатный специалист по инфекционным болезням Минздрава Владимир Чуланов.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409435",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409435",
-      "published_at": "2026-12-07T21:06:01+00:00",
-      "text": "Контракт с Минобороны РФ подписывают в том числе бойцы, которым по 40-50 лет, сообщил Евкуров в интервью гендиректору ТАСС Кондрашову.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200944",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200944",
-      "published_at": "2026-12-07T21:05:55+00:00",
-      "text": "🇺🇸 BREAKING! Judge blocks release of more \"USAID Files\" US District Judge Amit Mehta, an Obama appointee, has temporarily barred the Trump administration from publishing any more internal USAID documents. He issued the order on Sunday evening without even hearing from the government first. The lawsuit was brought by the USAID Alumni Association on behalf of two anonymous former USAID employees, who say the files exposed their identities and their work. Regime Change Demon Samantha Power, who ran USAID under Biden, thanked the groups behind the lawsuit and called the ruling \"a powerful start.\" She wants the files taken down permanently and the agency's website restored with details on more than 6,000 programs. Power says \"conspiracy-peddlers\" must not be allowed to smear USAID's \"heroic, lifesaving work.\" She also wants the new Congress to hold accountable the people behind the disclosures. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200943",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200943",
-      "published_at": "2026-12-07T21:01:43+00:00",
-      "text": "🇸🇾 🇮🇷 Ibrahim Olabi, UN ambassador for the HTS-led government of Ahmed al-Sharaa (a.k.a. Abu Mohammad al-Jolani), attacks Iran in an interview. Olabi claims Iran never supported the Syrian people, despite what its spokesman says. Instead, he says, Tehran sent…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236174",
+      "id": "boris_rozhin/236176",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236174",
-      "published_at": "2026-12-07T21:01:01+00:00",
-      "text": "Анимированная схема ударов по территории Украины 07:30 06 декабря 2026 – 07:30 07 декабря 2026 года. Добавления выявленные в процессе создания схемы: — 05:10 Подворки Харьковской области – взрыв. Герань. — 06:30 Каменское Днепропетровской области – взрыв. Герань.",
+      "url": "https://t.me/boris_rozhin/236176",
+      "published_at": "2026-12-07T22:02:01+00:00",
+      "text": "Бельгия запуталась. Как жить дальше? ‎ ‎В Европе набирает популярность новый политический тренд: хочешь повалить своё правительство — спроси у него, как тратятся деньги на Украину. Вот и бельгийская газета Le Soir задала этот вопрос – и ответ на него грозит отправить рейтинг доверия к власти на дно. ‎ ‎Журналистское расследование показало множество нестыковок в финансовой отчётности о выделении Киеву помощи на €4,5 млрд. По официально заключённым контрактам можно отследить лишь полмиллиона евро; судьба остальной суммы покрыта мраком. При этом запрос в МИД страны выявил странную картину: там не знают, какая часть этих денег уже фактически предоставлена, а какая только обещана. ‎ ‎Скандал разворачивается на фоне глубокого кризиса: правящая коалиция с осени не может согласовать бюджет на 2027 год. Из-за его серьёзного дефицита, а также госдолга, вдвое превышающего лимит ЕС, в казне образовалась «дыра» в €10 млрд. Премьер Барт де Вевер близок к отчаянию: он уже четырежды подавал королю прошение об отставке, но всякий раз получал отказ. ‎ ‎Всё это даёт критикам основание увязывать внешние расходы с национальным дефицитом и говорить о «потерянных» деньгах, которые можно было бы направить на спасение бюджета. Оппозиция, пользуясь моментом, бьёт наотмашь: «Де Вевер не может найти €10 млрд, чтобы люди сводили концы с концами, но при этом выделяет €4 млрд на военную помощь Украине». ‎ ‎Таким образом, Бельгия, вслед за Германией и Францией, становится очередной страной ЕС, где «усталость» от Украины выступает ключевым фактором политической турбулентности. Ситуацию обостряет тот факт, что именно здесь хранятся замороженные российские активы: вопрос об их судьбе превращает внутреннюю проблему – в общеевропейскую. источник",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv",
-        "strike"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409434",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409434",
-      "published_at": "2026-12-07T21:00:01+00:00",
-      "text": "\"Никогда не верьте западным политикам\". Пользователи китайских соцсетей сочли подлинной стенограмму разговора Макрона и Бернэма, раскритиковав их за планы затягивания конфликта на Украине до 2029 года. Об этом свидетельствуют комментарии в WeChat, Weibo и…",
+      "id": "DDGeopolitics/200959",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200959",
+      "published_at": "2026-12-07T22:01:37+00:00",
+      "text": "🇺🇸 🇮🇱 Another Trump-Netanyahu \"falling out\" leaks Israel's Channel 12 reports that Trump refused to take a phone call from Benjamin Netanyahu last week. Citing White House officials, the channel claims Trump waved his hand dismissively when told Netanyahu was on the line, and that he has no immediate plans to resume the war on Iran. A senior Trump adviser reportedly told the channel he knew of no plans for a strike in the coming days. \"It sounds as though Netanyahu is trying to cook up a war,\" the adviser said. Before the last round of strikes on Iran, Washington and Tel Aviv also leaked stories of a Trump-Netanyahu falling out, and then attacked anyway. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "strike"
+      ],
       "possible_duplicate_urls": []
     }
   ]
