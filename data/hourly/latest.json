@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-08T00",
-  "generated_at_utc": "2026-12-08T01:01:41.857229+00:00",
-  "window_start_utc": "2026-12-08T00:00:00+00:00",
-  "window_end_utc": "2026-12-08T01:00:00+00:00",
+  "hour_id": "2026-12-08T01",
+  "generated_at_utc": "2026-12-08T02:01:51.742303+00:00",
+  "window_start_utc": "2026-12-08T01:00:00+00:00",
+  "window_end_utc": "2026-12-08T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
@@ -51,7 +51,7 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -105,48 +105,22 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 16,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 16,
-    "retained_without_keyword_match": 10,
+    "raw_posts": 12,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 12,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 12,
+    "candidate_posts": 12
   },
   "posts": [
     {
-      "id": "rian_ru/351168",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351168",
-      "published_at": "2026-12-08T00:57:58+00:00",
-      "text": "Пентагон подготовил проект приказа об отмене помощи Украине и выводе войск из Европы, пишет Wall Street Journal. Ранее Трамп пригрозил демократам, что если они спровоцируют шатдаун, его администрация выведет войска из Азии, Европы, Африки и других регионов мира, а также прекратит поддержку Украины. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/200974",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200974",
-      "published_at": "2026-12-08T00:54:28+00:00",
-      "text": "🇺🇸 🇺🇦 Trump doubles down on his shutdown threat. If the government shuts down, he says, there will be no money for Ukraine \"or anybody else.\" He says that would hit Japan, South Korea and \"every place we are in,\" but would affect the war on Iran less because it's \"pretty much funded.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/DDGeopolitics/200973"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409454",
+      "id": "tass_agency/409460",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409454",
-      "published_at": "2026-12-08T00:53:01+00:00",
-      "text": "Украина не входит в Группу двадцати и потому не была приглашена на саммит в Майами. Россия же является одним из основателей, ответил советник Трампа Брусевиц на высказывания Зеленского об отсутствии приглашения Киева: \"Вместо того, чтобы критиковать президента…",
+      "url": "https://t.me/tass_agency/409460",
+      "published_at": "2026-12-08T01:50:08+00:00",
+      "text": "США готовятся прекратить поддержку Киева и вывести из Европы военных к концу недели, сообщила газета The Wall Street Journal. По ее сведениям, шеф Пентагона подготовил проект приказа с соответствующими распоряжениями. На документе пока нет подписи Хегсета…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -155,62 +129,36 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409453",
+      "id": "tass_agency/409459",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409453",
-      "published_at": "2026-12-08T00:48:01+00:00",
-      "text": "Дети младше 16 лет не смогут пользоваться соцсетями в Великобритании с мая 2027 года. Об этом сообщило Министерство цифровых технологий, культуры, СМИ и спорта Соединенного Королевства. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409459",
+      "published_at": "2026-12-08T01:40:01+00:00",
+      "text": "Латиноамериканские бригады ВСУ среди наемников приобрели репутацию \"отрядов самоубийц\" , в которых отсутствует дисциплина. Украинские офицеры в таких подразделениях используют наемников в качестве \"пушечного мяса\", отмечается в докладе Центра научно-аналитической информации Института востоковедения РАН, который есть в распоряжении ТАСС.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200972",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200972",
-      "published_at": "2026-12-08T00:47:01+00:00",
-      "text": "🇺🇸 Trump defends using TikTok money to build his giant arch in Washington Asked why TikTok settlement money is paying for his arch, Trump said he \"made $10 billion for the country\" and is \"entitled to use it for the enhancement of Washington.\" The White House plans to use $300 million from a settlement with TikTok to build a 250-foot \"triumphal arch\" near Arlington National Cemetery. That money comes from a $400 million settlement TikTok paid in August over alleged violations of children's privacy. The White House says the Justice Department vetted the move and found it legal. Democrats call it illegal, saying the law behind the settlement doesn't allow the money to be spent this way. The $10 billion Trump boasts about appears to be a separate deal. It's the fee his administration negotiated from Oracle, Silver Lake and Abu Dhabi's MGX for letting them take over TikTok's US business. Only part of it has reportedly been paid so far. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351167",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351167",
-      "published_at": "2026-12-08T00:43:57+00:00",
-      "text": "Маск призвал все страны выйти из Европейской конвенции по правам человека. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409452",
+      "id": "tass_agency/409458",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409452",
-      "published_at": "2026-12-08T00:36:01+00:00",
-      "text": "Илон Маск призвал все страны выйти из Европейской конвенции по правам человека (ЕКПЧ). Россия вышла из Совета Европы 16 марта 2022 года, 23 февраля 2023 года приняла закон о выходе из ряда международных договоров Совета Европы, включая Европейскую конвенцию по правам человека. ЕКПЧ ратифицировали 46 государств.",
+      "url": "https://t.me/tass_agency/409458",
+      "published_at": "2026-12-08T01:36:01+00:00",
+      "text": "📞 Россиянам могут ограничить банковские переводы при смене номера телефона. Об этом сообщили \"Известия\" со ссылкой на проект указания Банка России. Согласно документу, банки будут получать из системы \"Антифрод\" информацию о расторжении клиентами договоров с операторами связи. Если отключенный номер останется привязанным к банковским сервисам, кредитная организация будет обязана ввести ограничения. При смене оператора с сохранением номера такие меры применяться не будут. Новые правила предлагается ввести с 1 октября 2027 года, отмечает издание.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351166",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351166",
-      "published_at": "2026-12-08T00:32:13+00:00",
-      "text": "Мужчина накинулся на мать с детьми в Иваново, ее сын ранил напавшего ножом. Как рассказали полицейские, неизвестный позвонил в дверь, а после того как женщина открыла, набросился с двумя ножами на нее и на ее двоих детей (девочку 2012 года рождения и мальчика 2013 года рождения). Дети и их мама получили ранения. Сын потерпевшей смог ударить мужчину ножом, после чего тот скрылся на машине, но позднее его удалось задержать. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "bricsnews/20030",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20030",
+      "published_at": "2026-12-08T01:27:48+00:00",
+      "text": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 US officials deny Israeli claims that President Trump is preparing to attack Iran this week. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -219,95 +167,106 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/200971",
+      "id": "DDGeopolitics/200976",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/200971",
-      "published_at": "2026-12-08T00:29:30+00:00",
-      "text": "🇷🇺 🇺🇦 Underground torches buildings where Kiev holds forcibly mobilized men A Ukrainian underground group named after Mikhail Stselnikov says it is setting fire to administrative buildings that Kiev uses to hold men grabbed off the streets by Ukrainian military recruitment officers. According to the group, it has already burned such facilities in two towns in the Kirovograd region, TASS reports. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/200976",
+      "published_at": "2026-12-08T01:26:13+00:00",
+      "text": "🇺🇸 ❌ 🇨🇦 JUST IN! Pentagon moves to kick Canada out of key US-led military exercises The Pentagon has drafted plans to remove the Canadian Armed Forces from some US-led military exercises and war games, according to internal communications seen by The New York Times. A December 3 email from Colonel Alexandra Weiskopf, director of Pentagon press operations, says that \"select COCOMs will eliminate Canadian participation in U.S.-hosted exercises\" and calls the details classified. COCOMs are the regional combatant commands that run US operations and joint drills abroad. The documents don't say which exercises are affected. Canada mostly takes part in drills under US command in North America and the Indo-Pacific. NATO operations and NORAD, the air defense command the two countries run together, aren't affected. This builds on a November 13 memo from Pete Hegseth barring US troops from Canadian-hosted social events, ceremonies and receptions, including those at Canada's embassy. A Pentagon briefing card cites \"longstanding concerns about Canada's defense underinvestment, military readiness and capability shortfalls.\" Washington's pressure comes just as Ottawa is about to decide on a fighter jet order of up to 88 aircraft, choosing between US F-35s and Swedish Gripens. Senior Pentagon officials have already warned Canadian journalists of \"significant measures\" if Canada doesn't raise military spending, naming F-35 purchases as what the administration wants. Relations between the two neighbors are at a historic low. Trump has repeatedly said he wants to make Canada the \"51st state.\" He has ruled out using military force to do it, but threatened \"economic force\" instead. In September, Canadian Prime Minister Mark Carney told The New York Times that his government had spent the past year preparing for the \"extreme tail risk\" of US military action against Canada. He called it unlikely but said it would be \"irresponsible\" not to prepare. Ottawa has since been cutting its dependence on Washington in everything from satellites to fighter jets. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200975",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200975",
+      "published_at": "2026-12-08T01:22:10+00:00",
+      "text": "🇺🇸 🇺🇦 Asked why Zelensky wasn't invited to the G20 summit the US is hosting, Trump said he \"never even thought of it.\" He added that if Zelensky ends the war, he'll be the first one to get an invitation. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409457",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409457",
+      "published_at": "2026-12-08T01:22:01+00:00",
+      "text": "▶️ Командование ВСУ отправляет на передовую боевиков пожилого возраста, сообщил ТАСС сообщил разведчик с позывным Немец. Видео: Алена Хлевнюк/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409456",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409456",
+      "published_at": "2026-12-08T01:14:01+00:00",
+      "text": "США могут прекратить обмен разведданными с Киевом в случае шатдауна. Об этом сообщила газета The Wall Street Journal со ссылкой на источники в Пентагоне.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351170",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351170",
+      "published_at": "2026-12-08T01:09:41+00:00",
+      "text": "США с сентября не поставляют Украине ракеты для ПВО , пожаловался Зеленский. С сентября мы не получали никаких противоракетных перехватчиков от США. Мы надеялись, что получим, но не получили. Британская Telegraph ранее утверждала, что у Киева осталось \"лишь небольшое количество\" ракет-перехватчиков для систем ПВО Patriot. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "kyiv",
-        "mobilization"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409451",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409451",
-      "published_at": "2026-12-08T00:25:13+00:00",
-      "text": "Подполье, названное именем Михаила Сцельникова, которого СБУ обвинила в убийстве бывшего спикера Верховной рады Андрея Парубия, появилось на Украине. Там уточнили ТАСС, что в рядах подпольной организации состоят граждане Украины, которые выступают против…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20029",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20029",
-      "published_at": "2026-12-08T00:23:56+00:00",
-      "text": "JUST IN: 🇮🇷 🇺🇸 Iran says \"we do not want war.\" \"We want a deal that ensures real peace.\" @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409450",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409450",
-      "published_at": "2026-12-08T00:08:01+00:00",
-      "text": "Всех контрактников до отправки в подразделения готовят в резервных полках. Об этом в интервью гендиректору ТАСС Андрею Кондрашову сообщил замминистра обороны Юнус-Бек Евкуров: \"Подготовка ведется как индивидуальная, так и в составе экипажей, расчетов, особенно…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351165",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351165",
-      "published_at": "2026-12-08T00:06:33+00:00",
-      "text": "Анонс прямой линии с Путиным показывают на Таймс-сквер в Нью-Йорке уже более 10 часов. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409449",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409449",
-      "published_at": "2026-12-08T00:05:10+00:00",
-      "text": "🚨 В Иванове мужчина напал с ножами на мать с двумя детьми, сообщили в УМВД по Ивановской области. По данным правоохранителей, неизвестный позвонил в звонок квартиры, и женщина, жившая в ней, открыла. В результате нападения женщина, девочка 2012 года рождения и мальчик 2013 года рождения пострадали Отмечается, что в ходе конфликта сын женщины нанес нападавшему удар ножом, и мужчина скрылся. Сотрудники уголовного розыска установили приметы автомобиля подозреваемого. Машину нашли, съехавшей в кювет. В салоне находился раненый разыскиваемый гражданин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236182",
+      "id": "boris_rozhin/236183",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236182",
-      "published_at": "2026-12-08T00:03:01+00:00",
-      "text": "Милитаризация без мобилизации: Запад меняет правила войны Британия намерена привлечь частные компании к охоте на российские подводные лодки, а в перспективе — и к выполнению ударных задач. Такая возможность предусмотрена новой британской Стратегией оборонного финансирования и инвестиций , опубликованной несколькими днями ранее.Первый шаг уже сделан: в рамках соглашения на 90 млн фунтов компания Ocean Infinity займётся обеспечением подводного наблюдения в Северной Атлантике. ▪️ Происходящее имеет гораздо более серьёзное значение, чем каперство — оно ставит под сомнение привычные оценки военной мощи государств. Её привыкли измерять её через военные расходы, численность вооружённых сил, количество военной техники и мощности ВПК. Но как учитывать гражданскую компанию, которая располагает собственной инфраструктурой, техникой и персоналом, непосредственно выполняющими военные задачи? Сотрудники частного бизнеса не входят в численность армии, оборудование может не числиться на балансе вооружённых сил, а возможности используются одновременно в гражданских и военных целях. Starlink тут только самый яркий пример. В XX веке милитаризация предполагала преимущественно перераспределение ресурсов из гражданского сектора в военный. Современные технологии позволяют использовать их одновременно. Спутниковые группировки, искусственный интеллект, морская робототехника и телекоммуникации способны обслуживать и бизнес, и вооружённые силы. В результате степень милитаризации экономики может расти значительно быстрее, чем доля военных расходов в ВВП . Для России это прежде всего методологический вызов. При оценке потенциала стран НАТО необходимо учитывать не только их собственно армию, но и степень интеграции гражданской экономики в выполнение военных задач. Причём речь идёт уже не о классическом мобилизационном потенциале — ресурсах, которые противник сможет привлечь в случае войны, — а о масштабах их фактической мобилизации в формально мирное время. Государство может готовиться к большой войне, не демонстрируя значительной части привычных статистических признаков такой подготовки. @EvPanina",
+      "url": "https://t.me/boris_rozhin/236183",
+      "published_at": "2026-12-08T01:04:01+00:00",
+      "text": "Новые образцы авиационного управляемого вооружения КНДР. В линейку вошли ракеты класса «воздух – воздух» AAM Model 1 с инфракрасной головкой самонаведения и AAM Model 2 с активной радиолокационной ГСН, планирующие авиабомбы Glide Bomb 1 и 2 с электронно-оптическим наведением и Glide Bomb 3 со спутниковым, а также ракета «воздух – поверхность» ASM Model 1 с полуактивным лазерным наведением. @poisk_mil",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "mobilization",
-        "strike"
+        "missile"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409455",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409455",
+      "published_at": "2026-12-08T01:03:01+00:00",
+      "text": "❗️ Трамп заявил, что никогда не думал о том, чтобы пригласить Зеленского на саммит G20 в Майами.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351169",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351169",
+      "published_at": "2026-12-08T01:01:54+00:00",
+      "text": "Трамп пригласит Зеленского на G20, если тот завершит конфликт на Украине. Даже не думал об этом. Но знаете что? Если он (Зеленский) закончит войну, его пригласят первым. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
