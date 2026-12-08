@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-08T21",
-  "generated_at_utc": "2026-12-08T22:04:50.333215+00:00",
-  "window_start_utc": "2026-12-08T21:00:00+00:00",
-  "window_end_utc": "2026-12-08T22:00:00+00:00",
+  "hour_id": "2026-12-08T22",
+  "generated_at_utc": "2026-12-08T23:06:32.351738+00:00",
+  "window_start_utc": "2026-12-08T22:00:00+00:00",
+  "window_end_utc": "2026-12-08T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 10
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 6
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -105,214 +105,139 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 20,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 20,
-    "retained_without_keyword_match": 12,
+    "raw_posts": 23,
+    "relevant_posts": 6,
+    "editorial_pool_posts": 23,
+    "retained_without_keyword_match": 16,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 19,
-    "candidate_posts": 19
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "DDGeopolitics/201111",
+      "id": "DDGeopolitics/201123",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201111",
-      "published_at": "2026-12-08T21:59:34+00:00",
-      "text": "🏁 Rutte on Trump's threat to pull US troops from Europe NATO Secretary General Mark Rutte said he knows from his time as Dutch prime minister how difficult budget negotiations can be and how much work it takes to reach a deal. He then praised the Trump administration, saying what it has done and is doing for NATO and Ukraine is \"really staggering, is so fantastic,\" and that he has \"every trust in this administration.\" 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201123",
+      "published_at": "2026-12-08T22:56:14+00:00",
+      "text": "🇾🇪 💥 🇸🇦 Video reportedly shows smoke at Kingdom Tower in Riyadh following Ansar Allah strikes. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99382",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99382",
-      "published_at": "2026-12-08T21:55:52+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — The Russian Aerospace Forces (VKS) struck a temporary deployment site of the Ukrainian 95th Air Assault Brigade near Velykomykhailivka using four FAB-250 bombs equipped with UMPK glide kits. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99381",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99381",
-      "published_at": "2026-12-08T21:54:00+00:00",
-      "text": "⚡ 🇺🇸 CNN: Tami Radabaugh, a former senior producer of Fox & Friends, is one of the closest advisers to Secretary of War Pete Hegseth and plays an important role in everything from what he says publicly to which photos and videos featuring him are posted online. Recently, according to sources, she was actively involved in organizing the execution of Nidal Hasan at Fort Hood. Of the more than a dozen sources we spoke with for this article, several named Radabaugh the most influential person in the Department of War today, who is the driving force behind Hegseth's efforts to reshape the image of the armed forces. \"She effectively runs the Pentagon,\" one of them said.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409626",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409626",
-      "published_at": "2026-12-08T21:50:26+00:00",
-      "text": "Польская чиновница оказалась в центре скандала из-за похожего на герб РФ двуглавого орла на чашке. Об этом сообщил портал Wirtualna Polska. По его информации, Юстина Штынык после назначения в ноябре на должность директора районного управления по трудоустройству в польском городе Гнезно провела фотосессию на рабочем месте. Затем чиновница решила обработать фото в ChatGPT и попросила чат-бота изменить фон на \"элегантный английский офис\", но после этого в кадре появилась кружка с изображением двуглавого орла, напоминающего символику российского герба.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201110",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201110",
-      "published_at": "2026-12-08T21:48:17+00:00",
-      "text": "🇺🇸 🇷🇺 US Justice Department plane flies into Russia twice in three days, and nobody's talking US Director of National Intelligence Jay Clayton told Fox News he had no idea about the flight: \"This is the first I'm hearing of it, so I can't comment.\" The Boeing 757 operated by the US Justice Department landed at Moscow's Vnukovo airport on Tuesday after flying in from Riga. It spent about an hour and a half there, then flew on to St. Petersburg's Pulkovo airport and left Russian airspace a few hours later. It was the plane's second trip to Moscow in three days. On December 6 it flew Riga to Vnukovo, stayed just over an hour and went back to Riga. According to Russian air traffic control sources quoted by TASS, the plane had originally come from Richmond, Virginia, with stops in London and Riga. Kremlin spokesman Dmitry Peskov wouldn't comment either time. On Monday he said there was \"nothing I can comment on in this situation as a presidential spokesman.\" On Tuesday he was even shorter: \"No, we in the Kremlin are not commenting on this report in any way.\" He did say no new visit by Trump's envoy Steve Witkoff is expected in the coming days. Neither side has said who was on board or why. Media reports note it's the same plane that flew Maduro and his wife to the US after his abduction in January. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351220",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351220",
-      "published_at": "2026-12-08T21:37:52+00:00",
-      "text": "Роскачество назвало лучшие белые вина России. ▪️ Среди ординарных белых сухих вин лучшими признаны \"Совиньон Блан де Гай-Кодзор\", \"Раевское Парфюм Рислинг\", \"Гунько Вайнери. Совиньон Блан\", \"Шато Семирай. Алиготе\" и \"Мысхако. Совиньон Блан Рислинг Моде\". ▪️ В категории ординарные белых сухих вин фермерских хозяйств лидерами названы \"Фервино. Алиготе\", \"Домен Липко Рислинг\" и \"Лорио. Совиньон Блан\". ▪️ Среди полусухих белых ординарных вин лучшими стали \"Альма Вэллей Рислинг\", \"Инкерман Рислинг\", \"Винодельня Бердяева. Рислинг\", \"Цимлянское Кюве Цитронный Магарача\" и \"3 Грани. Мускат\". Полный список - в нашем материале. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409625",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409625",
-      "published_at": "2026-12-08T21:35:26+00:00",
-      "text": "✈️ Спецборт США, ранее прилетавший в Москву, а затем делавший посадку в Санкт-Петербурге, приземлился в Лондоне. Об этом ТАСС сообщили в лондонском аэропорту Лутон. Подробностей собеседник не привел.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201109",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201109",
-      "published_at": "2026-12-08T21:29:45+00:00",
-      "text": "🇺🇸 🇮🇱 Congress expected to scrap plans to integrate US and Israeli defense industries and expand intelligence sharing — Washington Post . The controversial provisions are unlikely to survive negotiations over the 2027 National Defense Authorization Act (NDAA), amid growing bipartisan opposition to Washington’s military relationship with Israel. The proposed legislation would have established a dedicated Pentagon position to oversee expanded military-industrial cooperation with Israel in areas including: ▪️ Artificial intelligence and machine learning ▪️ Quantum technologies ▪️ Autonomous weapons systems ▪️ Counter-drone technology ▪️ Biotechnology and military medical technologies Pro-Israel advocates viewed the legislation as a means of preserving American military support for Israel should Congress discontinue the $3.8 billion in annual military assistance. Opponents argued that the provisions would give Israel greater influence over American foreign policy and compromise Washington’s ability to act independently. The report comes just one day after The Jerusalem Post quoted senior Israeli military officials claiming that Washington had frozen military aid transfers, leaving Israel struggling to meet existing procurement obligations. While the provisions are considered highly unlikely to survive, negotiations are ongoing and the final legislative text has yet to be released. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "negotiation",
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201108",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201108",
-      "published_at": "2026-12-08T21:28:34+00:00",
-      "text": "🇺🇦 In Dnepropetrovsk, reportedly intoxicated TCC officers crashed their minibus into a pole while chasing someone, according to local media. The driver was issued administrative citations for causing a road traffic accident and suspected drink-driving after refusing to undergo a medical examination. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409624",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409624",
-      "published_at": "2026-12-08T21:28:01+00:00",
-      "text": "🚨 В городе Шахты Ростовской области повреждено остекление жилого дома из-за атаки БПЛА, сообщил глава города. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78695",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78695",
-      "published_at": "2026-12-08T21:26:43+00:00",
-      "text": "С мостами сложнее, полагает эксперт. \"Как показывает практика, на их оборону брошены основные зенитно-ракетные средства, переданные странами запада, пулеметные турели с ИИ. Их охраняют серьезней. Тактика ударов по ключевым коммуникациям противника в любых регионах Украины, включая центральные и западные, должна быть хорошо продумана и выверена. Мосты, безусловно, требуют обрушения, что кратно осложнит жизнь противнику даже не на месяцы, а годы. Вот над чем, на мой взгляд, стоит подумать и не откладывать в долгий ящик\", - считает Ю.Котенок. Эксперт также отметил, что противник сейчас думает о наступлении, но радикальная работа по его коммуникациям в ближайшем и дальнем тылу может изменить ситуацию. «Грубо говоря, нужны нестандартные решения, которые поставят противника в тупик и заставят его, окрыленного поддержкой Европы и активностью на фронте в последние недели, отказаться от некоторых планов. Уверен, что нам есть что предложить врагу в качестве неразрешимых задач\", - отметил Юрий Котенок. Читать полностью — 👇 👇 👇 Эксперт о том, что осложнит жизнь противнику на годы Сегодня.ру Подпишись в Мах @segodnia_ru",
+      "id": "tass_agency/409632",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409632",
+      "published_at": "2026-12-08T22:56:01+00:00",
+      "text": "❗️ Госдума призвала парламенты Франции и Великобритании провести расследование планов Макрона и Бернэма.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409631",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409631",
+      "published_at": "2026-12-08T22:55:20+00:00",
+      "text": "Дефицита новогодних елок перед праздниками не будет, объемы заготовок рассчитаны под спрос заранее. Об этом ТАСС заявила депутат Госдумы Ольга Степченко. Ранее СМИ сообщили, что новогодние елки могут резко подорожать из-за снижения объемов поставок.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201122",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201122",
+      "published_at": "2026-12-08T22:54:30+00:00",
+      "text": "🇷🇺 💥 🇺🇦 At least 6 ballistic missiles hit Zaporozhye City one after another, Ukrainian channels report. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201107",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201107",
-      "published_at": "2026-12-08T21:23:06+00:00",
-      "text": "🇺🇦 Power outages in Zaporozhye have turned certain streets into an unexpected disco. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99380",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99380",
-      "published_at": "2026-12-08T21:18:44+00:00",
-      "text": "🇾🇪 ❌ 🇸🇦 — URGENT: https://t.me/MaxOsintIntel/27553?single",
+      "id": "rian_ru/351223",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351223",
+      "published_at": "2026-12-08T22:46:36+00:00",
+      "text": "Авет и Астра родились в Краснодаре, в местном ЗАГСе рассказали о самых редких и необычных именах в этому году. Среди мальчиков выделили Авета, Аврелия, Валериана, Златомира, Иннокентия, Ноя, Пантелеймона, Пересвета, Ростимира и Святогора. У девочек отметили Августину, Астру, Жасмину, Лукерью и Ию. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201106",
+      "id": "DDGeopolitics/201121",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201106",
-      "published_at": "2026-12-08T21:17:25+00:00",
-      "text": "🇷🇺 💥 🇺🇦 Missile strike on Brovary, just outside Kiev Local Telegram channels are reporting a missile strike on Brovary, a suburb on the eastern edge of Kiev. According to them, it was hit by 8 missiles. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201121",
+      "published_at": "2026-12-08T22:45:23+00:00",
+      "text": "🇮🇱 War criminal Itamar Ben Gvir, National Security Minister and leader of Otzma Yehudit, is calling on his supporters to rally outside the Knesset tomorrow, Wednesday, at 7:30 pm. He's trying to stop a government led by Prime Minister-designate Gadi Eisenkot. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/voenkorKotenok/78693"
-      ]
+      "event_signals": [],
+      "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409623",
+      "id": "tass_agency/409630",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409623",
-      "published_at": "2026-12-08T21:13:01+00:00",
-      "text": "Европейская партия войны намеревается пустить под откос переговоры по украинскому урегулированию, заявил ТАСС замглавы МИД РФ Сергей Рябков: \"Позиция, с которой на переговоры лезут европейцы, она не просто оторвана от реальности и непродуктивна — она осознанно преследует цель пустить все под откос. Это происходило уже не один раз\".",
+      "url": "https://t.me/tass_agency/409630",
+      "published_at": "2026-12-08T22:38:54+00:00",
+      "text": "\"Билайн\" фиксирует сбой в работе домашнего интернета и ряда операционных сервисов. Об этом ТАСС сообщили в пресс-службе компании. Ведутся работы по восстановлению доступа к сервисам.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409629",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409629",
+      "published_at": "2026-12-08T22:37:40+00:00",
+      "text": "❗️ 99-этажный небоскреб в Эр-Рияде получил повреждения в результате попадания снаряда, сообщило AFP.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201120",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201120",
+      "published_at": "2026-12-08T22:37:27+00:00",
+      "text": "🇾🇪 💥 🇸🇦 Ansar Allah strikes Riyadh A fourth explosion has just been heard in the Saudi capital, sources report. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/DDGeopolitics/201118"
+      ],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351222",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351222",
+      "published_at": "2026-12-08T22:36:20+00:00",
+      "text": "Путин может дать оценку стенограмме переговоров Парижа и Лондона, заявил Песков. \"Стоит ожидать, что какие-то оценки президентом будут даны\", - рассказал он \"Известиям\". 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -321,61 +246,158 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78694",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78694",
-      "published_at": "2026-12-08T21:12:29+00:00",
-      "text": "В Киеве и Киевской области уже не менее 8 \"баллистических\" прилетов. Подпишись в MAX @voenkorKotenok",
+      "id": "intelslava/99383",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99383",
+      "published_at": "2026-12-08T22:34:47+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — A Russian Geran drone struck the Security Service of Ukraine (SBU) building in Kirovohrad Oblast. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78693",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78693",
-      "published_at": "2026-12-08T21:11:22+00:00",
-      "text": "Ракетный удар по левобережью в Киеве. Очевидцы сообщают о 4-5-ти прилетах. Подпишись в MAX @voenkorKotenok",
+      "id": "DDGeopolitics/201119",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201119",
+      "published_at": "2026-12-08T22:30:27+00:00",
+      "text": "🇨🇦 🇺🇦 A Canadian looking to play soldier, browsing the internet, watching war footage and dreaming of becoming a battlefield hero, could soon find himself getting hit by a Russian drone. 🔴 @DDGeopolitics",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/voenkorKotenok/78692"
-      ],
+      "related_urls": [],
       "event_signals": [
-        "kyiv",
-        "missile",
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201115",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201115",
+      "published_at": "2026-12-08T22:25:31+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Strike hits Ukrainian Security Service building in Kropivnitsky. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "strike"
       ],
-      "possible_duplicate_urls": [
-        "https://t.me/DDGeopolitics/201106"
-      ]
+      "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409622",
+      "id": "tass_agency/409628",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409622",
-      "published_at": "2026-12-08T21:05:31+00:00",
-      "text": "Президент корпорации Microsoft заявил, что модели ИИ научились общаться друг с другом на языке, который люди не понимают. Брэд Смит также выразил обеспокоенность, что риски, связанные с развитием ИИ, теперь начинают распространяться на технологии шифрования, в том числе необходимые для обеспечения безопасности финансовых транзакций во всем мире и защиты частной жизни.",
+      "url": "https://t.me/tass_agency/409628",
+      "published_at": "2026-12-08T22:22:01+00:00",
+      "text": "Россияне будут отдыхать примерно 21 неделю в 2027 году, а работать 31, сообщил ТАСС доцент Финансового университета при правительстве РФ Игорь Балынин.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236264",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236264",
-      "published_at": "2026-12-08T21:01:01+00:00",
-      "text": "ZALA представила вертипорт с «древесной» архитектурой и бесплатной mesh-сетью связи и навигации Чжухай, Китай, 8 декабря 2026 — На авиасалоне Airshow China 2026 компания ZALA впервые показала проект ZALA Vertiport — многофункциональной станции для вертикального взлёта и посадки беспилотников. Новое решение объединяет посадочную площадку, комплекс подзарядки, техобслуживания и базирования БВС, а также средства связи и навигации на базе системы «ГЕОКОСМОС» . Главная особенность проекта — древовидная конструкция: вертикальный «ствол» с расходящимися «ветвями», на которых размещаются посадочные модули, антенны и зарядная инфраструктура. Такая компоновка позволяет ставить вертипорт на крышах высотных зданий и в плотной застройке, где нет места для классической наземной площадки. Дизайн даёт возможность строить практичные и красивые объекты — «крона» выглядит натурально и украшает городскую среду. Станции объединяются в распределённую mesh-сеть: при размещении на расстоянии 50 км друг от друга они формируют общую сеть связи и навигации для безопасного эшелонирования беспилотной и пилотируемой авиации. Каждый элемент сети может выступать ретранслятором, расширяя зону покрытия. Ядро системы — суверенная навигационная система «ГЕОКОСМОС», связывающая пилотируемую авиацию, БАС, наземных роботов и морские безэкипажные катера в едином защищённом контуре. Определить местоположение объекта можно даже по сигналу одной базовой станции. Акцент проекта — связь, навигация и интеллект в едином контуре: встроенный интеллектуальный слой анализирует воздушную обстановку, распределяет маршруты и автоматически эшелонирует борта. На пилотном этапе доступ к связи, навигации и интеллектуальным сервисам сети предоставляется бесплатно — это делает проект выгодным для первых операторов и ускоряет выход автономной авиации на регулярную эксплуатацию. «ZALA Vertiport — это не просто площадка, а узел инфраструктуры нового типа, — отметил представитель компании. — Древовидная конструкция позволяет встраивать вертипорты в городскую среду без выделения больших участков, а mesh-сеть и „ГЕОКОСМОС“ обеспечивают связность и защищённость, без которых автономная авиация не может выйти на регулярную эксплуатацию». Концепция включает быстрое развёртывание наземной связи и навигации на нужной территории, проекты беспилотного такси, доставки грузов и обслуживания беспилотной техники. В 2026–2027 годах ZALA планирует развернуть пилотный участок mesh-сети из нескольких станций и провести испытания эшелонирования беспилотной и пилотируемой авиации. @zalaaero",
+      "id": "rian_ru/351221",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351221",
+      "published_at": "2026-12-08T22:17:28+00:00",
+      "text": "Эксперт назвал самые выгодные месяцы для отпуска в 2027 году. Для работников с пятидневной 40-часовой рабочей неделей и с окладной заработной платой самыми выгодными месяцами... станут март, апрель, июль, август, сентябрь и декабрь. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201114",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201114",
+      "published_at": "2026-12-08T22:10:42+00:00",
+      "text": "🇵🇱 Swedish army MIM-104 Patriot air defense systems deployed in eastern Poland. Swedish and Dutch Patriot units have reportedly been combined into a single air defense regiment to protect Rzeszow airport, the main logistics hub where weapons and supplies are flown in before being sent on to Ukraine. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201113",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201113",
+      "published_at": "2026-12-08T22:09:25+00:00",
+      "text": "🇺🇸 🇮🇱 Hunter Biden also says Israel shouldn't get \"a goddamn single bomb\" as long as Netanyahu or his government has any part in running the country. His father sent them thousands. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409627",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409627",
+      "published_at": "2026-12-08T22:08:42+00:00",
+      "text": "Конгресс единогласно принял законопроект, запрещающий исполнять решения иностранных судов, связанных с соблюдением санкций фирмами США. Инициатива \"Закон о защите американцев от российских судебных разбирательств\" запрещает американским судам исполнять иностранные, в первую очередь российские, судебные решения, если они возникли в результате того, что американская компания или гражданин соблюдали санкции США. Сенат также единогласно одобрил документ в апреле. Законопроект отправляется в Белый дом, он вступит в силу, если Дональд Трамп его подпишет. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201112",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201112",
+      "published_at": "2026-12-08T22:08:06+00:00",
+      "text": "🇺🇸 Hunter Biden says he doesn't care whether people call it genocide or put some other label on it. Killing more than 20,000 children, in this day and age, in 2026, is \"f***ing mass murder,\" he said. Strong words. Just a shame he left out who kept the bombs flowing to Israel for the first 15 months of it. His dad. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20047",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20047",
+      "published_at": "2026-12-08T22:02:26+00:00",
+      "text": "JUST IN: 🇮🇱 Israel's Netanyahu calls for protests ahead of vote on Gadi Eisenkot's new government. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236268",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236268",
+      "published_at": "2026-12-08T22:02:00+00:00",
+      "text": "Китайские инженеры показали робота-гуманоида Honghu II — самого высокого в мире: его рост достигает 2,05 метра. При массе порядка 100 кг он способен перемещать грузы весом свыше 50 кг. Сфера применения — тяжёлые операции на производстве, в складской логистике и на стройках. Конструкция насчитывает 74 степени свободы, а «электронная кожа» на руках улавливает даже минимальные прикосновения. По заверениям создателей, благодаря встроенному ИИ аппарат умеет сам анализировать обстановку, строить план действий и реализовывать его. @geranium_chronicles",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78696",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78696",
+      "published_at": "2026-12-08T22:01:25+00:00",
+      "text": "Несколько минут назад в Кировограде раздалась серия взрывов. Ранее противник сообщал о прилётах по городу и области, выкладывал видео с последствиями удара БпЛА \"Герань\" по одному из зданий и тушения пожара. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
       "possible_duplicate_urls": []
     }
   ]
