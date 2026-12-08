@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-08T03",
-  "generated_at_utc": "2026-12-08T04:03:37.886237+00:00",
-  "window_start_utc": "2026-12-08T03:00:00+00:00",
-  "window_end_utc": "2026-12-08T04:00:00+00:00",
+  "hour_id": "2026-12-08T05",
+  "generated_at_utc": "2026-12-08T06:02:20.225027+00:00",
+  "window_start_utc": "2026-12-08T05:00:00+00:00",
+  "window_end_utc": "2026-12-08T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -63,13 +63,13 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
@@ -99,28 +99,40 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 5
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 7,
-    "relevant_posts": 4,
-    "editorial_pool_posts": 7,
-    "retained_without_keyword_match": 3,
+    "raw_posts": 20,
+    "relevant_posts": 9,
+    "editorial_pool_posts": 20,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 7,
-    "candidate_posts": 7
+    "deduplicated_posts": 20,
+    "candidate_posts": 20
   },
   "posts": [
     {
-      "id": "tass_agency/409468",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409468",
-      "published_at": "2026-12-08T03:55:01+00:00",
-      "text": "🚨 Около 15 БПЛА уничтожены за ночь в Ростовской области, сообщил губернатор региона.",
+      "id": "DDGeopolitics/200987",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200987",
+      "published_at": "2026-12-08T05:59:52+00:00",
+      "text": "🇺🇸 🇺🇦 😁 \"Never even thought of it\" - Trump on why he didn't invite the Narcoführer to the G20 meeting 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200986",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200986",
+      "published_at": "2026-12-08T05:56:23+00:00",
+      "text": "🇷🇺 💥 🇺🇦 The Russian Ministry of Defense reports that Russian forces have struck a \"Kievstar\" data center building, gas compressor station facilities, and a thermal power plant in the rear areas of Ukraine using \"Geran\" drones. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -129,82 +141,249 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409467",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409467",
-      "published_at": "2026-12-08T03:53:01+00:00",
-      "text": "Депутат Госдумы Каплан Панеш рассказал ТАСС об усилении с 31 декабря защиты россиян от кредитных мошенников. Банки и микрофинансовые организации будут обязаны передавать в бюро кредитных историй сведения о заявках и выдаче кредитов или займов незамедлительно. Речь идет о пяти ключевых этапах: обращение заявителя, одобрение, отказ, заключение договора и передача денег, пояснил он.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409466",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409466",
-      "published_at": "2026-12-08T03:41:01+00:00",
-      "text": "🚨 В Паттайе 24-летний россиянин погиб при падении с 24-го этажа отеля, сообщили корреспонденту ТАСС в полиции. Согласно предварительным данным, россиянин не был постояльцем отеля. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53828",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53828",
-      "published_at": "2026-12-08T03:32:51+00:00",
-      "text": "❗️ British Defence Secretary Wes Streeting insists that Andy Burnham must attend next week's G20 summit in the United States, despite Donald Trump inviting Vladimir Putin while excluding Zelensky. London has also announced a new shipment of UK-made Storm Shadow long-range missiles for Ukraine, with deliveries set to begin in January. Streeting described the weapons package as a response to what he called Moscow's attempts to divide Western allies. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53827",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53827",
-      "published_at": "2026-12-08T03:29:55+00:00",
-      "text": "❗️ Defense Secretary Pete Hegseth has drafted a memo outlining plans to halt all U.S. support for Ukraine and withdraw thousands of troops from Europe if the government shuts down. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409465",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409465",
-      "published_at": "2026-12-08T03:07:01+00:00",
-      "text": "Порядка 80% учебных мест и объектов полигонов нарастили в ВС РФ с учетом опыта специальной военной операции. Об этом в интервью гендиректору ТАСС Андрею Кондрашову рассказал замминистра обороны Юнус-Бек Евкуров.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236185",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236185",
-      "published_at": "2026-12-08T03:05:10+00:00",
-      "text": "1. Расчеты БпЛА и артиллерия «Южной» группировки войск уничтожили два пункта управления беспилотниками и укрытие с живой силой ВСУ на Краматорском направлении. 2. Группы воздушного прикрытия группировки «Восток» сорвали атаку гексакоптеров ВСУ на передовые позиции в Запорожской области. @frontline_pvt",
+      "id": "DDGeopolitics/200985",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200985",
+      "published_at": "2026-12-08T05:53:10+00:00",
+      "text": "🇷🇺 A fake video depicting the Governor of the Vladimir region Avdeev, discussing a drone attack in the Nizhny Novgorod region is circulating online. It was created using artificial intelligence, according to the press service of the Vladimir regional government. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118049",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118049",
+      "published_at": "2026-12-08T05:53:01+00:00",
+      "text": "💥 Расчёты «Гиацинт-С» группировки «Восток» разнесли опорные пункты ВСУ в Запорожской области. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409476",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409476",
+      "published_at": "2026-12-08T05:51:39+00:00",
+      "text": "Фейковое видео с изображением губернатора Владимирской области Авдеева об атаке БПЛА в Нижегородской области распространяется в интернете. Оно создано с помощью ИИ, сообщили в пресс-службе правительства Владимирской области.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118048",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118048",
+      "published_at": "2026-12-08T05:47:08+00:00",
+      "text": "💥 В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 59 украинских беспилотных летательных аппаратов самолетного типа, сообщили в Минобороны. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409475",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409475",
+      "published_at": "2026-12-08T05:36:30+00:00",
+      "text": "🚨 За ночь над регионами РФ сбиты 59 украинских БПЛА, сообщает Минобороны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118047",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118047",
+      "published_at": "2026-12-08T05:34:29+00:00",
+      "text": "❗️ В результате ночных атак БПЛА ВСУ в Кировском районе Донецка ранены женщины 1973 г.р. и 1983 г.р., сообщил глава города Алексей Кулемзин. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118046",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118046",
+      "published_at": "2026-12-08T05:34:01+00:00",
+      "text": "ВС РФ срывают прорыв ВСУ у Комара и Новохатского Попытка ВСУ расширить плацдарм на подступах к Великой Новосёлке с выходом в Мирное и Поддубное оборачивается для наступающих подразделений риском полного окружения, пишет ТГ-канал Военная хроника. Вместо лобового выдавливания ВС РФ нанесли рассекающие фланговые контрудары под основание прорыва — со стороны Новохатского и Комара. Горловина выступа находится в районе населённого пункта Андреевка-Клевцово под плотным огневым контролем расчётов FPV-дронов и ствольной артиллерии. Сейчас формирования 79-й и 80-й отдельных десантно-штурмовых бригад вытесняются из Мирного, Поддубного, Толстого и Александрограда, в то время как штурмовые группы 141-й ОМБр сдерживаются в районе Подгавриловки во избежание выдвижения на левый берег реки Волчьей с целью расширения кармана. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53829",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53829",
+      "published_at": "2026-12-08T05:30:49+00:00",
+      "text": "❗️ Reporter: “Why not invite President Zelensky to the G20?” TRUMP: “I never even thought of it. You know what though? If he ends that war, he'll be the first one that gets invited.” 😂 PS. Ukraine isn't even in the G20 @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103131",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103131",
+      "published_at": "2026-12-08T05:29:59+00:00",
+      "text": "22 года строгого режима за работу на украинские спецслужбы В Санкт-Петербурге осудили уроженца Берлина, готовившего диверсию по заданию украинских спецслужб. Накануне 1-й Западный окружной военный суд признал виновным покушении на диверсию, государственной измене и незаконном обороте взрывчатых веществ мужчину 1969 года рождения. Известно, что осужденный родился в Берлине, однако с раннего детства живет в России. По просьбе своего знакомого из 🇺🇦 Днепропетровска , он согласился на конфиденциальное сотрудничество с представителями спецслужбы Украины для совершения диверсии в городе на Неве. Для этого в указанном кураторами месте забрал посылку со взрывчаткой , после чего в апреле текущего года был задержан местными силовиками. Сегодня суд назначил ему наказание в виде 22 лет лишения свободы с отбыванием наказания в тюрьме и колонии строгого режима. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351174",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351174",
+      "published_at": "2026-12-08T05:29:53+00:00",
+      "text": "Navai не пустили в Молдавию, рэпер планировал выступить сегодня в Кишиневе. \"К сожалению не получится приехать и попеть вместе! Нашу команду не пустили к вам. Но когда-нибудь мы обязательно увидимся\", - написал он в соцсетях. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409474",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409474",
+      "published_at": "2026-12-08T05:22:23+00:00",
+      "text": "▶️ ВС РФ \"Геранями\" в тыловых районах Украины поразили здание \"Киевстара\", производственные помещения газокомпрессорной станции и ТЭС, сообщает МО. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118045",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118045",
+      "published_at": "2026-12-08T05:17:01+00:00",
+      "text": "❗️ Сегодня ночью ВС России продолжили нанесение ударов беспилотными летательными аппаратами по промышленным объектам и морским судам, задействованным в интересах ВСУ, сообщили в Минобороны. ▪️ В результате ударов поражены объекты центрального горно-обогатительного комбината в городе Кривой Рог Днепропетровской области, задействованного в переработке сырья для предприятий военно-промышленного комплекса Украины. ▪️ Кроме того, в результате ударов поражено морское судно типа «сухогруз» с вооружением и военным имуществом в порту Южный Одесской области. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38865",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38865",
+      "published_at": "2026-12-08T05:08:01+00:00",
+      "text": "⚡️ Фронтовая сводка на утро 08.12.26 ⚡️ Запорожский фронт На Ореховском направлении ВС РФ продвинулись в районе Юрковки, а также в районе Новоданиловки. В самом Орехове продолжаются бои в восточной части города. (Рис. 1.1) На Гуляйпольском направлении об изменениях в ЛБС не сообщается. (Рис. 1.2) Донецкий фронт На Добропольском направлении продолжаются сражения на рубеже Новофёдоровка – Криворожье. (Рис. 2.1) На Константиновском направлении идут бои на прежних рубежах — на участке Райское – Новогригоровка, в районах Николайполья и Долгой Балки, а также в самой Константиновке. На Краснолиманском направлении продолжаются столкновения на рубеже Ставки – Заречное – Ямполь. Идут ожесточённые бои на подступах к Красному Лиману. На Северском участке сообщается о продвижении ВС РФ севернее и южнее Рай-Александровки, идут бои в районе Пискуновки. (Рис. 2.2) Харьковский фронт В Купянске ВС РФ расширяют зону контроля в западной и центральной частях города. Войска РФ атакуют позиции противника в районе Купянска-Узлового. Есть успехи в районе Ковшаровки. (Рис. 3.1) На Волчанском направлении сообщается о продвижении у Шевченково Первого. Продолжаются сражения за Бугаевку. (Рис. 3.2) Сумской фронт Идут бои на участке Юнаковка – Варачино. (Рис. 4) Смотрите ежедневные сводки от аналитического отдела проекта @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kharkiv",
         "strike",
         "zaporizhzhia"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409473",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409473",
+      "published_at": "2026-12-08T05:07:15+00:00",
+      "text": "Основной акцент при обучении военнослужащих делается на освоении современных технических средств. Об этом в интервью гендиректору ТАСС Андрею Кондрашову заявил замминистра обороны Юнус-Бек Евкуров. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236193",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236193",
+      "published_at": "2026-12-08T05:06:01+00:00",
+      "text": "Разведывательный БПЛА Zala Z-16 обнаружил установку РСЗО БМ-21 \"Град\" ВСУ, осуществил наведение барражирующего боеприпаса \"Ланцет\", который успешно поразил движущуюся цель. Статистика \"Ланцетов\": https://lostarmour.info/tags/lancet @lost_armour",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/200984",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/200984",
+      "published_at": "2026-12-08T05:04:20+00:00",
+      "text": "🇷🇺 🔹 The Russian Armed Forces have struck facilities at the central mining and processing plant in Krivoy Rog, Dnepropetrovsk region. In addition, a cargo ship carrying weapons and military equipment for the Ukrainian Armed Forces was hit in the port of Yuzhny, Odessa region, according to the Russian Ministry of Defense. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20033",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20033",
+      "published_at": "2026-12-08T05:03:50+00:00",
+      "text": "JUST IN: 🇵🇰 🇦🇫 Pakistani airstrike kills 3 Afghan soldiers. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409472",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409472",
+      "published_at": "2026-12-08T05:01:40+00:00",
+      "text": "Главные новости к этому часу: ▪️ Путин разрешил \"Глобал девелопмент\" приобрести акции ING Bank. ▪️ ВС РФ с 2023 года пришли к применению малых штурмовых групп, сообщил в интервью гендиректору ТАСС Евкуров. ▪️ Украина, Япония и Республика Корея не получат средств при шатдауне, заявил Трамп. ▪️ Al Marsad раскрыл данные \"черного ящика\" напавшего на Бенгази судна. ▪️ Маск призвал все страны выйти из Европейской конвенции по правам человека. ▪️ В России банки могут ограничить переводы при смене номера телефона, сообщили \"Известия\". ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
