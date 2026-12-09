@@ -1,39 +1,39 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-09T03",
-  "generated_at_utc": "2026-12-09T04:02:45.983313+00:00",
-  "window_start_utc": "2026-12-09T03:00:00+00:00",
-  "window_end_utc": "2026-12-09T04:00:00+00:00",
+  "hour_id": "2026-12-09T04",
+  "generated_at_utc": "2026-12-09T05:01:59.935205+00:00",
+  "window_start_utc": "2026-12-09T04:00:00+00:00",
+  "window_end_utc": "2026-12-09T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 12
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -99,139 +99,313 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 9,
-    "relevant_posts": 5,
-    "editorial_pool_posts": 9,
-    "retained_without_keyword_match": 4,
+    "raw_posts": 24,
+    "relevant_posts": 6,
+    "editorial_pool_posts": 24,
+    "retained_without_keyword_match": 16,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 9,
-    "candidate_posts": 9
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "tass_agency/409655",
+      "id": "tass_agency/409667",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409655",
-      "published_at": "2026-12-09T03:59:01+00:00",
-      "text": "❗️ Кушнер заявил, что он и Уиткофф обсудили с Ушаковым обмен пленными между РФ и Украиной, который, как надеется правительство США, состоится до Рождества.",
+      "url": "https://t.me/tass_agency/409667",
+      "published_at": "2026-12-09T04:59:52+00:00",
+      "text": "Главные новости к этому часу: ▪️ Журналисты из США отказались от поездки на прямую линию Путина, сообщил Песков. ◾️ ФСБ сорвала операцию ГУР по угону вертолета Ми-8 в Воронежской области. ▪️ Директор Нацразведки США заявил, что не знает о полете американского спецборта в РФ. ▪️ При ударе по небоскребу в Эр-Рияде пострадали 13 человек. ▪️ Латвия усиливает меры погранконтроля на границе с РФ, сообщил портал LSM. ▪️ Министр обороны Эстонии заявил , что Европа не выдержит больше недели войны с Россией. ▪️ \"Нишевый\", \"иишка\" и \"генерить\" вошли в топ \"Слов года\" \"Грамоты.ру\". ▪️ ИИ-модели начали общаться на непонятном человеку языке, сообщил глава Microsoft. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118096",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118096",
+      "published_at": "2026-12-09T04:55:11+00:00",
+      "text": "Более 50 беспилотников ВСУ сбиты ночью в Таганроге и Шахтах, а также в шести районах Ростовской области, сообщил губернатор региона Юрий Слюсарь. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409654",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409654",
-      "published_at": "2026-12-09T03:58:01+00:00",
-      "text": "Путин владеет экспертными знаниями во всех областях, заявил Песков \"Вестям\": \"Президент понимает, где нужно — вы знаете, что он обладает экспертными знаниями практически во всех областях, потому что так или иначе в течение года всеми областями нашей жизни он занимается. Но зачастую те или иные области требуют обновления массива информации: запрашиваются данные в министерствах, ведомствах. В ходе подготовки эти данные получаются, и президент с ними знакомится и уже выходит на программу во всеоружии\".",
+      "id": "DDGeopolitics/201139",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201139",
+      "published_at": "2026-12-09T04:51:06+00:00",
+      "text": "🇷🇺 🇺🇦 FSB Thwarts Ukrainian Intelligence Operation to Hijack Mi-8 Helicopter in Voronezh Region: \"Kiev promised the Russian pilot $500,000 and a passport from a European country in exchange for hijacking the helicopter. A Ukrainian agent, a resident of the Voronezh region, who was persuading the pilot to carry out the hijacking, has been detained. Kiev planned to use the Russian Mi-8 for the purposes of the Ukrainian Armed Forces and propaganda.\" 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409666",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409666",
+      "published_at": "2026-12-09T04:47:32+00:00",
+      "text": "⚡️ ФСБ сорвала операцию ГУР по угону вертолета Ми-8 в Воронежской области, задержан пособник, вербовавший летчика, сообщила спецслужба.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/409665"
+      ],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351228",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351228",
-      "published_at": "2026-12-09T03:50:29+00:00",
-      "text": "Трамп ничего не знает о задержании в США журналиста Акинченко, утверждает NewsNation. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409653",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409653",
-      "published_at": "2026-12-09T03:50:01+00:00",
-      "text": "Европейская партия войны намеревается пустить под откос переговоры по украинскому урегулированию, заявил ТАСС замглавы МИД РФ Сергей Рябков: \"Позиция, с которой на переговоры лезут европейцы, она не просто оторвана от реальности и непродуктивна — она осознанно…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53843",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53843",
-      "published_at": "2026-12-09T03:39:40+00:00",
-      "text": "❗️ NATO Secretary General Mark Rutte on Trump's threat to pull troops from Europe: From my days as prime minister, I know how difficult budget negotiations can be and how hard-working it is to get to a deal. But I also know this US administration, this president and his team: what they did for NATO and are doing for NATO, for Ukraine, is really staggering, is so fantastic. So, every trust in this administration. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53842",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53842",
-      "published_at": "2026-12-09T03:34:10+00:00",
-      "text": "❗️ No European country would be able to withstand a military confrontation with Russia for longer than a week, according to the Estonian Minister of Defense. According to Martin Herem, in the event of a conflict, Russia could deploy hundreds of drones, while NATO countries overly rely on air defense systems and fighter jets, the missiles for which cost an estimated €300,000-€500,000 each. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409652",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409652",
-      "published_at": "2026-12-09T03:19:01+00:00",
-      "text": "Ни одна из европейских стран не сможет выдержать дольше недели военного противостояния с Россией, заявил эстонский министр обороны. По мнению Мартина Херема, в случае конфликта РФ может задействовать сотни БПЛА, а страны НАТО в вопросе ПВО чересчур полагаются на ЗРК и истребители, стоимость ракет к которым оценивается в €300-500 тыс. за штуку. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351227",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351227",
-      "published_at": "2026-12-09T03:17:19+00:00",
-      "text": "Аналитики дали советы по поиску работы в России. ▪️ Обратить внимание, что в промышленности, ритейле и логистике больше всего вакансий для кандидатов без опыта, а зарплатные предложения растут быстрее инфляции. ▪️ Закладывать на поиск работы больше времени. При этом не стоит ограничиваться своей профессией: опыт в смежных сферах работодатели рассматривают все охотнее. ▪️ Осваивать ИИ-инструменты в своей профессии целесообразно: рутинные задачи все чаще автоматизируют. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236273",
+      "id": "boris_rozhin/236275",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236273",
-      "published_at": "2026-12-09T03:00:31+00:00",
-      "text": "С помощью БпЛА \"Гербера\" ВС РФ поразили сразу два пункта временной дислокации 54 омбр ВСУ в районах н.п. Черевковка и н.п Былбасовка @The_Wrong_Side",
+      "url": "https://t.me/boris_rozhin/236275",
+      "published_at": "2026-12-09T04:47:28+00:00",
+      "text": "ФСБ сорвала попытку угона на Украину военного вертолёта Ми-8. Пособником украинской разведки был житель Воронежской области, его задержали. Мужчина пытался склонить военнослужащего ВКС России к угону вертолёта, но тот отказался.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118095",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118095",
+      "published_at": "2026-12-09T04:45:11+00:00",
+      "text": "☂️ Погода на Юге России утром 9 декабря: ☁️ В Донецке - 4°, пасмурно. ☁️ В Луганске - 6°, пасмурно. ☁️ В Ростове-на-Дону: - 8°, пасмурно. ☁️ В Херсоне - 1°, пасмурно. ☁️ В Запорожье - 1°, пасмурно. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351229",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351229",
+      "published_at": "2026-12-09T04:45:08+00:00",
+      "text": "⚡️ ФСБ пресекла операцию ГУР Украины по угону Ми-8 в Воронежской области. Что известно: ▪️ Киев обещал российскому летчику $500 тысяч и паспорт одной из стран Европы за угон вертолета. ▪️ Украинского агента, жителя Воронежской области, склонявшего летчика к угону, задержали. ▪️ Киев хотел использовать для целей ВСУ и пропаганды российский Ми-8, если бы его удалось угнать. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409664",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409664",
+      "published_at": "2026-12-09T04:44:30+00:00",
+      "text": "Журналисты из Евросоюза могут приехать на прямую линию с Путиным, двери для них открыты. Об этом заявил в эфире \"Вестей\" Песков.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/409659"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409663",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409663",
+      "published_at": "2026-12-09T04:34:01+00:00",
+      "text": "Канада боится играть с Россией в хоккей, отказывая в выдаче виз российской молодежной сборной. Об этом заявила заместитель постпреда РФ при ООН Заболоцкая. Несмотря на решение МОК о восстановлении в правах Олимпийского комитета РФ, члены ЕС, Канада и некоторые…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33921",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33921",
+      "published_at": "2026-12-09T04:32:47+00:00",
+      "text": "🇷🇺 Russia’s Minister of Sport Mikhail Degtyarev : 💬 Russian Olympic Committee 's delegation is currently participating in the General Assembly of the Association of National Olympic Committees. One of the main topics of discussion held at the Assembly is the discrimination against athletes on political and national grounds, which undermines the entire Olympic Movement. In her speech, IOC President Kirsty Coventry made it clear: 👉 using political bans on the participation of athletes from any country is unacceptable. “We cannot allow political decisions to take precedence over sporting rules and determine who can and cannot compete.” All of this fully applies to athletes from Russia, who face unlawful restrictions on entry and participation in competitions in a number of countries. We are witnessing this with Canada, Poland, the Baltic states, and Finland, where yesterday our curling team was literally expelled using force by the police, despite the athletes having visas and all necessary clearances. This is an absolutely unacceptable behavior that undermines global sports and devalues any tournaments , which now often take place without the strongest teams. We are thoroughly documenting all such cases and preparing appeals to the IOC and international federations, as well as lawsuits, because if we do not put a stop to the blatant interference of certain governments in global sports now, nothing will remain of the Olympic Movement. We fully share the IOC Executive Board’s concerns on this matter. ❗️ If certain countries are not prepared to accept all athletes, who are eligible to compete, they should be stripped of their right to host such events . To date, there have already been more than 10 such cases, and this number will undoubtedly continue to grow.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118094",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118094",
+      "published_at": "2026-12-09T04:31:36+00:00",
+      "text": "❗️ Владимир Путин, как ожидается, даст свою оценку стенограммы Макрона и Бернэма в ходе прямой линии, которая состоится 10 декабря, сообщил Дмитрий Песков. Также пресс-секретарь президента РФ сообщил, что у главы государства до конца года не ожидается зарубежных визитов Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409662",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409662",
+      "published_at": "2026-12-09T04:27:01+00:00",
+      "text": "🚨 Над Воронежской областью ночью уничтожили 41 БПЛА, пострадавших нет, сообщил губернатор региона.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409661",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409661",
+      "published_at": "2026-12-09T04:20:01+00:00",
+      "text": "Лидером акции \"Слово года — 2026\" по версии портала \"Грамота.ру\" стало слово \"нишевый\", на втором месте \"иишка\", на третьем — глагол \"генерить\". Об этом сообщили ТАСС в пресс-службе \"Грамота.ру\". ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409660",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409660",
+      "published_at": "2026-12-09T04:15:01+00:00",
+      "text": "Песков сообщил о попытках мошенников обмануть участников прямой линии с Путиным. \"Есть группа граждан — огромная группа граждан, — которая присылала вопросы, связанные с действиями мошенников. Так вот, этим гражданам стали приходить сообщения, что во время…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103178",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103178",
+      "published_at": "2026-12-09T04:08:04+00:00",
+      "text": "Ядерное оружие Москвой может быть применено слишком поздно На фоне обсуждения Прибалтийского направления, где микространы распахнули ноги для принятия немецких танковых бригад, учений Британии и иных западноевропейских хозяев, вновь в повестку возвращается тема применения ядерного оружия. Ну не воевать же с превосходящей в численности Европой, поддерживаемой США, в конце концов. Да и блокада Калининграда, и Балтийского моря для нас - угроза нового порядка, ведущая к катастрофическому ослаблению России. Ядерное оружие делится, как все помнят, на тактическое и стратегическое . Тактическое меньше по мощности, даже существуют артиллерийские боеприпасы в специсполнении, предназначенные для вскрытия укрепов/поражения мест сосредоточения противника. А стратегическое ЯО - это уже города и небольшие страны с континентов сносить. Так вот. Рассматривая Прибалтику и созданные в ней и вокруг нее базы, иностранные контингенты, места сосредоточения личного состава стран вероятного противника и техники, отметим, что применения ЯО в тактическом исполнении имеет смысл только при нахождении их всех в одной куче, в одном позиционном районе. А то рассосутся по всем лесам и ковыряй ядеркой потом каждый овраг. Затратно. Другое дело - стратегическое ядерное оружие. Эффект больше, но и табуированность темы запредельная. Развяжет руки остальным, и тогда только Бог знает, чем это закончится, говорят политики. Города снесет от наших сил ядерного сдерживания точно. Вот только помните, как до войны обсуждались темы с американцами по поводу договоров о Противоракетной обороне? так вот, сейчас под предлогом \"ужасных русских дронов\" то же ЕвроНАТО строит несколько воздушных и ПВО миссий, кластеров, позиционных и маневренных районов ПВО. Точно ли против \"Гераней\" и как это влияет на проходимость наших крылатых ракет с ТЯО кто смотрел? Есть выкладки по военно-ядерной математике? То-то же. Ситуация для нашей страны продолжает развиваться в том ключе, что нас какие-то вонючие пиндосы хвалят за неприменение ядерного оружия по тем же хохлам. Еще бы. Ведь им выгоден в прямом смысле слова затяжной, но конвенциональный конфликт в Старом Свете, пока они сидят за большой лужей и со всеми всем торгуют. Не самое прекрасное положение стран ЕС в коленно-локтевой стратегической экономически позиции американцев только радует. Решение о применении ядерного оружия Российской Федерацией может изменить ландшафт европейской местности, пока ЕвроНАТО чертит карты в ИИшке и рисует слайды для оружейных корпораций. Перевернуть шахматную доску и даже закончить конфликт на десятилетия, столь ужасны могут быть последствия нашего удара. Но актуально это пока новый противник не \"вышел в поля\" и не рассредоточился по лесополкам как сейчас ВСУ, пока не нарастили европейцы систему ПВО/ПРО, пока новой паутиной или еще какой враждебной деятельностью на нашей или вражеской территории наше стратегическое преимущество не нивелировано полностью. Доброго утра. Враг должен быть разбит. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile",
+        "moscow",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409658",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409658",
+      "published_at": "2026-12-09T04:07:01+00:00",
+      "text": "🚨 Более 50 БПЛА уничтожены в Ростовской области, повреждено остекление в трех домах, сообщил губернатор региона.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20049",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20049",
+      "published_at": "2026-12-09T04:06:52+00:00",
+      "text": "JUST IN: 🇨🇳 China unveils new low-cost attack drones that can be mass-produced at a rate of one every 15 minutes. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409657",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409657",
+      "published_at": "2026-12-09T04:05:01+00:00",
+      "text": "❗️ Американские журналисты отказались от поездки на программу \"Итоги года\" с Путиным после рекомендации редакции воздержаться от визита. Об этом заявил Песков в эфире \"Вестей\". Их редакция рекомендовала им отказаться от поездки из-за опасения ответных мер…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99388",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99388",
+      "published_at": "2026-12-09T04:04:22+00:00",
+      "text": "🇪🇪 🇷🇺 ⚡️ — In 2028, a war between Russia and Europe could begin, according to the Estonian Minister of Defense. \"The war could start in 2028. Our NATO plans show that we will reach the necessary level of readiness by 2030-2031. And this is again a cause for concern,\" said Herem. According to his assessment, no European country will be able to withstand more than a week of air attacks of the intensity currently being carried out in Ukraine. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201138",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201138",
+      "published_at": "2026-12-09T04:02:30+00:00",
+      "text": "🇷🇺 🇺🇸 American journalists declined to attend the \"Results of the Year\" program with Putin following a recommendation from the editorial staff to refrain from the visit - Peskov 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236274",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236274",
+      "published_at": "2026-12-09T04:00:44+00:00",
+      "text": "Друзья, мы вместе с Игорем Гомольским , Владимиром Разиным и Народным фронтом продолжаем наш совместный сбор средств для подразделения специального назначения, которое действует на Донецком направлении! Парни ежедневно прикладывают все усилия для достижения нашей общей Победы. Чтобы им облегчить выполнение боевых задач, парням необходимы специализированное техническое оборудование, средства БПЛА и комплектующие к ним. Помочь бойцам можно через сайт Народного фронта.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409656",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409656",
+      "published_at": "2026-12-09T04:00:01+00:00",
+      "text": "❗️ Американские журналисты отказались от поездки на программу \"Итоги года\" с Путиным после рекомендации редакции воздержаться от визита. Об этом заявил Песков в эфире \"Вестей\". Их редакция рекомендовала им отказаться от поездки из-за опасения ответных мер на ситуацию с корреспондентом Первого канала, который находится в заключении за рубежом. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
