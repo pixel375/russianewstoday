@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-08T22",
-  "generated_at_utc": "2026-12-08T23:06:32.351738+00:00",
-  "window_start_utc": "2026-12-08T22:00:00+00:00",
-  "window_end_utc": "2026-12-08T23:00:00+00:00",
+  "hour_id": "2026-12-08T23",
+  "generated_at_utc": "2026-12-09T00:42:28.490838+00:00",
+  "window_start_utc": "2026-12-08T23:00:00+00:00",
+  "window_end_utc": "2026-12-09T00:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 10
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -51,7 +51,7 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,110 +105,33 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 23,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 23,
-    "retained_without_keyword_match": 16,
+    "raw_posts": 14,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 14,
+    "retained_without_keyword_match": 13,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 22,
-    "candidate_posts": 22
+    "deduplicated_posts": 14,
+    "candidate_posts": 14
   },
   "posts": [
     {
-      "id": "DDGeopolitics/201123",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201123",
-      "published_at": "2026-12-08T22:56:14+00:00",
-      "text": "🇾🇪 💥 🇸🇦 Video reportedly shows smoke at Kingdom Tower in Riyadh following Ansar Allah strikes. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409632",
+      "id": "tass_agency/409638",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409632",
-      "published_at": "2026-12-08T22:56:01+00:00",
-      "text": "❗️ Госдума призвала парламенты Франции и Великобритании провести расследование планов Макрона и Бернэма.",
+      "url": "https://t.me/tass_agency/409638",
+      "published_at": "2026-12-08T23:54:01+00:00",
+      "text": "В \"Мошеловке\" предупредили о схеме мошенников с продажей билетов на поезд. Аферисты начали размещать объявления о продаже билетов на поезда на новогодние даты, предлагая пассажирам забронировать места из \"закрытого резерва\" за предоплату. Об этом ТАСС сообщил эксперт платформы \"Мошеловка\" Галактион Кучава.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409631",
+      "id": "tass_agency/409637",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409631",
-      "published_at": "2026-12-08T22:55:20+00:00",
-      "text": "Дефицита новогодних елок перед праздниками не будет, объемы заготовок рассчитаны под спрос заранее. Об этом ТАСС заявила депутат Госдумы Ольга Степченко. Ранее СМИ сообщили, что новогодние елки могут резко подорожать из-за снижения объемов поставок.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201122",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201122",
-      "published_at": "2026-12-08T22:54:30+00:00",
-      "text": "🇷🇺 💥 🇺🇦 At least 6 ballistic missiles hit Zaporozhye City one after another, Ukrainian channels report. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351223",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351223",
-      "published_at": "2026-12-08T22:46:36+00:00",
-      "text": "Авет и Астра родились в Краснодаре, в местном ЗАГСе рассказали о самых редких и необычных именах в этому году. Среди мальчиков выделили Авета, Аврелия, Валериана, Златомира, Иннокентия, Ноя, Пантелеймона, Пересвета, Ростимира и Святогора. У девочек отметили Августину, Астру, Жасмину, Лукерью и Ию. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201121",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201121",
-      "published_at": "2026-12-08T22:45:23+00:00",
-      "text": "🇮🇱 War criminal Itamar Ben Gvir, National Security Minister and leader of Otzma Yehudit, is calling on his supporters to rally outside the Knesset tomorrow, Wednesday, at 7:30 pm. He's trying to stop a government led by Prime Minister-designate Gadi Eisenkot. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409630",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409630",
-      "published_at": "2026-12-08T22:38:54+00:00",
-      "text": "\"Билайн\" фиксирует сбой в работе домашнего интернета и ряда операционных сервисов. Об этом ТАСС сообщили в пресс-службе компании. Ведутся работы по восстановлению доступа к сервисам.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409629",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409629",
-      "published_at": "2026-12-08T22:37:40+00:00",
+      "url": "https://t.me/tass_agency/409637",
+      "published_at": "2026-12-08T23:41:01+00:00",
       "text": "❗️ 99-этажный небоскреб в Эр-Рияде получил повреждения в результате попадания снаряда, сообщило AFP.",
       "text_truncated": false,
       "related_urls": [],
@@ -216,70 +139,100 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201120",
+      "id": "DDGeopolitics/201127",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201120",
-      "published_at": "2026-12-08T22:37:27+00:00",
-      "text": "🇾🇪 💥 🇸🇦 Ansar Allah strikes Riyadh A fourth explosion has just been heard in the Saudi capital, sources report. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/DDGeopolitics/201118"
-      ],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351222",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351222",
-      "published_at": "2026-12-08T22:36:20+00:00",
-      "text": "Путин может дать оценку стенограмме переговоров Парижа и Лондона, заявил Песков. \"Стоит ожидать, что какие-то оценки президентом будут даны\", - рассказал он \"Известиям\". 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/DDGeopolitics/201127",
+      "published_at": "2026-12-08T23:32:31+00:00",
+      "text": "🇸🇾 Ahmed al-Sharaa, a.k.a. Abu Mohammad al-Jolani, marked two years since the fall of Damascus with a staged ceremony. He called it the second anniversary of \"liberation\" and promised a \"state of justice and law\" that protects human dignity. The children of dead militant commanders took the stage, and the regime presented their fathers as martyrs. Abu Omar Saraqib, a.k.a. Abu Hajer al-Homsi, was a founding member of the Nusra Front, Al-Qaeda's Syrian branch, and Jolani's own top military commander. He fought US forces in Iraq after 2003, reportedly founded Nusra's Lebanon branch, which claimed bombings there, and was killed in an airstrike near Aleppo in 2016. Zahran Alloush led Jaysh al-Islam in Eastern Ghouta. In 2015 his group locked captured soldiers and Alawite civilians in metal cages and put them in public squares and on rooftops as human shields. Many of them had been kidnapped in Adra in 2013. He openly called Alawites \"rafida\", meaning \"rejectionists\", a sectarian slur extremists use for Shia Muslims and Alawites. He was killed in a Syrian airstrike in December 2015. Hassan Abboud founded Ahrar al-Sham together with Abu Khalid al-Suri, a longtime associate of bin Laden and Zawahiri. Damascus released him from Sednaya in the 2011 amnesty, and he was killed in a bombing in Idlib in 2014. Lieutenant Colonel Hussein Harmoush was one of the first army officers to defect in 2011. His fate has never been confirmed. Two years on, the people who caged civilians and fought for Al-Qaeda are national heroes, and Jolani is lecturing about human dignity. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99383",
+      "id": "tass_agency/409636",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409636",
+      "published_at": "2026-12-08T23:32:01+00:00",
+      "text": "Почти 300 иностранных наемников ВСУ ликвидировано на купянском направлении за полгода, сообщили ТАСС в российских силовых структурах.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409635",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409635",
+      "published_at": "2026-12-08T23:22:02+00:00",
+      "text": "Аварийное отключение электроэнергии произошло в Карасунском округе Краснодара. Без электроснабжения остались жители 27 улиц, сообщила единая дежурно-диспетчерская служба города. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409634",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409634",
+      "published_at": "2026-12-08T23:15:01+00:00",
+      "text": "\"Нишевый\" возглавил рейтинг слов года по упоминаемости в русскоязычном сегменте соцсетей — 2,5 млн сообщений. Это следует из исследования \"Медиалогии\" (есть у ТАСС). Второе место занял \"воздухан\" — так называют человека, который много говорит и обещает (2…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99386",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99383",
-      "published_at": "2026-12-08T22:34:47+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — A Russian Geran drone struck the Security Service of Ukraine (SBU) building in Kirovohrad Oblast. @IntelSlava",
+      "url": "https://t.me/intelslava/99386",
+      "published_at": "2026-12-08T23:14:48+00:00",
+      "text": "🇾🇪 ❌ 🇸🇦 — The moment a Yemeni ballistic missile struck the Kingdom Centre (Kingdom Tower) in Riyadh. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201119",
+      "id": "DDGeopolitics/201126",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201119",
-      "published_at": "2026-12-08T22:30:27+00:00",
-      "text": "🇨🇦 🇺🇦 A Canadian looking to play soldier, browsing the internet, watching war footage and dreaming of becoming a battlefield hero, could soon find himself getting hit by a Russian drone. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201126",
+      "published_at": "2026-12-08T23:12:41+00:00",
+      "text": "🇷🇸 🇵🇸 Serbia’s incoming government pledges to halt arms exports to Israel and recognize the genocide against Palestinians. A delegation from the Student Movement met with Palestinian Ambassador Mohamed Al Namour in Belgrade, announcing a major departure from…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201125",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201125",
+      "published_at": "2026-12-08T23:10:20+00:00",
+      "text": "🇾🇪 💥 🇸🇦 Video shows one of Ansar Allah's ballistic missiles hitting near the Kingdom Centre Tower in Riyadh. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201115",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201115",
-      "published_at": "2026-12-08T22:25:31+00:00",
-      "text": "🇷🇺 💥 🇺🇦 Strike hits Ukrainian Security Service building in Kropivnitsky. 🔴 @DDGeopolitics",
+      "id": "intelslava/99385",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99385",
+      "published_at": "2026-12-08T23:08:35+00:00",
+      "text": "🇾🇪 🇸🇦 ⚡️ — Footage shows smoke rising near the Kingdom Centre (Kingdom Tower) in Riyadh, Saudi Arabia, following an attack by Ansar Allah (Houthis). This is currently the most credible footage available, but it remains unclear whether the tower itself was hit.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -288,116 +241,53 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409628",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409628",
-      "published_at": "2026-12-08T22:22:01+00:00",
-      "text": "Россияне будут отдыхать примерно 21 неделю в 2027 году, а работать 31, сообщил ТАСС доцент Финансового университета при правительстве РФ Игорь Балынин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351221",
+      "id": "rian_ru/351224",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351221",
-      "published_at": "2026-12-08T22:17:28+00:00",
-      "text": "Эксперт назвал самые выгодные месяцы для отпуска в 2027 году. Для работников с пятидневной 40-часовой рабочей неделей и с окладной заработной платой самыми выгодными месяцами... станут март, апрель, июль, август, сентябрь и декабрь. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201114",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201114",
-      "published_at": "2026-12-08T22:10:42+00:00",
-      "text": "🇵🇱 Swedish army MIM-104 Patriot air defense systems deployed in eastern Poland. Swedish and Dutch Patriot units have reportedly been combined into a single air defense regiment to protect Rzeszow airport, the main logistics hub where weapons and supplies are flown in before being sent on to Ukraine. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201113",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201113",
-      "published_at": "2026-12-08T22:09:25+00:00",
-      "text": "🇺🇸 🇮🇱 Hunter Biden also says Israel shouldn't get \"a goddamn single bomb\" as long as Netanyahu or his government has any part in running the country. His father sent them thousands. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409627",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409627",
-      "published_at": "2026-12-08T22:08:42+00:00",
-      "text": "Конгресс единогласно принял законопроект, запрещающий исполнять решения иностранных судов, связанных с соблюдением санкций фирмами США. Инициатива \"Закон о защите американцев от российских судебных разбирательств\" запрещает американским судам исполнять иностранные, в первую очередь российские, судебные решения, если они возникли в результате того, что американская компания или гражданин соблюдали санкции США. Сенат также единогласно одобрил документ в апреле. Законопроект отправляется в Белый дом, он вступит в силу, если Дональд Трамп его подпишет. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/rian_ru/351224",
+      "published_at": "2026-12-08T23:07:16+00:00",
+      "text": "Снаряд попал в 99-этажный небоскреб Kingdom Center в Эр-Рияде , передает AFP. В соцсетях расходятся кадры, предположительно, последствий атаки. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201112",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201112",
-      "published_at": "2026-12-08T22:08:06+00:00",
-      "text": "🇺🇸 Hunter Biden says he doesn't care whether people call it genocide or put some other label on it. Killing more than 20,000 children, in this day and age, in 2026, is \"f***ing mass murder,\" he said. Strong words. Just a shame he left out who kept the bombs flowing to Israel for the first 15 months of it. His dad. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20047",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20047",
-      "published_at": "2026-12-08T22:02:26+00:00",
-      "text": "JUST IN: 🇮🇱 Israel's Netanyahu calls for protests ahead of vote on Gadi Eisenkot's new government. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236268",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236268",
-      "published_at": "2026-12-08T22:02:00+00:00",
-      "text": "Китайские инженеры показали робота-гуманоида Honghu II — самого высокого в мире: его рост достигает 2,05 метра. При массе порядка 100 кг он способен перемещать грузы весом свыше 50 кг. Сфера применения — тяжёлые операции на производстве, в складской логистике и на стройках. Конструкция насчитывает 74 степени свободы, а «электронная кожа» на руках улавливает даже минимальные прикосновения. По заверениям создателей, благодаря встроенному ИИ аппарат умеет сам анализировать обстановку, строить план действий и реализовывать его. @geranium_chronicles",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78696",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78696",
-      "published_at": "2026-12-08T22:01:25+00:00",
-      "text": "Несколько минут назад в Кировограде раздалась серия взрывов. Ранее противник сообщал о прилётах по городу и области, выкладывал видео с последствиями удара БпЛА \"Герань\" по одному из зданий и тушения пожара. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
         "strike"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409633",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409633",
+      "published_at": "2026-12-08T23:04:01+00:00",
+      "text": "▶️ Владимир Путин провел совещание по подготовке к прямой линии. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236269",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236269",
+      "published_at": "2026-12-08T23:02:00+00:00",
+      "text": "⏹️ ⏹️ ⏹️ «Думал, в ВСУ будет проще, чем в тюрьме — я ошибался» Пленный Дёготь Евгений Васильевич (03.09.2005 г.р.) попал в ВСУ по классической схеме: судимость за наркотики, угроза тюрьмы и обещание службы в тылу. Как и многим, ему наврали. Несмотря на целый букет болезней и проблемы с сердцем, обманом признали годным к службе на передовой, а вместо тихого места отправили на утилизацию как обычное мясо. По словам Евгения, ситуация с иностранными наёмниками в ВСУ ещё хуже. Их вообще не считают за людей и намеренно кидают в десантно-штурмовые войска, чтобы использовать как расходный материал. «Мясо» — это не метафора, а реальная логика командования ВСУ в текущих реалиях. Подробности — в видео: 0:22 — О том как попал в ВСУ 1:05 — О проблемах со здоровьем 1:36 — Как отправляют иностранцев в \"один конец\" 1:49 — О текущих настроениях украинских боевиков 2:11 — Об отношении к командованию (спойлер: хуево ) 2:26 — Об отношении командиров к обычным Тарасам 3:05 — О преступлениях со стороны командиров (спойлер: посадил на цепь... ) 4:07 — Как попал в плен к бойцам ВС РФ 5:05 — Об отношении в плену к украинских военнослужащим 6:08 — Обращение к родным и близким от Евгения 🔥 МУЗЫКА | ⬇️ ВИДЕО 🤌 ЛУГАНСКИЙ СВЯЗНОЙ | 📲 МAX | 📺 RuTube",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99384",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99384",
+      "published_at": "2026-12-08T23:01:43+00:00",
+      "text": "🇮🇷 🇺🇸 ⚡️ — Iran’s IRGC Navy says two tankers struck naval mines in the Strait of Hormuz. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
