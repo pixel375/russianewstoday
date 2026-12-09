@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-09T21",
-  "generated_at_utc": "2026-12-09T22:00:59.198526+00:00",
-  "window_start_utc": "2026-12-09T21:00:00+00:00",
-  "window_end_utc": "2026-12-09T22:00:00+00:00",
+  "hour_id": "2026-12-09T22",
+  "generated_at_utc": "2026-12-09T23:10:08.563355+00:00",
+  "window_start_utc": "2026-12-09T22:00:00+00:00",
+  "window_end_utc": "2026-12-09T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,77 +105,46 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 23,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 23,
-    "retained_without_keyword_match": 15,
+    "raw_posts": 12,
+    "relevant_posts": 0,
+    "editorial_pool_posts": 12,
+    "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 23,
-    "candidate_posts": 23
+    "deduplicated_posts": 12,
+    "candidate_posts": 12
   },
   "posts": [
     {
-      "id": "tass_agency/409858",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409858",
-      "published_at": "2026-12-09T21:59:52+00:00",
-      "text": "Директор ФБР Кэш Пател вернулся в США после серии контактов с коллегами по вопросам национальной безопасности. Об этом сообщил ТАСС представитель бюро в ответ на просьбу уточнить, посещал ли Пател Россию. Однако он не уточнил, где именно был Пател.",
+      "id": "DDGeopolitics/201214",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201214",
+      "published_at": "2026-12-09T22:54:11+00:00",
+      "text": "🇺🇸 Mike Pompeo responsible for killing of thousands of civilians in the world asks everyone not to forget that the US forces are good guys in the conflicts.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78715",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78715",
-      "published_at": "2026-12-09T21:58:23+00:00",
-      "text": "Украинское Минобороны сегодня (а точнее, уже вчера) сообщило о новом пакете французской военной помощи. Заявляется, что туда вошли истребители Mirage, боеприпасы и техническое оборудование, при этом количество переданных самолетов не уточняется. Ранее Париж обещал помочь укронацистам истребителями и ускорить поставки зенитных ракет Aster для систем ПВО SAMP/T. Также среди обсуждаемых тем — совместное с Киевом производство оружия и поставки Украине управляемых авиабомб AASM Hammer. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20064",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20064",
-      "published_at": "2026-12-09T21:57:44+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 President Donald Trump says US may need to strike Iran's Pickaxe Mountain nuclear facility. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409857",
+      "id": "tass_agency/409862",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409857",
-      "published_at": "2026-12-09T21:56:04+00:00",
-      "text": "Рубио назвал США единственной страной, способной организовать переговоры по украинскому урегулированию. Вашингтону удалось усадить РФ и Украину за стол переговоров, тогда как ООН в данном вопросе не преуспела, отметил он.",
+      "url": "https://t.me/tass_agency/409862",
+      "published_at": "2026-12-09T22:47:04+00:00",
+      "text": "Хуанг признал, что обсуждал с Трампом и Вэнсом свое возвращение на пост гендиректора Nvidia. По его словам, президент США не заключал никаких сделок для его восстановления на должности. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99446",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99446",
-      "published_at": "2026-12-09T21:55:28+00:00",
-      "text": "🇷🇺 🇪🇺 🇺🇸 ⚡ NATO is stepping up preparations for a possible armed conflict at an accelerated pace, “quite literally throwing caution to the wind,” Russian Foreign Ministry Spokeswoman Maria Zakharova said at a briefing. She said Russia has no reasons or intentions to attack NATO and is ready to formalize this in a document, but the alliance’s “aggressive preparations raise the question of what the true intentions are of this so-called ‘purely defensive alliance’.” @IntelSlava",
+      "id": "DDGeopolitics/201213",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201213",
+      "published_at": "2026-12-09T22:47:03+00:00",
+      "text": "🇺🇸 🇮🇷 Former U.S. Secretary of State Mike Pompeo: When President Trump authorized the strike on Qassem Soleimani, we were losing deterrence against this same adversary, the Iranians. The senior leadership of the Defense Department was largely opposed to it because of the risk. They've got soldiers all over the world. We had embassy employees in Islamabad, in other Muslim countries. Everybody was afraid there'd be chaos around the world. Chairman Kim didn't come out from underground for 30 days. Xi Jinping didn't travel for a while [After assassination of General Soleimani]. Everybody understood that this was a president who was prepared to do difficult things and take real risk to deliver on behalf of America.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -184,153 +153,104 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99445",
+      "id": "tass_agency/409861",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409861",
+      "published_at": "2026-12-09T22:39:55+00:00",
+      "text": "▶️ На книжной ярмарке в Риме представили сборник о первопричинах украинского конфликта \"Россия. Воображаемый враг Запада в упадке\". Статьи были написаны разными итальянскими авторами специально на основе последнего развития событий вокруг Украины, рассказал корреспонденту ТАСС составитель — журналист Лука Буска. Видео: Вера Щербакова/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409860",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409860",
+      "published_at": "2026-12-09T22:32:11+00:00",
+      "text": "❕ Министр юстиции США подтвердил, что шеф ФБР нанес визит в РФ. Глава ФБР обсудил в ходе визита в РФ в том числе вопросы кибербезопасности, координации действий правоохранителей, отметил он.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236390",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236390",
+      "published_at": "2026-12-09T22:30:53+00:00",
+      "text": "Американский подводный БЭК захваченный иранцами. Достался почти целым. Само собой будет изучен в интересах программы иранских БЭКов.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409859",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409859",
+      "published_at": "2026-12-09T22:24:08+00:00",
+      "text": "ВС РФ в 1,2 раза нарастили темпы продвижения в этом году по сравнению с прошлым , взяв под контроль с начала года свыше 8 100 кв. км территории. Это следует из подсчетов ТАСС на основе доклада начальника Генштаба Герасимова Путину. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99447",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99445",
-      "published_at": "2026-12-09T21:54:23+00:00",
-      "text": "🇷🇺 🇪🇺 🇺🇸 🇺🇦 Russian Foreign Intelligence Service Director Sergey Naryshkin described the situation in the world. Here are the key points. ▪️ Data collected by the SVR shows that European elites would like to gradually reform the world order, though they already acknowledge that this is impossible. ▪️ Russian intelligence clearly observes Europe preparing for a new \"drive to the East\" Drang nach Osten. ▪️ Funding for military R&D is being ramped up at an accelerated pace, with a focus on areas that have proven highly effective during the conflict in Ukraine. ▪️ Europeans continue to raise the stakes in their confrontation with Moscow as they expect that the Kiev regime “will be able to continue killing Russians” for a long time to come, allowing European politicians to “line their pockets on defense orders”. ▪️ The transformation of the world order will be accompanied by spikes in tension. ▪️ The United States will continue to “abduct Europe” and “milk” the Old World.",
+      "url": "https://t.me/intelslava/99447",
+      "published_at": "2026-12-09T22:22:49+00:00",
+      "text": "⚡ 🇨🇳 China’s AVIC showcased the world’s largest cargo drone CM100 at the airshow in Zhuhai. The cargo compartment of the CM100 is 100 cubic meters. The maximal takeoff weight is 24 metric tons and the payload is up to 10 metric tons. The drone has the short takeoff and landing capability. @MedmanNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv",
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351279",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351279",
+      "published_at": "2026-12-09T22:12:39+00:00",
+      "text": "Глава ФБР Патель якобы посетил Москву 6 декабря, утверждает Axios. UPD: Рубио отказался это подтвердить. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "moscow"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99444",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99444",
-      "published_at": "2026-12-09T21:42:24+00:00",
-      "text": "🇺🇦 ⚡️ — Ukraine's total imports of UAVs over the 11 months of 2026 amounted to $2.265 billion: from China — $1.297 billion, from Taiwan — $440.54 million, from Vietnam — $312.986 million, from other countries — $214.045 million. In addition, UAV parts and components worth $1.165 billion were imported: from Poland — $525.821 million, from China — $282.677 million, from the Czech Republic — $246.288 million, from other countries — $109.795 million. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409856",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409856",
-      "published_at": "2026-12-09T21:42:05+00:00",
-      "text": "В Россию из Сербии экстрадированы двое разыскиваемых по каналам Интерпола, сообщила ТАСС официальный представитель МВД РФ Ирина Волк. Один из обвиняется в грабежах, второй — в изготовлении и незаконном обороте детской порнографии, заявила она. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201210",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201210",
-      "published_at": "2026-12-09T21:41:57+00:00",
-      "text": "🇷🇺 🇦🇲 🎨 AIVAZOVSKY MASTERPIECE SELLS FOR $4.6 MILLION AT LONDON AUCTION Ivan Aivazovsky’s painting The Naval Blockade of Crete , created in 1897, has sold at auction in London for an impressive $4.6 million , according to TASS. The painting had an estimated value of $2.6–3.9 million, meaning the final sale price exceeded the highest estimate by a considerable margin. Measuring 142.5 × 107 cm, the work was created during the final decade of Aivazovsky’s life and belongs to a small series of monumental paintings depicting the military and political crisis surrounding Crete. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201209",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201209",
-      "published_at": "2026-12-09T21:38:29+00:00",
-      "text": "🇫🇷 🇺🇦 Macron and The Narcoführer postponed their meeting in Paris, where they had planned to discuss strengthening air defense, pressure on Russia, and security guarantees. It was scheduled to take place on Thursday, according to Bloomberg. The reasons for the postponement have not been disclosed, nor has a new date been announced. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99443",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99443",
-      "published_at": "2026-12-09T21:38:27+00:00",
-      "text": "🇺🇦 🇫🇷 ⚡️ — Macron and Zelensky have postponed their meeting in Paris, which was scheduled for Thursday, according to Bloomberg. The talks were expected to focus on strengthening air defense, putting pressure on Russia, and security guarantees. The meeting was to be part of the preparations for a meeting of the coalition on missile defense, which is scheduled for December 16th in Paris. The reasons for the postponement and the new date have not been announced. @Intelslava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236388",
+      "id": "boris_rozhin/236389",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236388",
-      "published_at": "2026-12-09T21:31:01+00:00",
-      "text": "Каждый вылет — как раунд в игре, но вместо очков — реальные сбитые дроны врага. Здесь нет права на ошибку, но есть шанс на рекорд. Сбивай больше и забирай свою кружку. Работает Рубикон",
+      "url": "https://t.me/boris_rozhin/236389",
+      "published_at": "2026-12-09T22:02:01+00:00",
+      "text": "Смена приоритетов в регионе: разбор последних данных об изменении стратегии на Ближнем Востоке На основе последних данных и изменений в риторике иранских военно-политических кругов (включая структуры КСИР и ВС) можно зафиксировать серьезный пересмотр прежней долгосрочной стратегии на Ближнем Востоке. Тезисы представляют собой актуальный план действий на случай следующего этапа обострения в регионе. Пересмотр очередности целей Ранее базовой концепцией «Оси сопротивления» считалось постепенное выдавливание американского военного контингента из Западной Азии, что должно было автоматически лишить Израиль ключевой внешней поддержки. Согласно последним заявлениям, эта логика признана неактуальной. Предлагается обратный порядок действий: сначала сосредоточить и усилить давление на Израиль, не дожидаясь полного ухода США из региона. Смена концепции с «ответных ударов» на «разрушение» Фиксируется отход от практики ограниченного сдерживания и зеркальных ответов. В качестве сценария на следующий виток эскалации анонсируется подготовка масштабной кампании с принципиально иным распределением огневой мощи: • 80% воздушных ударов планируется сосредоточить непосредственно на территории Израиля и Иордании (которая ранее участвовала в перехвате ракет и БПЛА, летевших в сторону Израиля). • 20% ударов отводится на поражение удаленных военных баз противника в регионе. Разделение задач между родами войск и радиусам действия Изменения коснулись и внутренней реорганизации сил, а также распределения арсеналов по дистанциям: • Ближний и средний радиус (до 700–1000 км): задачи по поражению целей на этой дистанции переданы профильным подразделениям, оснащенным тактическими ракетами. • Дальний радиус (до 5000 км): сообщается о готовности тысяч ракет и БПЛА для поражения удаленных объектов. КСИР и ВС располагают собственными автономными ВВС и ВМС, что позволяет четко распределять зоны ответственности. Эти обновления представляют собой высоко вероятный актуальный план на случай нового этапа эскалации и одновременно служат инструментом жесткого сдерживания. Озвученные параметры (тысячу ракет, дальностью до 5000 км и новая пропорция ударов) призваны продемонстрировать противнику готовность к полномасштабному применению сил при изменении оперативной обстановки. @analitika_iranista",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "drone",
+        "missile",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409855",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409855",
-      "published_at": "2026-12-09T21:29:04+00:00",
-      "text": "Эфиопия готова отменить визы для граждан России на взаимной основе, сообщили \"Известиям\" в посольстве Эфиопии в РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409854",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409854",
-      "published_at": "2026-12-09T21:22:54+00:00",
-      "text": "Картина Айвазовского \"Морская блокада Крита\" ушла с молотка в Лондоне за $4,6 млн , передает корреспондент ТАСС. Оценочная стоимость полотна, написанного в 1897 году, составляла $2,6-3,9 млн. Картина размером 142,5 на 107 см была создана художником на последнем десятке жизни. Она является частью небольшой серии крупных работ Айвазовского, посвященных военно-политическому кризису вокруг Крита. Фото: Аукционный дом Sotheby's",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201208",
+      "id": "DDGeopolitics/201212",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201208",
-      "published_at": "2026-12-09T21:22:25+00:00",
-      "text": "🇺🇸 🇮🇱 US House Speaker Mike Johnson was caught on a hot mic giving his personal cellphone number to Rabbi Levi Shemtov at the Capitol menorah lighting. Shemtov, a Chabad rabbi and executive vice president of American Friends of Lubavitch, co-hosts the ceremony with congressional leaders every year. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201207",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201207",
-      "published_at": "2026-12-09T21:19:16+00:00",
-      "text": "🇮🇱 \"Iranians are gathering against us and coming to destroy us\" — Netanyahu 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99442",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99442",
-      "published_at": "2026-12-09T21:17:07+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — A close-up of the operational map on the situation in Zaporozhye. @IntelSlava",
+      "url": "https://t.me/DDGeopolitics/201212",
+      "published_at": "2026-12-09T22:01:24+00:00",
+      "text": "🇺🇦 💥 Massive Explosions in Zaporozhye 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -339,86 +259,15 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99438",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99438",
-      "published_at": "2026-12-09T21:15:42+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Aftermath of a Russian Geran drone strike on a shopping centre in Chernigov. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409853",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409853",
-      "published_at": "2026-12-09T21:15:41+00:00",
-      "text": "Мария Захарова опубликовала коллаж хоккеистов стран Европы с плакатом \"Мы трусы\" в своем Telegram-канале.",
+      "id": "DDGeopolitics/201211",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201211",
+      "published_at": "2026-12-09T22:00:39+00:00",
+      "text": "They will never let JP Morgan or Goldman Sachs collapse. Instead they'll print whatever it takes to keep them alive. Alex Krainer explains how that works in practice: the bad debts get backstopped, the banks stay afloat, and everyone else slowly gets robbed — your paycheck, your pension, your savings, all losing purchasing power so the money lender oligarchy stays whole. ➡️ Watch the full show on YouTube 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351278",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351278",
-      "published_at": "2026-12-09T21:08:38+00:00",
-      "text": "Эфиопия готова ввести безвиз для россиян в случае аналогичного решения Москвы, сообщили в посольстве республики. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201206",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201206",
-      "published_at": "2026-12-09T21:03:53+00:00",
-      "text": "🇺🇦 THE NARCOFÜHRER HAS SPENT MORE THAN 740 DAYS OUTSIDE UKRAINE SINCE 2022 According to figures cited by Ukrainian MP Artem Dmytruk, the Drug Addict has spent more than 740 days abroad since 2022. Dmytruk says Zelensky effectively lives in the West, and Kiev has become a place he visits rather than where he spends most of his time. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201205",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201205",
-      "published_at": "2026-12-09T21:03:49+00:00",
-      "text": "🇬🇧 Surprise, surprise... So everyone lied? The media lied? Remember September? Three vans were stopped near RAF Fairford, the base the US was using to bomb Iran, and British media ran it as an Iranian terror attack on a US airbase. British tabloid The Guardian's headline was \"Counter-terror police investigate Iran link over suspected bomb plot at RAF base used by US.\" Prime Minister Andy Burnham said the activity at RAF Fairford was likely coordinated in Iran, which Iran's ambassador to the UK denied. What was actually found was no explosives or improvised explosive devices in any of the three vans. The vans held three metal drums, two of them with petrol, about £300 worth. Now British counter-terror police have dropped the case against four of the five men arrested that night. Their strict bail conditions have also been removed. Laurence Taylor, head of UK Counter Terrorism Policing, admitted the decision \"may create further questions\" about an investigation that had \"sparked significant public debate and concern.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236387",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236387",
-      "published_at": "2026-12-09T21:01:01+00:00",
-      "text": "Анимированная схема ударов по территории Украины 07:30 08 декабря 2026 – 07:30 09 декабря 2026 года.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
       "possible_duplicate_urls": []
     }
   ]
