@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-09T01",
-  "generated_at_utc": "2026-12-09T02:10:12.940766+00:00",
-  "window_start_utc": "2026-12-09T01:00:00+00:00",
-  "window_end_utc": "2026-12-09T02:00:00+00:00",
+  "hour_id": "2026-12-09T02",
+  "generated_at_utc": "2026-12-09T03:02:08.563973+00:00",
+  "window_start_utc": "2026-12-09T02:00:00+00:00",
+  "window_end_utc": "2026-12-09T03:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,7 +15,7 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -105,60 +105,58 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 12,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 12,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 9,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 9,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 12,
-    "candidate_posts": 12
+    "deduplicated_posts": 9,
+    "candidate_posts": 9
   },
   "posts": [
     {
-      "id": "tass_agency/409646",
+      "id": "tass_agency/409651",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409646",
-      "published_at": "2026-12-09T01:56:04+00:00",
-      "text": "🚨 Аравийская коалиция сообщила о перехвате двух баллистических ракет хуситов. Одна из башен в Эр-Рияде получила повреждения, сообщил официальный представитель альянса Турки аль-Малики. Видео: RyanRozbiani/X ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409651",
+      "published_at": "2026-12-09T02:54:01+00:00",
+      "text": "Проект оборонного бюджета США запрещает сокращать контингент в Европе ниже 76 тыс. человек на срок более 45 дней. Об этом говорится в документе, распространенном комитетом по делам вооруженных сил Палаты представителей Конгресса.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201134",
+      "id": "tass_agency/409650",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409650",
+      "published_at": "2026-12-09T02:43:01+00:00",
+      "text": "Пострадавший при взрыве автомобиля журналист Сергей Заворотный пришел в сознание, сообщил ТАСС Николай Азаров. Он добавил, что на 100 процентов уверен в причастности украинских спецслужб к подрыву автомобиля.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409649",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409649",
+      "published_at": "2026-12-09T02:30:01+00:00",
+      "text": "▶️ Взвод ВС РФ вышел победителем из схватки с ротой ВСУ, рассказал подполковник Сергей Бачериков. Видео: Минобороны России/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201137",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201134",
-      "published_at": "2026-12-09T01:54:41+00:00",
-      "text": "🇸🇦 Saudi Civil Defense says 13 people were injured when a projectile hit a tower in Riyadh at 1:27am. The statement doesn't name the building, but the photo it released shows the Kingdom Centre Tower. According to the statement, the injured are 7 Saudi citizens and 6 foreign residents from Syria, Egypt, India, Yemen, Tunisia and Palestine. The building was also damaged. Saudi authorities blame Ansar Allah and say they are still working out what type of projectile it was. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409645",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409645",
-      "published_at": "2026-12-09T01:52:01+00:00",
-      "text": "Cостояние семьи Дональда Трампа с начала года сократилось приблизительно на $700 млн до $6,1 млрд , сообщило агентство Bloomberg. Больше всего на его сокращении отразилось падение до рекордно низкого уровня акций компании Trump Media & Technology Group. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351226",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351226",
-      "published_at": "2026-12-09T01:42:08+00:00",
-      "text": "Снаряд попал в 99-этажный небоскреб Kingdom Center в Эр-Рияде, передает AFP. В соцсетях расходятся кадры, предположительно, последствий атаки. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/DDGeopolitics/201137",
+      "published_at": "2026-12-09T02:23:17+00:00",
+      "text": "🇨🇳 🇺🇸 \"Justice must not be absent, safety should not become a luxury.\" People's Daily, the official newspaper of the Communist Party of China's Central Committee and the country's most authoritative newspaper, has spoken out over the killing of Liang Jiecai, a 42-year-old Chinese chef beaten to death on the New York subway. Liang, from Guangdong, supported his elderly mother and 11-year-old son on his own. He worked long shifts in a Brooklyn restaurant and had already bought a ticket to fly home to China on December 3. On November 25, riding home from work on the D train, he was attacked by three teenagers aged 17, 15 and 12. They kept stamping on his head after he lost consciousness. He died nine days later. China's consulate in New York has lodged a protest, and the Foreign Ministry is demanding severe punishment for those responsible. People's Daily says the deeper problem is public safety in the US, noting that serious assaults on New York's subway have risen sharply since 2019. Global Times, the international paper published by People's Daily, has slammed the indifference of US politicians and the selective wording of American media. On December 4, another man was stabbed to death on the same D line, the 10th killing on New York's transit system this year, compared with 4 at the same point last year. About 10,000 people marched across the Brooklyn Bridge demanding justice for Liang under the slogan \"Chinese lives matter.\" 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -167,84 +165,52 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409644",
+      "id": "tass_agency/409648",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409644",
-      "published_at": "2026-12-09T01:40:01+00:00",
-      "text": "▶️ Комбата \"Севера\" Александра Филиппова наградили орденом Мужества за взятие в плен 11 солдат ВСУ. Об этом он рассказал ТАСС. Видео: Минобороны России/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409648",
+      "published_at": "2026-12-09T02:21:01+00:00",
+      "text": "Мошенники стали проводить целенаправленные атаки на жертву, тщательно изучая информацию о ней из открытых данных, утечек и соцсетей. Об этом ТАСС сообщили в МВД в ответ на соответствующий запрос агентства. В ведомстве добавили, что мошеннические действия в отношении состоятельных людей могут готовиться месяцами, что позволяет похищать крупные суммы единовременно.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "strike"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409643",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409643",
-      "published_at": "2026-12-09T01:32:01+00:00",
-      "text": "ЦРУ предоставляет секретные разведданные и аналитику компаниям США в сфере ИИ. Об этом сообщила газета The Washington Post со ссылкой на источники. По их данным, такое решение было принято с целью сохранить лидерство США в отрасли искусственного интеллекта. ЦРУ проводит для компаний брифинги, посвященные китайским разработкам в области ИИ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201133",
+      "id": "DDGeopolitics/201136",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201133",
-      "published_at": "2026-12-09T01:21:06+00:00",
-      "text": "🇮🇱 🇵🇸 \"We said, 'We need to erase Gaza.' Whatever we do, they deserve it.\" In NAZA, a new documentary by Israeli filmmakers Yuval Abraham and Rachel Szor, the directors behind the Oscar-winning No Other Land, 24 Israeli soldiers and intelligence officers describe how the IDF carried out its war on Gaza. NAZA is the Hebrew military term for collateral casualties. \"At the start of the war we bombed everything. NAZA wasn't an issue. We wanted to topple down buildings.\" \"How could you bomb a house where you heard a baby crying?\" \"So the general atmosphere is hatred. You understand that the goal is to destroy.\" On Lavender, the AI system that generated bombing targets: \"Tens of thousands, about 60-70 thousand... The system made a lot of mistakes. It once marked an 80-year-old man or an old woman. They bombed her house with her entire family in it. The intelligence officer said he was willing to risk being wrong 15% of the time.\" \"So at least 15% weren't Hamas operatives?\" \"Yes.\" On \"Where's Daddy?\", the system that tracked targets to their family homes: \"It's because we decided to cast a wide net, to generate as many targets as possible. The goal was quantity, not quality. That's what led us to private homes. What's the easiest target to locate? Private homes.\" \"The human shield claim about private houses is absurd. It's just not true. We bomb them in houses because that's how we find them.\" \"And when you spy on the 12-year-old girl who says, 'Daddy, you're home.' You kill her, too?\" \"Yes, that's right.\" Watch the full documentary and share it with your family and friends. https://youtu.be/DZTgLBZ9Zuc?si=1r2eEYC68ibHAzVx 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201136",
+      "published_at": "2026-12-09T02:11:51+00:00",
+      "text": "🇺🇸 Nancy Pelosi gave her farewell speech to Congress: \"May God continue to bless America. Thank you so much.\" Yes, she's still alive. No, we don't know how. She must be about 173 by now. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409642",
+      "id": "tass_agency/409647",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409642",
-      "published_at": "2026-12-09T01:20:01+00:00",
-      "text": "До конца года у Путина не ожидается зарубежных визитов, сообщил ТАСС Песков. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409647",
+      "published_at": "2026-12-09T02:09:01+00:00",
+      "text": "Киеву грозит катастрофа в случае переполнения канализации, сообщила газета Le Monde. Издание отметило, что инфраструктурные проблемы Украины связаны с нехваткой электроэнергии, без которой не могут работать насосные и тепловые станции, в результате чего вся городская экосистема терпит крах.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "kyiv"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201132",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201132",
-      "published_at": "2026-12-09T01:12:06+00:00",
-      "text": "🇾🇪 ⚔️ 🇸🇦 Airspace over Riyadh is empty again. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409641",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409641",
-      "published_at": "2026-12-09T01:10:12+00:00",
-      "text": "Блогер Илья Варламов* имеет в России почти 245 тыс. рублей долгов по неоплаченным штрафам, сообщили ТАСС в правоохранительных органах. * признан в РФ иноагентом",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236271",
+      "id": "boris_rozhin/236272",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236271",
-      "published_at": "2026-12-09T01:10:09+00:00",
-      "text": "⠀ 🔴 Доказательства зверств киевского режима в г. Красноармейск (ДНР). Смотреть на Rutube Смотреть предыдущие свидетельства Наш Международный общественный трибунал по преступлениям украинских неонацистов (председатель — М. С. Григорьев ) из представителей гражданского общества 35 стран мира продолжает сбор свидетельств преступлений киевского режима. Житель г. Красноармейск (ДНР) Владислав Головкин: 00:00 \"В наш дом попал украинский дрон с зажигательной смесью. Дрон ударил в крышу целенаправленно. До этого в крыше были отверстия от осколков. 01:12 Работал магазин. Пришли украинские военнослужащие и попросили владельца уйти и разрешить им использовать подвал и склад магазина как укрытие. Он отказал. Через 15 минут туда прилетел снаряд. Магазин был разрушен. 01:50 Женщина нагрубила украинским военным. Потом прилетело точно в её квартиру. 02:16 Мужчина помогал людям, которые жили в подвалах: покупал и привозил продукты. Однажды он вёз газовый баллон, и в него влетел украинский дрон. Он погиб. 03:06 В пятиэтажных домах на улице Шмидта находилось подразделение, которое называли \"Чёрные вдовы\". Там были женщины-военнослужащие ВСУ. Оттуда запускали дроны по мирным жителям\". Проект реализуется при поддержке Леонида Слуцкого, Бориса Рожина, Армена Гаспаряна, Олега Матвейчева, Дмитрия Пучкова, Игоря Коротченко, Сергея Котькало, Егора Холмогорова, Игоря Скурлатова, Александра Малькевича, Михаила Онуфриенко . Прошу сделать репост и распространять данную информацию — важно, чтобы и у нас, и за рубежом знали правду. #МеждународныйОбщественныйТрибунал #Донбасс #СВО #ОПРФ #ПреступленияКиевскогоРежима #ПреступленияВСУ #ЦентрИсторииСВО #Безсрокадавности #ХранитьВечно Подписаться на канал в МАХ Подписаться на канал в ТГ Подписаться на канал в Rutube",
+      "url": "https://t.me/boris_rozhin/236272",
+      "published_at": "2026-12-09T02:04:01+00:00",
+      "text": "Обстановка по АЗС на трассе Киев-Чоп. Следствие удара БпЛА",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -255,17 +221,15 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99387",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99387",
-      "published_at": "2026-12-09T01:08:01+00:00",
-      "text": "🇺🇦 Since the beginning of 2026, Ukrainian sappers have received more than 1,000 units of equipment and special means – this is assistance from international partners within the framework of the Ukraine Demining Capability Coalition. Among the transferred equipment: ● armored vehicles and trucks; ● mine detectors; ● remote demining systems; ● electronic warfare means; ● individual protection for sappers. In 2024-2026, seven countries contributed 156.5 million euros to the Coalition's fund. Ukraine received another 636.3 million euros as gratuitous assistance. Support is not limited to already transferred equipment: in Vilnius, partner countries discussed Ukraine's needs and procurement plans for 2027.",
+      "id": "DDGeopolitics/201135",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201135",
+      "published_at": "2026-12-09T02:03:50+00:00",
+      "text": "🇺🇸 🖥 🇨🇳 The CIA is passing top-secret intelligence on China's AI work to America's leading AI companies, The Washington Post reports, citing one current and two former US officials. The agency has reportedly set up a new internal unit to run the intelligence sharing. The firms involved haven't been confirmed, but officials say the briefings go to the big US AI developers, a group that includes OpenAI, Anthropic, Google, Meta and Elon Musk's xAI. None of them would comment. The policy breaks with decades of official US practice. Washington has long claimed it doesn't spy on foreign companies to give American firms a commercial edge. Obama banned it in a 2014 executive order, and a 2022 Biden order explicitly rules out collecting foreign trade secrets \"to afford a competitive advantage\" to US companies. The CIA wouldn't say how the new arrangement fits with that order. CIA Deputy Director Michael Ellis said in September that the agency now spies on Chinese companies, not just the Chinese state, in areas like AI and computer chips. He argues that Chinese firms aren't truly private. The Post describes the move as part of a broader Trump administration campaign of economic warfare against China using espionage and other state tools. Former CIA Deputy Director David Cohen went further in a Foreign Affairs article in October, calling for the ban on economic espionage to be scrapped entirely. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "procurement"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
