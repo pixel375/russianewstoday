@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-09T19",
-  "generated_at_utc": "2026-12-09T20:08:34.725398+00:00",
-  "window_start_utc": "2026-12-09T19:00:00+00:00",
-  "window_end_utc": "2026-12-09T20:00:00+00:00",
+  "hour_id": "2026-12-09T20",
+  "generated_at_utc": "2026-12-09T21:04:00.405393+00:00",
+  "window_start_utc": "2026-12-09T20:00:00+00:00",
+  "window_end_utc": "2026-12-09T21:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     },
     {
       "handle": "bricsnews",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -39,13 +39,13 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
@@ -57,13 +57,13 @@
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 7
     },
     {
       "handle": "voenkorKotenok",
@@ -105,429 +105,256 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 31,
+    "raw_posts": 18,
     "relevant_posts": 10,
-    "editorial_pool_posts": 31,
-    "retained_without_keyword_match": 21,
+    "editorial_pool_posts": 18,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 31,
-    "candidate_posts": 31
+    "deduplicated_posts": 18,
+    "candidate_posts": 18
   },
   "posts": [
     {
-      "id": "intelslava/99433",
+      "id": "intelslava/99437",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99433",
-      "published_at": "2026-12-09T19:54:22+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Ukraine has agreed with its partners on the supply of additional missiles to counter Russian attacks, Zelenskyy stated. He also announced the implementation of a decision to further strengthen Ukraine's air defense. @Intelslava",
+      "url": "https://t.me/intelslava/99437",
+      "published_at": "2026-12-09T20:57:39+00:00",
+      "text": "🇺🇸 ⚡️ — The U.S. House of Representatives has approved a bill aimed at preventing a government shutdown, Reuters reports. The document provides for the continuation of government funding until March 19, 2027. However, the Senate has postponed its own vote for now, as lawmakers are trying to prepare an alternative package that would include other provisions, the agency notes. For the bill to be finalized, it must be passed by the Senate. To avoid a shutdown, the bill must be passed and signed by the president before December 12. Previously, Trump threatened to cut off aid to Ukraine and withdraw U.S. troops from Europe in the event of a shutdown. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409852",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409852",
+      "published_at": "2026-12-09T20:57:04+00:00",
+      "text": "Сотни солдат ВСУ скачали на свои компьютеры программу с вирусом, похитившим секретную информацию с их устройств. Об этом рассказал внештатный советник Зеленского Бескрестнов. В группе, посвященной ВСУ, неизвестный опубликовал \"калькулятор антенн\", который установили сотни военнослужащих. Вирус похитил аккаунты приложения для ВСУ \"Дельта\", доклады, отчеты, позиции штабов и подразделений, заявил он.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99434",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99434",
+      "published_at": "2026-12-09T20:56:59+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡ A Ukrainian Armed Forces bunker under KAB (guided aerial bomb) strikes. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409850",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409850",
-      "published_at": "2026-12-09T19:54:01+00:00",
-      "text": "ФРС США, выполняющая функции центрального банка, повысила базовую процентную ставку на 0,25 п.п. Показатель достиг 4 - 4,25% годовых. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "DDGeopolitics/201204",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201204",
+      "published_at": "2026-12-09T20:56:47+00:00",
+      "text": "🇺🇸 The House of Representatives on Wednesday passed a stripped-down stopgap bill in a 344-74 vote to keep the government operating through March 19. The bill also provides full-year funding for the Department of Veterans Affairs, military construction projects and the legislative branch. The bill still has to pass the Senate, where Majority Leader John Thune is pushing a so-called \"megabill\" that would combine government funding with the annual defense bill (NDAA), the farm bill and other priorities. House conservatives and Democrats have objected, saying they want to vote on those measures separately. Unless the Senate passes the House bill and Trump signs it before the deadline at midnight Friday, much of the US government will shut down on Saturday. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103214",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103214",
-      "published_at": "2026-12-09T19:50:58+00:00",
-      "text": "✨ Сбор на Фронтовую броню ✨ 383 человека участвовали в сборе за сутки Народный проект Фронтовая броня нуждается в поддержке! Все расходные материалы закупаются только за счет народных средств. Необходима сталь для производства бронекомплектов на военные машины! Необходимо: 3 000 000 ₽ Собрано за сутки: 99 259 ₽ Собрано всего: 2 272 278 ₽ Осталось собрать: 727 722 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк : https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с: 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Победы! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — Фронтовая броня Два майора Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409849",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409849",
-      "published_at": "2026-12-09T19:46:11+00:00",
-      "text": "Директор ФБР Кэш Пател 6 декабря посетил Москву и встретился с должностными лицами РФ, утверждает портал Axios. Представители ФБР пока не ответили на запрос ТАСС с просьбой представить информацию о возможности поездки Патела в Россию.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351275",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351275",
-      "published_at": "2026-12-09T19:45:15+00:00",
-      "text": "ФРС США повысила ключевую ставку на 25 пунктов - до 4-4,25% годовых. Ранее Трамп призывал к гигантскому снижению ставки, чтобы направить деньги на погашение госдолга. СМИ писали , что его помощница Натали Харп рассылала от его имени просьбы о снижении ставки управляющим Федрезерва. К концу 2027 года члены комитета ФРС ждут ставку еще выше - почти половина из них считает, что она может достичь 4,75-5%. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "DDGeopolitics/201203",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201203",
+      "published_at": "2026-12-09T20:53:59+00:00",
+      "text": "🇺🇦 Secret Ukrainian military data was put at risk by an ordinary-looking piece of software, according to Sergey \"Flash\" Beskrestnov, Zelensky's adviser on defense technology. He says an unknown user posted a program for calculating antenna parameters in a group used by Ukrainian soldiers, and hundreds of servicemen installed it on their computers. According to Beskrestnov, the program contained a virus that automatically searched the computers for important documents by keyword and sent them to a remote server. Beskrestnov didn't say how many documents were taken or what they contained. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99432",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99432",
-      "published_at": "2026-12-09T19:43:58+00:00",
-      "text": "🇫🇷 🇺🇦 ⚡️ — France has delivered two additional Mirage 2000-5F fighter jets and associated ammunition to Ukraine, according to Ukrainian Defence Minister Yevhenii Khmara. Paris has also pledged to accelerate deliveries of Aster missiles for SAMP/T air defence systems and launch joint weapons production with Kyiv. The two sides also discussed the potential supply of AASM Hammer guided bombs.",
+      "id": "boris_rozhin/236386",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236386",
+      "published_at": "2026-12-09T20:50:10+00:00",
+      "text": "«Верить в «независимую прессу» - все равно что верить в Санту: за все платит кто-то другой, а магия работает, только если не спрашивать - кто. Санта все же лучше «независимой прессы»: дурит только раз в год, не берет денег за свою чушь, выполняет обещанное» (с) Павел Дуров Все так. Но столь же верно все вышесказанное и в отношении \"независимых мессенджеров\" и \"независимых IT-Олигархов\". Это такая же сказочка про Санту. Для маленьких доверчивых детей.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236385",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236385",
+      "published_at": "2026-12-09T20:40:12+00:00",
+      "text": "Зарубежная/сочувствующая Украине сторона внезапно открыла для себя секрет, который все и так знали. ФАБы с УМПК напрямую влияют на продвижение на фронте. В качестве иллюстрации противник приводит вот такую статистику. Интересно, какие удивительные открытия они сделают дальше? Военная хроника",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236384",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236384",
+      "published_at": "2026-12-09T20:37:01+00:00",
+      "text": "Обстановка на Запорожском направлении. Декабрь 2026. Официальная карта от МО РФ. Противник оспаривают данную линию фронта и настаивает на своей с виртуальным \"Китом\", который ранее был опровергнут видео объективного контроля из закрашенных населенных пунктов. В общем, ждем, кто и чего выложит по Запорожскому направлению в ближайшие недели.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236383",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236383",
+      "published_at": "2026-12-09T20:25:07+00:00",
+      "text": "Ну Украине нашли виноватого в отсутствии воды и неработающей канализации. Из заявлений украинской стороны 😀 : \"Всю систему водоснабжения и канализации Киева контролирует Сергей Лёвочкин, экс-глава АП Януковича. Именно поэтому водоканал оказался не готов к российским обстрелам, и практически после каждой атаки миллионы киевлян по полдня сидят без воды. \" Левочкин один из творцов евромайдана. На его руках много крови.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "kyiv",
-        "missile"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78713",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78713",
-      "published_at": "2026-12-09T19:41:10+00:00",
-      "text": "Руины ТЦ в центре Чернигова после прилета. Сообщается о 20-ти пострадавших. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236379",
+      "id": "boris_rozhin/236382",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236379",
-      "published_at": "2026-12-09T19:40:16+00:00",
-      "text": "США перешли к оборонительной фазе войны против Ирана (с) Пентагон Ретроспектива. 1. Иран разгромлен в первый день. 2. Мы выиграли войну за 3 дня. 3. Все война займет не более недели. 4. Возможно нам потребуется 3-4 недели, чтобы все закончить. 5. Возможно нам потребуется 4-5 недель для полной победы. 6. Война займет не более 2-3 месяцев. 7. Иран будет уничтожен к середине лета. 8. Возможно война продлится до осени. 9. Мы уничтожили Иран. 10. Мы скоро уничтожим Иран. 11. Возможно война продлится до 2027 года. 12. Иран уже уничтожен, он просто еще не знает об этом. 13. Мы могли бы легко уничтожить Иран, просто не хотим этого делать. 14. Мы проиграли промежуточные выборы из-за войны с Ираном. 15. США не допустят, чтобы война продолжалась 10-15 лет или даже 2 года. 16. США не нужны никакие мирные соглашения с Ираном. 17. США не примут возмутительные требования Ирана. 18. США перешли к оборонительной фазе войны против Ирана. Вы здесь.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53865",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53865",
-      "published_at": "2026-12-09T19:37:53+00:00",
-      "text": "❗️ Polish Foreign Minister Sikorski complains that he has an aggressive empire as his neighbour which is using Belarus as a vassal state. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53864",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53864",
-      "published_at": "2026-12-09T19:36:11+00:00",
-      "text": "https://rutube.ru/video/b0970b448638327da288fc0e79466422/",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236378",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236378",
-      "published_at": "2026-12-09T19:31:01+00:00",
-      "text": "Залог победы обстановка на Бурлукском направлении Окружение на северо-востоке Харьковской области сжимается, несмотря на многочисленные попытки ВСУ деблокировать свои подразделения. Если на юге большая часть населённых пунктов находится в «серой зоне», то ближе к границе российские штурмовики уверенно продвигаются по правому берегу Волчьей. Судя по кадрам с участка, передовые группы ГВ «Север» выбили украинские формирования из ещё нескольких лесополос в районе Хрипунов и частично обезопасили коммуникации со стороны Малой Волчьей. Украинская пехота откатывается в лесной массив у Бузово и стремится удержать позиции в Варваровке. На зачистке последней, вероятнее всего, в ближайшее время и будут сосредоточены российские подразделения на участке. Это позволит им соединиться с войсками, наступающими со стороны Бударков, а также перерезать наземные маршруты снабжения украинских формирований, которые всё ещё удерживают часть позиций в лесах на левом берегу Волчьей. Ожидать быстрой окончательной ликвидации «котла» при этом не стоит. Наступившая зима осложняет ведение наступательных действий, да и ВСУ не оставляют попыток завоевать господство в «малом небе» для продолжения снабжения своих подразделений с помощью БЛА. В таких условия преимущество получит та сторона, которая сможет обеспечить стабильную логистику себе и нанести максимальный урон коммуникациям оппонента. @rybar",
+      "url": "https://t.me/boris_rozhin/236382",
+      "published_at": "2026-12-09T20:20:16+00:00",
+      "text": "Момент сегодняшнего удара Герани по вантовому мосту в Запорожье. @divannyevoini",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31023",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31023",
-      "published_at": "2026-12-09T19:30:46+00:00",
-      "text": "📆 Top News Today ▫️ Strategic initiative firmly in our hands: the Supreme Commander-in-Chief was briefed by Chief of the General Staff of the Russian Armed Forces Valery Gerasimov on the situation along the line of contact. General of the Army Valery Gerasimov reported on the operational environment in the special military operation zone. 🤝 We're proud of our guards: Russian troops completed the liberation of Orekhov, and also took control over Odarovka and Blakitnoye in Zaporozhye region. Russian Defence Minister Andrei Belousov congratulated the command and personnel on the liberation of the settlements. 🎮 Spearheading next-generation weaponry and equipment: Deputy Defence Minister of the Russian Federation Aleksey Krivoruchko spoke about fulfilling the tasks set by the Defence Minister at the expanded Session of the Ministry Board. 🗡 There is a sky shield in the air, an avenging sword on the ground: the 50th Brigade of the Unmanned Systems Forces and the Rubikon Centre in action . 👊 Hitting at full capacity: the massive strike was launched against defence industry enterprises, metallurgical plants, and a transport infrastructure facility used in the interests of the AFU. 💥 Giatsint blinds the enemy: artillery crews of the Vostok Group of Forces destroyed enemy UAV command posts in the Zaporozhye region. #TopNews 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
         "strike",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409848",
+      "id": "tass_agency/409851",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409848",
-      "published_at": "2026-12-09T19:29:01+00:00",
-      "text": "Палата представителей Конгресса США одобрила продление финансирования правительства до 19 марта. Такая мера позволила бы избежать шатдауна, который может произойти в ночь на субботу. Теперь законопроект будет направлен в американский Сенат. Ранее Рубио заявил, что помощь Киеву при возможном новом шатдауне в США не имеет смысла.",
+      "url": "https://t.me/tass_agency/409851",
+      "published_at": "2026-12-09T20:14:59+00:00",
+      "text": "Украина запрашивает у США ракеты-перехватчики, но у Вашингтона нет в наличии таких боеприпасов. Дело не в отсутствии у него готовности, заявил Рубио.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53863",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53863",
-      "published_at": "2026-12-09T19:27:45+00:00",
-      "text": "⚡️ В новом выпуске программы «Политкухня» обсуждаем судьбу японской делегации в Донецкой Народной Республике , международный резонанс визитов иностранных журналистов из недружественных стран в ДНР и особенности коммуникации с зарубежными СМИ. Говорим о том, ➡️ как выстраивать диалог с международными журналистами и какую роль такие визиты играют в информационной политике? ➡️ к чему приведет политика извращения любой информации о нашей республике и создания фейков? ➡️ разнице в мировосприятии японцев и остального мира ➡️ коммуникации с дружественными и недружественными странами ! Кроме того, разбираем историю с якобы слитой стенограммой разговора лидеров Великобритании и Франции, в которой обсуждались Крым и Калининград. Насколько достоверен этот документ? Кто и с какой целью мог распространить эту публикацию? Был ли вообще тот самый разговор, о котором столько говорили? 👤 Гости: Михаил Глебов — глава представительства МИД РФ в ДНР Кристель Нэан — военкор телеканала «Мегаполис» (ХМАО-ЮГРА), основатель ИА International Reporters Семен Бойков — российский активист, атаман австралийского казачества 🎙 Ведущая: Ната Потёмкина 📺 Рутуб 💙 ВК 💬 OK 📝 Дзен 💬 ПРК в Макс 💬 Реклама на телеканале +7949 555 75 75 🎁 Буст ✈️ Подписаться на канал",
+      "id": "rian_ru/351277",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351277",
+      "published_at": "2026-12-09T20:09:54+00:00",
+      "text": "Киев просит у США больше ракет-перехватчиков для ПВО, но они нужны всем, в том числе и Вашингтону, заявил Рубио. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
-        "donetsk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236377",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236377",
-      "published_at": "2026-12-09T19:20:14+00:00",
-      "text": "Кадры для Греты Тунберг из Ормузского пролива. Но почему то ее шлюпка не плывет на помощь местным рыбкам.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201202",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201202",
-      "published_at": "2026-12-09T19:18:45+00:00",
-      "text": "🇮🇶 Iraq has banned Grand Theft Auto VI (GTA 6), citing violent content and violations of public decency. Authorities said the move aims to protect society, particularly children. Businesses selling or distributing the game face fines of approximately $20,000 per violation. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201201",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201201",
-      "published_at": "2026-12-09T19:18:23+00:00",
-      "text": "🇷🇺 🌲 The country’s main New Year tree has arrived at the Kremlin. Footage of its delivery has been published by Izvestia. Ded Moroz himself was behind the wheel of the truck transporting the 27-metre-tall festive tree. “When people see us on the road, they are always delighted and wave to us. It’s a real celebration for the children,” Ded Moroz was quoted as saying by the press service of the Governor and Government of the Moscow Region. The festive convoy was escorted by officers from the State Traffic Inspectorate of the Moscow Region and the Ministry of Internal Affairs’ Centre for Special Purposes in Road Traffic Safety. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409845",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409845",
-      "published_at": "2026-12-09T19:16:48+00:00",
-      "text": "🎄 Дед Мороз повез главную новогоднюю ель в Кремль из Подмосковья, сообщили в пресс-службе губернатора и правительства Московской области. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99428",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99428",
-      "published_at": "2026-12-09T19:16:38+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Today at 09:40, a strike was carried out using a Geran-5 jet-powered drone against the Ukraine's GOLDENTRUCK heavy vehicle parking lot in the settlement of Yakushintsi, Vinnitsa Oblast. The strike destroyed one heavy vehicle and two trailers, while another 22 heavy vehicles sustained varying degrees of damage. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201200",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201200",
-      "published_at": "2026-12-09T19:15:08+00:00",
-      "text": "🇬🇧 Andy Burnham’s approval rating in the UK has fallen to its lowest level since he came to power, with his personal popularity dropping by six percentage points in just one week, according to the Daily Mail. The publication reports that Burnham is facing growing criticism over his closer ties with the European Union. Following the Brussels summit, he called for the UK’s return to the EU. His proposal to introduce a compulsory household levy to fund the BBC, including for households that do not use its services, has also sparked controversy. Despite the criticism, the Labour Party remains in first place in voting intentions. According to a More in Common poll, 27% of Britons say they would vote Labour, compared with 25% for the Conservatives and 19% for Reform UK. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201199",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201199",
-      "published_at": "2026-12-09T19:12:20+00:00",
-      "text": "🇷🇺 🇬🇧 Maria Zakharova stated that the United Kingdom continues to pursue the goal of achieving a “strategic defeat” of Russia. According to her, Burnham’s statements indicate London’s intention to detach Crimea and Sevastopol from the Russian Federation. She stressed that Britain’s publicly declared peaceful intentions are not supported by constructive actions, while its position is becoming increasingly hard-line. Zakharova argued that London remains committed to inflicting a strategic defeat on Russia, as demonstrated by the scandal surrounding the leaked transcript of a conversation between Macron and Burnham. She also said that Britain’s latest delivery of Storm Shadow missiles to Kiev demonstrates its commitment to further escalating the conflict. Zakharova added that European attempts to work alongside the British as “one team” are doomed to fail and will only prolong the conflict in Ukraine. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
         "kyiv",
         "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53862",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53862",
-      "published_at": "2026-12-09T19:12:17+00:00",
-      "text": "❗️ The head of the FBI Kash Patel flew to Moscow to meet with the head of the FSB Bortnikov @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99424",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99424",
-      "published_at": "2026-12-09T19:10:53+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — The aftermath of a nighttime strike by Geran-5 drones on the Epicenter shopping mall in Chernovtsy. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "id": "voenkorKotenok/78714",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78714",
+      "published_at": "2026-12-09T20:07:37+00:00",
+      "text": "Хохол-электрик на стремянке зафиксировал сегодня прилет БпЛА «Герань» по вантовому мосту в Запорожье. Не смотря на интенсивный огонь из стрелкового оружия с земли, сбить беспилотник противнику не удалось. Подпишись в MAX @voenkorKotenok",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36313",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36313",
+      "published_at": "2026-12-09T20:06:07+00:00",
+      "text": "📝 Rybar's Main Points 📝 digest of materials for December 9 Is Orikhiv taken or not taken? The answer is obvious. Especially for those who have been tracking the SMO over the past years, and when everything comes down to who has more drones, the front becomes a conditional concept . ❗️ Read more about these and other topics in our digest. ➡️ Rybar @rybar — we talk about complex things simply. The main resource of our think tank. The most important and interesting materials. ▪️ Chronicles of the SMO, why things near Orikhiv are not so clear-cut , front realities in 2026, the importance of communication with the population, fighting in the Burluk direction ▪️ How Ukrainians are being won over with humanitarian aid ▪️ Congratulatory artillery strikes for Defender of the Fatherland Day ▪️ How to turn the tide of the conflict, why finding money for the AFU is becoming harder ▪️ On the effectiveness of the naval blockade ▪️ Corruption in the Moldovan army ▪️ The offensive of the Romanian church ➡️ ASIANBAR @rybar_Pacific Details emerged about the dialogue between Russian and Japanese leaders — Moscow is laying out conditions for the Japanese. In China, they continue fighting corruption in the military. U.S. lawmakers came up with new anti-China projects. ➡️ AMERICABAR @rybar_america The Fed raises rates, Nancy Pelosi retires , the USA returns to industrial espionage and recruits AI engineers to protect government systems. ➡️ AFRICABAR @rybar_Africa The head of EU diplomacy stated the need for a special format of work with Mali, Burkina Faso and Niger. France meanwhile sent a consul general to Benghazi, restoring its presence in eastern Libya. ➡️ BALKANBAR",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption",
+        "drone",
+        "moscow",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103213",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103213",
-      "published_at": "2026-12-09T19:09:56+00:00",
-      "text": "🇨🇳 Индивидуальный антидрон-комплект на винтовке Tип 191 - @china3army На авиасалоне в Чжухае продемонстрирован носимый комплекс борьбы с беспилотниками, интегрированный с автоматом Tип 191. В состав входит цифровой прицел, который обеспечивает обнаружение воздушных целей на дальности до 2000 м и автоматическое распознавание на дистанции до 100 м. Для поражения используется подствольный гладкоствольный модуль калибра 18,4 мм. Ранее НОАК уже отрабатывала поражение дронов из дробовиков QBS-09 того же калибра. Теперь система объединяет раннее предупреждение, идентификацию и огневое поражение в одном комплекте пехотинца. ✨ Имеется ввиду вооружение пехоты средтвами поражения малых ФПВ дронов. Не дальнего радиуса действия, разумеется Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53861",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53861",
-      "published_at": "2026-12-09T19:06:48+00:00",
-      "text": "❗️ Marco Rubio on Ukraine: I remember being briefed by the U.S. military that Kiev would fall in two weeks. It didn't fall because they used American-provided Javelins to defend themselves. The only expressions towards the United States that I recommend Zelensky make are ones of appreciation and of gratitude. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53860",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53860",
-      "published_at": "2026-12-09T19:05:17+00:00",
-      "text": "❗️ Trump brazenly threatens to withdraw all US troops and US aid from everywhere including Ukraine. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409844",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409844",
-      "published_at": "2026-12-09T19:04:38+00:00",
-      "text": "Британия не отказалась от курса на \"стратегическое поражение\" России. Главное из комментария Марии Захаровой: ▪ Заявления Бернэма свидетельствуют о стремлении Лондона к отторжению от РФ Крыма и Севастополя; ▪ Публично декларируемые Лондоном \"мирные устремления\" не подкрепляются конструктивными делами, его подходы лишь ужесточаются; ▪ Великобритания сохраняет установки на нанесение России \"стратегического поражения\" после скандала с утечкой стенограммы разговора Макрона и Бернэма; ▪ Новая поставка Storm Shadow для Киева Лондоном подтверждает ставку на дальнейшую эскалацию; ▪ Попытки европейцев работать с британцами \"в одной команде\" обречены на провал и приведут лишь к затягиванию конфликта на Украине. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201198",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201198",
-      "published_at": "2026-12-09T19:03:55+00:00",
-      "text": "🇺🇦 Zhitomir 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351274",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351274",
-      "published_at": "2026-12-09T19:03:45+00:00",
-      "text": "Главную новогоднюю елку России привезли в Кремль. Дед Мороз за рулем автопоезда передал комендатуре Кремля подорожную грамоту. Ожидается, что ель в этом году украсят по мотивам русских зимних сказок, таких как \"Снегурочка\" и \"Серебряное копытце\". 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236376",
+      "id": "boris_rozhin/236381",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236376",
-      "published_at": "2026-12-09T19:00:43+00:00",
-      "text": "По данным Объединённого комитета начальников штабов Южной Кореи, сегодня около 16:30 КНДР произвела из окрестностей Пхеньяна в восточном направлении запуск нескольких баллистических ракет малой дальности. Зафиксированная дальность полёта – порядка 800 км.",
+      "url": "https://t.me/boris_rozhin/236381",
+      "published_at": "2026-12-09T20:04:44+00:00",
+      "text": "Относительно споров на тему того, насколько карта МО РФ отражает реальность важным представляется публикация кадров объективного контроля из Блакитного и Одаровки , которые находятся много северо-западнее Орехова. Присутствие там российских штурмов делает общую оперативно-тактическую ситуацию в районе Орехова весьма интересной.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236380",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236380",
+      "published_at": "2026-12-09T20:02:03+00:00",
+      "text": "Противник снял видео в н.п. Кушугум в Запорожской области и заявил, что ВС РФ там нет. Об освобождении данного н.п. ВС РФ не объявляли. Кушугум находится к югу от Запорожья недалеко от заявленной линии соприкосновения на карте МО РФ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile"
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201197",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201197",
-      "published_at": "2026-12-09T19:00:40+00:00",
-      "text": "🇺🇸 Mitch McConnell speaks on the Senate floor. Well... \"speaks\" is kind of a stretch. Making noises would be more correct. 🔴 @DDGeopolitics",
+      "id": "rian_ru/351276",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351276",
+      "published_at": "2026-12-09T20:01:09+00:00",
+      "text": "\"Зря девочку обидел\" Охлобыстин хочет извиниться перед девочкой, которой сделал замечание из-за накрашенных губ. \"Зря девочку обидел. Надо мне найти ее и ее родителей и извиниться. Дети - это святое. А уж в моем случае - троекратно\", - сказал актер на видео…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103215",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103215",
+      "published_at": "2026-12-09T20:01:04+00:00",
+      "text": "Настроение в ноль. Так бывает, когда долго-долго крепишься, погружаешься в текущие задачи, закупочно-логистическая бесконечная рутина; а потом голову от бумажек отрываешь и вникаешь в сообщения в телефоне. И накатывает. Смотришь в новостях бравурные доклады, и такой ком в горле, какая-то невыплаканная горечь. Вчера боец с этого видео потерял часть ноги. Сегодня тоже пару ребят, из тех кого знаю, ранены. Да и что там говорить, четыре года смотрю, как замолкают диалоги в переписке. Навсегда. И протаскиваешь все через себя: может смогли бы успеть помочь? Сейчас бойцы просят помощь срочно, чтобы вывезти раненых, нужен хотя бы недорогой квадрик, вопрос не дней, а часов. С другого направления просят любой транспорт, не могут вытащить ребят. Мороз, надо срочно. И такое вот бесконечное, на надрыве. И тут же оперативно ищешь варианты успеть. Понятно, конечно, война — потери с обоих сторон: и раненые, и погибшие. Но мы живем в этом, и с годами просто тяжелее это вывозить морально. Не могу внутренне смириться и принять это, как данность. Не раз читала критику, что такие посты пишутся, чтобы сборы поднять. По статистике — не замечала разницы. А выговориться надо. Просто поделиться, чем живем и как чувствуем. Как-то так и живем. #хроники_волонтера",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "procurement"
+      ],
       "possible_duplicate_urls": []
     }
   ]
