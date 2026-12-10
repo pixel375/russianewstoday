@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-09T23",
-  "generated_at_utc": "2026-12-10T00:09:27.861166+00:00",
-  "window_start_utc": "2026-12-09T23:00:00+00:00",
-  "window_end_utc": "2026-12-10T00:00:00+00:00",
+  "hour_id": "2026-12-10T00",
+  "generated_at_utc": "2026-12-10T01:05:23.398960+00:00",
+  "window_start_utc": "2026-12-10T00:00:00+00:00",
+  "window_end_utc": "2026-12-10T01:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,13 +15,13 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -33,7 +33,7 @@
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -105,125 +105,140 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 9,
+    "raw_posts": 11,
     "relevant_posts": 2,
-    "editorial_pool_posts": 9,
-    "retained_without_keyword_match": 7,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 9,
-    "candidate_posts": 9
+    "deduplicated_posts": 10,
+    "candidate_posts": 10
   },
   "posts": [
     {
-      "id": "bricsnews/20066",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20066",
-      "published_at": "2026-12-09T23:40:15+00:00",
-      "text": "JUST IN: 🇨🇳 China says the world must act quickly to keep AI under control. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409868",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409868",
-      "published_at": "2026-12-09T23:38:09+00:00",
-      "text": "Мошенники начали обманывать россиян, предлагая услуги новогодних аниматоров , сообщил ТАСС эксперт платформы \"Мошеловка\" Кучава. Под предлогом заказа Деда Мороза и Снегурочки аферисты просят внести аванс. Для убедительности они созваниваются с жертвами по видеосвязи и подробно обсуждают программу мероприятия, а после получения предоплаты за бронь — исчезают.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409867",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409867",
-      "published_at": "2026-12-09T23:30:09+00:00",
-      "text": "Редкий японский вирус Йезо впервые выявили у ребенка. Семилетнуюю жительницу Кемеровской области укусил клещ во время игры на стадионе, пишет Pathogens. На пятые сутки после укуса и извлечения клеща у девочки развилась лихорадка, слабость и температура 38…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409866",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409866",
-      "published_at": "2026-12-09T23:23:20+00:00",
-      "text": "Прокуратура Венгрии допросила премьер-министра Петера Мадьяра в качестве обвиняемого в краже мобильного телефона у другого человека в ночном клубе. Глава правительства, против которого заведено уголовное дело, заявил, что не признал предъявленные ему обвинения.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409865",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409865",
-      "published_at": "2026-12-09T23:18:04+00:00",
-      "text": "Россия обсуждает безвизовый режим со странами Карибского бассейна, Латинской Америки, Африки и Юго-Восточной Азии. Об этом сообщили \"Известиям\" в МИД РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99448",
+      "id": "intelslava/99452",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99448",
-      "published_at": "2026-12-09T23:11:53+00:00",
-      "text": "🇮🇱 ⚡️ — The Knesset has ordered Benjamin Netanyahu to vacate his parliamentary office by tomorrow morning. @IntelSlava",
+      "url": "https://t.me/intelslava/99452",
+      "published_at": "2026-12-10T00:59:28+00:00",
+      "text": "🇺🇸 ⚡️ — The U.S. Senate failed to pass a stopgap funding bill that would have prevented a government shutdown. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/intelslava/99451"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409872",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409872",
+      "published_at": "2026-12-10T00:47:36+00:00",
+      "text": "Дмитриев назвал историческим событием избрание представителя АдГ Зигмунда главой федеральной земли Саксония-Анхальт: \"Самый опасный человек в Германии\", по версии журнала Der Spiegel, избран главой правительства одного из ключевых немецких регионов. Немцы…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409864",
+      "id": "tass_agency/409871",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409864",
-      "published_at": "2026-12-09T23:11:19+00:00",
-      "text": "ФРС США, выполняющая функции центрального банка, повысила базовую процентную ставку на 0,25 п.п. Показатель достиг 4 - 4,25% годовых. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409871",
+      "published_at": "2026-12-10T00:39:22+00:00",
+      "text": "Связанный с Романовыми слон Фаберже продан на торгах за $609 тыс., свидетельствуют данные аукционного дома Piguet. Речь идет о крупнейшем из известных на сегодняшний день слоне Фаберже, который предстал перед публикой впервые за более чем 120 лет. Статуэтка выполнена из бовенита — разновидности редкого драгоценного камня, высота изделия составляет 28,5 см. Она была заказана в 1900 году, предположительно, Алексеем Александровичем и подарена американскому издателю Беннетту во время визита великого князя в США. Фото: Аукционный дом Piguet",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409863",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409863",
-      "published_at": "2026-12-09T23:03:04+00:00",
-      "text": "Свыше 200 связанных с Турцией судов пострадали из-за атак Киева в Черном море, заявил \"Известиям\" посол РФ в Анкаре Вершинин.",
+      "id": "intelslava/99449",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99449",
+      "published_at": "2026-12-10T00:33:44+00:00",
+      "text": "🤯 A man in Dnipropetrovsk pulled out a grenade and blew himself up along with everyone else. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236394",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236394",
+      "published_at": "2026-12-10T00:31:01+00:00",
+      "text": "Что представляет собой Ливан без Сопротивления «Хезболлы»? В 2006 году сионистские боевики, бежавшие от сил «Хезболлы», вошли в казармы в Марж-Аюне, находившиеся под контролем ливанской армии. Бойцы «Хезболлы» прекратили стрелять по террористам из-за присутствия ливанских военных и ожидали, что армия Ливана окажет им ожесточённое сопротивление. Однако в действительности ливанские военнослужащие, увидев сионистов, положили оружие на землю . Более того, командующий ливанскими силами, бригадный генерал Аднан Дауд, спросил их, какой чай они предпочитают — сладкий или горький. Всё это было заснято сионистами на видео, а позднее кадры показали по телевидению. После ухода сионистов казармы ливанской армии подверглись бомбардировке со стороны оккупационной армии, в результате которой погибло несколько человек. Короткая история о том, как ливанское правительство гостеприимно приняло на своей территории сионистов. @hizbullahru",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33943",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33943",
+      "published_at": "2026-12-10T00:30:01+00:00",
+      "text": "💬 Russian MFA Ambassador-at-Large for G20, APEC and GEP Marat Berdyev : The 4th #G20 Sherpa Meeting will take place in Miami, Florida on December 10–12. The event will serve as the final round of negotiations ahead of the G20 Leaders’ Summit (Miami, December 14–15). G20 members will be tasked with drafting the text of the final declaration of the Heads of State and Government. The Russian delegation will be led by Russian Sherpa Denis Agafonov. I will serve as a co-sherpa. The core group of experts will consist of specialists from the Administration of the President, the Ministry of Foreign Affairs, and the Ministry of Finance. We are committed to actively working on defining common approaches to global challenges. We will advocate for an open economy, innovative development, and strengthening of the food and energy sectors based on respect for sovereignty and the democratization of markets and supply chains. We will also pay special attention to reviving the discussion on reforming the #IMF , #WorldBank , and #WTO . We proceed from the imperative of strengthening the voice of the Global South and East in their governance mechanisms and in building horizontal ties in these areas. We will uphold the role of the #G20 as a leading economic forum, along with its core principles: depoliticization, collegiality, and consensus.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv",
-        "strike"
+        "energy",
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236391",
+      "id": "tass_agency/409870",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409870",
+      "published_at": "2026-12-10T00:24:04+00:00",
+      "text": "Масштабный блэкаут на востоке ФРГ оставил без электричества около 20 тыс. человек, сообщает агентство DPA со ссылкой на представителей экстренных служб и местного оператора электросетей Edis. Авария произошла из-за техсбоя на одной из трансформаторных подстанций, спровоцировав перебои в работе мобильной связи и водоснабжения, отмену поездов и многокилометровые пробки в сторону Берлина. В полиции заявили, что признаков диверсии или иного преступления не выявлено, однако правоохранители проверяют все возможные версии произошедшего. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409869",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409869",
+      "published_at": "2026-12-10T00:12:04+00:00",
+      "text": "🎄 Узбекистан стал самым популярным зарубежным направлением полетов на Новый год, сообщили ТАСС аналитики сервиса \"Авиасейлс\". Среди других востребованных путешествий на праздники — Таиланд, Турция и Армения. При этом заметнее всего увеличилось число желающих слетать на Новый год в Белоруссию: их доля выросла с 3,4% до 5,3%.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351280",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351280",
+      "published_at": "2026-12-10T00:10:24+00:00",
+      "text": "США не смогут помогать Украине, если демократы устроят шатдаун, заявил Трамп. Также он написал, что США будут вынуждены вывести войска из Европы, Азии и Африки в случае приостановки работы правительства. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236392",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236391",
-      "published_at": "2026-12-09T23:01:01+00:00",
-      "text": "А вот ещё версия четырехколесного робота в Чжухае. Про то, что он может отбиваться от FPV-дронов уже знаем. В довесок к боекомплекту у него появились гранаты: пять — по окопному противнику, «одна — для самоподрыва», чтобы не стать затрофеенным. @china3army",
+      "url": "https://t.me/boris_rozhin/236392",
+      "published_at": "2026-12-10T00:03:01+00:00",
+      "text": "1. Минус самоходка ВСУ! А еще бронетехника, пикапы и роботы-транспортёры. Работа расчётов FPV-дронов 40-й отдельной гвардейской бригады морской пехоты ТОФ. 2. Сбросы по живой силе противника в лесах Запорожья 3 боевика ликвидированы, 1 — 300. Отработали операторы БпЛА 5 армии группировки \"Восток\". @voin_dv",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "drone",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     }
