@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-10T10",
-  "generated_at_utc": "2026-12-10T11:04:49.945214+00:00",
-  "window_start_utc": "2026-12-10T10:00:00+00:00",
-  "window_end_utc": "2026-12-10T11:00:00+00:00",
+  "hour_id": "2026-12-10T11",
+  "generated_at_utc": "2026-12-10T12:10:03.252439+00:00",
+  "window_start_utc": "2026-12-10T11:00:00+00:00",
+  "window_end_utc": "2026-12-10T12:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 11
+      "raw_count": 12
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 17
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -39,49 +39,49 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 3,
-      "raw_count": 46
+      "raw_count": 40
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 13
+      "raw_count": 16
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 5
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 8
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -93,259 +93,850 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 8
+      "raw_count": 6
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 120,
-    "relevant_posts": 31,
-    "editorial_pool_posts": 120,
+    "raw_posts": 102,
+    "relevant_posts": 14,
+    "editorial_pool_posts": 102,
     "retained_without_keyword_match": 81,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 111,
-    "candidate_posts": 111
+    "deduplicated_posts": 94,
+    "candidate_posts": 94
   },
   "posts": [
     {
-      "id": "tass_agency/410088",
+      "id": "tass_agency/410128",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410088",
-      "published_at": "2026-12-10T10:59:14+00:00",
-      "text": "❗️ Путин прогнозирует рост товарооборота с Китаем до $290 млрд.",
+      "url": "https://t.me/tass_agency/410128",
+      "published_at": "2026-12-10T11:59:33+00:00",
+      "text": "Путин заявил, что если человек, вовлеченный мошенниками в преступную схему, сам пришел в полицию, это повод для оправдательного решения.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410087",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410087",
-      "published_at": "2026-12-10T10:58:33+00:00",
-      "text": "Личные отношения являются важной частью работы с Си Цзиньпином, он надежный товарищ и друг, заявил Владимир Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410086",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410086",
-      "published_at": "2026-12-10T10:56:40+00:00",
-      "text": "🗣 Главное из заявлений Владимира Путина о ситуации с топливом: ▪️ Дефицит топлива небольшой есть, но не будет критическим; ▪️ Россия продолжит и импорт нефтепродуктов, и восстановление своих энергообъектов; ▪️ Восстановление пораженных НПЗ идет быстрыми темпами; ▪️ Энергокомпании РФ вкладывают сотни миллиардов рублей в обеспечение безопасности своих объектов, это приносит результат. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201259",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201259",
-      "published_at": "2026-12-10T10:54:41+00:00",
-      "text": "🇷🇺 🙍‍♀️ Russia has no need to mobilize women, Putin stated. However, there are no restrictions – the president noted that women voluntarily work in medical services, communications, and some even carry weapons. As for Ukraine, the president added that they will soon be forced to draft everyone. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "mobilization"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103242",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103242",
-      "published_at": "2026-12-10T10:52:32+00:00",
-      "text": "Дружковское направление Гвардейцы 33-го мотострелкового полка делятся кадрами боевой работы операторов БПЛА. На видео фронтовики обнаружили и поразили боевую бронированную машину (ББМ) противника. Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38928",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38928",
-      "published_at": "2026-12-10T10:52:30+00:00",
-      "text": "ПВО преобразуют в отдельный род войск Президент РФ подтвердил, что вопрос о выделении противовоздушной обороны в самостоятельный род войск активно обсуждается. Это целесообразно, но не сейчас, отметил глава государства. Он подчеркнул, что любые административные перестройки в текущий момент могут негативно сказаться на эффективности работы системы ПВО. Отдельно президент коснулся темы МОГов. Существуют два основных типа таких формирований. Первый тип – это резервисты, заключающие полугодовые контракты. Формирование и обеспечение этих отрядов осуществляется регионами при поддержке Министерства обороны. Их основная задача – выполнение важных функций на территории своих субъектов, и в полном смысле слова они не являются военнослужащими. Второй тип МОГов – это контрактники, которые обладают большей мобильностью и могут быть направлены для выполнения задач по всей территории страны. Именно эти контрактники, по словам президента, могут в перспективе стать частью новой структуры противовоздушной обороны, если она будет преобразована в отдельный род войск. @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410085",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410085",
-      "published_at": "2026-12-10T10:52:19+00:00",
-      "text": "❗️ Путин назвал недопустимым выставление гражданам в прифронтовых регионах счетов за отсутствующие энергоресурсы. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/donbassr/118194"
-      ],
-      "event_signals": [
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99478",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99478",
-      "published_at": "2026-12-10T10:52:04+00:00",
-      "text": "Jensen Huang’s annual base salary to $1",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118196",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118196",
-      "published_at": "2026-12-10T10:52:01+00:00",
-      "text": "Защита Донбасса и Новороссии будет укрепляться — Путин Он поблагодарил работников ЖКХ в этих регионов за героическую работу – среди них есть и погибшие, и около ста раненых. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236432",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236432",
-      "published_at": "2026-12-10T10:51:46+00:00",
-      "text": "Мировые СМИ ведут трансляцию \"Итогов года\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410084",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410084",
-      "published_at": "2026-12-10T10:51:12+00:00",
-      "text": "Путин заявил, что запрета на участие женщин в СВО нет, но и необходимости призывать женщин тоже нет.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/410083"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351323",
+      "id": "rian_ru/351339",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351323",
-      "published_at": "2026-12-10T10:50:34+00:00",
-      "text": "У России нет необходимости призывать женщин - в отличие от Украины, где скоро будут призывать всех насильно, сказал Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351339",
+      "published_at": "2026-12-10T11:59:14+00:00",
+      "text": "Путин пообещал решить проблему с доначислением утильсбора за автомобили, ввезенные россиянами из Казахстана в рамках ЕАЭС. Президент намерен дать поручение правительству. По его словам, дополнительные начисления связаны с тем, что уровень локализации производства автомобилей в Казахстане оказался ниже, чем рассчитывали российские власти. Но закон обратной силы не имеет, подчеркнул Путин. \"Вас избавят от этих незаконных сборов\", - заявил он. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118195",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118195",
-      "published_at": "2026-12-10T10:50:28+00:00",
-      "text": "❗️ «Освобождение ДНР целиком неизбежно, вопрос только в сроках»: Путин о дальнейших действиях России и ситуации в Донбассе и Крыму ▪️ Президент России Владимир Путин в ходе подведения итогов года обозначил дальнейшие задачи российских войск и меры по обеспечению безопасности Крыма. О Донбассе и перспективах завершения СВО: ▪️ Территориальная целостность Украины, по словам президента, могла быть сохранена в рамках Минских соглашений, однако Киев сам отказался от их выполнения. ▪️ Путин заявил, что жители Донбасса воспользовались правом на самоопределение в соответствии с международным правом. ▪️ После установления полного контроля над Донбассом Россия будет определять дальнейшие действия с учётом обстановки и возможных договорённостей. ▪️ Владимир Путин подчеркнул, что по-прежнему считает русских и украинцев одним народом. О ситуации в Крыму: ▪️ Ситуация на полуострове непростая, однако, по словам президента, критической она не станет. ▪️ Путин заявил, что Крымский мост не использовался для перевозки боеприпасов, военной техники и горюче-смазочных материалов. ▪️ Россия намерена восстановить Крымский мост, усилить его защиту и обеспечить безопасность транспортного сообщения с полуостровом. ▪️ Президент не исключил, что транспортное сообщение с Крымом удастся улучшить уже к туристическому сезону. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53890",
+      "id": "AussieCossack/53896",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53890",
-      "published_at": "2026-12-10T10:50:22+00:00",
-      "text": "❗️ Putin on the fuel situation: Russian energy companies are investing hundreds of billions of rubles to ensure the security of their facilities, and this is yielding results. Refurbishment of damaged oil refineries is also proceeding rapidly – Putin @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410082",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410082",
-      "published_at": "2026-12-10T10:49:04+00:00",
-      "text": "❗️ Россия дойдет до победы, уверен Путин. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/AussieCossack/53896",
+      "published_at": "2026-12-10T11:59:09+00:00",
+      "text": "❗️ Putin: Russia has not taken a single step to destroy relations with the U.S. It is up to the U.S. to decide whether it wants to develop normal relations with Russia or not. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410081",
+      "id": "tass_agency/410127",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410081",
-      "published_at": "2026-12-10T10:48:26+00:00",
-      "text": "За декабрь из всех уничтоженных БПЛА противника 33% приходится на мобильные огневые группы, заявил Путин.",
+      "url": "https://t.me/tass_agency/410127",
+      "published_at": "2026-12-10T11:58:27+00:00",
+      "text": "В случае с утильсбором нужно руководствоваться принципом \"закон обратной силы не имеет\", поэтому незаконных доначислений быть не должно, сказал президент.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236452",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236452",
+      "published_at": "2026-12-10T11:57:44+00:00",
+      "text": "Путин назвал эффективной спутниковую группировку \"Рассвет\" , ее будут наращивать, в том числе для использования в гражданских целях.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351338",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351338",
+      "published_at": "2026-12-10T11:57:33+00:00",
+      "text": "ВСУ атаковали ракетами орловский город Болхов, повреждены промышленное предприятие и дома, данные о пострадавших уточняются, сообщил губернатор. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "missile",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78726",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78726",
-      "published_at": "2026-12-10T10:47:55+00:00",
-      "text": "⚡️ Путин: — Преобразование ПВО в отдельный род войск обсуждается, это целесообразно, но не сейчас; — Россия готова проводить гуманитарные операции, подобные миссии в Алешках, а также обмены пленными; — Киев уклонился от проведения гуманитарной миссии в Константиновке. Сейчас российские военные самостоятельно эвакуируют оттуда население. Подпишись в MAX @voenkorKotenok",
+      "id": "tass_agency/410126",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410126",
+      "published_at": "2026-12-10T11:57:04+00:00",
+      "text": "Доначисление покупателям утильсбора за автомобили из стран ЕАЭС может быть связано с низким уровнем локализации, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410125",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410125",
+      "published_at": "2026-12-10T11:55:56+00:00",
+      "text": "Технологический сбор на гаджеты нужен для появления дополнительного источника для развития российской микроэлектроники, отметил Владимир Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201273",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201273",
+      "published_at": "2026-12-10T11:54:57+00:00",
+      "text": "🇷🇺 A journalist from \"Solovyov Live\" suggested to Putin that he \"put a couple of people who are filming the aftermath of drone attacks in prison\" 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "drone",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410080",
+      "id": "AussieCossack/53895",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53895",
+      "published_at": "2026-12-10T11:54:51+00:00",
+      "text": "❗️ Putin stated that the future of Russia is in the hands of reliable people, referring to the youth. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410124",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410080",
-      "published_at": "2026-12-10T10:47:29+00:00",
-      "text": "▶️ Москва останется столицей, но некоторые столичные функции надо перенести в регионы, заявил Путин. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410124",
+      "published_at": "2026-12-10T11:54:06+00:00",
+      "text": "❗️ Путин назвал эффективной спутниковую группировку \"Рассвет\" , ее будут наращивать, в том числе для использования в гражданских целях. Проект спутниковой группировки \"Рассвет\" создается при поддержке и во взаимодействии с Министерством обороны. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53894",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53894",
+      "published_at": "2026-12-10T11:54:06+00:00",
+      "text": "❗️ Ramzan Kadyrov has a significant influence within the federal government – Putin. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53893",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53893",
+      "published_at": "2026-12-10T11:52:03+00:00",
+      "text": "❗️ Putin said he does not suffer from insomnia and does not take any medication or sleeping pills. He explained that he occasionally has difficulty falling asleep due to jet lag, adding that he prefers to stay awake for one night and then get a full night's sleep the following day. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53892",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53892",
+      "published_at": "2026-12-10T11:48:45+00:00",
+      "text": "❗️ Putin stated that Russia will respect any choice made by the French people, who are about to elect a new President of France. He said that he had a perfectly working relationship with Macron. The head of state noted that it is not up to Russia to decide whether it is good or bad if Macron leaves his post as President of France. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351337",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351337",
+      "published_at": "2026-12-10T11:48:22+00:00",
+      "text": "Путин рассказал, что у него нет бессонницы. Он добавил, что никаких таблеток и средств не принимает. Но, по словам президента, иногда лучше одну ночь не спать совсем, зато следующая ночь будет полноценной. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410123",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410123",
+      "published_at": "2026-12-10T11:48:10+00:00",
+      "text": "▶️ Путин рассказал, что самые экстремальные решения в жизни принимал в области своей профессиональной деятельности. Он признался, что многие решения пришлось принимать, понимая насколько они сложные, острые и ответственные. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201272",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201272",
+      "published_at": "2026-12-10T11:48:07+00:00",
+      "text": "🇷🇺 Putin admitted that he doesn't suffer from insomnia, although he sometimes experiences sleep problems due to jet lag. The president stated that he never takes sleeping pills, saying, \"It's better to go without sleep for one night, but then you'll have a full night's sleep the next day.\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31040",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31040",
+      "published_at": "2026-12-10T11:47:52+00:00",
+      "text": "Russia is ready to continue carrying out humanitarian missions like the one in Aleshki",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410122",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410122",
+      "published_at": "2026-12-10T11:47:23+00:00",
+      "text": "Путин признался, что не страдает бессонницей, хотя из-за джетлага проблемы со сном бывают. Президент заявил, что никогда не употребляет снотворного, \"лучше одну ночь не спать, а на следующую будет полноценный сон\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118202",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118202",
+      "published_at": "2026-12-10T11:47:20+00:00",
+      "text": "🇷🇺 Путин растрогался, когда говорил о погибшем бойце СВО. \"Ему было 22 года, у него осталась молодая вдова. Когда я узнал, что у него воюет брат, то попросил Белоусова забрать его c фронта. Но мать ответила: он никуда не пойдет .\" 🔴 Не грузит видео? Смотрите его в MAКС",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410121",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410121",
+      "published_at": "2026-12-10T11:46:33+00:00",
+      "text": "Владимир Путин заявил, что не хочет называть молодых людей \"зумерами\", это будущее России. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351336",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351336",
+      "published_at": "2026-12-10T11:46:21+00:00",
+      "text": "\"Мне даже не хочется называть это каким-то непонятным словечком - зумеры\" Будущее России за молодежью - и оно в надежных руках, заявил Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103247",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103247",
+      "published_at": "2026-12-10T11:42:21+00:00",
+      "text": "Глава ЛНР: прицельные удары ВСУ по мирным жителям: три человека погибли, еще шестеро ранены, среди них несовершеннолетний. Утром в Северодонецке неонацисты атаковали автобус, следовавший по маршруту «Северодонецк — Кременная». Серьезно пострадал мужчина. Медики до последнего боролись за его жизнь, но спасти не удалось. Водитель и пятеро пассажиров, среди которых 17-летний парень, получили ранения. В Кременском муниципальном округе враг ударил по мужчине и женщине, которые шли по дороге, они погибли. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118201",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118201",
+      "published_at": "2026-12-10T11:42:01+00:00",
+      "text": "Верховный суд ДНР заочно приговорил 31-летнего гражданина США Сета Эллиота Хирчага к 14 годам колонии за участие в боевых действиях на стороне ВСУ, сообщили в Генеральной прокуратуре РФ. По данным Генпрокуратуры, в 2022 году Хирчаг прибыл на Украину и в качестве наемника вступил в ряды интернационального легиона. ▪️ \"Имея опыт службы в Вооруженных силах США\", на базе легиона он прошел подготовку, после чего принимал участие в боевых действиях против ВС РФ в ДНР, подчеркнули в надзорном ведомстве. ▪️ В том же году Хирчаг уволился из рядов интернационального легиона и покинул Украину. В 2023 году он вернулся в зону боевых действий и заключил новый контракт, по которому участвовал в конфликте до мая 2024 года, сообщили в Генпрокуратуре. ▪️ Размер полученного наемником вознаграждения превысил в эквиваленте 1,3 млн рублей, уточнили в надзорном ведомстве. ✔️ Там добавили, что наемник объявлен в международный розыск, в отношении него судом заочно избрана мера пресечения в виде заключения под стражу. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410120",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410120",
+      "published_at": "2026-12-10T11:41:44+00:00",
+      "text": "Путин рассказал, что с молодежью работать не сложно, а интересно, и он это делает с удовольствием.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236451",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236451",
+      "published_at": "2026-12-10T11:41:01+00:00",
+      "text": "Операторы гексакоптеров \"Мангас\" группировки войск \"Север\" продолжают наносить точные удары по позициям противника, используя противотанковые мины ТМ‑62. 🟢 Подписаться на канал 🟢 Подписаться в MAX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201269",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201269",
+      "published_at": "2026-12-10T11:40:39+00:00",
+      "text": "🇮🇷 Christmas came early! Local channels in Mashhad, in northeastern Iran, posted pictures this morning showing what is believed to be a Sukhoi Su-30SM2 flying low over the city. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410119",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410119",
+      "published_at": "2026-12-10T11:39:38+00:00",
+      "text": "Даже специалисты до конца не понимают, что будет с ИИ, но морально-нравственные основы человечества фундаментальны, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103246",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103246",
+      "published_at": "2026-12-10T11:38:58+00:00",
+      "text": "🗣 Главное из заявлений Путина об отношениях РФ и США : ▪️ РФ не сделала ни единого шага для разрушения отношений с США; ▪️ США должны принять решение, хотят ли они развивать нормальные отношения с РФ; ▪️ РФ получает сигналы от действующей администрации США о желании налаживать отношения; ▪️ Есть много интересных соображений по сотрудничеству РФ и США в экономике; ▪️ Россия и США могли бы вместе строить и использовать ЦОДы; ▪️ РФ и США — самые большие ядерные державы, и прозрачность и предсказуемость их отношений важна для всего мира; ▪️ РФ и США обмениваются информацией в области борьбы с терроризмом. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410114"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31039",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31039",
+      "published_at": "2026-12-10T11:38:33+00:00",
+      "text": "Any social challenges families of special military operation participants face must be resolved by the Defence Ministry in a prompt and efficient manner, the President said",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201268",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201268",
+      "published_at": "2026-12-10T11:38:07+00:00",
+      "text": "🇷🇺 If a person who has become a victim of scammers voluntarily comes to law enforcement and tells them everything, then this should be grounds for an acquittal, Putin stated. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410118",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410118",
+      "published_at": "2026-12-10T11:38:01+00:00",
+      "text": "▶️ Путин поблагодарил малый бизнес за проявление гибкости, которая стабилизирует экономику. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103245",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103245",
+      "published_at": "2026-12-10T11:37:56+00:00",
+      "text": "🇷🇺 🇷🇺 🇷🇺 Россия пошла навстречу Дональду Трампу, который попросил не передавать российские активы Coca-Cola под внешнее управление.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351335",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351335",
+      "published_at": "2026-12-10T11:37:24+00:00",
+      "text": "\"Вор должен сидеть в тюрьме\" Россияне должны знать, что государство работает над устранением несправедливостей, подчеркнул Путин. Он также напомнил, что пока нет решения суда, человек считается невиновным. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410117",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410117",
+      "published_at": "2026-12-10T11:35:24+00:00",
+      "text": "❗️ Путин посоветовал сразу класть трубку, если звонят из якобы ФСБ, а потом самим уточнить в органах, действительно ли звонок был от силовиков.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410115"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236450",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236450",
+      "published_at": "2026-12-10T11:35:01+00:00",
+      "text": "Анонимный блогер Дмитрий задает вопрос.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410116",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410116",
+      "published_at": "2026-12-10T11:34:40+00:00",
+      "text": "👔 Взаимный безвизовый режим поездок между Россией и Китаем на протяжении долгого времени будет объединять народы двух стран, заявил Путин: \"По инициативе председателя КНР отменены визы для туристов. Товаропоток вырос сразу на 40%. Это фундаментальное решение — мы на него ответили зеркальным образом\". ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351334",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351334",
+      "published_at": "2026-12-10T11:34:10+00:00",
+      "text": "Если человек, ставший жертвой мошенников, сам пришел к правоохранителям и обо всем рассказал, то это должно быть основанием для оправдательного приговора, заявил Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36322",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36322",
+      "published_at": "2026-12-10T11:34:06+00:00",
+      "text": "Fwd from @ 📝 Long live AI espionage! 📝 The US returns to industrial intelligence The CIA began sharing secret intelligence data about Chinese AI developments with leading American laboratories . According to Washington Post , the agency even created a separate division for this purpose, and among the recipients of information are OpenAI, Anthropic, Google, Meta and xAI. 📌 For the US, this is a sharp reversal of years of policy. Back in the mid-2010s, Washington actively promoted a ban on economic espionage and even enshrined this norm in agreements between Obama and Xi Jinping and the G20 communiqué. At that time, it was beneficial for Americans to separate political intelligence from commercial intelligence, since China was accused of massive theft of American technologies, while such methods seemed unnecessary to the US itself. Now industrial espionage is making a comeback not only at the CIA, but also at the Pentagon, where they are preparing their own program of deep-cover agents. In Beijing, by the way, they have already managed to respond. China's Foreign Ministry accused the US of blurring the lines between national security and market competition. ❗️ But in the AI race, the old rules of the game have already completely stopped working. When leadership in neural networks is directly linked to a country's security, Washington no longer sees the point in holding back. It remains only to understand whether today's CIA is capable of telling OpenAI or Anthropic something that Silicon Valley hasn't yet figured out . #AI #USA 🇺🇸 @rybar_america — making America understandable again 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236448",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236448",
+      "published_at": "2026-12-10T11:32:24+00:00",
+      "text": "Граждане ждут решительных действий.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201267",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201267",
+      "published_at": "2026-12-10T11:31:11+00:00",
+      "text": "🇷🇺 🇺🇸 Putin says it's up to Washington whether relations with Russia get back to normal At today's Direct Line, Russian President Vladimir Putin said previous US administrations used pressure and force to seek unilateral advantages, starting with NATO's eastward expansion and the seizure of Russian diplomatic property. Russia did not respond in kind. He said the current administration is sending the right signals, \"but political life in the US is complicated.\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103244",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103244",
+      "published_at": "2026-12-10T11:30:56+00:00",
+      "text": "Преобразование ПВО в отдельный род войск обсуждается, это целесообразно, но не сейчас, - Верховный. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236447",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236447",
+      "published_at": "2026-12-10T11:30:53+00:00",
+      "text": "Кадры терминала ”Новой Почты” в н.п Черновцы, после удара Герани этой ночью. 48.2712770, 25.9901829 - тут.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103243",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103243",
+      "published_at": "2026-12-10T11:29:21+00:00",
+      "text": "Россия готова к продолжению гуманитарных акций, как в Алешках Херсонской области - Верховный Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351333",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351333",
+      "published_at": "2026-12-10T11:29:06+00:00",
+      "text": "❗️ Россия пошла навстречу Трампу, который попросил не ставить под внешнее управление активы Coca-Cola, сообщил Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410113",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410113",
+      "published_at": "2026-12-10T11:28:16+00:00",
+      "text": "▶️ Трамп просил не ставить под внешнее управление в России активы \"Кока-Колы\", РФ пошла навстречу, заявил Владимир Путин. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410112"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351332",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351332",
+      "published_at": "2026-12-10T11:28:10+00:00",
+      "text": "Действия судов против людей, которые получили капитал преступным или коррупционным путем, не являются национализацией, отметил Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410111",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410111",
+      "published_at": "2026-12-10T11:26:39+00:00",
+      "text": "Путин считает, что введение внешнего управления для иностранного бизнеса не должно носить массовый характер. Иностранных инвесторов в РФ надо поддерживать, отметил президент.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351331",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351331",
+      "published_at": "2026-12-10T11:26:35+00:00",
+      "text": "❗️ Путин сообщил, что поддержит кандидатуру Набиуллиной на пост главы ЦБ, если возникнет вопрос продления ее полномочий на четвертый срок. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201266",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201266",
+      "published_at": "2026-12-10T11:26:13+00:00",
+      "text": "🇷🇺 💬 Introducing external management for foreign companies does not constitute nationalization, Putin stated. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410110",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410110",
+      "published_at": "2026-12-10T11:26:00+00:00",
+      "text": "❗️ Введение внешнего управления у иностранных компаний не является национализацией , сообщил Путин. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410109"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410108",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410108",
+      "published_at": "2026-12-10T11:25:06+00:00",
+      "text": "Путин за два часа прямой линии ответил на 31 вопрос. Во второй час беседы, которая транслируется в прямом эфире, вопросы задали в том числе журналисты из Китая и Франции.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351330",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351330",
+      "published_at": "2026-12-10T11:24:53+00:00",
+      "text": "Россия могла бы \"притащить\" на Аляску одно из мобильных производств СПГ компании \"Новатэк\", отметил Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201265",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201265",
+      "published_at": "2026-12-10T11:24:46+00:00",
+      "text": "🇷🇺 🇨🇳 'A reliable comrade and a good friend' — Putin on Xi Jinping At today's Direct Line, Russian President Vladimir Putin called his relationship with Chinese President Xi Jinping friendly and trusting. He said he is sure China will meet all the goals set by the last Communist Party congress under Xi's leadership. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410107",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410107",
+      "published_at": "2026-12-10T11:23:19+00:00",
+      "text": "❗️ Путин назвал острым вопросом сейчас ситуацию с нападениями медведей, но отметил, что такое случалось и раньше. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410099"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118200",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118200",
+      "published_at": "2026-12-10T11:23:01+00:00",
+      "text": "❗️ Властям нужно выполнить все обязательства перед пострадавшими жителями приграничных территорий, в том числе в вопросе компенсаций, подчеркнул Путин. Другие заявления: ▪️ Нужно систематизировать решения по поддержке жителей приграничья, в том числе по компенсациям за жилье и транспорт ▪️ Путин не исключил создание единого плана развития пострадавших приграничных территорий. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410106",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410106",
+      "published_at": "2026-12-10T11:22:19+00:00",
+      "text": "РФ и США обмениваются информацией в области борьбы с терроризмом, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38930",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38930",
+      "published_at": "2026-12-10T11:22:01+00:00",
+      "text": "Путин анонсировал создание единого плана развития приграничья После завершения боевых действий на пострадавших территориях потребуется масштабное восстановление и строительство. Президент России не исключает разработки единого плана развития приграничных регионов, который бы охватил все аспекты восстановления. Глава государства отметил, что жители этих территорий нуждаются в комплексной поддержке. Уже приняты отдельные решения, направленные на помощь населению и восстановление инфраструктуры, однако их необходимо систематизировать и обобщить. Правительство и региональные власти будут совместно работать над реализацией намеченных планов. Особое внимание будет уделено выполнению всех обязательств по выплате компенсаций за поврежденное и утраченное имущество. Владимир Путин подчеркнул, что на основе обобщенных решений правительство и региональные власти должны приступить к практической реализации всех запланированных мероприятий. @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410105",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410105",
+      "published_at": "2026-12-10T11:22:01+00:00",
+      "text": "РФ и США — самые большие ядерные державы, и прозрачность и предсказуемость их отношений важна для всего мира, заявил российский лидер.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410104",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410104",
+      "published_at": "2026-12-10T11:21:14+00:00",
+      "text": "РФ получает сигналы от действующей администрации США о желании налаживать отношения, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351329",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351329",
+      "published_at": "2026-12-10T11:21:04+00:00",
+      "text": "Россия и США могли бы вместе строить и использовать ЦОДы, отметил Путин. У стран есть много интересных соображений для совместных проектов в сфере экономики, добавил глава государства. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236443",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236443",
+      "published_at": "2026-12-10T11:20:46+00:00",
+      "text": "Зумеры пробились на Прямую линию с президентом",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410103",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410103",
+      "published_at": "2026-12-10T11:20:33+00:00",
+      "text": "⚡️ Путин заявил, что поддержал бы продление полномочий Набиуллиной на посту главы ЦБ РФ. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20072",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20072",
+      "published_at": "2026-12-10T11:20:31+00:00",
+      "text": "JUST IN: 🇷🇺 🇺🇸 President Putin says the US wants to improve relations with Russia. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201264",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201264",
+      "published_at": "2026-12-10T11:20:26+00:00",
+      "text": "🇷🇺 🇺🇸 The United States must decide whether they want to develop relations with Russia or not, Putin stated. Russia has not taken a single step to damage relations with the United States – Putin. Putin emphasized that predictable relations between Russia and the United States are important, given that both countries possess the largest nuclear arsenals. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "sap_gov_ua/4642",
+      "channel": "sap_gov_ua",
+      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "url": "https://t.me/sap_gov_ua/4642",
+      "published_at": "2026-12-10T11:20:00+00:00",
+      "text": "​​ САП вимагає визнати необґрунтованими активи на 2,2 млн грн колишнього посадовця Рівненської митниці Прокурор САП за матеріалами НАЗК та НАБУ звернувся до ВАКС з позовом про визнання необґрунтованими активів і доходів від їх реалізації та їх стягнення в дохід держави з колишнього начальника управління боротьби з контрабандою та порушеннями митних правил Рівненської митниці Державної митної служби України А. Дзюби і члена його родини. Мова йде про автомобілі «VOLVO XC-90», 2016 року випуску, «AUDI A4», 2015 року випуску, та «AUDI A4», 2012 року випуску, право власності на які у 2022 році формально зареєстрували на дружину посадовця. Аналіз офіційних доходів і витрат родини митника показав, що вони не мали достатніх законних коштів для придбання цих авто. Зокрема, фінансовий стан дружини свідчить про неможливість такої покупки за рахунок власних заощаджень, до того ж вона не мала посвідчення водія. Зважаючи на викладене, прокурор звернувся до суду з позовом про визнання необґрунтованими активами двох автомобілів та 350 тис. грн, одержаних від продажу «AUDI A4». Про хід та результати розгляду цивільної справи буде повідомлено додатково.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351328",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351328",
+      "published_at": "2026-12-10T11:19:35+00:00",
+      "text": "США должны принять решение, хотят ли они развивать отношения с Россией или нет, заявил Путин. Он подчеркнул, что Москва никогда не была против развития сотрудничества с Вашингтоном. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -354,56 +945,50 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351322",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351322",
-      "published_at": "2026-12-10T10:47:09+00:00",
-      "text": "Тема преобразования ПВО в отдельный род войск обсуждается - это целесообразно, но не сейчас, заявил Путин. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410079",
+      "id": "tass_agency/410102",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410079",
-      "published_at": "2026-12-10T10:45:57+00:00",
-      "text": "❗️ Преобразование ПВО в отдельный род войск обсуждается, многие считают это целесообразным, но не сейчас, отметил президент.",
+      "url": "https://t.me/tass_agency/410102",
+      "published_at": "2026-12-10T11:19:02+00:00",
+      "text": "США должны принять решение, хотят ли они развивать нормальные отношения с РФ, подчеркнул президент.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236431",
+      "id": "tass_agency/410101",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410101",
+      "published_at": "2026-12-10T11:18:30+00:00",
+      "text": "❗️ РФ не сделала ни единого шага для разрушения отношений с США, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410100"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201263",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201263",
+      "published_at": "2026-12-10T11:17:28+00:00",
+      "text": "🇷🇺 💬 No post-industrial country has a ready answer to the question of how to motivate young people to start families – Putin. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236442",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236431",
-      "published_at": "2026-12-10T10:45:33+00:00",
-      "text": "Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по промышленным и энергетическим объектам, а также морским судам, задействованным в интересах ВСУ. В результате ударов поражены: - завод лакокрасочной и химической продукции в населенном пункте Репки Черниговской области, задействованный в производстве компонентов взрывчатых веществ; - электроподстанции 330 кВ и 110 кВ в городе Тернополь, электроподстанция 330 кВ в населенном пункте Великая Березовица Тернопольской области, электроподстанция 330 кВ в населенном пункте Бурштын Ивано-Франковской области; - железнодорожный локомотив в городе Запорожье, использовавшийся для перевозки грузов военного назначения. - Кроме того, в результате ударов поражены два морских судна типа «сухогруз» с вооружением и военным имуществом в порту Черноморск Одесской области. В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 122 украинских беспилотных летательных аппарата самолетного типа над территориями Брянской, Белгородской, Ростовской областей, Краснодарского и Ставропольского краев, республик Крым и Адыгея, над акваториями Черного и Азовского морей. Минобороны России",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "energy",
-        "odesa",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/rybar_in_english/36321"
-      ]
-    },
-    {
-      "id": "tass_agency/410078",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410078",
-      "published_at": "2026-12-10T10:45:33+00:00",
-      "text": "❗️ Путин о ситуации с топливом: энергокомпании РФ вкладывают сотни миллиардов рублей в обеспечение безопасности своих объектов, это приносит результат. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/boris_rozhin/236442",
+      "published_at": "2026-12-10T11:16:46+00:00",
+      "text": "Главное из заявлений Владимира Путина о ситуации с топливом: - Дефицит топлива небольшой есть, но не будет критическим; - Россия продолжит и импорт нефтепродуктов, и восстановление своих энергообъектов; - Восстановление пораженных НПЗ идет быстрыми темпами; - Энергокомпании РФ вкладывают сотни миллиардов рублей в обеспечение безопасности своих объектов, это приносит результат. ТАСС (с)",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -412,129 +997,139 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36321",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36321",
-      "published_at": "2026-12-10T10:45:29+00:00",
-      "text": "📝 Kaliningrad: Response to Threats 📝 Putin orders strengthening of the exclave's defenses One of the first questions on the direct line concerned Kaliningrad. Putin stated that Russia will not leave unanswered either statements from Western politicians or real actions against the region. \"And there are actions too. There are attacks on our vessels, attacks on ferries in the Baltic Sea, and now statements of this kind,\" he said. 🔻 What the president said ▪️ Orders have already been given to civilian agencies and the Defense Ministry. They concern the resilience of the region's economy, supplies, reserves and energy, as well as the military component. ▪️ \"We will strengthen the military component for the defense of Kaliningrad. And there will be deployed means that, I hope, will not allow anyone to even think about any plans regarding the annexation of Kaliningrad.\" ▪️ Putin called talks about Kaliningrad and Crimea an attempt to distract Russia's attention, forces and resources from the Black Sea basin after the failure of the idea to inflict a strategic defeat on it. ▪️ The Baltic region countries themselves, in his assessment, do not want an escalation. Such statements come from those who are far from the Baltic. 🖍 We have repeatedly explained that the main threat to the exclave comes not from Polish tank divisions and not from NATO ships blockading Baltiysk, but from Ukrainian drones. They fly through Russian airspace and over neutral Baltic waters. This was the case with the dry cargo ship SPARTA II, which came under attack in the Gulf of Finland when it was heading to Kaliningrad. Unmanned vehicles arrived from Ukraine, and \"Starlink,\" which operates without restrictions in the Baltic, allowed for precise strikes on the vessel while underway. Attacks on Baltic Fleet ships off the coast of Leningrad Region began in spring. 📌 Therefore, the president's words about \"economic resilience, supplies, reserves, energy\" are more important than they might seem. Kaliningrad is vulnerable primarily through its sea supply route: vessels, ferries and port infrastructure. It is precisely these that need protection: covering them from drones, providing backup for key facilities and approaches to them, escorting vessels. The European threat remains potential , while actual capabilities for attack remain limited . It will not be possible to prepare for it without eliminating today's very real threats, and there is much work to be done here. Only by methodically destroying Ukrainian potential and not dispersing forces can one deprive the opponent of the ability to reach the exclave. #Kaliningrad #Russia #Ukraine ✉️ MAX 💸",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "drone",
-        "energy",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/boris_rozhin/236431"
-      ]
-    },
-    {
-      "id": "AussieCossack/53889",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53889",
-      "published_at": "2026-12-10T10:44:55+00:00",
-      "text": "❗️ Putin stated that he will ask Trump if he will allow his wife, Melania, to work in Russia, participating in a humanitarian mission, following the example of Aleksey. 😁 Will Trump send Melania to work in Russia, and will it be seen as her going to the steppes to live with Asians, even though, as far as I know, she has Slavic roots – Putin. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31037",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31037",
-      "published_at": "2026-12-10T10:44:35+00:00",
-      "text": "Russia's arsenal of nuclear weapons is many folds greater than the combined potential of all NATO countries, Vladimir Putin said",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410077",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410077",
-      "published_at": "2026-12-10T10:44:27+00:00",
-      "text": "❗️ Восстановление пораженных НПЗ идет быстрыми темпами, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351321",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351321",
-      "published_at": "2026-12-10T10:43:56+00:00",
-      "text": "Дефицит топлива в России небольшой есть, но он не будет критическим, заявил Путин. Страна будет укреплять защиту ТЭК, подчеркнул президент. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99477",
+      "id": "intelslava/99479",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99477",
-      "published_at": "2026-12-10T10:43:08+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — President Vladimir Putin on Ukraine: “Once we have liberated those regions, we will see what to do next and what agreements might emerge at that point in time. Ukrainian representatives, in earlier conversations with Europeans, say that they are capable of keeping control of those remaining regions for the next two years. That is where we get this information from. But I have doubts about that.” @IntelSlava",
+      "url": "https://t.me/intelslava/99479",
+      "published_at": "2026-12-10T11:16:10+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — President Vladimir Putin on Ukraine: “The liberation of the Donbas is imminent. I'm pretty sure that we are steadily advancing towards achieving all the plans and objectives.” @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410076",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410076",
-      "published_at": "2026-12-10T10:42:51+00:00",
-      "text": "Дефицит топлива небольшой есть, но не будет критическим, сообщил Путин.",
+      "id": "DDGeopolitics/201262",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201262",
+      "published_at": "2026-12-10T11:15:51+00:00",
+      "text": "🇷🇺 💬 Putin noted that it is necessary to systematize the decisions regarding support for residents of border areas, including those related to compensation for housing and transportation. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20071",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20071",
-      "published_at": "2026-12-10T10:42:31+00:00",
-      "text": "JUST IN: 🇮🇱 🇮🇷 Israel's Mossad reportedly planned to involve Iranian Kurds in an operation against Tehran. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118193",
+      "id": "donbassr/118199",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118193",
-      "published_at": "2026-12-10T10:42:01+00:00",
-      "text": "❗️ Путин на «Итогах года» заявил о необходимости обеспечить жителей ЛНР и ДНР генераторами на фоне перебоев с электричеством и сообщил, что уже закуплено почти 1,5 тыс. устройств . Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118199",
+      "published_at": "2026-12-10T11:15:34+00:00",
+      "text": "❗️ На Украине скоро всех призывать начнут, у России такой необходимости нет — Путин, отвечая на вопрос о службе женщин. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410098",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410098",
+      "published_at": "2026-12-10T11:14:54+00:00",
+      "text": "Ни одна постиндустриальная страна не имеет готового ответа, как мотивировать молодежь создавать семьи, заявил Путин. Глава государства подчеркнул, что власти РФ должны делать все от них зависящее, чтобы молодые матери имели возможность вернуться на работу.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410097",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410097",
+      "published_at": "2026-12-10T11:12:29+00:00",
+      "text": "Мужественные, преданные своему делу жители приграничья нуждаются в поддержке государства, заявил Путин. Президент отметил, что нужно систематизировать решения по поддержке жителей приграничья, в том числе по компенсациям за жилье и транспорт.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410096"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351327",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351327",
+      "published_at": "2026-12-10T11:12:19+00:00",
+      "text": "Властям нужно выполнить все обязательства перед пострадавшими жителями приграничных территорий, в том числе в вопросе компенсаций, подчеркнул Путин. Другие тезисы: 🔹 Отдельные решения по восстановлению приграничных территорий уже приняты, но их нужно систематизировать. 🔹 Путин не исключил создание единого плана развития пострадавших приграничных территорий. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118198",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118198",
+      "published_at": "2026-12-10T11:10:30+00:00",
+      "text": "💥 Преобразование ПВО в отдельный род войск обсуждается, это целесообразно, но не сейчас , заявил Владимир Путин. ◾️ Эффективность мобильных огневых групп резко выросла, на них приходится 33% уничтоженных украинских дронов, О защите НПЗ: ◾️ Дефицит топлива небольшой есть, но не будет критическим, сообщил Путин ◾️ Восстановление пораженных НПЗ идет быстрыми темпами; ◾️ Россия будет укреплять активную и пассивную защиту НПЗ; ◾️ Россия продолжит импорт нефтепродуктов. О гуманитарных акциях: ◾️ Россия готова проводить гуманитарные операции, подобные миссии в Алешках, а также обмены пленными; ◾️ Киев уклонился от проведения гуманитарной миссии в Константиновке. Сейчас российские военные самостоятельно эвакуируют оттуда население. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "procurement"
+        "drone",
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53888",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53888",
-      "published_at": "2026-12-10T10:41:39+00:00",
-      "text": "❗️ The complete liberation of the Donetsk People's Republic is inevitable – Putin. @AussieCossack",
+      "id": "wargonzo/38929",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38929",
+      "published_at": "2026-12-10T11:10:27+00:00",
+      "text": "Россия готова проводить гуманитарные акции в зоне СВО Президент России заявил, о готовности страны продолжать гуманитарные акции, приводя в пример операцию в Алешках . По его словам, в то время как Россия готова к подобным действиям, Киев уклонился от участия в гуманитарной акции в Константиновке. В связи с этим, российские военные самостоятельно занимаются выводом гражданского населения из этого населенного пункта. Владимир Путин также выразил благодарность Мелании Трамп за её участие в гуманитарной миссии в Алешках. @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410095",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410095",
+      "published_at": "2026-12-10T11:10:11+00:00",
+      "text": "▶️ \"Неплохо в степи — чего ж там плохого\". Путин в шутку отметил, что в степи, куда россиян хотят отправить Макрон и Бернэм, неплохо. Глава государства, говоря на \"Итогах года\" о важности \"Игр кочевников\", подчеркнул, что они являются частью культуры России. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351326",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351326",
+      "published_at": "2026-12-10T11:08:49+00:00",
+      "text": "\"Если бы выпускающий мне под зад коленкой не дал, я бы, наверное, не выпрыгнул\" Путин, с улыбкой отвечая на вопрос о своем самом экстремальном поступке, вспомнил , как проходил подготовку в разведшколе – в том числе прыгал с парашютом. Позже президент подчеркнул – самые экстремальные решения он принимал уже в профессиональной деятельности, потому что в этой области возникает ответственность за миллионы людей. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31038",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31038",
+      "published_at": "2026-12-10T11:08:15+00:00",
+      "text": "The complete liberation of the Donetsk People's Republic is inevitable",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -543,220 +1138,74 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351320",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351320",
-      "published_at": "2026-12-10T10:40:47+00:00",
-      "text": "\"Отпустит ли ее Дональд?\" Путин ответил шуткой на предложение устроить Меланью Трамп на работу в России. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "tass_agency/410094",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410094",
+      "published_at": "2026-12-10T11:07:58+00:00",
+      "text": "Россия желает восстановления полноформатных отношений с Францией, заявил Путин. РФ надеется, что антироссийская риторика во Франции уступит место желанию сотрудничать, подчеркнул президент. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99476",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99476",
-      "published_at": "2026-12-10T10:40:45+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — President Vladimir Putin on Ukraine: “We were asked to withdraw our troops back from Kyiv. But at the end of the day, we were betrayed. And we said, okay, it's tit for tat. We have to continue that war if you decide to wage that war, and that is what we do.” @IntelSlava",
+      "id": "rian_ru/351325",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351325",
+      "published_at": "2026-12-10T11:07:46+00:00",
+      "text": "Путин заявил , что пока не может сказать, как отразится уход Макрона на отношениях двух стран. Россия надеется, что антироссийская риторика в Париже сменится готовности к сотрудничеству, отметил президент. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410075",
+      "id": "tass_agency/410093",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410075",
-      "published_at": "2026-12-10T10:39:40+00:00",
-      "text": "▶️ Россия готова к продолжению гуманитарных акций, как в Алешках, заявил Владимир Путин. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410093",
+      "published_at": "2026-12-10T11:06:23+00:00",
+      "text": "Путин заявил, что у него с Макроном были вполне рабочие отношения. Не России определять, хорошо или нет, если Макрон оставит пост президента Франции, отметил глава государства. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [
-        "https://t.me/tass_agency/410074"
+        "https://t.me/tass_agency/410092"
       ],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99475",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99475",
-      "published_at": "2026-12-10T10:39:25+00:00",
-      "text": "🇷🇺 🇪🇺 ⚡️ — President Vladimir Putin: “The Russian Federation has an arsenal of tactical nuclear weapons that is many times larger than the arsenal of all NATO countries combined.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38927",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38927",
-      "published_at": "2026-12-10T10:39:24+00:00",
-      "text": "Энергетическая безопасность Донбасса и прифронтовых территорий Жители Донбасса и прифронтовых районов сталкиваются с серьезными трудностями из-за регулярных перебоев с электроснабжением из-за регулярных вражеских обстрелов. Отсутствие электричества бывает порой по 16 часов. В связи с этим, регионы обращаются с просьбой об увеличении количества генераторов для создания более устойчивой и разветвленной системы электроснабжения. Президент Владимир Путин подтвердил, что вопрос о предоставлении дополнительных генераторов находится в стадии активного решения. Уже поставлено около тысячи генераторов. Параллельно ведётся закупка модульных котельных и мобильных подстанций, что позволит повысить надежность теплоснабжения и оперативно восстанавливать электросети. Для обеспечения бесперебойной работы оборудования создан значительный резерв запчастей. Для оперативного реагирования на повреждения и восстановления инфраструктуры сформировано около 650 мобильных ремонтных бригад. Президент подчеркнул, что защита энергетических объектов будет и далее укрепляться, чтобы минимизировать последствия диверсий. Владимир Путин выразил благодарность работникам жилищно-коммунального хозяйства, которые, несмотря на опасность, выполняют героическую работу. Он отметил, что среди них есть погибшие и более ста раненых, и заверил, что все необходимые меры поддержки будут реализованы. @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351319",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351319",
-      "published_at": "2026-12-10T10:39:11+00:00",
-      "text": "Россия готова проводить гуманитарные операции, подобные миссии в Алешках, заявил Путин. Президент подчеркнул, что Киев уклонился от проведения гуманитарной миссии в Константиновке. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99474",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99474",
-      "published_at": "2026-12-10T10:38:10+00:00",
-      "text": "🇷🇺 ⚡️ — President Vladimir Putin: “We'll rebuild the bridge. The specialists have reported to me. I will not name any timelines. We'll look at whether it would be possible to do it before the beginning of the tourist season. Possibly we will succeed.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201258",
+      "id": "DDGeopolitics/201261",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201258",
-      "published_at": "2026-12-10T10:36:55+00:00",
-      "text": "🇷🇺 Putin stated that he would support extending Nabiullina's term as head of the Central Bank of the Russian Federation. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201261",
+      "published_at": "2026-12-10T11:05:57+00:00",
+      "text": "🇷🇺 💬 🇫🇷 Putin: Whether relations between Russia and France will improve after Macron leaves office depends on the policies pursued by the next president of the republic. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99473",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99473",
-      "published_at": "2026-12-10T10:36:44+00:00",
-      "text": "🇷🇺 ⚡️ — President Vladimir Putin: “The situation in Crimea is not as bad as the situation in Leningrad during World War II.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351318",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351318",
-      "published_at": "2026-12-10T10:36:36+00:00",
-      "text": "❗️ Путин сообщил , что поддержит кандидатуру Набиуллиной на пост главы ЦБ, если возникнет вопрос продления ее полномочий на четвертый срок. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53887",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53887",
-      "published_at": "2026-12-10T10:36:24+00:00",
-      "text": "❗️ Russia did not transport any ammunition, military equipment, or fuel across the Crimean Bridge – Putin. The Kiev regime is striving to destroy the Crimean Bridge, and we knew that we had to ensure land-based communication. Russia will strengthen and expand the territories connecting Crimea with the rest of Russia, Putin stated. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201257",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201257",
-      "published_at": "2026-12-10T10:36:00+00:00",
-      "text": "🇷🇺 👨‍🦲 😁 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410073",
+      "id": "tass_agency/410091",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410073",
-      "published_at": "2026-12-10T10:35:56+00:00",
-      "text": "⚡️ Путин заявил, что поддержал бы продление полномочий Набиуллиной на посту главы ЦБ РФ. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410091",
+      "published_at": "2026-12-10T11:05:53+00:00",
+      "text": "Личные отношения являются важной частью работы с Си Цзиньпином, он надежный товарищ и друг, заявил Владимир Путин.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118192",
+      "id": "donbassr/118197",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118192",
-      "published_at": "2026-12-10T10:35:40+00:00",
-      "text": "Путин извинился перед матерью погибшего бойца СВО, которой отказали в назначении пенсии по потере кормильца \"Любовь Михайловна, простите нас. Это странно, что так происходит, потому что создан Министерством обороны социальный центр, который должен оперативно реагировать на вопросы и проблемы подобного рода — время ожидания 5 минут должно быть. <...> C вашим случаем разберемся как можно быстрее\", — заявил президент. 📌 Подписаться на Радио Sputnik в МАКС",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410072",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410072",
-      "published_at": "2026-12-10T10:34:52+00:00",
-      "text": "Вопрос с дополнительными генераторами и мобильными подстанциями для прифронтовых регионов решается, сказал президент.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/410069"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410071",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410071",
-      "published_at": "2026-12-10T10:34:24+00:00",
-      "text": "▶️ Путин принес извинения матери погибшего военного, рассказавшей на прямой линии об отказе ей в выплатах. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351317",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351317",
-      "published_at": "2026-12-10T10:33:56+00:00",
-      "text": "Путин поручил обеспечить достойные условия жизни в прифронтовых районах. Главное: 🔹 Для стабильного энергоснабжения в прифронтовых районах закуплены модульные котельные и мобильные подстанции, сформирован запас и запчастей. 🔹 Также закуплено свыше 1400 генераторов. 🔹 Проблема электроснабжения в прифронтовых районах связана с ударами противника по гражданской инфраструктуре. 🔹 Президент отметил героизм работников ЖКХ в прифронтовых районах. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/donbassr/118197",
+      "published_at": "2026-12-10T11:04:54+00:00",
+      "text": "❗️ Владимир Путин поручил обеспечить достойные условия жизни в прифронтовых районах. Основные тезисы: ◾️ Для стабильного энергоснабжения в прифронтовых районах закуплены модульные котельные и мобильные подстанции, сформирован запас и запчастей. ◾️ Также закуплено свыше 1400 генераторов. ◾️ Проблема электроснабжения в прифронтовых районах связана с ударами противника по гражданской инфраструктуре. ◾️ Президент отметил героизм работников ЖКХ в прифронтовых районах. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -767,770 +1216,72 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118191",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118191",
-      "published_at": "2026-12-10T10:33:01+00:00",
-      "text": "При освобождении Зеленой Долины в Днепропетровской области ВС РФ взяли под контроль свыше 60 строений, ВСУ потеряли более взвода личного состава, сообщили в Минобороны. Уничтожены две боевые бронированные машины, 10 единиц авто и мототехники, 14 НРК и более 40 тяжелых гексакоптеров. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410070",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410070",
-      "published_at": "2026-12-10T10:32:06+00:00",
-      "text": "▶️ Путин рассчитывает на стабилизацию цен на яйца. Он также отметил, что рост цен на куриное мясо связан с падением поголовья из-за птичьего гриппа. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236430",
+      "id": "boris_rozhin/236441",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236430",
-      "published_at": "2026-12-10T10:31:53+00:00",
-      "text": "Бойцы 11‑й отдельной гвардейской инженерной Кингисеппской бригады с применением НРТК «Курьер» провели инженерную разведку и доставку инженерного имущества в населённых пунктах Резниковка, Клебан‑Бык и Щербиновка. Все поставленные задачи выполнены, грузы доставлены, а обнаруженные взрывоопасные предметы обезврежены. 🟢 Подписаться на канал 🟢 Подписаться в MAX",
+      "url": "https://t.me/boris_rozhin/236441",
+      "published_at": "2026-12-10T11:04:17+00:00",
+      "text": "Экономика РФ стабильна, фундаментальные факторы говорят о ее прочности, заявил Путин. Главное: - За 4 года рост экономики РФ составил 11,4%; - Экономика РФ в этом году покажет рост в районе 1%, \"рост скромный, но в положительной зоне\"; - Безработица может к концу года подрасти с 2,2% до 2,3%, но это все равно исторический минимум; - Реальные зарплаты и располагаемые доходы россиян растут на 5% и 3% соответственно; - У РФ достаточно низкий уровень госдолга — 19%; - Дефицит бюджета находится под контролем, он составляет 2,8% ВВП; - Больше всего средств бюджета выделяется на социальную политику, на 2-м месте — образование и медицина, расходы на оборону только на 3-м; - Золотовалютные резервы РФ остаются стабильными; - Фонд национального благосостояния РФ в этом году вырос на 1 трлн рублей; - Жилья в России в этом году будет построено меньше, чем в прошлом, но больше ожидаемого — около 100 млн кв. м; - ЦБ РФ работает профессионально, \"никто никогда не работает без ошибок\", но все делалось корректно; - От действий ЦБ по борьбе с инфляцией есть результат; - Экономика РФ \"чувствует себя увереннее, чем многие крупные экономики мира\". ТАСС (с)",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118190",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118190",
-      "published_at": "2026-12-10T10:30:12+00:00",
-      "text": "❗️ Центр Минобороны РФ по поиску пропавших без вести работает эффективно, в этом году найдено более 64% , сказал Путин. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "tass_agency/410090",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410090",
+      "published_at": "2026-12-10T11:04:00+00:00",
+      "text": "Путин заявил, что европейскую культуру невозможно представить без русских писателей Льва Толстого и Федора Достоевского и композитора Петра Чайковского. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/410068"
-      ],
+      "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53885",
+      "id": "tass_agency/410089",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410089",
+      "published_at": "2026-12-10T11:01:00+00:00",
+      "text": "▶️ Путин в ответ на предложение пригласить на работу в правительство РФ Меланию Трамп с иронией ответил, что надо будет спросить и ее, и Дональда Трампа. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351324",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351324",
+      "published_at": "2026-12-10T11:00:37+00:00",
+      "text": "Товарооборот России и Китая в этом году составит 290 миллиардов долларов, сообщил Путин. Президент также назвал свои отношения с Си Цзиньпином дружескими и доверительными: он надежный товарищ и хороший друг. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53891",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53885",
-      "published_at": "2026-12-10T10:30:04+00:00",
-      "text": "❗️ Ukraine's territorial integrity could have been preserved after the Minsk agreements, but Kiev itself refused to abide by them – Putin. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103232",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103232",
-      "published_at": "2026-12-10T10:29:16+00:00",
-      "text": "Рубрика «Будни солдата». Разбавим ленту фронтовыми котиками! — Фронтовики, можете присылать нам фотографии/видео вашего быта: @media_front_bot , и мы их опубликуем (и отредактируем). Два майора ✨ Два майора в МАХ",
+      "url": "https://t.me/AussieCossack/53891",
+      "published_at": "2026-12-10T11:00:15+00:00",
+      "text": "❗️ Putin stated that there is no ban on women participating in the special military operation, but there is also no need to draft women. Soon, everyone in Ukraine will be called up for service, but Russia doesn't have that necessity – Putin, answering a question about women serving in the military. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99472",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99472",
-      "published_at": "2026-12-10T10:28:34+00:00",
-      "text": "🇷🇺 ⚡️ — President Vladimir Putin: “Even the railroad was not used to transport fuel by the bridge, nor military equipment. Nothing was transported by the bridge.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53884",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53884",
-      "published_at": "2026-12-10T10:27:55+00:00",
-      "text": "❗️ Putin compares Russia’s tactical nuclear arsenal to the bombs dropped on Japan in 1945. The Russian President stated that some Russian tactical nuclear weapons have a yield many times greater than the US atomic bombs dropped on Hiroshima and Nagasaki. According to Putin, certain Russian nuclear weapons are reportedly up to 40 times more powerful than those used by the United States in 1945. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410067",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410067",
-      "published_at": "2026-12-10T10:27:41+00:00",
-      "text": "Социальные вопросы семей бойцов СВО должны решаться Минобороны РФ эффективно и быстро , подчеркнул Путин.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/410066"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31035",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31035",
-      "published_at": "2026-12-10T10:27:37+00:00",
-      "text": "The President spoke about threats to annex the Kaliningrad Region According to Vladimir Putin, Russia will boost its forces in order to protect the region.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351316",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351316",
-      "published_at": "2026-12-10T10:27:22+00:00",
-      "text": "\"Любовь Михайловна, простите нас\" Путин попросил прощения у матери погибшего на СВО бойца из Красноярского края за задержку назначения выплат. Президент подчеркнул, что такие вопросы Минобороны должно решать быстро и эффективно, и пообещал в кратчайшие сроки разобраться с проблемой. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201256",
+      "id": "DDGeopolitics/201260",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201256",
-      "published_at": "2026-12-10T10:26:34+00:00",
-      "text": "🇷🇺 Putin apologized to a woman who complained about difficulties in obtaining benefits for participants in the special military operation. He stated that the social center established under the Ministry of Defense of the Russian Federation should promptly resolve such issues, and the waiting time for a response should not exceed five minutes. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99471",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99471",
-      "published_at": "2026-12-10T10:26:23+00:00",
-      "text": "🇷🇺 ⚡️ — President Vladimir Putin on Crimea: “As for tourism in Crimea, the situation is indeed complicated, but it won't reach a critical point.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99470",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99470",
-      "published_at": "2026-12-10T10:23:31+00:00",
-      "text": "🇷🇺 🇺🇸 🇯🇵 ⚡️ — President Vladimir Putin: “In 1945, the Americans dropped two nuclear bombs on Hiroshima and Nagasaki. They stood at about 20 kilotons. Russian tactical nuclear weapons, if we take their yield, and I would like to spell it out for everyone, their yield exceeds many times over the nuclear weapons dropped by the Americans. Some types of our weapons are more powerful by 40 times.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410057",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410057",
-      "published_at": "2026-12-10T10:23:14+00:00",
-      "text": "Мировые СМИ ведут трансляцию \"Итогов года\". ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351315",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351315",
-      "published_at": "2026-12-10T10:22:59+00:00",
-      "text": "Путину предложили перенести столицу в Омск. Президент ответил , что идея неплохая. В Омске очень хороший климат, и там солнечно, почти как в Сочи. \"Это не шутка, не ирония\", - отметил Путин. UPD: Позже глава государства отметил, что Омск – новогодняя столица. Давайте пока этим ограничимся, потому что все-таки столица России, она первопрестольная Москва Путин также предложил компаниям с госучастием переехать в Омск. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201255",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201255",
-      "published_at": "2026-12-10T10:22:51+00:00",
-      "text": "🇷🇺 😁 Putin, in response to a proposal to move the capital to Omsk: \"The idea is actually quite good.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410056",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410056",
-      "published_at": "2026-12-10T10:21:01+00:00",
-      "text": "Исследования показали, что генетическая основа русского, украинского и белорусского народов — общая, \"генетически мы один народ\", заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99469",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99469",
-      "published_at": "2026-12-10T10:20:01+00:00",
-      "text": "🇷🇺 🇺🇸 🇬🇧 ⚡️ — President Vladimir Putin: “The United States can run the British nuclear forces directly.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/intelslava/99468"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410055",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410055",
-      "published_at": "2026-12-10T10:19:59+00:00",
-      "text": "Путин за первый час программы \"Итоги года\" в Гостином Дворе ответил на 11 вопросов. К главе государства обращались журналисты из зала, ведущие, а также участники прямой линии, вышедшие на связь дистанционно. Первый вопрос со стороны СМИ прозвучал от корреспондента ТАСС и касался стенограммы разговоры лидеров Британии и Франции. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118189",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118189",
-      "published_at": "2026-12-10T10:19:40+00:00",
-      "text": "Расходы бюджета России на оборону находятся только на третьем месте, несмотря на проведение СВО, это говорит о стабильности экономики , подчеркнул Владимир Путин. Самые большие средства выделяются на соцподдержку, отметил президент. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/rian_ru/351313"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99467",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99467",
-      "published_at": "2026-12-10T10:18:56+00:00",
-      "text": "🇷🇺 🇫🇷 🇺🇸 ⚡️ — President Vladimir Putin: “Only dabblers can say that a French nuclear shield can replace the American one. They may have a shield, but it hardly has a lot of nuclear weapons behind it. So they're incapable of replacing the United States.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201253",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201253",
-      "published_at": "2026-12-10T10:17:55+00:00",
-      "text": "🇷🇺 😁 Direct Line with Putin receives all kinds of questions - the first letters of each line form \"Zelensky is gay\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410054",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410054",
-      "published_at": "2026-12-10T10:17:43+00:00",
-      "text": "🗣 Экономика РФ стабильна, фундаментальные факторы говорят о ее прочности, заявил Путин. Главное: ▪️ За 4 года рост экономики РФ составил 11,4%; ▪️ Экономика РФ в этом году покажет рост в районе 1%, \"рост скромный, но в положительной зоне\"; ▪️ Безработица может к концу года подрасти с 2,2% до 2,3%, но это все равно исторический минимум; ▪️ Реальные зарплаты и располагаемые доходы россиян растут на 5% и 3% соответственно; ▪️ У РФ достаточно низкий уровень госдолга — 19%; ▪️ Дефицит бюджета находится под контролем, он составляет 2,8% ВВП; ▪️ Больше всего средств бюджета выделяется на социальную политику, на 2-м месте — образование и медицина, расходы на оборону только на 3-м; ▪️ Золотовалютные резервы РФ остаются стабильными; ▪️ Фонд национального благосостояния РФ в этом году вырос на 1 трлн рублей; ▪️ Жилья в России в этом году будет построено меньше, чем в прошлом, но больше ожидаемого — около 100 млн кв. м; ▪️ ЦБ РФ работает профессионально, \"никто никогда не работает без ошибок\", но все делалось корректно; ▪️ От действий ЦБ по борьбе с инфляцией есть результат; ▪️ Экономика РФ \"чувствует себя увереннее, чем многие крупные экономики мира\". Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351314",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351314",
-      "published_at": "2026-12-10T10:17:19+00:00",
-      "text": "\"На этом празднике жизни люди не должны себя прочувствовать чужими\" Власти должны обратить особое внимание на граждан, у которых не выросли доходы, заявил Путин. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410053",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410053",
-      "published_at": "2026-12-10T10:16:35+00:00",
-      "text": "Путин анонсировал дополнительную индексацию соцвыплат в 2027 году в связи с подросшей инфляцией.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20070",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20070",
-      "published_at": "2026-12-10T10:16:28+00:00",
-      "text": "JUST IN: 🇷🇺 🇬🇧 Russian President Putin says former UK Prime Minister Boris Johnson blocked a peace deal with Ukraine in 2022. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99466",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99466",
-      "published_at": "2026-12-10T10:16:16+00:00",
-      "text": "🇷🇺 🇪🇺 ⚡️ — President Vladimir Putin: “European culture is indeed great, and Russian culture is part of European culture.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99465",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99465",
-      "published_at": "2026-12-10T10:16:07+00:00",
-      "text": "🇷🇺 🇺🇸 ⚡️ — President Vladimir Putin: “Russia has around 650 launchers for nuclear missiles, while the U.S. has 800. That is parity.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410052",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410052",
-      "published_at": "2026-12-10T10:15:58+00:00",
-      "text": "❗️ Власти должны обращать внимание на тех, у кого зарплаты не выросли и даже упали, \"никто не должен чувствовать себя чужим на празднике жизни\" , отметил Владимир Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201252",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201252",
-      "published_at": "2026-12-10T10:15:20+00:00",
-      "text": "🇺🇦 💥 Meanwhile, strikes are ongoing in Kiev 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201251",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201251",
-      "published_at": "2026-12-10T10:14:12+00:00",
-      "text": "🇷🇺 Russia's National Welfare Fund has grown by 1 trillion rubles this year – Putin. Russia's budget deficit is under control, standing at 2.8% of GDP 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410051",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410051",
-      "published_at": "2026-12-10T10:13:35+00:00",
-      "text": "От действий ЦБ по борьбе с инфляцией есть результат, отметил Владимир Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410050",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410050",
-      "published_at": "2026-12-10T10:13:19+00:00",
-      "text": "❗️ Путин назвал корректными решения, принимаемые ЦБ по ключевой ставке.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410049",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410049",
-      "published_at": "2026-12-10T10:13:08+00:00",
-      "text": "▶️ ЦБ РФ работает профессионально, \"никто никогда не работает без ошибок\", но все делалось корректно, отметил российский лидер. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201250",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201250",
-      "published_at": "2026-12-10T10:13:08+00:00",
-      "text": "🇷🇺 Putin stated that he tries not to interfere with the Central Bank's interest rate policy and to protect the Central Bank from external interference. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410048",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410048",
-      "published_at": "2026-12-10T10:12:32+00:00",
-      "text": "Путин заявил, что старается не вмешиваться в ставку Центробанка и оградить ЦБ от вмешательства извне. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410047",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410047",
-      "published_at": "2026-12-10T10:12:02+00:00",
-      "text": "❗️ Больше всего средств бюджета выделяется на социальную политику, на 2-м месте — образование и медицина, расходы на оборону только на 3-м, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410046",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410046",
-      "published_at": "2026-12-10T10:11:08+00:00",
-      "text": "❗️ Фонд национального благосостояния РФ в этом году вырос на 1 трлн рублей, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36320",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36320",
-      "published_at": "2026-12-10T10:10:10+00:00",
-      "text": "📝 «What's the point of us attacking?» 📝 What Putin said about security in Europe Europe has spent the second year waiting for a \"Russian attack\" and buying weapons. Putin responded to this briefly: there's no reason to attack, but we're ready to sign security guarantees for everyone. 🔻 Key points ▪️ Guarantees for all. When asked about mutual guarantees and conditions for ceasefire, Putin stated that security guarantees should be provided to Ukraine, Russia, and Europe. \"Security guarantees should certainly be provided to Ukraine and Europe as well, if Europe truly and genuinely fears an attack from Russia, which we do not plan and have never planned <...> We are ready to sign the appropriate documents on our part,\" he said. ▪️ Russia has no intention of attacking Europe. \"What's the point of us attacking Europe? What interests do we have there? Besides genuine cooperation, we have no others,\" the president said. He called European politicians' fears unfounded. ▪️ Russia's security rests on three pillars: a stable economy, growing military power, and societal unity. ▪️ A warning also sounded: \"A potential adversary should know that after the guarantees we are ready to sign, provoking Russia is not advisable.\" ▪️ Russia's combined nuclear arsenal, according to Putin, exceeds NATO's potential many times over. ▪️ The president separately commented on European elites' attitude. According to him, they treat Russians, as well as Africans and Asians, as second-class people, although Russian culture is an integral part of the broader European heritage. 📌 Russian leadership offers Europe a deal: if you truly fear us, let's enshrine guarantees on paper. This shifts responsibility onto Europeans. A refusal to sign would mean that the \"Russian threat\" serves them as a pretext for militarization and continuing the war, not as a genuine concern. It's also a hint at how Moscow envisions Europe's future security architecture. The approach of \"guarantees for all\" echoes the long-standing demand to review NATO's force posture along Russia's borders. Watch the main episodes from the direct line on our VK #EU #NATO #Russia ✉️ MAX 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410045",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410045",
-      "published_at": "2026-12-10T10:10:08+00:00",
-      "text": "Дефицит бюджета РФ находится под контролем, он составляет 2,8% ВВП, подчеркнул президент.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410044",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410044",
-      "published_at": "2026-12-10T10:09:18+00:00",
-      "text": "У РФ достаточно низкий уровень госдолга — 19% ВВП, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410043",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410043",
-      "published_at": "2026-12-10T10:09:00+00:00",
-      "text": "❗️ Реальные зарплаты и располагаемые доходы россиян растут на 5% и 3% соответственно, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99464",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99464",
-      "published_at": "2026-12-10T10:08:48+00:00",
-      "text": "🇷🇺 ⚡️ — President Vladimir Putin: “Any nuclear weapon poses an enormous danger to humanity.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410042",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410042",
-      "published_at": "2026-12-10T10:08:24+00:00",
-      "text": "Безработица в РФ может к концу года подрасти с 2,2% до 2,3%, но это все равно исторический минимум, указал Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410041",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410041",
-      "published_at": "2026-12-10T10:08:11+00:00",
-      "text": "Экономика РФ в этом году покажет рост в районе 1%, \"рост скромный, но в положительной зоне\", заявил Путин. Президент отметил, что экономика РФ \"чувствует себя увереннее, чем многие крупные экономики мира\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31034",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31034",
-      "published_at": "2026-12-10T10:08:05+00:00",
-      "text": "A resilient economy, the growing strength of the Armed Forces, and a united, cohesive society are the three pillars that will underpin Russia's security guarantees, the President said",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410040",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410040",
-      "published_at": "2026-12-10T10:07:39+00:00",
-      "text": "❗️ За 4 года рост экономики РФ составил 11,4%, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99463",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99463",
-      "published_at": "2026-12-10T10:07:37+00:00",
-      "text": "🇷🇺 ⚡️ — President Vladimir Putin: “The West aspires to be first-class while regarding the rest of the world, including Asians and us, as second-class citizens.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201249",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201249",
-      "published_at": "2026-12-10T10:07:32+00:00",
-      "text": "🇷🇺 The Russian economy is expected to grow by approximately 1% this year, which is a modest growth, but still a positive trend, Putin stated. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351312",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351312",
-      "published_at": "2026-12-10T10:06:50+00:00",
-      "text": "Российская экономика в этом году вырастет примерно на 1%, это скромный рост, но все же положительная динамика, заявил Путин. Другие тезисы по теме: 🔹 Экономика России чувствуется себя увереннее, чем многие экономики мира. 🔹 За последние четыре года рост экономики России составил 11,4%, это один из лучших показателей среди крупных экономик мира. 🔹 Безработица в России находится на историческом минимуме в 2,2%. 🔹 Россия обладает низким уровнем госдолга, ее золотовалютные резервы стабильны. 🔹 Допустил, что инфляция в России к концу года составит 7,7%. 🔹 Реальные зарплаты россиян растут, рост составил примерно 5%. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31033",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31033",
-      "published_at": "2026-12-10T10:05:29+00:00",
-      "text": "The Results of the Year with Vladimir Putin programme is now live The first question was about what the President makes of the situation on the frontlines.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351311",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351311",
-      "published_at": "2026-12-10T10:05:29+00:00",
-      "text": "Правительство до конца года должно упростить получение льгот сельхозпроизводителями, убрав требование по выручке, заявил Путин. Он также сообщил, что льготные кредиты и лизинг для сельхозпроизводителей пролонгируют. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410039",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410039",
-      "published_at": "2026-12-10T10:05:24+00:00",
-      "text": "Путин рассказал, сколько раз в этом году звучал гимн России на международных соревнованиях в честь россиян-победителей. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410038",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410038",
-      "published_at": "2026-12-10T10:03:24+00:00",
-      "text": "Путин назвал хорошим урожай в этом году, 140 млн тонн зерна. Экспортный потенциал РФ по зерну в этому году 40-45 млн тонн, отметил российский лидер.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/410037"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78725",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78725",
-      "published_at": "2026-12-10T10:02:46+00:00",
-      "text": "⚡️ Путин: — Группировка ВСУ в оставшейся под их контролем части ДНР составляет 75-80 тыс. человек; — После освобождения Донбасса РФ будет смотреть, что делать дальше и какие договоренности могут возникнуть; — Полное освобождение ДНР неизбежно; — Генетическая основа русского, украинского и белорусского народов – общая, генетически мы один народ. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201248",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201248",
-      "published_at": "2026-12-10T10:02:37+00:00",
-      "text": "🇷🇺 💬 \"We need to either move the competitions to countries that respect the law, or allow our athletes to participate in them\" - Putin 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38925",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38925",
-      "published_at": "2026-12-10T10:01:51+00:00",
-      "text": "Полное освобождение ДНР неизбежно – Путин Территориальная целостность Украины могла быть сохранена после Минских соглашений, но Киев сам от них отказался. Кроме того, в 2022 году занимавший пост премьер-министра Великобритании Борис Джонсон убедил украинские власти продолжить боевые действия вместо достижения мирных договорённостей. «Я еще раз полагаю, что освобождение целиком ДНР неизбежно. Вопрос, конечно, в сроках, но, а что делать дальше, мы будем решать, исходя из целого ряда соображений», — отметил президент России. Он подчеркнул, что Россия уверенно идет к реализации всех планов на этом направлении. Жители Донбасса воспользовались правом на самоопределение в полном соответствии с международным правом. @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99462",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99462",
-      "published_at": "2026-12-10T10:01:05+00:00",
-      "text": "🇷🇺 ⚡️ — President Vladimir Putin: “Russia will deploy weapons in Kaliningrad that will prevent anyone from even contemplating the annexation of the region.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410036",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410036",
-      "published_at": "2026-12-10T10:00:39+00:00",
-      "text": "❗️ Путин поздравил пловцов России с убедительными результатами на ЧМ, намерен с ними встретиться.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31032",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31032",
-      "published_at": "2026-12-10T10:00:31+00:00",
-      "text": "💥 Turning off the lights In the rear areas of Ukraine, the Geran teams hit: ▫️ three 110kV distribution stations, ▫️ production facilities of two CHP plants Switch to français ➡️",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410035",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410035",
-      "published_at": "2026-12-10T10:00:06+00:00",
-      "text": "❗️ Отказ отдельных стран в визах спортсменам РФ нарушает принципы Олимпийской хартии и права человека, заявил Путин. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/DDGeopolitics/201260",
+      "published_at": "2026-12-10T11:00:14+00:00",
+      "text": "🇷🇺 🇨🇳 Relations between Russia and China are one of the leading areas of the country's foreign policy activities – Putin. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
