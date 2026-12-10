@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-10T21",
-  "generated_at_utc": "2026-12-10T22:10:48.438745+00:00",
-  "window_start_utc": "2026-12-10T21:00:00+00:00",
-  "window_end_utc": "2026-12-10T22:00:00+00:00",
+  "hour_id": "2026-12-10T22",
+  "generated_at_utc": "2026-12-10T23:04:48.159347+00:00",
+  "window_start_utc": "2026-12-10T22:00:00+00:00",
+  "window_end_utc": "2026-12-10T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 11
     },
     {
       "handle": "intelslava",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -108,46 +108,162 @@
     "raw_posts": 23,
     "relevant_posts": 8,
     "editorial_pool_posts": 23,
-    "retained_without_keyword_match": 13,
+    "retained_without_keyword_match": 14,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 21,
-    "candidate_posts": 21
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "bricsnews/20085",
+      "id": "tass_agency/410268",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410268",
+      "published_at": "2026-12-10T22:57:56+00:00",
+      "text": "Послы ЕС пока не могут согласовать 22-й пакет санкций против России. Для вступления санкций в силу необходимо единогласное решение, сообщает Reuters. Самой противоречивой мерой, которую Еврокомиссия пытается включить в этот пакет, является проект запрета…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201409",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201409",
+      "published_at": "2026-12-10T22:57:00+00:00",
+      "text": "🇺🇦 Zelensky continues his \"better do a ton of interviews about how mean Trump was before the Democrats take over\" press tour. \"We don't get enough support from the United States, and sometimes minimum support. I'm not sure that everybody in the United States…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99517",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99517",
+      "published_at": "2026-12-10T22:55:22+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — The aftermath of a drone strike in Odesa, just a few minutes ago. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201408",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201408",
+      "published_at": "2026-12-10T22:55:16+00:00",
+      "text": "🇺🇦 Zelensky continues his \"better do a ton of interviews about how mean Trump was before the Democrats take over\" press tour. \"We don't get enough support from the United States, and sometimes minimum support. I'm not sure that everybody in the United States, I mean the leader and his people around him, estimate the risks, that they allow Putin to do what he wants.\" He also complained about \"limits\" on intelligence and Patriot missiles, and said \"some of our partners can't understand what's going on.\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201407",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201407",
+      "published_at": "2026-12-10T22:50:33+00:00",
+      "text": "🇬🇧 You gotta love the \"I'm a great critic of US foreign policy, NATO and endless wars... except when it comes to Russia. Then I sound exactly like the State Department\" crowd. Zeteo founder Mehdi Hasan sat down with University of Chicago professor John Mearsheimer and told him to his face that he's a \"great critic of US foreign policy\" and \"not soft on the United States.\" He then spent the whole interview blaming Putin for the war and pushing the line that Washington could have found \"another way.\" Everyone's a f***ing op. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410267",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410267",
+      "published_at": "2026-12-10T22:40:56+00:00",
+      "text": "Бюджет России за 10 лет получил больше 40 трлн руб. дополнительных доходов от участия страны в сделке ОПЕК+. Об этом в колонке для ТАСС к 10-летию ОПЕК+ написал вице-премьер РФ Александр Новак.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201406",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201406",
+      "published_at": "2026-12-10T22:40:34+00:00",
+      "text": "🇮🇱 Israel's war criminals are crashing out Itamar Ben-Gvir, now Israel's former National Security Minister, didn't take Netanyahu's fall well. His first reaction was \"A government without a Jewish majority. Shame!\" He followed it with a line from Israel's national anthem: \"But our hope is not yet lost, the Jewish soul still yearns.\" He then posted a long love letter to Netanyahu, thanking him \"and his heroic wife Sara\" from \"the bottom of my heart.\" He called the new government \"evil and dangerous,\" and wrote that Netanyahu will \"with God's help\" lead again. He also promised to go \"to cities and villages, streets and homes\" and do \"everything to bring down this evil government.\" In the photo he attached to his thank-you note, Ben-Gvir is wearing his noose pin, the symbol of his campaign to execute Palestinian prisoners. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410266",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410266",
+      "published_at": "2026-12-10T22:28:56+00:00",
+      "text": "❗️ ВС РФ взяли под контроль Зеленую Долину в Днепропетровской области, сообщили в Минобороны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201405",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201405",
+      "published_at": "2026-12-10T22:28:17+00:00",
+      "text": "🇮🇷 🇮🇱 Mohsen Rezaee, secretary of Iran's Supreme National Security Council, on Netanyahu's fall: \"The Butcher of Gaza, who dreamed of defeating Iran and changing the face of the region, has been defeated and pushed aside, just like his backers in Washington. This is what happens to policies built on illusion and crime. Defeat against Iran is the end of his and the Zionist regime's expansionist dreams, and the beginning of their accountability for their crimes.\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20088",
       "channel": "bricsnews",
       "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20085",
-      "published_at": "2026-12-10T21:56:20+00:00",
-      "text": "JUST IN: 🇮🇱 Israel's new Prime Minister Gadi Eisenkot pledges to prevent Iran from acquiring a nuclear weapon. @BRICSNews",
+      "url": "https://t.me/bricsnews/20088",
+      "published_at": "2026-12-10T22:22:39+00:00",
+      "text": "JUST IN: 🇺🇸 🇮🇱 President Trump calls Israel's new Prime Minister Gadi Eisenkot to congratulate him. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201396",
+      "id": "DDGeopolitics/201404",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201396",
-      "published_at": "2026-12-10T21:54:20+00:00",
-      "text": "🇷🇺 ✈️ 🇺🇦 Ukrainian channels report that two more Tu-22M3 bombers have taken off from Olenya airfield. They could reach their launch points within 40 to 60 minutes. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201404",
+      "published_at": "2026-12-10T22:22:03+00:00",
+      "text": "🇺🇸 A senior Google engineer has quit, saying the company broke its promise not to develop AI for autonomous weapons. Jeff Klingner worked at Google for 14 years, mostly on Google Translate. In his resignation letter, he says Google dropped the ban on weapons from its AI principles in 2025 and then signed a contract this year to provide AI to the Pentagon for \"any lawful government purpose,\" with no limit on use in lethal autonomous weapons. He also says he's alarmed by the \"reckless pace of AI development\" at Google and the other big AI labs, especially the race toward AI systems that can improve themselves. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201395",
+      "id": "DDGeopolitics/201403",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201395",
-      "published_at": "2026-12-10T21:52:14+00:00",
-      "text": "🇺🇦 Explosions in Kiev 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201403",
+      "published_at": "2026-12-10T22:20:05+00:00",
+      "text": "🇷🇺 💥 🇺🇦 More explosions have been reported in Kiev. According to Kiev channels, the Southern Bridge has been temporarily closed to traffic in both directions. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [
-        "https://t.me/DDGeopolitics/201394"
+        "https://t.me/DDGeopolitics/201399"
       ],
       "event_signals": [
         "kyiv"
@@ -155,12 +271,24 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78755",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78755",
-      "published_at": "2026-12-10T21:51:50+00:00",
-      "text": "До 6-ти КР Х-22 ударили по электроподстанции \"Киевская-750\" в н.п. Наливайковка Киевской области. Подпишись в MAX @voenkorKotenok",
+      "id": "tass_agency/410265",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410265",
+      "published_at": "2026-12-10T22:17:21+00:00",
+      "text": "⚖️ Суд приговорил к 10 годам колонии бывшего первого замглавы Минобороны Руслана Цаликова, передает корреспондент ТАСС из зала суда. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103275",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103275",
+      "published_at": "2026-12-10T22:16:40+00:00",
+      "text": "По Киеву работают \"стратеги\" Ту-22. Атакован Южный мост, движение по нему перекрыто в обоих направлениях. Кроме того, ударили по электроподстанции \"Киевская-750\" ❗️ в н.п. Наливайковка Киевской области. Два майора",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -170,36 +298,50 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20084",
+      "id": "DDGeopolitics/201402",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201402",
+      "published_at": "2026-12-10T22:13:54+00:00",
+      "text": "🇺🇦 🇮🇱 The powerful curse of Zelensky's hand claims another victim. Turns out it doesn't spare fellow Jews either. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20087",
       "channel": "bricsnews",
       "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20084",
-      "published_at": "2026-12-10T21:49:15+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇳 American influencer IShowSpeed amazed by a Chinese humanoid robot capable of replicating his exact movements. @BRICSNews",
+      "url": "https://t.me/bricsnews/20087",
+      "published_at": "2026-12-10T22:13:31+00:00",
+      "text": "JUST IN: 🇮🇱 Israeli Arab party says \"we have fulfilled our promise to work towards toppling Netanyahu's government.\" @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410263",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410263",
-      "published_at": "2026-12-10T21:48:57+00:00",
-      "text": "Россия желает восстановления полноформатных отношений с Францией, заявил Путин. РФ надеется, что антироссийская риторика во Франции уступит место желанию сотрудничать, подчеркнул президент. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "DDGeopolitics/201400",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201400",
+      "published_at": "2026-12-10T22:10:09+00:00",
+      "text": "🏁 ⚔️ 🇷🇺 NATO reconnaissance aircraft are over the Black Sea right now A US Navy Boeing P-8A Poseidon that took off from Varna in Bulgaria is circling over the western Black Sea. A NATO RQ-4D Phoenix drone, operated by the Italian Air Force under the callsign MAGMA10, is flying over the central Black Sea at 58,200 ft. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "drone"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78754",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78754",
-      "published_at": "2026-12-10T21:46:27+00:00",
-      "text": "По предварительным оценкам, два «Циркона» посетили принимающую сторону в районе Южного моста Киева. Подпишись в MAX @voenkorKotenok",
+      "id": "rian_ru/351382",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351382",
+      "published_at": "2026-12-10T22:08:06+00:00",
+      "text": "Взрывы гремят в Киеве, Киевской области и Виннице. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -208,56 +350,39 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410262",
+      "id": "intelslava/99516",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99516",
+      "published_at": "2026-12-10T22:07:01+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Zircon missiles targeted the Southern Bridge in Kyiv, while Kh-32 missiles struck the 750 kV Kyivska substation. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410264",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410262",
-      "published_at": "2026-12-10T21:46:02+00:00",
-      "text": "Переговоры по избранию нового генсека ООН продолжаются, пока они не привели к консенсусу, заявил замглавы МИД РФ Алимов. По его словам, Россия рассчитывает, что пост генсека с 1 января 2027 года займет новый человек. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410264",
+      "published_at": "2026-12-10T22:02:56+00:00",
+      "text": "\"Необходимо двигаться дальше\" . Фон дер Ляйен в интервью Politico подтвердила, что не будет претендовать на пост председателя Еврокомиссии на третий срок. Второй срок полномочий фон дер Ляйен истекает в 2029 году.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201393",
+      "id": "DDGeopolitics/201397",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201393",
-      "published_at": "2026-12-10T21:44:12+00:00",
-      "text": "🇺🇦 Kh-22 missiles launched by Russian Tu-22M3 strategic bombers are flying towards Kiev. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78753",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78753",
-      "published_at": "2026-12-10T21:42:11+00:00",
-      "text": "На подлёте к Киеву — Х-22, запущенные ракетоносцами-стратегами Ту-22М3. Противник проявляет осведомленность, как и в случае прилетов по мостам в районе Днепропетровска, где число взрывов уже перевалило за десяток. Там применялись корейские ракеты. Спасибо товарищу Ким Чен Ыну. Есть за что. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351381",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351381",
-      "published_at": "2026-12-10T21:41:03+00:00",
-      "text": "Десятилетняя девочка и мужчина ранены при ударе дрона ВСУ по 16-этажному дому в Брянске, сообщил губернатор. Несколько десятков квартир повреждены. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/DDGeopolitics/201397",
+      "published_at": "2026-12-10T22:01:22+00:00",
+      "text": "🇷🇺 ⚔️ 🇺🇦 In Bryansk, an AFU drone hit a 16-storey apartment building in the city center. According to the region's governor, five people have been injured, including a 10-year-old girl. Around 70 apartments were damaged, and firefighters are putting out a blaze in one of them. Ukrainian channels claim that around 500 drones are attacking Russian regions, including Russia's new regions. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -267,135 +392,15 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410261",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410261",
-      "published_at": "2026-12-10T21:39:40+00:00",
-      "text": "❗️ 10-летняя девочка и мужчина ранены при атаке ВСУ на 16-этажный дом в центре Брянска, сообщил губернатор. Предварительно, также повреждены несколько квартир. В одной из них пожарные ликвидируют возгорание. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99515",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99515",
-      "published_at": "2026-12-10T21:37:59+00:00",
-      "text": "🇮🇷 ❌ 🇮🇱 — Starting January 1, 2027, Iran will prohibit vessels sailing to or from Israeli ports from crossing the Strait of Hormuz for a period of 24 months. The ban on vessels with links to Israel will also remain in force. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20083",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20083",
-      "published_at": "2026-12-10T21:34:47+00:00",
-      "text": "JUST IN: 🇺🇦 Ukrainian President Zelensky lights Hanukkah candles alongside rabbis. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410260",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410260",
-      "published_at": "2026-12-10T21:34:38+00:00",
-      "text": "Германская рукопись, известная как \"Книга чудес\" (Augsburger Wunderzeichenbuch), ушла с молотка в Лондоне за 3,57 млн фунтов стерлингов ( $4,61 млн ). Об этом свидетельствуют данные торгов, проведенных аукционным домом Christie’s.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201392",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201392",
-      "published_at": "2026-12-10T21:24:31+00:00",
-      "text": "🇺🇸 ⚔️ 🇮🇷 Air defense units of the Iranian Army in the country's southeast have brought down an American MQM-170 drone using a new electronic warfare system, Tasnim reports. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410259",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410259",
-      "published_at": "2026-12-10T21:17:56+00:00",
-      "text": "События этого года показали, что рынок нефти может быстро уходить в дефицит, но скоординированные действия стран позволяют ограничивать продолжительность дисбаланса. Об этом в колонке для ТАСС к 10-летию ОПЕК+ написал вице-премьер РФ Александр Новак. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201391",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201391",
-      "published_at": "2026-12-10T21:05:54+00:00",
-      "text": "🇪🇺 🇮🇱 EU Foreign Policy Embarrassment Kaka Khallas: \"Israel is a vibrant democracy and a long-standing partner of the EU.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/DDGeopolitics/201390"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53914",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53914",
-      "published_at": "2026-12-10T21:03:51+00:00",
-      "text": "❗️ U.S. Cyber ​​Command and the FBI has been hacked, according to Reuters. Over 100,000 records have been stolen, including information on high-ranking White House and Congressional officials, federal judges, and relatives of FBI agents. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99514",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99514",
-      "published_at": "2026-12-10T21:03:47+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — In Odessa, a residential building was also hit. Ballistic missiles are heading toward Kiev right now. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile",
-        "odesa"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236497",
+      "id": "boris_rozhin/236498",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236497",
-      "published_at": "2026-12-10T21:01:01+00:00",
-      "text": "Мониторинг состояния мостов через Днепр Для осознания масштаба задачи: ▪️ более 20 действующих¹ объектов ▪️ свыше 80 автомобильных полос² ▪️ не менее 13 ЖД-путей ³ ¹ Незначительные быстро устранимые повреждения в статусах не учитываются. ² Без учета трамвайных путей. Можно учитывать как резервные полосы (+4) ³ Без учета путей метрополитена. Опубликованы обзорные видео на каждый объект. Текущий статус: Вынося за скобки 3 выбитых в 2022-м году объекта (метки 24, 25, 26) в Херсонской области ( 6 автомобильных + 2 ЖД-пути ), текущая ударная кампания 2026-го года привела к выбиванию 2-х автомобильных полос на объекте в Черкассах (метка 11). Страница мониторинга: https://lostarmour.info/page/dnepr-bridges @lost_armour",
+      "url": "https://t.me/boris_rozhin/236498",
+      "published_at": "2026-12-10T22:00:46+00:00",
+      "text": "Актуализация на Купянском участке. Врезки: @z_arhiv",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
