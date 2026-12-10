@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-10T04",
-  "generated_at_utc": "2026-12-10T05:06:37.243460+00:00",
-  "window_start_utc": "2026-12-10T04:00:00+00:00",
-  "window_end_utc": "2026-12-10T05:00:00+00:00",
+  "hour_id": "2026-12-10T05",
+  "generated_at_utc": "2026-12-10T06:06:05.044928+00:00",
+  "window_start_utc": "2026-12-10T05:00:00+00:00",
+  "window_end_utc": "2026-12-10T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,31 +45,31 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 11
+      "raw_count": 9
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -99,253 +99,68 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 21,
-    "relevant_posts": 4,
-    "editorial_pool_posts": 21,
-    "retained_without_keyword_match": 17,
+    "raw_posts": 24,
+    "relevant_posts": 10,
+    "editorial_pool_posts": 24,
+    "retained_without_keyword_match": 13,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 21,
-    "candidate_posts": 21
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "tass_agency/409910",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409910",
-      "published_at": "2026-12-10T04:59:04+00:00",
-      "text": "Главные новости к этому часу: ▪️ Сенат США не принял документ о временном финансировании правительства. ▪️ Австрийцам засчитали проигрыш за отказ играть с Россией на ЧМ по следж-хоккею. ▪️ В промзоне Невинномысска упали обломки БПЛА. ▪️ В США подтвердили визит главы ФБР в Россию. ▪️ В Бурятии приняли закон о запрете продажи вейпов. ▪️ В Японии не стали комментировать сообщения о планах разрешить ввоз ЯО. ▪️ Эфиопия готова отменить визы для россиян на взаимной основе. ▪️ Мошенники начали обманывать россиян, предлагая услуги новогодних аниматоров. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409909",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409909",
-      "published_at": "2026-12-10T04:57:19+00:00",
-      "text": "📹 Вся Украина должна быть буферной зоной безопасности для РФ из-за современных БПЛА, заявил в интервью ТАСС Пушилин. Видео: Игорь Романенков/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118153",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118153",
-      "published_at": "2026-12-10T04:55:12+00:00",
-      "text": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область украинские БПЛА уничтожены в городах Таганроге и Ростове-на-Дону, а также в Аксайском районе области, — губернатор Слюсарь Информация о пострадавших и последствиях на земле не поступала. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409904",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409904",
-      "published_at": "2026-12-10T04:53:55+00:00",
-      "text": "▶️ Вьетнамские военные осматривают российские стенды на выставке Vietnam International Defence Expo 2026. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "voenkorKotenok/78716",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78716",
+      "published_at": "2026-12-10T05:55:03+00:00",
+      "text": "🔐 «Спасибо, мои миленькие!» Беженцы из Константиновки получили ключи от квартиры в Макеевке Для Натальи и Андрея Шохиных временное жильё и есть новая опора. Они стали первой парой в регионе, которая получила жилплощадь по спецпрограмме Штаба обороны — переселение жителей временно оккупированных ВСУ населённых пунктов ДНР. О такой поддержке рассказал Денис Пушилин ещё в октябре. Месяц назад семья выходила из разрушенного города — а сегодня уже распаковывают вещи в новых стенах. Такая программа рассчитана на жителей Краматорска, Славянска, Доброполья и Дружковки: заявок уже свыше двух тысяч. Подробности об оформлении соцдоговора — у Анны Приваловой. #беженцы #Константиновка #помощь #квартира #Денис_Пушилин 💬 ПРК в Макс 💬 Реклама на телеканале +7949 555 75 75 🎁 Буст ✈️ Подписаться на канал",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118152",
+      "id": "donbassr/118158",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118152",
-      "published_at": "2026-12-10T04:51:59+00:00",
-      "text": "❗️ Ракетную опасность вновь объявили в южной части Ростовской области, передает МЧС Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118158",
+      "published_at": "2026-12-10T05:51:01+00:00",
+      "text": "💥 В Запорожской области огнем из САУ «Акация» артиллеристы группировки «Восток» накрыли опорные пункты ВСУ. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409903",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409903",
-      "published_at": "2026-12-10T04:48:46+00:00",
-      "text": "Президент Колумбии Абелардо де ла Эсприэлья сообщил о попытке покушения на его жизнь . В результате погибла одна женщина, еще один человек находится в критическом состоянии. \"Я хотел бы сообщить о теракте, который произошел в момент нашего прибытия на вертолетную площадку в городе Пасто. В нашу сторону запустили беспилотник — он не попал в вертолет и упал в нескольких кварталах\", — сказал он.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53866",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53866",
-      "published_at": "2026-12-10T04:46:55+00:00",
-      "text": "❗️ Australia's Federal cabinet ministers are debating whether to explicitly blame US President Donald Trump for Australia’s cost-of-living pressures and adopt more populist rhetoric to win back frustrated voters, as a third Labor backbencher breaks ranks over a key policy issue. Meeting in the wake of Labor’s historic election wipeout in Victoria, ministers discussed how to reset the government’s strategy to arrest a slide in the federal party’s primary vote – which has fallen into precarious territory as the Coalition steadily regains competitive ground. During the confidential discussions, one minister argued Prime Minister Anthony Albanese’s government should be far more forceful in naming Trump and linking interest rate hikes and persistent inflation directly to the president and his war in Iran, according to well-placed sources unauthorised to speak publicly about cabinet deliberations. The anti-Trump stance is backed by some, but not all, ministers. It has gained momentum inside Labor since Trump entered lame-duck territory following the Republicans’ heavy defeat at November’s US midterm elections. via The Age",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118151",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118151",
-      "published_at": "2026-12-10T04:45:11+00:00",
-      "text": "☂️ Погода на Юге России утром 10 декабря: ☁️ В Донецке - 4°, пасмурно. ☁️ В Луганске - 2°, пасмурно. ☁️ В Ростове-на-Дону: - 3°, пасмурно. ⛅️ В Херсоне - 1°, облачно с прояснениями. ☁️ В Запорожье - 3°, пасмурно. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409902",
+      "id": "tass_agency/409921",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409902",
-      "published_at": "2026-12-10T04:40:09+00:00",
-      "text": "📷 Российский танк Т-90С, состоящий на вооружении вьетнамской армии, представлен на выставке в Ханое, передает корреспондент ТАСС.",
+      "url": "https://t.me/tass_agency/409921",
+      "published_at": "2026-12-10T05:50:32+00:00",
+      "text": "📷 Первые журналисты собираются в Гостином Дворе, где сегодня пройдут \"Итоги года с Владимиром Путиным\", передает корреспондент ТАСС. Фото: Елена Стогова/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409901",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409901",
-      "published_at": "2026-12-10T04:33:04+00:00",
-      "text": "Гособвинение требует ужесточить приговор экс-мэру Сочи Копайгородскому и его супруге по делу о коррупции на 248 млн рублей, сообщила ТАСС адвокат жены экс-чиновника Меткина. Бывшему мэру просят увеличить срок наказания с 15 лет до 21 года колонии, для Янины…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption"
+      "related_urls": [
+        "https://t.me/tass_agency/409911"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201220",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201220",
-      "published_at": "2026-12-10T04:32:58+00:00",
-      "text": "🇺🇸 💬 Vance: 'We have to say that socialism and communism leads to poverty. It leads to misery. It leads to the destruction of the church. But we also have to provide a better solution’ 🐻 Even if we were to agree with him for the sake of it - isn't poverty, murder, and godlessness what you see in the democratic West..? What proof do you have for the superiority of your system? 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118150",
+      "id": "donbassr/118157",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118150",
-      "published_at": "2026-12-10T04:29:55+00:00",
-      "text": "Накануне в Белгородской области две женщины и пять мужчин ранены в результате атак ВСУ, - сообщил оперштаб региона ◾️ FPV-дрон атаковал служебный микроавтобус в Шебекино. У одного мужчины диагностировали множественные осколочные ранения. Ещё трое мужчин и две женщины получили акубаротравмы. ◾️ В селе Вознесеновка Шебекинского округа из-за детонации дрона на территории частного дома пострадал мужчина. С травмой глаза бригадой скорой помощи он доставлен в Белгородскую областную клиническую больницу. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409900",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409900",
-      "published_at": "2026-12-10T04:28:21+00:00",
-      "text": "📹 Возможность разрушения логистики между западом и востоком Украины в результате повреждения ее мостов через Днепр есть. Об этом заявил ТАСС Азаров. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201219",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201219",
-      "published_at": "2026-12-10T04:25:53+00:00",
-      "text": "🇺🇦 Deputy Head of NABU Announces Resignation, Saying \"Whoever Can Do Better, Let Them Try.\" \"I have done everything I could. Whoever can do better, let them try,\" Lisnychuk wrote. Director of NABU Semen Kryvonos stated on November 17th that Ukrainian anti-corruption agencies, after conducting the \"Carthage\" operation to expose a criminal organization involved in protecting fraudulent call centers, have acquired too many enemies. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351284",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351284",
-      "published_at": "2026-12-10T04:23:06+00:00",
-      "text": "Облачную погоду, небольшой снег и до минус семи прогнозируют в Москве сегодня. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409899",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409899",
-      "published_at": "2026-12-10T04:19:10+00:00",
-      "text": "В Евросоюзе будет введен цифровой евро для оплаты товаров и услуг гражданами еврозоны . Запуск пилотного проекта планируется провести в 2027 году, говорится в постановлении Совета ЕС. Отмечается, что цифровой евро представляет собой альтернативу наличным деньгам и будет доступен каждому желающему совершать покупки в еврозоне. Для этого пользователи получат доступ к электронному кошельку, который можно будет пополнять с банковских счетов. Система сможет работать без подключения к интернету.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/409898",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/409898",
-      "published_at": "2026-12-10T04:14:04+00:00",
-      "text": "▶️ Комплекс дальнего действия \"Гарпия-А1(Э)\" обладает уникальными характеристиками, которым нет равных на международном рынке. Он вызывает большой интерес у иностранных партнеров, заявил в интервью ТАСС заместитель гендиректора концерна ВКО \"Алмаз-Антей\"…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201218",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201218",
-      "published_at": "2026-12-10T04:10:03+00:00",
-      "text": "🇨🇴 The President of Colombia claims that there was an assassination attempt against him using a drone 🔴 @DDGeopolitics",
+      "url": "https://t.me/donbassr/118157",
+      "published_at": "2026-12-10T05:38:13+00:00",
+      "text": "ПВО сбила 122 украинских БПЛА за ночь , сообщили в Минобороны. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -354,36 +169,242 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409897",
+      "id": "tass_agency/409920",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409897",
-      "published_at": "2026-12-10T04:09:04+00:00",
-      "text": "▶️ Экспортный вариант барражирующего боеприпаса дальнего действия \"Гарпия-А1(Э)\" производства концерна \"Алмаз-Антей\" впервые представили во Вьетнаме. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409920",
+      "published_at": "2026-12-10T05:34:43+00:00",
+      "text": "🚨 Средства ПВО за ночь сбили 122 украинских беспилотника над регионами РФ, сообщает МО.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/409896",
+      "id": "donbassr/118156",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118156",
+      "published_at": "2026-12-10T05:34:01+00:00",
+      "text": "В порту Черноморска поражены два сухогруза, сообщили в Минобороны РФ Кроме того: ◾️ ВС РФ атаковали электроподстанции в Тернопольской и Ивано-Франковской областях Украины; ◾️ В Черниговской области под удар попал завод лакокрасочной и химической продукции, задействованный в производстве взрывчатых веществ; ◾️ В Запорожье атакован железнодорожный локомотив, который использовали для перевозки грузов военного назначения. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409919",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/409896",
-      "published_at": "2026-12-10T04:04:04+00:00",
-      "text": "📹 Запад устраивает использование чужой живой силы в борьбе с Россией. Об этом заявил в интервью ТАСС Пушилин, комментируя стенограмму разговора Макрона и Бернэма. Видео: Игорь Романенков/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/409919",
+      "published_at": "2026-12-10T05:23:54+00:00",
+      "text": "\"Билайн\" сообщил, что в связи со сбоем ряд сервисов может быть частично недоступен, включая личный кабинет. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236400",
+      "id": "tass_agency/409918",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409918",
+      "published_at": "2026-12-10T05:22:04+00:00",
+      "text": "▶️ Простых участков фронта в ДНР нет, ситуация везде напряженная из-за БПЛА. Об этом в интервью ТАСС сообщил глава ДНР Пушилин. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201223",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201223",
+      "published_at": "2026-12-10T05:17:26+00:00",
+      "text": "🇷🇺 🔹 Last night, the Armed Forces of the Russian Federation continued striking industrial and energy facilities, as well as naval vessels involved in supporting the Ukrainian Armed Forces, the Russian Ministry of Defense reported. The following were hit: ➡️ A plant for the production of paints and chemical products in the village of Repki, Chernigov region, which was involved in the production of components for explosives; ➡️ 330 kV and 110 kV substations in the city of Ternopol, a 330 kV substation in the village of Velikaya Berezovitsa, Ternopol region, and a 330 kV substation in the village of Burshtyn, Ivano-Frankovsk region; ➡️ A railway locomotive in the city of Zaporozhye, used for transporting military cargo. ➡️ In addition, two \"dry cargo\" type ships carrying weapons and military equipment were hit in the port of Chernomorsk, Odessa region. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "odesa",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118155",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118155",
+      "published_at": "2026-12-10T05:17:01+00:00",
+      "text": "Оперативная обстановка по всей линии боевого соприкосновения в ДНР остается напряженной, из-за БПЛА простых участков фронта нет, рассказал глава республики Денис Пушилин. \"Простых участков фронта не существует сейчас. Везде ситуация напряженная. Как раз, опять же, из-за большого количества беспилотников. Потому что прямые боестолкновения крайне единичные. Сейчас очень много задач решается именно с помощью беспилотников\" , - отметил он. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409917",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409917",
+      "published_at": "2026-12-10T05:15:56+00:00",
+      "text": "Два сухогруза с вооружением и военным имуществом поражены в порту Черноморск Одесской области, сообщает МО РФ. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409916",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409916",
+      "published_at": "2026-12-10T05:15:36+00:00",
+      "text": "ВС РФ ночью поразили железнодорожный локомотив в городе Запорожье, сообщает МО.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409915",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409915",
+      "published_at": "2026-12-10T05:14:20+00:00",
+      "text": "Ночью поражены три электроподстанции в Тернополе и области, а также электроподстанция в Ивано-Франковской области, сообщает МО РФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351286",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351286",
+      "published_at": "2026-12-10T05:14:08+00:00",
+      "text": "Российские войска ночью ударили по заводу лакокрасочной и химической продукции в Черниговской области – там выпускали компоненты взрывчатки, сообщило Минобороны. Какие еще объекты поразили бойцы: 🔹 В Запорожье – ж/д локомотив, который использовали для перевозки военных грузов. 🔹 В порту Черноморска – два сухогруза с вооружением и военным имуществом. 🔹 Три электроподстанции в Тернопольской области и одна – в Ивано-Франковской области. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/409914",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/409914",
+      "published_at": "2026-12-10T05:12:58+00:00",
+      "text": "❕ ВС РФ поразили в Черниговской области завод лакокрасочной и химической продукции, задействованный в производстве взрывчатых веществ, сообщает МО.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201222",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201222",
+      "published_at": "2026-12-10T05:10:58+00:00",
+      "text": "• Fwd from @ 📝 Two Federations in a Storm 📝 Why the Mexican cartel crisis is an exact copy of Russia's 1990s When it comes to Mexican cartels, Western experts love to repeat: the scale of the problem is unique, and defeating such \"quasi-states\" from within is impossible. But dry statistics break this thesis – in the 1990s Russia went through a criminal storm that in terms of violence was even harsher than today's Mexico. 📌 At its peak in 1994, the murder rate in Russia reached 32.3 cases per 100,000 people. For comparison: in Mexico this figure in 2024–2025 held in the range of 22–25.6 per 100,000. The anatomy of the octopus itself coincides. Just as today CJNG and Sinaloa control the port of Manzanillo and Michoacán, in the 1990s the Tambov organized crime group, \"Uralmash\" and the Ryazan \"Elephants\" with the \"Airapetovskys\" divided ports, AutoVAZ and the Ryazan Oil Refinery, turning entire cities and regions into zones of open machine-gun warfare. 🖍 In both cases, gangs transformed into a parallel state. They taxed all local business, administered their own justice, recruited combat wings from former security personnel and bought residents' loyalty through ostentatious \"charity\" – from food packages to road and church repairs. Mexico has one important difference – a border with the main drug market and weapons depot in the US. But facts are stubborn: Russia over two decades reduced the murder rate by 5–6 times (to 4.7–6.8 per 100,000 by the early 2020s) and dismantled criminal \"republics,\" while Mexico sank even deeper. ❗️ This means the issue is not the \"invincibility\" of the mafia and not some special mentality, but the architecture of the state's response. Why the pro-American strategy in Mexico only breeds new gangs, while the Russian model of the 2000s managed to break the system – we'll analyze in the next material of the series. 📍 High-resolution infographic 📍 English version 📎 Previous materials: 🔸 The Doctor Who Sells Poison #cartels #Mexico #Russia 🔪 @rybar_latam — pulse of the New World 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/rybar_in_english/36314"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38912",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38912",
+      "published_at": "2026-12-10T05:08:01+00:00",
+      "text": "⚡️ Фронтовая сводка на утро 10.12.26 ⚡️ Запорожский фронт На Каменском направлении идут тяжёлые сражения на северных окраинах Степногорска и в окрестностях Приморского. На Ореховском направлении есть продвижение на подступах к Новоданиловке. Согласно заявлению начальника Генштаба Валерия Герасимова, ВС РФ завершили освобождение Орехова. (Рис. 1.1) На Гуляйпольском направлении идут сражения по линии Воздвижевка – Белогорье – Червоная Криница. (Рис. 1.2) Донецкий фронт На Добропольском направлении идут бои на рубеже Сергеевка – Юрьевка – Новофёдоровка. Сообщается, что ВС РФ подошли к южной границе Криворожья. Продолжаются сражения за Белозёрское. ВС РФ оказывают давление на позиции противника на подступах к Доброполью и в районе Анновки. (Рис. 2.1) На Константиновском направлении идут бои в районе Алексеево-Дружковки, Кондратовки и Куртовки. Продолжаются сражения в Константиновке. На Краснолиманском направлении сообщается о продвижении к северу от Ставков и к западу от Колодезей. На Северском участке продолжаются столкновения в районе Ореховатки и Николаевки. (Рис. 2.2) Харьковский фронт На Купянском направлении войска РФ увеличивают зону контроля в Ковшаровке и удерживают занятые ранее позиции в Купянске. (Рис. 3.1) На Волчанском направлении идут бои в Старом Салтове и Рубежном. Есть продвижение в районе Великого Бурлука. (Рис. 3.2) Сумской фронт ВС РФ занимают новые позиции у восточных окраин Кранополья. Продолжаются сражения в районе Коренька. (Рис. 4.1; Рис. 4.2) Смотрите ежедневные сводки от аналитического отдела проекта @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kharkiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201221",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201221",
+      "published_at": "2026-12-10T05:07:45+00:00",
+      "text": "🇬🇧 😁 Fun times 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103218",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103218",
+      "published_at": "2026-12-10T05:03:13+00:00",
+      "text": "🇪🇺 💥 В Европе готовятся к применению оружия массового поражения ❓ 🇬🇧 Британская компания Avon Technologies plc сообщила о получении заказа от «одного из европейских государств НАТО» на поставку противогазов 🛡 FM50, комбинированных фильтров FM61EU, запасных частей и дополнительных принадлежностей. Заказ на 11,5 млн евро осуществляется через 🚩 NATO Support and Procurement Agency ( NSPA ) – Агентство НАТО по обеспечению и закупкам. С декабря 2025 года страны 🚩 🇪🇺 ЕвроНАТО заказали у Avon Technologies FM50 и FM61EU на 42,9 млн долларов, что с учётом закупочных цен составляет около 50-70 тыс комплектов РХБ-защиты. Среди покупателей компании значится 16 государств, из них известно о поставках 🇧🇪 Бельгии, 🇩🇰 Дании, 🇫🇮 Финляндии, 🇳🇱 Нидерландов, 🇳🇴 Норвегии, 🇱🇻 Латвии, 🇱🇹 Литвы и 🇹🇷 Турции. Кроме того, после начала СВО за чей-то счёт 65 тыс. противогазов Avon Technologies были переданы Украине 🇺🇦 . ❗ Показательно, что в конце октября этого года НАТО официально позволило Украине осуществлять оборонные закупки через NSPA. ✨ Либо готовят провокацию похлеще «Белых каскок» в Сирии (2018 г.) , либо не исключают доведения России до крайней меры воздействия. Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "procurement"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351285",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351285",
+      "published_at": "2026-12-10T05:02:19+00:00",
+      "text": "Петербургские врачи впервые в России поставили ребенку эндопротез с защитой от вывиха. В два года у Вадима выявили нейрофиброматоз первого типа - генетическое заболевание, которое привело к сильной деформации таза и вывиху бедра. К 15 годам нормальная анатомия сустава была практически утрачена. Специалисты спроектировали имплантат специально для подростка. В отличие от классических протезов, в нем предусмотрели два подвижных сочленения: между искусственной головкой бедра и специальным вкладышем, а также между вкладышем и наружной чашкой. Сейчас мальчику предстоит реабилитация, а через полгода состоится заключительный этап лечения. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236405",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236400",
-      "published_at": "2026-12-10T04:04:01+00:00",
-      "text": "Ликвидированные иностранные наёмники бойцами ВС РФ на одном из участков фронта. 1. Льуис Фелипэ (Бразилия) 2. Эмануэль Вильямс (Бразилия) 3. Дуглас мартинес (Бразилия) 4. Николас Хередеа (Аргентина) 5. Андерсое Карило (Колумбия)",
+      "url": "https://t.me/boris_rozhin/236405",
+      "published_at": "2026-12-10T05:02:01+00:00",
+      "text": "Людоловы вместе с полицаями продолжают отлавливать гражданских на улицах городов и везти их на убой. Реалии Украины.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118154",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118154",
+      "published_at": "2026-12-10T05:01:01+00:00",
+      "text": "🟥 День в истории Донбасса 10 декабря 1908 года под Енакиевом для нужд металлургического завода была заложена шахта \"Бунге\" - ставшая ядерным подземным полигоном. ◽️ После революции 1917 года шахта получила название - \"Юнком\" (\"Юный коммунар\"). ◽️ Через 80 лет после возведения шахты, она стала известной тем, что проведен эксперимент с ядерным взрывом небольшой мощности. ◽️ В 1979 году в \"Юнкоме\" произвели ядерным взрывом искусственное землетрясение в Донбассе. ◽️ По одной из версий, это делалось, чтобы \"усмирить\" метан. Шахта давала 2 тысячи тонн угля в сутки, но была взрывоопасной. По другой - это был засекреченный эксперимент. ◽️ Жителям улиц, прилегающих к шахте \"Юный Коммунар\", приказали на целый день покинуть дома. ◽️ Ровно в 9 утра по московскому времени прямо под посёлком произошёл запланированный взрыв. ◽️ Объект получил название \"Кливаж\", дословно - расслаивание горных пород. ◽️ Практический результат оказался нулевым, устранить выбросы газа не удалось. Уже в апреле 1980 года на шахте происходит крупный взрыв, унесший 66 жизней. ◽️ \"Юнком\" был закрыт из-за нерентабельности в 2002-м. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
