@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-10T17",
-  "generated_at_utc": "2026-12-10T18:03:44.304543+00:00",
-  "window_start_utc": "2026-12-10T17:00:00+00:00",
-  "window_end_utc": "2026-12-10T18:00:00+00:00",
+  "hour_id": "2026-12-10T18",
+  "generated_at_utc": "2026-12-10T19:09:23.519903+00:00",
+  "window_start_utc": "2026-12-10T18:00:00+00:00",
+  "window_end_utc": "2026-12-10T19:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
-      "pages": 1,
-      "raw_count": 14
+      "pages": 2,
+      "raw_count": 16
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 5
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -39,37 +39,37 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "boris_rozhin",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -99,222 +99,282 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 36,
-    "relevant_posts": 12,
-    "editorial_pool_posts": 36,
-    "retained_without_keyword_match": 24,
+    "raw_posts": 40,
+    "relevant_posts": 20,
+    "editorial_pool_posts": 40,
+    "retained_without_keyword_match": 18,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 35,
-    "candidate_posts": 35
+    "deduplicated_posts": 37,
+    "candidate_posts": 37
   },
   "posts": [
     {
-      "id": "DDGeopolitics/201351",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201351",
-      "published_at": "2026-12-10T17:59:17+00:00",
-      "text": "🇺🇦 Kiev transport collapse: people freeze at stops, unable to cross the Dnieper Residents of Kiev are standing for hours in the cold at public transport stops, trying to get from one bank of the Dnieper to the other. 🔴 @DDGeopolitics",
+      "id": "dva_majors/103271",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103271",
+      "published_at": "2026-12-10T18:59:01+00:00",
+      "text": "Краматорское направление Операторы БПЛА 26-го мотострелкового полка делятся очередными кадрами боевой работы. В ходе ведения воздушной разведки бойцы обнаружили наземный робототехнический комплекс (НРТК) противника, по которому впоследствии нанесли огневое поражение. Два майора ✨ Два майора в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201350",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201350",
-      "published_at": "2026-12-10T17:56:56+00:00",
-      "text": "🇺🇸 US Cyber Command, the US military's hacking force, has been... checks notes... hacked Foreign hackers breached two internal networks of US Cyber Command, the US military's cyber force, NBC News reported on Thursday, citing two anonymous sources. It is unclear how much disruption the hack caused, and Cyber Command did not immediately respond to a request for comment. The report did not identify the country behind the intrusion. US officials believe China-linked hackers were likely behind several of the recent attacks on federal systems, though no source tied this one to any specific country. A separate cyberattack also prompted the Pentagon to halt and isolate software development work. 🔴 @DDGeopolitics",
+      "id": "intelslava/99503",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99503",
+      "published_at": "2026-12-10T18:58:45+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡ Attack on Kiev. Rovno and Odessa are also being hit. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "kyiv",
+        "odesa",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201349",
+      "id": "DDGeopolitics/201374",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201349",
-      "published_at": "2026-12-10T17:53:29+00:00",
-      "text": "🇫🇷 🇺🇦 After Putin said the war in Ukraine would end within months if Europe stopped funding Kiev, French President and Domestic Abuse Victim Emmanuel Macron called Zelensky and promised to keep sending money and weapons. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103269",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103269",
-      "published_at": "2026-12-10T17:52:16+00:00",
-      "text": "Европа живет, пока Москва позволяет. Или что сказал Верховный про ядерку Верховный сегодня напомнил европейским политикам о необходимости сопоставлять реальные ядерные потенциалы государств, прежде чем выступать с угрозами в адрес России. По приведённым им данным: 🇷🇺 Россия — порядка 650 пусковых установок стратегических ядерных ракет, при этом уровень современности вооружения РВСН превышает 90%. 🇺🇸 США — порядка 800 пусковых установок. 🇫🇷 Франция, претендующая на замену американского ядерного зонтика над Европой, — четыре атомные подводные лодки и 52 самолёта Rafale, способных нести тактическое ядерное оружие. 🇬🇧 Великобритания — четыре атомные подводные лодки. ❗️ При этом отдельно стоит остановиться на степени самостоятельности британских 🇬🇧 ядерных сил. Ядерное сотрудничество Лондона и Вашингтона регулируется соглашениями 1958 и 1963 годов. Великобритания использует американские баллистические ракеты Trident II D5 , зависит от США в вопросах их обслуживания и модернизации, а также производства отдельных компонентов боезарядов. Более того , ещё в 2009 году профессор Норман Домби в материалах, представленных комитету по иностранным делам британского парламента, указывал на зависимость Лондона от американского программного обеспечения для подготовки полётных заданий ядерных ракет и участие Стратегического командования ВС США (STRATCOM) в соответствующем планировании. Официально Лондон настаивает на самостоятельности принятия решения о пуске. Однако самостоятельность принятия политического решения и технологическая независимость ядерных сил - далеко не одно и то же. В июне 2025 года Великобритания также объявила о закупке 12 американских истребителей F-35A для участия в программе совместного использования ядерного оружия НАТО. Ядерные боеприпасы при этом остаются собственностью США и под американским контролем. Таким образом, рассуждать о формировании полностью независимого от Вашингтона европейского ядерного потенциала пока преждевременно . Американское участие остаётся одним из ключевых элементов британской ядерной системы. Справочно . Чем отличается тактическое ядерное оружие (ТЯО) от стратегического (СЯО): ▪️ СЯО предназначено для решения задач стратегического масштаба, сдерживания противника и лишения его способности продолжать войну. ▪️ ТЯО предназначено преимущественно для решения задач на театре военных действий. Разделение ядерного оружия на стратегическое и тактическое определяется прежде всего его назначением, а не исключительно мощностью боезаряда. По словам Верховного, российский арсенал ТЯО в несколько раз превосходит совокупный потенциал стран НАТО в этой категории, а мощность отдельных российских зарядов до 40 раз превышает мощность американских атомных бомб, сброшенных на Японию в 1945 году. В масштабах европейского театра военных действий даже применение тактического ядерного оружия способно иметь стратегические и катастрофические гуманитарные последствия. ✨ Таким образом , сохранение Москвой ядерного порога в условиях нынешней конфронтации является существенным проявлением сдержанности , за которую на так хвалят пиндосы. Отсутствие применения ядерного оружия нельзя интерпретировать как отсутствие соответствующих возможностей. Только мы их так и не использовали, хотя причин и поводов, казалось бы, предостаточно. Два майора ⚡️",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "moscow",
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20078",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20078",
-      "published_at": "2026-12-10T17:52:08+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇳 US Air Force locks down major software platform after Chinese-made code was discovered inside its programs. @BRICSNews",
+      "url": "https://t.me/DDGeopolitics/201374",
+      "published_at": "2026-12-10T18:57:25+00:00",
+      "text": "🇺🇸 🇮🇷 \"We’ve shown that the world does not need Iranian oil\" - Scott Bessent 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118226",
+      "id": "intelslava/99502",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99502",
+      "published_at": "2026-12-10T18:56:58+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡ In Kiev, bridges across the Dnieper are being taken out. Missiles are also hitting Dnepropetrovsk, targets are being clarified. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201370",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201370",
+      "published_at": "2026-12-10T18:55:24+00:00",
+      "text": "🇳🇬 🇬🇧 A security flaw in Nigeria's border control system exposed the passport details of Boris Johnson, Tony Blair, Prince Harry, Meghan Markle and Britain's national security adviser. They weren't the only ones. The same system held data on about 5.2 million travelers, including French President Emmanuel Macron, Indian Prime Minister Narendra Modi, German President Frank-Walter Steinmeier, Bill Gates and Sam Altman. It also exposed a security watchlist of 1,278 people. Independent cybersecurity researcher Eaton Zveare found the holes in the border and visa systems of six countries: Nigeria, Ethiopia, Ghana, Fiji, Sri Lanka and Zambia. None of them needed a password. In some systems he could even approve, refuse or extend visas, and he says he found signs that others had already gotten into Nigeria's system before him. The flaws have since been fixed. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118228",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118226",
-      "published_at": "2026-12-10T17:52:01+00:00",
-      "text": "Российская ПВО за день уничтожила девять украинских беспилотников над регионами РФ, сообщили в Минобороны. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410244",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410244",
-      "published_at": "2026-12-10T17:50:53+00:00",
-      "text": "Киберкомандование США подверглось взлому иностранных хакеров, сообщает NBC News со ссылкой на источники. По его сведениям, были взломаны две сети, использовавшиеся для внутренних нужд. Насколько масштабным оказался ущерб, пока остается неясным. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201348",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201348",
-      "published_at": "2026-12-10T17:50:03+00:00",
-      "text": "🇺🇦 Inflation in Ukraine reached 12.0% year on year in November, according to the State Statistics Service, with prices up 1.3% in the month alone. It was 8.1% in August, 10.0% in September and 11.0% in October, so this is the fourth straight acceleration. Bread and bakery products are up 22.1% on the year, fish 25.2%, vegetables 20.4% and tobacco 22.9%. Ukrainian outlet Strana also reports that fuel, rent and services all got more expensive. For anyone on a pension or a fixed salary, the paycheck shrinks every month, while the central bank has raised its key rate to 16.5% and plans to hold it there until Q2 2027, keeping loans out of reach. None of this is covered by the Ukrainian economy itself. According to the German Kiel Institute, the EU's share of Ukraine's external budget support rose from 28% in 2022 to an expected 61% in 2026, and the US has made no new budget support commitments since 2024. The base is the EU's €90 billion Ukraine Support Loan for 2026 and 2027. 2027 is already a problem. Kiev needs $52.6 billion in external budget support, about $20 billion is committed and $32.6 billion is still missing. EU leaders failed to agree on the extra €45 billion loan at their November summit and return to it on December 17 and 18. And ending the war would not fix it. The World Bank, EU and UN put reconstruction and recovery needs at $587.7 billion over 2026 to 2035, and the World Bank itself says public and donor resources alone cannot cover that. Ukraine would come out of the war with a wrecked economy, a government that cannot pay its own bills, and a reconstruction bill nobody has agreed to pay. Peace would not change that, because the money would still have to come from the EU. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201347",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201347",
-      "published_at": "2026-12-10T17:50:01+00:00",
-      "text": "🇺🇦 Geran strikes continue in Zaporozhye 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/DDGeopolitics/201342"
-      ],
-      "event_signals": [
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78738",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78738",
-      "published_at": "2026-12-10T17:49:17+00:00",
-      "text": "Взрыв в Одессе с характерным задымлением после точечного прилёта БпЛА. Петарды, не иначе... Подпишись в MAX @voenkorKotenok",
+      "url": "https://t.me/donbassr/118228",
+      "published_at": "2026-12-10T18:51:01+00:00",
+      "text": "Уничтожение пунктов управления БПЛА и живой силы ВСУ в Харьковской области. Боевая работа расчетов буксируемых пушек \"Гиацинт-Б\" группировки \"Север\". Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "odesa"
+        "kharkiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201346",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201346",
-      "published_at": "2026-12-10T17:48:53+00:00",
-      "text": "🇺🇦 Odessa 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "odesa"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99498",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99498",
-      "published_at": "2026-12-10T17:46:02+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — As a result of the attack on Taganrog, 8 people were killed and 77 were injured, according to the governor of the Rostov region, Slyusar. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236476",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236476",
-      "published_at": "2026-12-10T17:41:01+00:00",
-      "text": "С начала войны против Ирана на кораблях американских АУГ действовавших против Ирана самоубились 14 моряков и более 120 пытались это сделать, но не довели свой план до конца. Какой хитрый способ легализации потерь. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "id": "bricsnews/20079",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20079",
+      "published_at": "2026-12-10T18:50:42+00:00",
+      "text": "JUST IN: 🇷🇺 🇬🇧 President Putin says Russia does not pose a threat to the British people, warns preparing for war against Russia could lead to a \"major tragedy.\" @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351370",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351370",
-      "published_at": "2026-12-10T17:40:41+00:00",
-      "text": "Киберкомандование ВС США взломали, пишет NBC. Иностранные хакеры атаковали две внутренние сети ведомства, масштабы последствий пока неизвестны. Ранее Пентагон распорядился отключить от сети все системы, используемые для разработки программного обеспечения - нынешний инцидент стал очередным в серии взломов, сообщает телеканал. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "DDGeopolitics/201369",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201369",
+      "published_at": "2026-12-10T18:49:37+00:00",
+      "text": "🇷🇺 💥 🇺🇦 More explosions in Kiev. The city is under another ballistic missile attack. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "kyiv",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/voenkorKotenok/78739",
+        "https://t.me/DDGeopolitics/201363"
+      ]
+    },
+    {
+      "id": "DDGeopolitics/201368",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201368",
+      "published_at": "2026-12-10T18:48:44+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Explosions in Dnepropetrovsk. The city is being hit by ballistic missiles! 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/DDGeopolitics/201364"
+      ],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201367",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201367",
+      "published_at": "2026-12-10T18:48:41+00:00",
+      "text": "🇺🇦 A man reportedly escaped mobilisation in Ukraine’s Transcarpathia region by jumping out of a hospital window. The incident allegedly took place in Berehove while the man was undergoing a military medical examination. According to reports, he calmly opened an office window and fled before staff could stop him. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99501",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99501",
+      "published_at": "2026-12-10T18:46:01+00:00",
+      "text": "🇷🇺 🇺🇸 Key takeaways from Vladimir Putin’s statements on Russia-US relations: ▪️ Russia has not taken a single step to ruin relations with the us. ▪️ Washington must decide whether it wants to develop normal relations with Moscow. ▪️ Russia is receiving signals from the current US administration about its willingness to improve ties. ▪️ There are many interesting ideas for economic cooperation between Russia and the us. ▪️ Moscow and Washington could jointly build and operate data centers. ▪️ Russia and the US are the largest nuclear powers, making the transparency and predictability of their relations important to the whole world. ▪️ Russia and the US are sharing counterterrorism information.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410248",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410248",
+      "published_at": "2026-12-10T18:45:53+00:00",
+      "text": "Глава Нацбанка Украины Андрей Пышный подал в отставку, сообщает издание \"Зеркало недели\" со ссылкой на источники. Он считается человеком бывшего главы офиса Зеленского Ермака. После увольнения последнего стали появляться слухи о возможной отставке Пышного, к которому уже были претензии у представителей финансового сектора. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351375",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351375",
+      "published_at": "2026-12-10T18:44:26+00:00",
+      "text": "Тяжелую ситуацию на фронтах обрисовал Гади Айзенкот в своем выступлении в парламенте Израиля. По словам будущего премьера страны: ▪️ Иран остается серьезной угрозой для Израиля; ▪️ ХАМАС по-прежнему контролирует ситуацию и вооружается в секторе Газа; ▪️ в армии не хватает людей. Он призвал молодежь добровольно мобилизоваться в ЦАХАЛ. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236481",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236481",
+      "published_at": "2026-12-10T18:41:01+00:00",
+      "text": "Дальние удары 50-й отдельной Бригады «ВАРЯГ» по противнику #48 Варяги продолжают успешно наносить удары по целям в тылу противника. Помимо объектов энергоснабжения и логистики, был поражен ЦОД \"Укртелеком\", который предоставлял услуги связи для ВСУ. В этот раз были поражены: 0:08 ЦОД \"Укртелеком\" 0:23 Подстанция 330 КВ 0:35 ТЭЦ-6 0:45 Хранилище ГСМ 0:58 Локомотив @Brigada_VARYAG",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410243",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410243",
-      "published_at": "2026-12-10T17:36:43+00:00",
-      "text": "Средства ПВО за день уничтожили девять украинских беспилотников над Белгородской и Брянской областями и Крымом, сообщает МО.",
+      "id": "voenkorKotenok/78739",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78739",
+      "published_at": "2026-12-10T18:38:48+00:00",
+      "text": "Удар баллистики по Киеву. Сообщается о не менее семи прилетах ракет ЗРК С-400 в левобережной части. Результаты уточнются. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/DDGeopolitics/201369",
+        "https://t.me/DDGeopolitics/201363",
+        "https://t.me/tass_agency/410245"
+      ]
+    },
+    {
+      "id": "DDGeopolitics/201366",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201366",
+      "published_at": "2026-12-10T18:38:45+00:00",
+      "text": "🇩🇪 Germany’s Chancellor Merz reading from the usual boring “ he wants to get the band together” script . Putin dreams of Eurasia. He dreams of restoring the former Soviet Union. He dreams of a time when Russia was a great power, a status he wants to restore at the expense of the countries that liberated themselves from the Soviet Union. We are helping Ukraine in order to preserve our own political order and Europe’s free and peaceful order. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201365",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201365",
+      "published_at": "2026-12-10T18:32:41+00:00",
+      "text": "🇺🇦 Power went out in Kiev after a series of explosions. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33952",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33952",
+      "published_at": "2026-12-10T18:29:58+00:00",
+      "text": "✉️ Russian Foreign Minister Sergey Lavrov’s message of greetings to organisers, participants, and guests of a gala evening marking the 70th anniversary of the Committee for Solidarity and Cooperation with the Peoples of Asia and Africa (December 10, 2026) ✍️ I am genuinely pleased to welcome the organisers, participants, and guests of the gala evening marking the 70th anniversary of the Russian Committee for Solidarity and Cooperation with the Peoples of Asia and Africa. Since its establishment, the Committee has made every effort to strengthen engagement with the peoples of the world that fought for sovereignty, freedom, and independence. Its contribution to decolonisation , the development of public, people-to-people, and cultural diplomacy, and the promotion of contacts between people has been widely recognised. It is gratifying to know that the invaluable experience gained over the years remains in demand amid the current geopolitical realities, as a more equitable multipolar world order continues to take shape. The Committee’s efforts to promote cooperation with the countries of the Global South and East deserve great respect. 🤝 The Foreign Ministry stands ready to continue supporting its initiatives aimed at strengthening friendship and trust in the international arena. I wish you continued success, prosperity, and all the very best. SERGEY LAVROV",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118227",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118227",
+      "published_at": "2026-12-10T18:27:01+00:00",
+      "text": "Минтранс РФ совместно с перевозчиками и властями Крыма и Севастополя проработают дополнительные меры по обеспечению транспортной доступности полуострова в преддверии курортного сезона 2027 года. \"Особое внимание будет уделено организации железнодорожных, автобусных и морских перевозок с учетом прогнозируемого пассажиропотока\", – сообщили в аппарате вице-премьера Андрея Никитина. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -323,259 +383,265 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20077",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20077",
-      "published_at": "2026-12-10T17:33:51+00:00",
-      "text": "JUST IN: 🇮🇱 Benjamin Netanyahu says Israel's new government will be controlled by terrorist supporters. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53910",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53910",
-      "published_at": "2026-12-10T17:32:59+00:00",
-      "text": "❗️ The Ukrainian Embassy in Canberra proudly announces that the island of Tonga has reaffirmed solidarity with Ukraine. 😂 How will Russia every recover from this masterstroke of Ukrainian diplomatic genius? @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201345",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201345",
-      "published_at": "2026-12-10T17:31:10+00:00",
-      "text": "🇬🇧 🇷🇺 Sky News reporter on Putin's press conference: \"He said we're not threatening anyone, but proceeded to list quite how substantial Russia's nuclear arsenal is.\" She also complained that she didn't get clearer answers on how he sees a way out. British…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118225",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118225",
-      "published_at": "2026-12-10T17:30:01+00:00",
-      "text": "Решение президента России о пролонгировании льготных кредитов и лизинга для сельхозпроизводителей является важным для аграриев Херсонской области, сообщил губернатор Владимир Сальдо. Он отметил, что возможность воспользоваться мерами поддержки получит больше сельхозпроизводителей региона. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/33951",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33951",
-      "published_at": "2026-12-10T17:29:58+00:00",
-      "text": "🎙 Comment by Foreign Ministry Spokeswoman Maria Zakharova on the conclusion of the First Review Conference of the Treaty on the Prohibition of Nuclear Weapons ( #TPNW ) (December 9, 2026) 💬 The conclusion of the First Review Conference of the Treaty on the Prohibition of Nuclear Weapons (TPNW), New York, November 30-December 4, whose main outcomes once again reflected the unviable approaches inherent in this agreement, provides an opportunity to reaffirm the Russian Federation’s principled and consistent position on the Treaty and related international issues. Sharing the noble goal of general and complete disarmament, which includes building a world free of nuclear weapons and, at the same time, a safer world for all, our country generally understands the motivations of those who passionately advocate the earliest possible elimination of nuclear weapons. We recognise that their views are grounded in a “moral imperative” and humanitarian ideals that deserve the utmost consideration. At the same time, the disarmament and humanitarian principles underpinning the TPNW, important as they are, cannot be viewed in isolation or given overriding priority without balancing them against the objective national security priorities of states , including nuclear-weapon states. This is all the more true when it comes to the most sensitive aspects of national security, including those vital to a country’s very existence, which are particularly pronounced today amid mounting threats of a critical nature. On this basis, we fundamentally disagree with attempts to treat nuclear disarmament as a separate issue by artificially removing it from the context of the current international security environment. In our firm conviction, the humanitarian dimension must not be weaponised and turned into a “universal” lever for exerting pressure on the other side and imposing one’s views upon it. That is precisely why we cannot accept the uncompromising approach enshrined in the TPNW, which effectively seeks to compel nuclear-weapon states to renounce their nuclear arsenals immediately and unconditionally, invoking humanitarian considerations insistently but making not the slightest effort to take proper account of military-political and strategic realities. <...> ☝️ Russia’s nuclear deterrence policy is strictly defensive and highly responsible in nature , based on the conviction that a nuclear war must never be unleashed. Nevertheless, we reserve the right to respond with nuclear weapons in exceptional, strictly defined circumstances in order to repel aggression. We see significant risks to the sustainability of the Non-Proliferation Treaty ( #NPT ) regime in the vigorous promotion of the TPNW on the international stage. In particular, attempts to introduce the prohibition treaty’s agenda, which is alien to the NPT, into the NPT framework considerably exacerbate the substantial conceptual differences between the parties over how to achieve disarmament objectives. The TPNW in no way complements the NPT, and attempts to place the two treaties on an equal footing are unjustified. The 1968 Treaty is clearly distinguished by its near-universal membership , the unique balance among its fundamental pillars. <...> 👉 The TPNW, by contrast, is an agreement incapable of stimulating practical progress on the disarmament track or serving as an “effective measure” for nuclear disarmament, given its complete disconnect from real-world conditions, above all in the field of security. In light of the above, we regard the development of the TPNW undertaken without regard to the deteriorating international situation or the security interests of nuclear-weapon states, as a premature, misguided and counterproductive step . It deepens the divide between nuclear-weapon and non-nuclear-weapon states and substitutes practical efforts to advance nuclear disarmament with unfounded, purely declaratory and ultimatum-like proclamations that nuclear weapons are “illegal.” This is a dead-end path. Read in full",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351369",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351369",
-      "published_at": "2026-12-10T17:29:26+00:00",
-      "text": "Проблему начисления платы за ЖКХ взял на контроль Народный фронт. Путин на \"Итогах года\" заявил, что нельзя брать деньги за коммунальные услуги, которые фактически не предоставляются - он обратил внимание на случаи, когда жителям прифронтовых районов выставляют счета за отопление, несмотря на перебои с его подачей. Руководство движения собирается провести мониторинг и отработать с правительством предложения по решению проблемы. \"Люди не должны доказывать, что в их квартирах холодно, а свет и вода отсутствуют сутками\", - сказал глава исполкома организации, отметив, что перерасчет должен быть автоматическим. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201344",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201344",
-      "published_at": "2026-12-10T17:29:01+00:00",
-      "text": "🇬🇧 🇷🇺 Sky News reporter on Putin's press conference: \"He said we're not threatening anyone, but proceeded to list quite how substantial Russia's nuclear arsenal is.\" She also complained that she didn't get clearer answers on how he sees a way out. British missiles are hitting Russian cities. Russian missiles are not hitting British ones. And we don't see Russian journalists working in Britain, while British journalists are free to trash Putin in Russia. Weird, huh? 🔴 @DDGeopolitics",
+      "id": "tass_agency/410247",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410247",
+      "published_at": "2026-12-10T18:22:52+00:00",
+      "text": "Путин не исключил, что получится улучшить сообщение с Крымом к туристическому сезону. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile"
+        "crimea"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20076",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20076",
-      "published_at": "2026-12-10T17:27:24+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇳 American influencer IShowSpeed shocked after a robot in China repeatedly gets back up despite being kicked to the ground. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236475",
+      "id": "boris_rozhin/236479",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236475",
-      "published_at": "2026-12-10T17:21:01+00:00",
-      "text": "Групповой прилет ФАБов в Кринице. Видео со стороны противника.",
+      "url": "https://t.me/boris_rozhin/236479",
+      "published_at": "2026-12-10T18:21:01+00:00",
+      "text": "Видео удара Герани в Запорожье.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "strike",
+        "zaporizhzhia"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201343",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201343",
-      "published_at": "2026-12-10T17:20:30+00:00",
-      "text": "🇺🇦 All electric public transport has come to a standstill in Dnepropetrovsk, with the city experiencing its third consecutive day of blackout. 🔴 @DDGeopolitics",
+      "id": "rian_ru/351374",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351374",
+      "published_at": "2026-12-10T18:20:31+00:00",
+      "text": "Никитин поручил Минтрансу проработать меры транспортной доступности Крыма перед курортным сезоном 2027 года. Особое внимание уделят организации железнодорожных, автобусных и морских перевозок с учетом прогнозируемого пассажиропотока, сообщили в аппарате вице-премьера. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "crimea"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201341",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201341",
-      "published_at": "2026-12-10T17:17:02+00:00",
-      "text": "🇺🇸 🇺🇦 Fox News starts criticizing The Narcoführer on air. “Joe Biden wrote in his book that he also considered Zelensky ungrateful. And that makes two presidents from two different parties. I understand the difficult situation he is in. Russia did indeed invade his country. Ukrainians are fighting for their lives. But one should not bite the hand that feeds them.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201340",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201340",
-      "published_at": "2026-12-10T17:12:17+00:00",
-      "text": "🇮🇱 Knesset security guards rushed in to hold back shouting lawmakers while Netanyahu stood at the podium. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99497",
+      "id": "intelslava/99500",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99497",
-      "published_at": "2026-12-10T17:11:42+00:00",
-      "text": "🇺🇸 ⚡️ — FBI Director Kash Patel names U.S. President Donald Trump an honorary special agent. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38935",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38935",
-      "published_at": "2026-12-10T17:11:01+00:00",
-      "text": "Из РПГ в ПВО и не только: китайцы модернизировали старый гранатомёт На авиасалоне в Чжухае китайцы представили целое семейство новых боеприпасов для 40-мм варианта ручного противотанкового гранатомёта РПГ-7. Самое интересное в этой разработке – попытка превратить привычное пехотное оружие в средство борьбы с беспилотниками. Для гранатомёта предложено сразу несколько новых типов выстрелов. Три из них предназначены специально для поражения воздушных целей. Первый – осколочная ракета с неконтактным взрывателем. В отличие от обычной противотанковой кумулятивной гранаты, ей не требуется прямое попадание. Боевая часть подрывается вблизи беспилотника, поражая его осколками. Пожалуй, это самая интересная и практически перспективная новинка во всей экспозиции. По своей задаче она конкурирует с дронами-перехватчиками , такими как российская «Ёлка». Только вместо прямого столкновения с целью китайцы предлагают использовать осколочное поле. Потенциальные преимущества – простота применения, прочность конструкции и возможность поражения цели без прямого попадания. Насколько эффективно это будет работать на практике, пока неизвестно. Второй вариант – сетевой боеприпас для захвата беспилотников. Здесь китайцы предлагают решение, которое уже проходило проверку практикой и не оправдало себя. Российская армия тоже экспериментировала с сетемётами, однако от этой идеи, судя по всему, отказалась. Во всяком случае, убедительных свидетельств их реального боевого применения на СВО мы не припоминаем. Опробовали и забыли. Третий вариант – барражирующий боеприпас, запускаемый из гранатомёта. Здесь тоже возникают вопросы. Малые беспилотники давно научились запускать без дополнительных пусковых устройств. Более того, на фронтах СВО место старта дрона стараются тщательно скрывать. Оператору приходится выползать из укрытия, относить аппарат подальше, устанавливать его на землю или специальную платформу и возвращаться обратно для старта. Любое лишнее движение и демаскирующий фактор могут стоить жизни. Зачем в таких условиях таскать ещё и трубу, выдавая место запуска, а значит и своё местоположение аэроразведке противника, не вполне понятно. Помимо противодроновых боеприпасов, для комплекса предложены две управляемые ракеты. Первая оснащена полуактивной лазерной головкой самонаведения и требует подсветки цели внешним источником лазерного излучения. Такое решение позволяет повысить точность стрельбы, но необходимость лазерного целеуказания делает его скорее инструментом специальных операций, чем массовым оружием пехоты. Вторая ракета использует тепловизионное или оптическое наведение по изображению цели. Это уже более интересный вариант, особенно для применения в ночных условиях. В сочетании с инфракрасным прицелом он расширяет возможности гранатомётного комплекса по обнаружению и поражению целей. В общем, китайские оружейники, конечно, молодцы. Инженерная мысль работает на полную мощность, порождая действительно интересные и порой впечатляющие образцы. Но иногда складывается впечатление, что в погоне за инновациями и новыми бюджетами разработчики несколько отстают от боевых реалий. Некоторые их выставочные решения выглядят оторванными от практического опыта современной войны. А война, как известно, не выставка достижений народного хозяйства. И далеко не всё, что эффектно смотрится на выставочном стенде, окажется полезным на поле боя. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "url": "https://t.me/intelslava/99500",
+      "published_at": "2026-12-10T18:20:20+00:00",
+      "text": "🇺🇸 ⚡️ — The U.S. Department of Defense has awarded its first contract to Helsing USA for the procurement of HX-2 loitering munitions and ground control stations equipped with the Altra AI platform. Production has been established at a new facility in Martinsburg, West Virginia, which is already capable of manufacturing 115 drones per week. Once operating at full capacity, the facility is expected to produce more than 2,000 HX-2 drones per month. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "missile"
+        "procurement"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201339",
+      "id": "DDGeopolitics/201363",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201339",
-      "published_at": "2026-12-10T17:09:35+00:00",
-      "text": "🇯🇵 🇷🇺 Japan has moved hypersonic missile launchers to Hokkaido, its northernmost island and the part of the country closest to Russia. According to Kyodo, Type-25 missiles with hypersonic glide vehicles will be officially deployed at Camp Kamifurano tomorrow. Tokyo counts them as part of its \"counterstrike capability.\" They currently have a range of several hundred kilometers, and the Defense Ministry is working to extend that to around 2,000 km. The Russian Foreign Ministry has already lodged a formal protest, calling the deployment a threat to Russia's security and unacceptable. At the same time, Japan is preparing to loosen its nonnuclear principles, which have been in place since 1967. Its new National Security Strategy, due by the end of December, will allow ships carrying nuclear weapons, meaning American ones, to call at Japanese ports and pass through its waters \"in emergencies.\" 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201363",
+      "published_at": "2026-12-10T18:19:27+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Smoke rises over Kiev as ballistic missile strikes continue. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile"
+        "kyiv",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/DDGeopolitics/201369",
+        "https://t.me/voenkorKotenok/78739",
+        "https://t.me/tass_agency/410245"
+      ]
+    },
+    {
+      "id": "dva_majors/103270",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103270",
+      "published_at": "2026-12-10T18:17:59+00:00",
+      "text": "❗️ Воин! Учись на ошибках противника! Диван показывает: не лезь к дронам на земле, уничтожай огнем издалека. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118224",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118224",
-      "published_at": "2026-12-10T17:04:01+00:00",
-      "text": "В Херсонской области будут расти новые виды растений из «Главного ботанического сада РАН» «Нам передали семенной материал, отобранный с учётом природно-климатических особенностей Херсонской области. Ещё одним необычным подарком стала коллекция шишек, собранных сотрудниками ботанического сада в разных регионах России и за рубежом. Она положит начало формированию музейных коллекций при школьных лесничествах», - рассказал ведущий специалист ГАУ ХО «Скадовское лесоохотничье хозяйство» Андрей Витулин. Донбасс решает в MАX",
+      "id": "DDGeopolitics/201360",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201360",
+      "published_at": "2026-12-10T18:14:10+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Explosions in Kiev! 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/DDGeopolitics/201359"
+      ],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99499",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99499",
+      "published_at": "2026-12-10T18:13:03+00:00",
+      "text": "🇷🇺 ⚡️ — Vladimir Putin said that plans to establish air defence as a separate branch of the armed forces are under consideration, but may be postponed, as administrative changes could undermine its effectiveness during wartime. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36333",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36333",
-      "published_at": "2026-12-10T17:03:46+00:00",
-      "text": "📝 Critical Dependency 📝 US on China The White House continues to think about how to weaken its dependence on Chinese suppliers in various sectors. However, ideas to create strategic reserves or establish domestic production face problems. Back in February, Donald Trump announced the creation of a reserve of critical minerals for American manufacturers in case China blocks exports. For this purpose, the Project Vault initiative worth $12 billion was created. The US already has a strategic oil reserve that belongs to the Department of Energy. However, in the case of rare earth metals, authorities either could not or did not want to rely on a state model. Project Vault became a private company without physical storage facilities , which can only place orders on requests with a 2% markup. Ten months later, the idea has barely moved forward. The company is run by its sole employee Brett Lambert , a former official from Barack Obama's administration. Congress raises questions about its transparency, and major businesses have not placed a single order , remaining confident in the reliability of their supply chains (and why pay the markup anyway?). 📌 As a result, US authorities' attempts to break free from Chinese dependence create a vicious circle. Project Vault is a credit scheme with a political wrapper, in which major players see no point. And in the final analysis, it only means increasing imports from China. And this will continue until Americans establish their own extraction. #China #USA ✉️ MAX 💸 Support us Original msg",
+      "id": "DDGeopolitics/201358",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201358",
+      "published_at": "2026-12-10T18:12:02+00:00",
+      "text": "🇪🇺 🇧🇬 🇩🇰 Bulgaria and Denmark are holding up the EU's 22nd sanctions package against Russia, Euronews reports. Bulgaria opposes the ban on Russian athletes competing under the Russian flag. It argues the ban could put international sports organizations off holding events in Europe. Denmark is blocking from the other side because it says the package doesn't go far enough, and it wants legally binding limits on Schengen visas for Russian citizens. EU ambassadors will try again tomorrow, hoping to get a deal before foreign ministers meet in Brussels on Monday. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy"
+        "sanctions"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201338",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201338",
-      "published_at": "2026-12-10T17:01:56+00:00",
-      "text": "🇮🇱 Eisenkot: Israel's war goals still not achieved Speaking in the Knesset as his government was sworn in, Israel's incoming Prime Minister Gadi Eisenkot said the war fronts remain open. He claimed Hamas still controls Gaza and is rearming, and called Iran…",
+      "id": "tass_agency/410246",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410246",
+      "published_at": "2026-12-10T18:12:01+00:00",
+      "text": "▶️ Пациент из Волгограда получил рецепт на необходимый препарат после обращения его матери на прямую линию Путина, заявили в региональном комитете здравоохранения. Женщина рассказала российскому лидеру о нехватке медикаментов. Она отметила, что в прошлом году ее сыну после обращения к президенту выдали лекарств на два месяца, а в настоящее время их снова нет. Видео: Пресс-служба администрации Волгоградской области/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78737",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78737",
-      "published_at": "2026-12-10T17:01:29+00:00",
-      "text": "Поражение локомотива во временно оккупированном Запорожье. По цели отработала реактивная \"Герань\". В течение последних полутора часов взрывы также гремели в Днепропетровске. В городе частичный блэкаут — не работает метро, не ходят трамваи и троллейбусы. Ресурсы противника подтверждают, что обесточены тяговые подстанции. Подпишись в MAX @voenkorKotenok",
+      "id": "mod_russia_en/31046",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31046",
+      "published_at": "2026-12-10T18:10:32+00:00",
+      "text": "🔥 Finished off : Sever Group's drones wiped out a UAV command post and an AFU mortar position in Sumy region. Also en français ➡️",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201357",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201357",
+      "published_at": "2026-12-10T18:09:54+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Russian Ballistic Missiles are approaching Kiev. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/DDGeopolitics/201356"
+      ],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201355",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201355",
+      "published_at": "2026-12-10T18:07:00+00:00",
+      "text": "🇺🇦 ✡️ Zelensky lights the Hanukkah menorah with Ukraine's rabbis Zelensky marked Hanukkah with rabbis at his office in Kiev, praising the \"thousands of Jews\" serving in the AFU and calling the holiday a victory of light over darkness. He said Ukraine is \"physically\" fighting for the light Russia wants to put out. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201354",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201354",
+      "published_at": "2026-12-10T18:06:28+00:00",
+      "text": "🇺🇦 Ukraine’s language police have now turned their attention to a sign saying “Do Not Litter” in Russian. In one Ukrainian city, activists removed a Russian-language sign warning people that they would be fined for dumping rubbish, as part of their campaign against everything Russian. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410245",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410245",
+      "published_at": "2026-12-10T18:02:19+00:00",
+      "text": "Главные новости к этому часу: ▪️ Почти 4 часа, 88 вопросов, трансляции в США, ЕС и на Украине. Итоги прямой линии с Путиным — в материале ТАСС. ▪️ ВС РФ поразили эстакаду Днепровской ГЭС в Запорожье. ▪️ В Болхове при ракетной атаке погибли два человека. ▪️ Число погибших при массированной атаке ВСУ на Таганрог достигло 14. ▪️ Минэнерго намерено в полном объеме обеспечить рынок топлива РФ. ▪️ Вопрос выделения Киеву €70 млрд снят с повестки дня саммита ЕС. ▪️ Турция заявила о продолжении работы над вопросом реэкспорта С-400. ▪️ Производство по делу Михаила Полубояринова прекратили . ▪️ В Калининграде создадут военизированное подразделение МЧС России. ▪️ Глава технологической компании Anthropic Амодеи стал человеком года по версии журнала Time. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile",
+        "strike",
         "zaporizhzhia"
       ],
+      "possible_duplicate_urls": [
+        "https://t.me/voenkorKotenok/78739",
+        "https://t.me/DDGeopolitics/201363"
+      ]
+    },
+    {
+      "id": "rian_ru/351371",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351371",
+      "published_at": "2026-12-10T18:01:01+00:00",
+      "text": "Спецоперация. Обстановка и главные события на 10 декабря : ▪️ Армия России освободила свыше 8 тысяч квадратных километров в 2026 году, заявил Путин. ▪️ Украинские войска отступают по всей линии боевого соприкосновения. ▪️ Россия уверенно идет к реализации всех планов по ДНР, полное освобождение республики неизбежно. ▪️ Киевский режим занимается эскалацией и в Балтийском, и в Средиземном морях, тогда как Россия вынуждена отвечать. ▪️ Попытки расширить зону конфликта, в частности на Балтике, Киев предпринимает при поддержке некоторых европейских стран. ▪️ Российские войска освободили четыре населенных пункта за сутки, сообщило Минобороны. ▪️ ВСУ потеряли до 1030 военнослужащих за сутки. ▪️ ПВО России уничтожила 364 БПЛА за сутки. ▪️ Западные партнеры полагают, что на военные нужды Украины в течение 10 лет при прекращении огня потребуется порядка 900 миллиардов долларов, пишет Financial Times. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236474",
+      "id": "boris_rozhin/236477",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236474",
-      "published_at": "2026-12-10T17:01:27+00:00",
-      "text": "Относительно оговорки Путина про возможную передачу сухопутного коридора в Крым Украине, то так должно было получится, если бы противник принял условия мира в марте 2022 года. По этому договору нахождения Херсонской и Запорожской областей в составе России не предусматривалось. И соответственно, речь могла идти лишь о транспортном коридоре через Украину в Крым. Поэтому в первые месяцы после начала СВО в этих регионах не снимали украинские флаги, допускали бандеровские митинги (до мая) и никаких территориальных претензий по поводу этих регионов не предъявляли. А вот когда противник в начале апреля окончательно пошел на поводу у Байдена и Джонсона, Москва начала пересматривать подход к Херсону и Запорожью, что привело к их включению состав России. Это плата за отказ от переговоров в 2022 году. Собственно, таких шоколадных условий Украине впоследствии уже не предлагали и не предложат, каждые новые условия становились только хуже. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "url": "https://t.me/boris_rozhin/236477",
+      "published_at": "2026-12-10T18:01:01+00:00",
+      "text": "Продвижение ВС РФ к северу от Красного Лимана и югу от Волчанска.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "moscow",
-        "negotiation",
-        "zaporizhzhia"
-      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53911",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53911",
+      "published_at": "2026-12-10T18:00:18+00:00",
+      "text": "❗️ Who is asking who for money here? @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
