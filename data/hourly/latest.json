@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-11T00",
-  "generated_at_utc": "2026-12-11T01:04:46.399846+00:00",
-  "window_start_utc": "2026-12-11T00:00:00+00:00",
-  "window_end_utc": "2026-12-11T01:00:00+00:00",
+  "hour_id": "2026-12-11T01",
+  "generated_at_utc": "2026-12-11T02:10:35.349113+00:00",
+  "window_start_utc": "2026-12-11T01:00:00+00:00",
+  "window_end_utc": "2026-12-11T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 5
     },
     {
       "handle": "intelslava",
@@ -33,7 +33,7 @@
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
@@ -105,48 +105,38 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 8,
-    "relevant_posts": 2,
-    "editorial_pool_posts": 8,
-    "retained_without_keyword_match": 6,
+    "raw_posts": 11,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 8,
-    "candidate_posts": 8
+    "deduplicated_posts": 11,
+    "candidate_posts": 11
   },
   "posts": [
     {
-      "id": "tass_agency/410275",
+      "id": "tass_agency/410278",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410275",
-      "published_at": "2026-12-11T00:51:56+00:00",
-      "text": "Количество направленных в суд уголовных дел о коррупции в этом году выросло на 17%. Об этом сообщил в интервью ТАСС Александр Бастрыкин.",
+      "url": "https://t.me/tass_agency/410278",
+      "published_at": "2026-12-11T01:39:36+00:00",
+      "text": "▶️ Киевский режим при поддержке западных стран атаковал Крымский мост, чтобы нанести экономический удар по России. Таким мнением в интервью ТАСС поделился глава ДНР Денис Пушилин. Видео: Игорь Романенков/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "corruption"
+        "crimea",
+        "kyiv",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410274",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410274",
-      "published_at": "2026-12-11T00:41:30+00:00",
-      "text": "▶️ Боеприпас \"Дань-Т\" вызвал большой интерес на выставке во Вьетнаме, передают корреспонденты ТАСС. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410273",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410273",
-      "published_at": "2026-12-11T00:17:56+00:00",
-      "text": "Украинские военные непосредственно участвовали в подготовке и осуществлении атаки на порт Бенгази. Об этом говорится в заявлении командования Ливийской национальной армии о предварительных результатах расследования. Атаку осуществили с помощью безэкипажных…",
+      "id": "DDGeopolitics/201428",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201428",
+      "published_at": "2026-12-11T01:38:19+00:00",
+      "text": "🇰🇵 🇺🇸 🇰🇷 North Korea has declared the United States and South Korea permanent targets of its nuclear forces. The Foreign Ministry's statement, carried by KCNA, responds to the latest meeting of the US-South Korea Nuclear Consultative Group in Washington, where the two allies reaffirmed that denuclearizing North Korea is their shared goal. Pyongyang called the group a nuclear-war mechanism built to plan a strike on the country and pull Seoul into US nuclear operations. The statement is titled \"Our Nuclear Weapons Are Inviolable and 'Denuclearization' Is Our Enemy.\" It warns that any challenge to North Korea's status as a nuclear state could trigger its nuclear-use doctrine, and puts the blame for any further escalation on Washington and Seoul. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -155,24 +145,12 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201422",
+      "id": "DDGeopolitics/201427",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201422",
-      "published_at": "2026-12-11T00:08:25+00:00",
-      "text": "🇺🇸 🇮🇱 Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to the White House, according to Axios journalist Barak Ravid. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410272",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410272",
-      "published_at": "2026-12-11T00:04:45+00:00",
-      "text": "❗️ Если Запад прекратит спонсировать Киев, конфликт закончится в течение нескольких месяцев, заявил Путин.",
+      "url": "https://t.me/DDGeopolitics/201427",
+      "published_at": "2026-12-11T01:34:16+00:00",
+      "text": "🇮🇹 🇪🇺 Italian Prime Minister Giorgia Meloni told parliament that the EU's €1.6 trillion budget proposal for 2028-2034 is \"unacceptable,\" Reuters reports. Italy pays more into the EU than it gets back, and the draft would cut regional aid to poorer southern Italy. Meloni also rejected using carbon permit revenues to fund the budget, saying the move would hit fossil-fuel-dependent Italy hardest. She still backs more European loans to Kiev, but warned that funding Ukraine in 2027 must not become a precondition for the whole budget deal. Brussels wants a deal by year-end, before elections in France, Italy, Poland and four other member states next year. Marine Le Pen, the frontrunner in France, has urged Meloni not to close the budget before a possible Le Pen victory in 2027. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -181,43 +159,111 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201421",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201421",
-      "published_at": "2026-12-11T00:03:52+00:00",
-      "text": "🇺🇸 🇮🇷 The US House of Representatives has passed a resolution to end the war on Iran, 213 to 208. The resolution was introduced by Republican Congressman Thomas Massie and cosponsored by Democrat Ro Khanna. All 209 Democrats who voted backed it, along with…",
+      "id": "rian_ru/351384",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351384",
+      "published_at": "2026-12-11T01:28:48+00:00",
+      "text": "США и Южная Корея стали целями для ядерных сил КНДР, заявили в МИД страны. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236500",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236500",
-      "published_at": "2026-12-11T00:01:07+00:00",
-      "text": "⠀ 🔴 Доказательства зверств киевского режима в г. Красноармейск (ДНР). Смотреть на Rutube Смотреть предыдущие свидетельства Наш Международный общественный трибунал по преступлениям украинских неонацистов (председатель — М. С. Григорьев ) из представителей гражданского общества 35 стран мира продолжает сбор свидетельств преступлений киевского режима. Жительница г. Красноармейск (ДНР) Татьяна Головкина: 00:00 \"Обстрелы были сильные. Дроны к нам прилетали раза три. Сначала повредило крышу, выбило стёкла в доме. Мы окна забили и продолжали там жить. 00:20 Последний раз мы находились в коридоре и услышали, что что-то прилетело со стороны двора. Потом открылась дверь с чердака, и оттуда был виден огонь. Крыша полностью загорелась. Украинский дрон был с горючей смесью. Дом горел долго. Документы остались внутри, всё сгорело. 02:01 Через два дома от нас был удар. Хозяина ранило. Его жена побежала к нему, хотела помочь и её разорвало. Она погибла. 02:51 Мы боялись украинских военных. Людей задерживали и издевались над ними. 03:07 В последнее время взрывов стало особенно много. По нашей улице было разрушено много домов, даже те, в которых давно никто не жил. Украинских дронов летало очень много\". Проект реализуется при поддержке Леонида Слуцкого, Бориса Рожина, Армена Гаспаряна, Олега Матвейчева, Дмитрия Пучкова, Игоря Коротченко, Сергея Котькало, Егора Холмогорова, Игоря Скурлатова, Александра Малькевича, Михаила Онуфриенко . Прошу сделать репост и распространять данную информацию — важно, чтобы и у нас, и за рубежом знали правду. #МеждународныйОбщественныйТрибунал #Донбасс #СВО #ОПРФ #ПреступленияКиевскогоРежима #ПреступленияВСУ #ЦентрИсторииСВО #Безсрокадавности #ХранитьВечно Подписаться на канал в МАХ Подписаться на канал в ТГ Подписаться на канал в Rutube",
+      "id": "DDGeopolitics/201426",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201426",
+      "published_at": "2026-12-11T01:23:47+00:00",
+      "text": "💬 Watch Chris's interview on the Kim Iversen Show on Rumble! https://rumble.com/v7jpjei-why-this-american-is-fighting-with-russias-special-forces.html 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410277",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410277",
+      "published_at": "2026-12-11T01:19:01+00:00",
+      "text": "Следователям в этом году удалось добиться возмещения ущерба от коррупционных преступлений на сумму 7,3 млрд рублей, арестовано имущество фигурантов дел о коррупции на 39,4 млрд рублей. Об этом сообщил в интервью ТАСС Александр Бастрыкин.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "kyiv",
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201424",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201424",
+      "published_at": "2026-12-11T01:09:44+00:00",
+      "text": "🇲🇻 Maldives flooded after powerful cyclone strike. A state of emergency has been declared on the popular tourist archipelago due to Cyclone “Kaani.” According to Associated Press, at least 21 settlements have been flooded, and people are being evacuated on some islands. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351383",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351383",
-      "published_at": "2026-12-11T00:00:37+00:00",
-      "text": "Гади Айзенкот стал новым премьером Израиля. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "DDGeopolitics/201423",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201423",
+      "published_at": "2026-12-11T01:07:25+00:00",
+      "text": "🇨🇦 Canada is establishing a foreign intelligence agency similar to the CIA, the BBC reports, citing statements by the country’s Prime Minister Mark Carney. According to him, the main task of the new special service will be the collection of foreign intelligence. The agency began to be developed in 2025, after Carney took office. “There is one long-identified gap in our security system: the collection of intelligence data abroad. All our rivals and adversaries have foreign intelligence services. And they use them against us,” Carney stated. The Prime Minister emphasized that for decades this had been considered an “unusual weakness” of the Canadian security system. Carney pointed out that “a country that is unable to uncover the intentions of other states is less able to determine its own destiny.” The BBC noted that Canada is the only G7 country without its own foreign intelligence service. In the past, it relied on allies such as MI6 and the CIA. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236501",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236501",
+      "published_at": "2026-12-11T01:05:05+00:00",
+      "text": "Взломали оборону: детали штурма Блакитного Штурмовики 38-й отдельной гвардейской мотострелковой бригады 35-й общевойсковой армии группировки «Восток» преодолели подготовленную оборону ВСУ и взяли под контроль Блакитное в Запорожской области. Продвигаться приходилось через минные поля, укрепленные позиции, под постоянными атаками дронов противника. О деталях операции рассказали участники штурма : командир отделения с позывным «Брат» отметил, на чем фокусировались бойцы при выполнении задачи, а штурмовик с позывным «Добрый» поделился, как удавалось проходить самые сложные участки. @mod_russia",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33958",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33958",
+      "published_at": "2026-12-11T01:04:59+00:00",
+      "text": "🎙 President of Russia Vladimir Putin answered media and people's questions at the annual \"Outcomes of the Year\" news conference / live broadcast, December 10, 2026 🇷🇺 🇺🇸 On Russia-US relations Question: So, a question about Russian-American relations. We see how warmly Donald Trump treats our country. In Shenzhen, we saw him call you a friend, say many other kind things, and invite you to Miami. But overall, nothing is changing in our relations—absolutely nothing. What needs to be done to ensure that relations are good? 💬 Vladimir Putin: On our part, I don't see anything, not a single thing, I don’t see anything that was done in the past to undermine Russian-American relations. We haven’t taken a single step in that direction. It was previous U.S. administrations that, using various forms of pressure and force, tried to secure unilateral advantages. That’s where it all began. Starting with NATO’s eastward expansion, and so on and so forth. But I won’t list everything right now. What about the seizure of diplomatic property? A lot has been done, but we are not retaliating. ☝️ Therefore, it is first and foremost up to the United States to decide for itself whether it wants to develop normal relations with Russia or not. We’re getting such signals from the current administration; we can see that. But political life in the U.S. is complex. Unfortunately, what happens inside the country is reflected in its foreign policy, 👉 and relations between states often fall victim to domestic political struggles. We hope that someday there will be a realization that R ussian-American relations are important both for the United States—for its national interests — and for Russia . This goes without saying, and we have never been opposed to it — we hope that in the end, the approach focused on restoring relations with Russia and on cooperation will prevail. In the economic sphere, we have many interesting ideas. As I’ve already mentioned, globally — and in the U.S. in particular— all aspects of artificial intelligence are being actively developed. But this must be powered by energy, and we have absolute competitive advantages in terms of development as well, because our programmers and mathematicians are world-class specialists; and our energy sources — as has also been mentioned here — include not only coal but, first and foremost, nuclear power, hydro, and so on. Together, we could build and operate these data centers — and there’s no end to what we could achieve together. Right now, NOVATEK, for example, has developed and is already implementing plans to build entire mobile natural gas liquefaction plants [for LNG]. We could move one of these plants to Alaska. And those people in the U.S. who are involved in projects in Alaska are clearly interested in this, given the lack of a pipeline system there; liquefaction and subsequent redistribution are quite expensive, as is the construction of the necessary additional pipelines or something along those lines… But using our technologies — specifically these technologies — would drastically lower the cost of this gas , which means it would improve the standard of living for the people living in that region of the United States. These are real, positive consequences for everyone, both economically and socially. What’s wrong with that? We are the world’s two largest nuclear powers, and maintaining stable, predictable, and transparent relations in the security sphere is extremely important for the entire world. [...] The fight against terrorism. By the way, we are grateful to some of our partners from the United States who cooperate with our relevant law enforcement agencies and intelligence services; we exchange information in the fight against terrorism. They provide us with intelligence warnings, and we, in turn, try to provide them with such information whenever possible , if it is of interest to them and if we have it. ❗️ There are many, many areas of cooperation — a great many. We are ready for this. The ball is in the United States’ court.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410276",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410276",
+      "published_at": "2026-12-11T01:02:03+00:00",
+      "text": "▶️ ВСУ пытаются менять пути подвоза и ротаций на сумском направлении, рассказал ТАСС разведчик ВС РФ с позывным Крым. Видео: Алена Хлевнюк/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
       "possible_duplicate_urls": []
     }
   ]
