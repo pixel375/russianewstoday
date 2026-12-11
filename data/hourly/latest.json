@@ -1,45 +1,45 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-11T11",
-  "generated_at_utc": "2026-12-11T12:00:35.249134+00:00",
-  "window_start_utc": "2026-12-11T11:00:00+00:00",
-  "window_end_utc": "2026-12-11T12:00:00+00:00",
+  "hour_id": "2026-12-11T12",
+  "generated_at_utc": "2026-12-11T13:01:43.121407+00:00",
+  "window_start_utc": "2026-12-11T12:00:00+00:00",
+  "window_end_utc": "2026-12-11T13:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 7
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
@@ -51,13 +51,13 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 6
     },
     {
       "handle": "voenkorKotenok",
@@ -99,28 +99,393 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 32,
-    "relevant_posts": 15,
-    "editorial_pool_posts": 32,
-    "retained_without_keyword_match": 17,
+    "raw_posts": 30,
+    "relevant_posts": 12,
+    "editorial_pool_posts": 30,
+    "retained_without_keyword_match": 18,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 32,
-    "candidate_posts": 32
+    "deduplicated_posts": 29,
+    "candidate_posts": 29
   },
   "posts": [
     {
-      "id": "DDGeopolitics/201482",
+      "id": "boris_rozhin/236558",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236558",
+      "published_at": "2026-12-11T12:59:58+00:00",
+      "text": "⚔️ От Ту-4 до «Ярса» и «Борея». Как складывалась российская ядерная триада ⭐️ «Оружие настоящего и будущего» – онлайн-энциклопедия Донецкого агентства новостей и военно-политического эксперта, автора канала Colonelcassad Бориса Рожина . Рассказываем о вооружениях, меняющих ситуацию на полях сражений в нашем неспокойном мире. ⭐️ Наш юбилейный, 50-й выпуск решили посвятить ядерной триаде России! Ядерной триадой называют три компонента стратегических сил: наземные межконтинентальные баллистические ракеты, подводные ракетоносцы с баллистическими ракетами и стратегическую авиацию. Смысл такого устройства — сохранить возможность ответного удара, даже если часть сил будет выведена из строя. Каждая из трех составляющих складывалась своим путем. ⭐️ Все самое интересное собрали в наших карточках ⬆️ , а другие подробности можно узнать из текста , который подготовил военный консультант ⚡️ Алексей Кузьмин . ⭐ Не пропустите предыдущие выпуски нашей энциклопедии. Их можно найти по тегу #Оружие_с_Борисом_Рожиным ⚡ Подпишись на нас в MAX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78779",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78779",
+      "published_at": "2026-12-11T12:57:37+00:00",
+      "text": "Украинские СМИ утверждают, что в результате подрыва автомобиля в Киеве погибли трое высокопоставленных военных: — бригадный генерал Сергей Сирченко ; — подполковник Богдан Калинок; — майор Виктор Романюк. Личность четвертого погибшего устанавливается. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410370",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410370",
+      "published_at": "2026-12-11T12:55:11+00:00",
+      "text": "▶️ Конституционный суд за 35 лет провел огромную работу по защите интересов государства, причем большинство решений касается прав человека, заявил Путин. Он добавил, что любое решение КС РФ — ориентир всем для неукоснительного следования основному закону. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201489",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201482",
-      "published_at": "2026-12-11T11:57:13+00:00",
-      "text": "🇺🇸 🇨🇺 TRUMP THREATENS TO KIDNAP CUBAN LEADERSHIP. The Trump administration is threatening senior Cuban officials, including President Miguel Díaz-Canel, Raúl Castro and his grandson, to accept exile in Turkey or risk a repeat of the US operation against Venezuela. American intelligence reportedly indicates that Cuban leaders doubt Washington has either the military capacity or political support to follow through on its threats, given the ongoing war against Iran and the Republicans’ midterm election losses. Washington has also failed to identify a suitable successor within the Cuban leadership, what American officials refer to as a “Cuban Delcy.” Meanwhile, the US oil blockade continues to exacerbate Cuba’s humanitarian and energy crisis. Just yesterday, The Washington Post reported on the competing ambitions of Marco Rubio: pursuing regime change in Havana and potentially running for president in 2028. Is Trump looking for a foreign policy victory after the setbacks in Iran and the midterms, or is this Rubio’s regime-change agenda taking priority? 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201489",
+      "published_at": "2026-12-11T12:49:16+00:00",
+      "text": "#AntiFake We have taken notice of media reports saying that fans have allegedly been barred from bringing Russian flags to the Figure Skating Grand Prix Final in Chongqing, China. According to the Russian Embassy in Beijing , the contest organisers have imposed this ban on the flags of all countries . Chinese officials have confirmed that no separate bans were adopted for Russian symbols . ❗️ Such fakes are a clumsy (and futile) attempt to drive a wedge between Russia and China . Moreover, our Chinese friends have extended a warm welcome to Russian figure skaters in Chongqing . Local fans have prepared a special welcome for their favourite skater, Alexandra Ignatova (Trusova) : they put up banners along the walkway at the entrance to the arena, wishing her good luck. *** Attempts to “cancel” the Russian flag, as well as its anthem, are a familiar pattern of hardcore Russophobes in the “collective West” . There is a long list of their discriminatory bans . In 2023, the organisers of Australian Open barred fans from bringing Russian flags. The Russian flag and anthem were banned at the 2024 Olympic Games in Paris. In late November 2026, the European Commission proposed complementing the 22nd package of anti-Russian sanctions with a ban on the use of Russian symbols at sports competitions in all EU countries. Meanwhile, Minister of Sport Mikhail Degtyarev has stated that 23 IOC-recognised international sports federations allow our athletes to compete with the Russian flag and anthem. Our athletes have scored impressive achievements : in 2026, the Russian flag was raised 1,060 times for every medal won by Russian athletes at international competitions in Olympic sports. 👉 Brussels knows that banning the Russian flag is much easier than outperforming Russian athletes in fair competition.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/MFARussia/33965"
+      ],
+      "event_signals": [
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236557",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236557",
+      "published_at": "2026-12-11T12:47:01+00:00",
+      "text": "Иностранные журналисты и блогеры посетили Мариуполь, передаёт корр RT Виктор Мирошников @V_Mir404 . Они приехали из США, Франции, Британии, Индии, Колумбии, Пакистана, Болгарии, Венесуэлы, Ирана, Индонезии, Мадагаскара и Малайзии. Гости побывали в «Доме Павлова», где во время освобождения города группа российских бойцов несколько дней держала круговую оборону. После этого отправились на смотровую площадку возле бывшего завода «Азовсталь». Также журналисты и блогеры посетили водонапорную башню в центре Мариуполя, с которой после восстановления открывается панорамный вид на город. В конце визита они пообщались с бойцами добровольческого батальона им. Мартына Пушкаря. В нём служат бывшие военнослужащие ВСУ, которые встали на путь борьбы с киевским режимом. 🟩 Подписаться | Рассылка | Сайт RT",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410369",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410369",
+      "published_at": "2026-12-11T12:43:42+00:00",
+      "text": "Погода на Мальдивах нормализуется, пик непогоды пришелся на минувшую ночь, сообщили ТАСС в АТОР. Там также отметили, что в гостиницах Мале возник острый дефицит свободных номеров, туроператоры решают вопросы размещения отдыхающих индивидуально.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351414",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351414",
+      "published_at": "2026-12-11T12:43:08+00:00",
+      "text": "Поправки в Конституцию в 2020-м стали важным этапом развития правосудия в России, заявил Путин. Президент встретился в Кремле с судьями Конституционного суда. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201488",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201488",
+      "published_at": "2026-12-11T12:40:35+00:00",
+      "text": "🇧🇾 Belarus will agree to the transit of Ukrainian or American grain through its territory, provided it does not harm Russia, said the President of the Republic Alexander Lukashenko. \"If the Americans buy grain somewhere and transport it to the Baltic ports without harming Russia, then let them transport it. But if it harms Russia, I will never agree to it. What's the point for me? It's wrong, it's not pragmatic,\" he emphasized. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201487",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201487",
+      "published_at": "2026-12-11T12:39:02+00:00",
+      "text": "🇺🇦 Recruitment offices have \"cleaned out the villages to zero\" while the cities are living it up, says former Ukrainian commander Sergey Krivonos, former deputy commander of Ukraine's Special Operations Forces, says Ukrainian villagers are free only on paper. In reality he calls them half-serfs. They have nowhere to go, so when the recruitment office knocks on the door, there's no escape. In the cities, he says, it's much easier to hide. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410368",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410368",
+      "published_at": "2026-12-11T12:36:24+00:00",
+      "text": "▶ Путин проводит встречу с судьями Конституционного суда. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236556",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236556",
+      "published_at": "2026-12-11T12:35:06+00:00",
+      "text": "В Киеве взорвали донбасского душегуба Бригадный генерал Сергей Сирченко, по всей видимости, погиб при взрыве машины на Большой Житомирской, в двух шагах от Софийской площади. Об этом говорят источники в украинских военных и правоохранительных кругах, официально Киев пока молчит. Утром телеграм-каналы успели похоронить полковника Демедюка, нового командира 56-й бригады, но ВСУ это опровергли. Путаница объяснима: до него 56-й командовал как раз Сирченко. 51-летний уроженец Мукачева воюет в Донбассе с 2014 года. Служил в закарпатской 128-й горно-штурмовой, командовал 57-й мотопехотной, был начальником штаба 72-й механизированной. В апреле 2016-го, по версии нашего Следственного комитета, артиллерия его 57-й накрыла посёлок Зайцево: три дома, пункт выдачи гуманитарки, раненая женщина. Так фамилия Сирченко впервые попала в российские уголовные дела. Потом были 56-я бригада, Бахмут и Угледар. В мае 2023-го – звезда Героя Украины, в сентябре – генеральские погоны. А в ноябре того же года ему заочно предъявили обвинение по статье о жестоком обращении с мирным населением – за обстрелы Донецка, Горловки и Макеевки в 2022-м. Один только эпизод 15–16 июня из этого списка: 13 погибших, среди них ребёнок, 29 раненых, из них пятеро детей, побиты школа, интернат и детский сад. В декабре 2024-го Сирченко принял 11-й корпус и группировку «Луганск» – оборону Славянска, Краматорска, Константиновки. Его группировка отвечала и за Торецк, когда в мае 2025-го в почти потерянный город погнали 21 бронемашину с батальоном 100-й бригады. Бойцам обещали работы «на час или полчаса»: зачистить отдел полиции. Большинство из примерно сотни назад не вернулось – украинские журналисты насчитали 86 погибших и пропавших без вести. Зачем был нужен этот штурм, генерал объяснять не стал. Потом был Северск. Город наши взяли в декабре, а в апреле Сирченко сняли с корпуса. Выгонять Героя на пенсию не стали – перевели заместителем командующего оперативным командованием «Север», подальше от передка. Там его тыл и догнал. Если гибель подтвердится, нашим следователям придётся закрывать дело в связи со смертью обвиняемого. @sashakots",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118269",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118269",
+      "published_at": "2026-12-11T12:33:01+00:00",
+      "text": "Выпускные экзамены в Донбассе и Новороссии вновь пройдут по особой процедуре. Рособрнадзор планирует сохранить особенности проведения ГИА для выпускников из Донбасса и Новороссии в 2027 году, соответствующие документы в настоящее время готовятся, сообщили в пресс-службе ведомства. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201486",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201486",
+      "published_at": "2026-12-11T12:27:05+00:00",
+      "text": "🇺🇦 Meanwhile, forced mobilisation continues in Kiev, this time with a hitch. Footage shows another reported attempt to forcibly detain a man for mobilisation. A Women intervened and managed to pull him away from TCC officers. Notably, one of the officers involved was reportedly dressed in civilian clothing. The footage has once again raised questions about the methods being used by Ukraine’s mobilisation authorities. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351413",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351413",
+      "published_at": "2026-12-11T12:26:32+00:00",
+      "text": "Мэр Гурьевска Станислав Черданцев признался, что погорячился с требованием иметь в каждой семье по пять детей. Сегодня появилось видео его выступления, на котором глава города объявил, что семьям, которые не смогут родить пятерых детей к 2035-му, придется переехать \"с территории\". \"Дискуссия получилась жаркой, да и я, признаюсь, немного погорячился. Конечно же, мы никого не выгоняем, и рады гостям и новым жителям территории. Сколько будет ребятишек, решает каждая семья. Наша задача сделать так, чтобы жить, учиться и работать хотелось на гурьевской земле\", - заявил мэр в новом посте. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236554",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236554",
+      "published_at": "2026-12-11T12:25:05+00:00",
+      "text": "Украинские террористы попытались атаковать группу иностранных журналистов с помощью дрона в Донецке. Вражеский БПЛА атаковал группу корреспондентов из 12 стран, включая США, Францию, Великобританию, Индию, Колумбию, Пакистан, Болгарию, Венесуэлу, Иран, Индонезию, Мадагаскар и Малайзию, на Аллее Героев во время экскурсии. Дрон был зафиксирован системой \"Купол Донбасса\" и успешно сбит. Осколочно-фугасный снаряд беспилотника был ликвидирован взрывотехниками Донецкого управления ФСБ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410367",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410367",
+      "published_at": "2026-12-11T12:24:51+00:00",
+      "text": "Лукашенко назвал полным идиотизмом сообщения о спрятанных за рубежом личных активах: \"Я давно сказал, если найдут где-то мои деньги, пусть заберут. И не только мои. Детей, внуков — забирайте все. Никто ничего не написал, что они забрали. Вранье это все\". Ранее ряд СМИ обвинял президента Белоруссии в вывозе денег в ходе международного турне во Вьетнам, Оман и ОАЭ 1–10 декабря. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201485",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201485",
+      "published_at": "2026-12-11T12:23:34+00:00",
+      "text": "🇷🇺 🇪🇪 Estonia’s president and most government ministers reportedly learned about the decision to close the border with Russia through the media. According to Estonian news outlet Delfi, the government had not discussed the measure before the public announcement by the prime minister and interior minister. “We learned about it from the media, and probably many government officials and ministers did too,” said Paavo Nõgene, head of the President’s Office. He stressed that closing the border falls under the government’s authority. However, following the incident, the President’s Office and the State Chancellery agreed that security matters should be discussed behind closed doors before public announcements are made. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201484",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201484",
+      "published_at": "2026-12-11T12:21:55+00:00",
+      "text": "🇷🇺 🇺🇦 Russian forces continue strikes against Ukrainian military positions in the Zaporozhye region. In the area of Kirovo, Russian forces reportedly struck Ukrainian infantry positions in shelters, ground-based robotic platforms, off-road vehicles, pickup trucks and temporary deployment points. 🔴 @DDGeopolitics The strikes targeted military personnel, equipment and positions in the area.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201483",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201483",
+      "published_at": "2026-12-11T12:19:24+00:00",
+      "text": "🇷🇺 🇺🇦 Russian troops have liberated another settlement in the Kharkov region. Units of the Sever group have established control over Tikhy Bor. Footage of the combat operations is in the video. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38961",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38961",
+      "published_at": "2026-12-11T12:18:01+00:00",
+      "text": "Франция планирует производство баллистических ракет средней дальности Франция намерена вернуться к созданию наземных баллистических ракет. Генеральное управление вооружений (DGA) заказало компании ArianeGroup предварительное исследование проекта новой ракеты с дальностью до 2500 км. Предполагается, что комплекс сможет поступить на вооружение не ранее 2035 года. Пока что речь идёт о ракете с обычной (неядерной) боевой частью. Однако дальность в 2500 км позволит ей поражать цели в Москве и Санкт-Петербурге при запуске с территории Франции. Французская инициатива вписывается в более широкую программу ELSA (European Long-Range Strike Approach — Европейская программа дальнобойных ударных вооружений), направленную на создание европейских средств поражения большой дальности и снижение зависимости от американских поставщиков. В программе участвуют Франция, Германия, Италия, Польша, Швеция и Великобритания. Франция уже имела опыт эксплуатации наземных баллистических ракет, в том числе с ядерными боевыми частями. После окончания холодной войны Париж отказался от наземной составляющей своих ядерных сил. Последние мобильные ракеты Pluton (Плутон) и Hadès (Аид) были демонтированы в 1997 году, а в 1998-м завершилась ликвидация стратегических ракет S3D шахтного базирования Пока проект находится на начальной стадии. Заказанное исследование должно подтвердить техническую реализуемость разработки. Однако было бы наивно считать, что появление конвенциональной ракеты исключает возможность её дальнейшей адаптации под ядерную боевую часть. Никаких публичных решений Парижа о ядерном оснащении новой системы пока нет, но сама перспектива очевидна. Вчера, выступая на «Итогах года», Владимир Путин затронул тему европейского ядерного потенциала. Он отдельно остановился на планах Франции распространить свой ядерный зонтик на другие европейские государства, напомнил о реальных возможностях французских и британских ядерных сил и предупредил, что подготовка Европы к войне с Россией может привести к огромной трагедии. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "moscow",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118268",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118268",
+      "published_at": "2026-12-11T12:14:01+00:00",
+      "text": "Промышленные предприятия ЛНР с начала года реализовали продукцию на общую сумму в 151 млрд руб. Об этом сообщил и.о. министра промышленности и торговли республики Андрей Сухачев. «Из этой суммы почти 36% пришлось на обрабатывающие производства без учета пищевой промышленности», — проинформировал он. Сухачев добавил, что почти две трети объема реализации в этом секторе обеспечили металлургия и машиностроение. «На их долю пришлось соответственно 49,6% и 17%. Доля производства неметаллической и минеральной продукции составила 11,3%. Готовых металлических изделий — 10,3%. Остальных производств — 11,8% », — уточнил он. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36347",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36347",
+      "published_at": "2026-12-11T12:11:06+00:00",
+      "text": "📝 Limits of Support 📝 Amid budget problems in European countries, supporters of continued aid to so-called Ukraine find it increasingly difficult to justify its necessity. Arguments about the possibility of profiting from financing military operations are now being deployed. Thus, Ukrainian Ambassador to France Vadym Omelchenko attempted to convince Marine Le Pen to abandon plans to halt military assistance. The diplomat stated that thanks to a European credit of 90 billion euros, French defense enterprises received orders worth four billion euros this year. 🖍 However, the benefits for the French defense industry hardly solve the problem of state budget deficits. Especially since simultaneously with allocating funds to Ukrainian authorities, European governments demand new restrictions that could potentially affect revenues in other sectors of the economy. Even French leadership, which advocates maintaining military aid, already objects to certain points of the 22nd sanctions package . Authorities did not support the Danish requirement to ban issuing tourist visas to Russians and insist on maintaining autonomy on this issue. ❗️ Therefore, further tightening of anti-Russian policy will depend in part on how willing European governments are to sacrifice their own economic interests. And if in the case of weapons supplies one can still appeal to the revenues of national industry, it will be harder to find similar justification for banning Russian tourists from entering. #EU #Russia #France #Ukraine ✉️ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236553",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236553",
+      "published_at": "2026-12-11T12:10:03+00:00",
+      "text": "Репутация Израиля в мире самая низкая за всю историю из-за Нетаньяху, возможно Айзенкот это изменит (с) Трамп Хорошо видно, как Трамп тяготился последние месяцы \"дружбой\" с военным преступником Нетаньяху. В конечном итоге, именно Нетаньяху втянул Трампа в иранскую авантюру, которая закончилась для Трампа внутриполитической катастрофой.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236549",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236549",
+      "published_at": "2026-12-11T12:05:07+00:00",
+      "text": "Сбор на автоколонну 7 Уже осматриваем первые варианты. По заявкам подразделений необходима техника повышенной проходимости под МОГи. Желательно пикапы , на них же и будем устанавливать турели. Автоколонна 6 состоялась, машины розданы в войска. Сбер: 2202206862634560 Валентина К СБП: +79185778057 Валентина К (сбер/альфа/втб) Канал в ТГ https://t.me/katya_valya_dnr Канал в МАХ https://max.ru/katya_valya_dnr",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410366",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410366",
+      "published_at": "2026-12-11T12:03:31+00:00",
+      "text": "Число поврежденных квартир в атакованном ВСУ 16-этажном доме в Брянске увеличилось до 100, комиссия по оценке ущерба ведет обследование, сообщил губернатор. Фото: Канал губернатора Брянской области Егора Ковальчука в \"Максе\" ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103306",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103306",
+      "published_at": "2026-12-11T12:02:38+00:00",
+      "text": "🇩🇪 Немецкая компания Quantum Systems начала производство наземных беспилотных аппаратов 🇩🇪 🇺🇦 Немецко-украинское предприятие Quantum Tencore Industries , построенное летом 2026 года в рамках программы Build with Ukraine , начало промышленный выпуск наземных робототехнических комплексов TerMIT. Компания является дочерним предприятием немецкой Quantum Systems , которая активно разворачивает в Германии производство украинских типов беспилотников. Немецкое правительство уже оплатило первый заказ на изготовление 2 тыс. изделий, которые передадут ВСУ. ✨ О темпах развёртывания производства беспилотников, ракет и других вооружения в Европе в интересах Украины мы рассуждали ранее. Несомненно, совокупный производственный и экономический потенциал стран Европы значительно больше чем у России. В перспективе это приведёт к многократному увеличению применения средств огневого поражения по российской территории. Уже сейчас надо готовиться к ежедневным атакам тысяч беспилотников и ракет. Эффективно противостоять этой угрозе без единой системы ПВО и изменения подхода к внедрению новых средств противодействия БПЛА невозможно . Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31055",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31055",
+      "published_at": "2026-12-11T12:02:04+00:00",
+      "text": "🔥 Verdict from above : the Vostok Group's drones hit enemy positions in Zaporozhye region. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53922",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53922",
+      "published_at": "2026-12-11T12:00:44+00:00",
+      "text": "❗️ Updated Australian list of businesses hacked in past few days: - Woolworths Group - National Australia Bank - Australia Post - Wesfarmers (Bunnings) - Endeavour Group - Coles Group - Flight Centre - Origin Energy - Quest Apartments - Monash IVF - Megaport - Regis Healthcare - Estia Health - Crown Resorts - Village Roadshow - Chemistry Warehouse - Boost - PetSure - 4WD Supacentre - McPherson’s - Retail Zoo (Boost Juice) - TFE Hotels - Cabrini Health - 4Cyte Pathology - Albury Wodonga Health - Lorna Jane - SEA LIFE Melbourne Aquarium - Maytronics Australia - Dan Murphy’s - SwanCare - The Abnormal Beauty - Queensland Department of Justice - Attorney-General’s Department - DoorDash - ForHealth Group - Mind Australia - Latrobe Community Health Service - Black Dog Institute - James Cook University - Regional Australia Bank - JB Hi-Fi @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -129,422 +494,17 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118267",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118267",
-      "published_at": "2026-12-11T11:56:01+00:00",
-      "text": "ВСУ не оставляют попыток перерезать трассу «Новороссия» в Запорожской области, заявил губернатор региона Евгений Балицкий. Он отметил, что снабжение региона затруднено, а электроэнергия подаётся с существенными ограничениями. «Мы — прифронтовая территория. На нашей земле ведутся боевые действия. Противник не оставляет попыток перерезать трассу Р-280, снабжение затруднено. Электроэнергия также подаётся с большими лимитами» , - отметил Балицкий. ✔️ Руководитель региона попросил жителей создать запас воды, медицинских препаратов, энергообеспечивающих средств, альтернативных источников питания. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201481",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201481",
-      "published_at": "2026-12-11T11:49:43+00:00",
-      "text": "🇺🇦 Ukrainian outlet Hromadske now confirms that Brigadier General Sergey Sirchenko was killed in this morning's car bombing in central Kiev. It cites three independent sources in the military and law enforcement. Sirchenko, 51, was a \"Hero of Ukraine\" and…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201480",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201480",
-      "published_at": "2026-12-11T11:47:29+00:00",
-      "text": "🇷🇺 🛸 💥 🇺🇦 Footage shows the results of a series of strikes on December 10 by Geran-4 and Geran-5 jet-powered drones on the road overpass at the Dnieper hydroelectric plant, Dneproges, in Zaporozhye. The overpass is used to move troops and deliver military cargo to Ukrainian forces in Donbass. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410365",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410365",
-      "published_at": "2026-12-11T11:46:59+00:00",
-      "text": "▶️ Статус культурной столицы РФ перешел от Омска к Челябинску, который будет носить это звание весь 2027 год. Видео: Ксения Плакунова/ТАСС ✔️ Если не загружается видео — смотрите его в ТАСС / Урал+ в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201479",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201479",
-      "published_at": "2026-12-11T11:45:07+00:00",
-      "text": "🇺🇦 Brigadier General Sergey Sirchenko, deputy commander of Ukraine's Operational Command \"North\", was killed in the car explosion in central Kiev, according to the Ukrainian channel \"Ukraine Now\". This is the same channel that earlier wrongly reported the…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236548",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236548",
-      "published_at": "2026-12-11T11:45:03+00:00",
-      "text": "Палата представителей США приняла резолюцию о полномочиях президента, предписывающую президенту страны Дональду Трампу вывести американские войска из зоны конфликта с Ираном За проголосовали 213 депутатов, против – 208. Четверо республиканцев проголосовали вместе с демократами. Трамп разумеется будет сопротивляться и ресурсы для этого у него есть, но внутриполитическая цена за продолжение \"фазы обороны против Ирана\" продолжает расти. Как для Трампа. так и для республиканцев. Вывод войск будет означать фиксацию победы Ирана, так как это одно из генеральных требований Ирана в числе 7 требований к США. Позору то будет, если вывод войск начнут. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201478",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201478",
-      "published_at": "2026-12-11T11:40:43+00:00",
-      "text": "🇺🇦 🇺🇸 Ukrainians are joining Zelensky's information war against Trump and are now criticizing him on CNN, as Democrats prepare to take over Congress in January. Asked how it feels to go through all this without the same support from the US, a Ukrainian guest on CNN said the hardest and most disappointing thing is not getting the support you would expect from a friend and ally. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201477",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201477",
-      "published_at": "2026-12-11T11:39:33+00:00",
-      "text": "🇷🇺 Russia's FSB has detained a 62-year-old resident of Khabarovsk for passing information on energy facilities to Ukrainian intelligence. According to the FSB, he contacted Kiev's agents on his own initiative. His handler then tasked him with collecting the locations of energy sites in the Khabarovsk region. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118266",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118266",
-      "published_at": "2026-12-11T11:38:01+00:00",
-      "text": "Около 915 км инженерных сетей построены и обновлены в Донбассе и Новороссии с 2022 года под контролем Фонда развития территорий, сообщил Марат Хуснуллин. «На сегодня в них силами ФРТ в общей сложности восстановлены и построены 815 объектов коммунальной инфраструктуры, это в том числе и порядка 915 км инженерных сетей», — сказал вице-премьер. Хуснуллин отметил, что ФРТ оказывает содействие модернизации коммунальной инфраструктуры по всей стране. ◾️ Фонд развития территорий в текущем году содействовал подготовке к предстоящему осенне-зимнему сезону порядка 82 км сетей тепло- и водоснабжения в Донбассе и Новороссии, в том числе в ЛНР реконструированы около 22 км сетей. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351411",
+      "id": "rian_ru/351412",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351411",
-      "published_at": "2026-12-11T11:36:11+00:00",
-      "text": "Атаку БПЛА отражают в Ленобласти, в районе порта Усть-Луга вспыхнул пожар, его тушат, сообщил губернатор. Кроме того, фрагменты беспилотников упали в районе Гатчины. Последствия уточняются. К этому моменту над регионом сбили 69 дронов. 🔹 Подписаться…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410362",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410362",
-      "published_at": "2026-12-11T11:36:02+00:00",
-      "text": "Американский автопроизводитель Ford зарегистрировал в РФ три товарных знака, выяснил корреспондент ТАСС.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236547",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236547",
-      "published_at": "2026-12-11T11:33:01+00:00",
-      "text": "Центр противодействия коррупции заявил , что глава финансового комитета Верховной рады Данила Гетманцев, верный слуга Зеленского, использует офшоры для сокрытия активов. Бизнес оформляется на жену и родителей депутата, которые живут за границей. Сам Гетманцев тем временем исправно затягивает налоговую удавку на шее громадян, известен инициативами по повышению налогов и сокращению социальных расходов, предлагая простым украинцам в 2027 году выживать на минимальную зарплату в 12 тысяч гривен (около 22 тысяч рублей). Типичный \"Слуга народа\". Американцы через НАБУ и САП продолжают компрометировать окружение кокаинового фюрера. Также продавливается уголовное дело против главы фракции \"Слуга Народа\" Арахамии (который принимал участие в переговорах с Россией). Тоже обвиняют в коррупции и \"конвертах\" для депутатов, которые формировались за счет денег из мошеннических колл-центров крышуемых СБУ и Генеральной прокуратуры (бывший Генпрокурор уже сбежал в Австрию и по его следу пустили ликвидаторов ГУР). 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "url": "https://t.me/rian_ru/351412",
+      "published_at": "2026-12-11T12:00:29+00:00",
+      "text": "ЕС, поддерживая Киев, финансирует коррупцию на Украине и в Европе, заявил французский политик Флориан Филиппо. Мы готовимся выделить Зеленскому дополнительные 395 миллиардов евро в рамках будущего бюджета ЕС, из которых 75 миллиардов евро выплатит Франция! ...Этими деньгами, украденными из кармана французских налогоплательщиков, мы финансируем коррупцию там и коррупцию здесь! 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "corruption",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201476",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201476",
-      "published_at": "2026-12-11T11:28:20+00:00",
-      "text": "🇷🇺 🇺🇦 Fighters of the “AKHMAT” Special Forces, part of the Ministry of Defence of the Russian Federation, continue carrying out their assigned tasks in the special military operation zone, working in close coordination with allied units. During aerial reconnaissance, servicemen identified an enemy 120mm mortar crew. Joint units subsequently carried out a fire strike against the identified positions. According to the report received, a 2B11 mortar, an ammunition depot and a shelter containing enemy personnel were destroyed. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410361",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410361",
-      "published_at": "2026-12-11T11:28:01+00:00",
-      "text": "❄️ Москва и Подмосковье в предстоящие выходные дни окажутся в эпицентре \"зимней атаки\", которая может принести до 20 мм осадков в виде снега, сообщили в Гидрометцентре. Там подчеркнули, что особенно сильный снегопад ожидается в ночь с субботы на воскресенье, за сутки количество снега может достичь 15-20 мм.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236546",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236546",
-      "published_at": "2026-12-11T11:27:01+00:00",
-      "text": "ВС РФ замкнули кольцо окружения в районе села Кирово в Запорожской области и ликвидируют отказавшихся сдаваться в плен боевиков ВСУ. Населенный пункт находится северо-западнее Орехова. Противник пытался вырваться из окружения на вражеском транспорте (внедорожниках и пикапах), но был засекречен нашими БПЛА. Также российские бойцы засекли и уничтожили: - пехоту противника в укрытиях; - наземные роботизированные платформы; - замаскированные орудия; - пункты управления БПЛА с антенно-мачтовыми устройствами. Кроме того, расчетами артиллерии и экипажами авиации были поражены пункты временной дислокации личного состава противника, огневые позиции, опорные пункты и другие фортификационные сооружения и военные объекты.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118265",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118265",
-      "published_at": "2026-12-11T11:20:32+00:00",
-      "text": "Жители Пантелеймоновки не теряют оптимизма несмотря на угрозы от дронов ВСУ «Летают, а куда без них, мы уже привыкли. Магазинов много, аптека. Газ и вода есть, свет иногда отключают, живем», - рассказал местный житель Виктор Долбеченков. Поселок расположен вдоль трассы между Горловкой и Донецком. С 2014 года рядом с ним проходила линия фронта. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410360",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410360",
-      "published_at": "2026-12-11T11:18:01+00:00",
-      "text": "Известная макака по кличке Панч умерла в Японии, сообщили в зоопарке города Итикава, где обитал примат. В зоосаде отметили, что Панч умер в пятницу в больнице при зоопарке. Причины смерти не уточняются, в зоопарке пообещали предоставить дополнительную информацию…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/38958",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38958",
-      "published_at": "2026-12-11T11:17:01+00:00",
-      "text": "Нетаньяху лишился поста премьер-министра Израиля: новым главой правительства стал Гади Айзенкот В Израиле произошла смена власти. Кнессет утвердил новое правительство во главе с бывшим начальником Генерального штаба Армии обороны Израиля Гади Айзенкотом. Биньямин Нетаньяху, руководивший страной почти 19 лет в общей сложности, теперь переходит в оппозицию. За формирование правительства Айзенкота проголосовали 58 депутатов, против выступили 50 парламентариев, ещё 11 воздержались. Один депутат отсутствовал. После утверждения кабинета Айзенкот принёс присягу и стал 15-м премьер-министром в истории Израиля. Новый глава правительства возглавил широкую, но достаточно хрупкую коалицию, объединившую партии разных политических направлений. У неё нет собственного парламентского большинства, поэтому устойчивость кабинета будет зависеть от поддержки депутатов, не входящих в правящую коалицию. В числе заявленных приоритетов Айзенкота – преодоление раскола в израильском обществе, восстановление отношений с западными союзниками и создание государственной комиссии для расследования провалов системы безопасности во время нападения ХАМАС 7 октября 2023 года. Также он заявил о намерении работать над реализацией американского плана урегулирования в секторе Газа. Сам Нетаньяху пообещал вести активную борьбу против нового правительства и добиваться его отставки. Его партия «Ликуд» остаётся одной из крупнейших политических сил страны. Тем временем в Тель-Авиве сотни человек вышли на улицы, чтобы отпраздновать смену власти. Жители собрались на площади Хабима, пели песни, танцевали, размахивали флагами и запускали дымовые шашки. Празднование сопровождалось музыкой и лозунгами против прежнего руководства страны. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236545",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236545",
-      "published_at": "2026-12-11T11:17:01+00:00",
-      "text": "Вице-премьер Новак сообщил , что от участие РФ в картельной сделке ОПЕК+ Россия заработала 40 триллионов рублей. То есть по 4 триллиона рублей в год. К вопросу о том, почему нам выгодно сохранение ОПЕК+, который США активно пытаются развалить, вытащив оттуда ОАЭ и пытаясь вытащить Ирак. Хотя конечно не только потому, чтобы лишить нас дополнительных доходов. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20092",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20092",
-      "published_at": "2026-12-11T11:12:19+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 President Trump says he has no plans to make any major decisions on Iran before January. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236544",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236544",
-      "published_at": "2026-12-11T11:10:06+00:00",
-      "text": "Нетаньяху сегодня передаст полномочия Айзенкоту и уйдет в оппозицию. В США не скрывают удовлетворение произошедшей заменой. В Вашингтоне отношениями с Нетаньяху последние месяцы откровенно тяготились. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103305",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103305",
-      "published_at": "2026-12-11T11:08:42+00:00",
-      "text": "❗️ Запорожская область. Губернатор : Прошу жителей области сохранять спокойствие и быть собранными. Мы — прифронтовая территория. На нашей земле ведутся боевые действия. Противник не оставляет попыток перерезать трассу Р-280, снабжение затруднено. Электроэнергия также подаётся с большими лимитами. Поэтому убедительно прошу вас не снижать темпов в создании собственного резерва: запаса воды, медицинских препаратов, энергообеспечивающих средств, альтернативных источников питания. Мы вошли в зимний период, и каким он будет для нас с учётом непрекращающихся атак противника — спрогнозировать невозможно . Прошу всех не забывать об оперативной обстановке и оказывать поддержку близким, соседям, тем, кто нуждается в помощи. Не будьте равнодушными! Только вместе мы пройдём все трудности. Сегодня мы все сосредоточены на решении задач, которые стоят перед Запорожской областью.\" ✨ Касается всех прифронтовых и приграничных регионов. Просто уровень трындеца везде разный. Два майора",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78777",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78777",
-      "published_at": "2026-12-11T11:07:58+00:00",
-      "text": "В центре Киева взорвался автомобиль. Машину буквально разорвало надвое. Предварительно, в автомобиле находился командир 56-й мотопехотной бригады, полковник Виталий Демедюк. Последний был назначен на эту должность 8 декабря. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
         "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351410",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351410",
-      "published_at": "2026-12-11T11:06:50+00:00",
-      "text": "Нефть марки Brent падает в цене - за день потеряла почти 6%. Ее стоимость уже опустилась ниже 85 долларов за баррель – впервые с конца лета. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201475",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201475",
-      "published_at": "2026-12-11T11:04:29+00:00",
-      "text": "🇺🇦 New footage from Kiev shows the aftermath of the car bombing, including the body of one of the dead. Judging by the damage, a large amount of explosives was used. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118264",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118264",
-      "published_at": "2026-12-11T11:04:13+00:00",
-      "text": "Лёд стал! В портах Азова, Таганрога и Ростова-на-Дону начались ледокольные проводки. Проводки судов стартовали 7 декабря — на 18 дней раньше, чем в прошлом году. Тогда они начались 25 декабря. ✔️ Для проводок, скорее всего, задействуют шесть ледоколов: «Капитан Демидов», «Капитан Мошкин», «Капитан Чудинов», «Капитан Крутов», «Фанагория» и «Георгий Седов». При необходимости часть ледоколов перебросят в порты «Кавказ» и «Темрюк». Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410359",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410359",
-      "published_at": "2026-12-11T11:02:55+00:00",
-      "text": "📹 В центре Киева взорвался легковой автомобиль, четыре человека погибли, заявил мэр города Кличко. Ранее \"Инсайдер\" сообщило, что это мог быть теракт. Несколько украинских изданий отмечают, что в машине мог находиться командир 56-й отдельной мотопехотной…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99534",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99534",
-      "published_at": "2026-12-11T11:02:12+00:00",
-      "text": "🇺🇦 ⚡️ — So, Ukrainian channels reported that the commander of the 56th Separate Motorized Infantry Brigade, Colonel Vitaly Demedyuk, who had been appointed to the position just 3 days ago, was killed in a car explosion. The Ukrainian Armed Forces are denying…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201474",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201474",
-      "published_at": "2026-12-11T11:01:59+00:00",
-      "text": "🇺🇦 Russian strike in Kremenchug 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99533",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99533",
-      "published_at": "2026-12-11T11:01:01+00:00",
-      "text": "🇺🇦 ⚡️ — General of the Ukrainian Armed Forces, Serhiy Sirchenko, killed in car explosion in central Kyiv – according to Ukrainian media. He was the deputy commander of the \"North\" operational command and headed the Unmanned Systems Department. If the information…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99532",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99532",
-      "published_at": "2026-12-11T11:00:11+00:00",
-      "text": "🇺🇦 ⚡️ — A car explosion occurred in the center of Kyiv, resulting in casualties. According to preliminary information, the possibility of a terrorist attack is being considered. The explosion occurred near the Ukrainian Ministry of Foreign Affairs and the…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "strike"
       ],
       "possible_duplicate_urls": []
     }
