@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-12T21",
-  "generated_at_utc": "2026-12-12T22:06:54.036623+00:00",
-  "window_start_utc": "2026-12-12T21:00:00+00:00",
-  "window_end_utc": "2026-12-12T22:00:00+00:00",
+  "hour_id": "2026-12-12T22",
+  "generated_at_utc": "2026-12-12T23:01:49.054199+00:00",
+  "window_start_utc": "2026-12-12T22:00:00+00:00",
+  "window_end_utc": "2026-12-12T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
@@ -45,19 +45,19 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,34 +105,34 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 22,
-    "relevant_posts": 4,
-    "editorial_pool_posts": 22,
-    "retained_without_keyword_match": 18,
+    "raw_posts": 13,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 13,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 22,
-    "candidate_posts": 22
+    "deduplicated_posts": 13,
+    "candidate_posts": 13
   },
   "posts": [
     {
-      "id": "tass_agency/410592",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410592",
-      "published_at": "2026-12-12T21:59:54+00:00",
-      "text": "🚨 Двое взрослых и двое детей, пострадавших при взрыве газа в частной бане на Ставрополье, находятся в тяжелом состоянии, сообщает ГУ МЧС по региону. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "bricsnews/20117",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20117",
+      "published_at": "2026-12-12T22:53:41+00:00",
+      "text": "JUST IN: 🇮🇱 Israel's former National Security Minister Itamar Ben-Gvir hit by water cannons as police attempt to disperse protesters and rioters. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201637",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201637",
-      "published_at": "2026-12-12T21:59:40+00:00",
-      "text": "🇮🇱 Former Israeli Prime Minister and war criminal Benjamin Netanyahu keeps up his attacks on Gadi Eisenkot's new government. He claims that for the first time in Israel's history, a government has been formed \"without a Jewish and Zionist majority.\" Netanyahu…",
+      "id": "intelslava/99626",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99626",
+      "published_at": "2026-12-12T22:41:14+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — 12 people were injured in a Ukrainian Armed Forces attack on the town of Valuyki in Belgorod Oblast and are receiving medical assistance, the regional governor said. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -141,252 +141,140 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201636",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201636",
-      "published_at": "2026-12-12T21:57:29+00:00",
-      "text": "🇮🇱 Former Israeli Prime Minister and war criminal Benjamin Netanyahu keeps up his attacks on Gadi Eisenkot's new government. He claims that for the first time in Israel's history, a government has been formed \"without a Jewish and Zionist majority.\" Netanyahu also reportedly threatened Gadi Eisenkot at their handover meeting, according to N12's Ben Caspit, telling him \"I am not going anywhere, I am not giving up, you formed a government with Israel's enemies, we will set the streets on fire.\" He also allegedly warned that Eisenkot's government would meet the same fate as the coalition led by then-prime minister Naftali Bennett, which collapsed after a year. N12 added that Netanyahu meant the line metaphorically, and Eisenkot was reportedly unfazed. 🔴 @DDGeopolitics",
+      "id": "tass_agency/410596",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410596",
+      "published_at": "2026-12-12T22:41:01+00:00",
+      "text": "📸 Виктория Рожинская из Новосибирска стала победительницей национального конкурса красоты \"Мисс Россия — 2026\", передает корреспондент ТАСС. Победительницу наградили денежным призом в размере миллиона рублей и автомобилем. Фото: Евгений Мессман/ТАСС",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53962",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53962",
+      "published_at": "2026-12-12T22:40:59+00:00",
+      "text": "❗️ JD Vance says Russia fell to communism and Germany fell to fascism. PS. I would argue that Russia fell to capitalism in 1991. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20116",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20116",
+      "published_at": "2026-12-12T22:39:11+00:00",
+      "text": "JUST IN: 🇨🇦 🇮🇳 Canada and India officially sign trade and defense deals to strengthen relations. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53961",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53961",
+      "published_at": "2026-12-12T22:36:50+00:00",
+      "text": "❗️ A French military Lockheed C-130 Hercules just took off from Sydney airport flying low over the CBD in the direction of New Zealand. It is currently the number 2 most tracked aircraft on earth right now. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236762",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236762",
+      "published_at": "2026-12-12T22:33:01+00:00",
+      "text": "Оптоволоконщики ГВ \"Южная\" продолжают инспектировать складские помещения в Дружковке. На этот раз в ангаре на окраине города обнаружена РСЗО БМ-21 \"Град\" ВСУ. В результате серии ударов установка уничтожена. Последний дрон фиксирует уничтожение РСЗО и дополнительно забирает тяжелый гексакоптер противника. Геопривязка @lost_armour",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "drone",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99625",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99625",
-      "published_at": "2026-12-12T21:57:01+00:00",
-      "text": "Democracy lovers and non-racists kicked, spat at and verbally harassed Haaretz journalist Josh Breiner while he was covering the protests in Tel Aviv.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99624",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99624",
-      "published_at": "2026-12-12T21:57:00+00:00",
-      "text": "The Iraqi Itamar Ben-Gvir was sprayed with water cannons while attempting to block Tel Aviv's Ayalon Highway. I thought they believed in democracy. So why are they protesting, and why are they chanting \"Death to the Arabs\"?",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201634",
+      "id": "DDGeopolitics/201642",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201634",
-      "published_at": "2026-12-12T21:49:15+00:00",
-      "text": "🇺🇦 Hundreds of holidaymakers queued for the lifts at Ukraine's Bukovel ski resort today to enjoy the evening slopes. Another tough day for a nation fighting for its very survival. Somebody please think of the ski instructors. 🙏 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201642",
+      "published_at": "2026-12-12T22:22:05+00:00",
+      "text": "🇱🇧 Meanwhile in Southern Lebanon... 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351508",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351508",
-      "published_at": "2026-12-12T21:48:57+00:00",
-      "text": "Бытовка вспыхнула в пансионате для престарелых на юго-западе Москвы. Внутри могут находиться газовые баллоны, рассказал РИА Новости представитель экстренных служб столицы. На территории учреждения найден человек без признаков жизни. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236760",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236760",
-      "published_at": "2026-12-12T21:45:06+00:00",
-      "text": "На авиасалоне в Чжухае китайская аэрокосмическая корпорация CASIC представила видение современной интегрированной системы противовоздушной и противоракетной обороны, где средства обнаружения, управления и поражения работают как единый организм. @china3army",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201633",
+      "id": "DDGeopolitics/201639",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201633",
-      "published_at": "2026-12-12T21:44:35+00:00",
-      "text": "🇺🇸 Video shows Jake Lang's truck hitting a Milwaukee police officer while backing up as he tried to get away from the mosque after his stunt backfired. It isn't the first time. In August, his truck hit a police officer at his rally outside Minneapolis City…",
+      "url": "https://t.me/DDGeopolitics/201639",
+      "published_at": "2026-12-12T22:19:14+00:00",
+      "text": "🇷🇸 Novak Djokovic Foundation steps in after deadly blasts at Serbian arms factory The Novak Djokovic Foundation says it will send part of its funds to organizations working on the ground in Barič so aid reaches affected families as fast as possible. It will also set up a helpline to help parents and children cope with trauma, and help rebuild the area's damaged preschool buildings once conditions allow. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201632",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201632",
-      "published_at": "2026-12-12T21:41:16+00:00",
-      "text": "🇮🇱 Netanyahu supporters beat up a police officer in Tel Aviv. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410591",
+      "id": "tass_agency/410595",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410591",
-      "published_at": "2026-12-12T21:39:59+00:00",
-      "text": "❕ Количество пострадавших при взрыве газа на Ставрополье возросло до 12, сообщили ТАСС в оперативных службах.",
+      "url": "https://t.me/tass_agency/410595",
+      "published_at": "2026-12-12T22:19:01+00:00",
+      "text": "Известный по роли террориста Ули в фильме \"Крепкий орешек\" голливудский актер и каскадер Аль Леонг умер в возрасте 74 лет, сообщил журнал The Hollywood Reporter.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201631",
+      "id": "AussieCossack/53960",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53960",
+      "published_at": "2026-12-12T22:17:43+00:00",
+      "text": "❗️ Fmr Trump advisor Steve Cortez: \"The ungrateful Volodymyr Zelensky continues to disrespect the United States and whine shamefully.\" @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201638",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201631",
-      "published_at": "2026-12-12T21:34:15+00:00",
-      "text": "🇺🇸 Vance to declare \"the era of globalism is over\" US Vice President JD Vance will tell the heads of America's largest corporations that \"the era of globalism is over\" in a keynote at a Business Roundtable gathering at Trump's Doral golf club near Miami on Saturday, ahead of next week's G20 summit there, according to speech excerpts released by his office. Vance compares the moment to Bill Clinton's 1996 declaration that \"the era of big government is over,\" arguing that Trump has won the argument the same way Reagan did. He claims even Democrats now voice skepticism about open borders, H-1B visas and offshoring, and that virtually no member of Congress would celebrate an offshored factory anymore. A Vance spokesperson added that Washington \"must fend off socialism and defend capitalism\" by focusing on what the market can produce, like good jobs and a living wage, \"rather than redistributing its spoils.\" According to Axios, Vance will also warn the CEOs they must share AI gains with workers or risk a \"revolution\" against American wealth and power. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201638",
+      "published_at": "2026-12-12T22:04:04+00:00",
+      "text": "🇮🇱 Itamar Ben Gvir, former Israeli National Security Minister and war criminal, crashed out at tonight's rally against the Eisenkot government. He threatened that his camp will \"paralyze the country\" if necessary. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236759",
+      "id": "boris_rozhin/236761",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236759",
-      "published_at": "2026-12-12T21:33:01+00:00",
-      "text": "Боевая работа операторов Центра \"Рубикон\" за 12 декабря 2026 года 00:05 - Донбасс 04:17 - Сумское направление 05:00 - Дистанционное минирование логистических маршрутов ВСУ 05:36 - Боевая работа расчетов перехватчиков \"Молния-ПВО\" по БПЛА ВСУ 06:33 - Боевая работа дневных расчетов FPV-ПВО по БПЛА ВСУ 07:26 - Боевая работа ночных расчетов FPV-ПВО по БПЛА ВСУ 08:05 - Боевая работа расчетов FPV-ПВО по дальнобойным БПЛА ВСУ Опубликовано эпизодов : 172",
+      "url": "https://t.me/boris_rozhin/236761",
+      "published_at": "2026-12-12T22:03:01+00:00",
+      "text": "На выставке «Интерполитех‑2026» показали робототехнический комплекс (РТК) с модулем для инженерных работ. РТК применяют для установки каркасно‑модульных инженерных конструкций (КМИК) они защищают маршруты военной техники от БПЛА. В состав КМИК входят противодроновая сеть, винтовые сваи и оголовники с тросовой фиксацией. Комплекс оснащён сменными модулями для бурения грунта и вкручивания свай. Его используют для инженерных (бурение, земляные работы, вывоз грунта) и логистических задач. Основные характеристики: - масса 780 кг; -грузоподъёмность 700 кг; - запас хода 30 км (на бездорожье — 25 км); -габариты 1,51 × 1,96 × 0,97 м; - два электродвигателя по 5,5 кВт; - дистанционное управление через выносную антенну. @battle_technic",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410590",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410590",
-      "published_at": "2026-12-12T21:27:02+00:00",
-      "text": "Вэнс объявит о завершении эры глобализма на встрече с бизнесменами в Майами . Выдержки из его выступления опубликовал Белый дом. В администрации добавили, что США «должны отражать угрозу социализма и защищать капитализм, сосредоточиваясь на том, что может дать рынок».",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351507",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351507",
-      "published_at": "2026-12-12T21:20:07+00:00",
-      "text": "Десять человек, в том числе шесть детей, пострадали при взрыве газовоздушной смеси в бане на Ставрополье, сообщили в МЧС. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410589",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410589",
-      "published_at": "2026-12-12T21:19:33+00:00",
-      "text": "14-летняя россиянка госпитализирована в Турции с острой печеночной недостаточностью. Турецкие врачи пока не дают разрешения на транспортировку в Россию, сообщили ТАСС в генконсульстве РФ в Анталье. Стоимость необходимой ей операции по пересадке печени оценивается более чем в 5,5 млн рублей.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236758",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236758",
-      "published_at": "2026-12-12T21:15:08+00:00",
-      "text": "Украинский гамбит.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78816",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78816",
-      "published_at": "2026-12-12T21:09:40+00:00",
-      "text": "Жидобандеровец (с) Олег Тягнибок, один из главарей \"Свободы\" (запрещена в РФ), получил ранение в ходе удара ВС РФ на Запорожском направлении. Выложил фото из больницы. Не написал, в какой. Опасается прилёта туда. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36373",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36373",
-      "published_at": "2026-12-12T21:02:47+00:00",
-      "text": "📝 Rybar's Main Points 📝 digest of materials for December 12 We discussed who (or rather, what) might actually stand behind the explosion at the well-known military plant in Serbia, as well as what effect nuclear tests could achieve. ❗️ Read more about these and other topics in our digest. ➡️ Rybar @rybar — we talk about complex things simply. The main resource of our think tank. The most important and interesting materials. ▪️ Chronicles of the SMO, fighting near Kostyantynivka ▪️ How to discourage Europeans from looking at Kaliningrad and how nuclear tests will help with this ▪️ Another example of why private space exploration is needed ▪️ Political problems in NATO's east ➡️ AMERICAR @rybar_america Another shooting in the US, Congress avoids shutdown, and the Pentagon creates a new nuclear fleet. ➡️ AFRICAR @rybar_Africa France signed a military agreement with the DRC and expands cooperation with Rwanda. In Ouagadougou at the largest parade, the army of Burkina Faso was shown , which is being trained by Russian instructors. ➡️ BALKANACAR @balkanar A powerful explosion rocked a defense plant in Serbia, and a fire broke out at another defense enterprise. Over a thousand people were injured and lost their homes. ➡️ EUROPAR @evropar In Germany, a drag queen received the country's highest state award. In Finland, they will monitor citizens and read their correspondence. ➡️ CAUCASAR @caucasar Turkey's Central Bank kept the key rate at 36%, and in Armenia they will abandon foreign language classes in schools: the Russian-speaking population will be hit first. ➡️ LATINCAR @rybar_latam Clouds are gathering over Cuba, and El Niño",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410588",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410588",
-      "published_at": "2026-12-12T21:01:49+00:00",
-      "text": "🚨 10 человек, в числе которых 6 детей, пострадали при взрыве газа в частном доме на Ставрополье, сообщает ГУ МЧС по региону.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201630",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201630",
-      "published_at": "2026-12-12T21:01:37+00:00",
-      "text": "🇷🇺 🇮🇱 RT correspondent Charlotte Dubenskij harassed outside the Knesset A man started screaming at Dubenskij in the middle of a live report outside Israel's parliament. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78815",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78815",
-      "published_at": "2026-12-12T21:00:19+00:00",
-      "text": "Еще последствия взрыва под Белградом. Судя по детонации, которая смела всю округу, на заводе \"Прва искра\" активировались сами запасы взрывчатого вещества, использованное для изготовления боеприпасов. Тонны и тонны… Уже ясно, что взрыв приведет к значительному снижению выпуска боеприпасов в Сербии. Завод \"Прва искра\" не будет отгружать взрывчатку на предприятия Франции для производства 155-мм снарядов, которые экспортировались на Украину для войны с Россией. Помогать врагам русских для братушек оказалось чревато. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
