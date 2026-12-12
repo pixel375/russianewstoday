@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-12T03",
-  "generated_at_utc": "2026-12-12T04:08:00.754211+00:00",
-  "window_start_utc": "2026-12-12T03:00:00+00:00",
-  "window_end_utc": "2026-12-12T04:00:00+00:00",
+  "hour_id": "2026-12-12T04",
+  "generated_at_utc": "2026-12-12T05:08:33.036280+00:00",
+  "window_start_utc": "2026-12-12T04:00:00+00:00",
+  "window_end_utc": "2026-12-12T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 11
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -99,28 +99,177 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 6,
-    "relevant_posts": 2,
-    "editorial_pool_posts": 6,
-    "retained_without_keyword_match": 4,
+    "raw_posts": 21,
+    "relevant_posts": 5,
+    "editorial_pool_posts": 21,
+    "retained_without_keyword_match": 16,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 6,
-    "candidate_posts": 6
+    "deduplicated_posts": 21,
+    "candidate_posts": 21
   },
   "posts": [
     {
-      "id": "rian_ru/351458",
+      "id": "tass_agency/410505",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410505",
+      "published_at": "2026-12-12T04:58:07+00:00",
+      "text": "❗️ ВС России поразили морское судно типа ро-ро с вооружением для ВСУ в порту Черноморск, сообщили в МО.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410504",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410504",
+      "published_at": "2026-12-12T04:56:54+00:00",
+      "text": "🚨 ВС России поразили балочный мост в городе Запорожье, используемый для перевозки грузов военного назначения для ВСУ, сообщили в Минобороны. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351461",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351458",
-      "published_at": "2026-12-12T03:50:47+00:00",
-      "text": "СБУ проводит обыски в штабе оперативного командования «Север» в Чернигове после взрыва в Киеве, в результате которого погибли украинские офицеры, сообщили РИА Новости в российских силовых структурах. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351461",
+      "published_at": "2026-12-12T04:56:35+00:00",
+      "text": "Российские войска нанесли удар по балочному мосту в Запорожье для перевозки военных грузов ВСУ, сообщили в Минобороны. Что поражено еще: 🔹 Три электроподстанции в Харьковской области 🔹 Судно с вооружением и военной техникой ВСУ в порту Черноморск Одесской области 🔹 Две газораспределительные станции в Сумской области. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv",
+        "odesa",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410503",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410503",
+      "published_at": "2026-12-12T04:56:06+00:00",
+      "text": "❗️ ВС РФ поразили три электроподстанции в Харьковской области, обеспечивающие электроэнергией предприятия ВПК Украины, сообщили в МО РФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118288",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118288",
+      "published_at": "2026-12-12T04:55:57+00:00",
+      "text": "ВСУ 12 раз за вчерашний день атаковали территорию ДНР: один мирный житель ранен, поврежден жилой дом, объекты гражданской инфраструктуры, грузовые автомобили , – сообщили власти региона. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410502",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410502",
+      "published_at": "2026-12-12T04:55:28+00:00",
+      "text": "❗️ ВС РФ поразили две газораспределительные станции в Сумской области, обеспечивающие подачу на предприятия ВПК Украины, сообщили в Минобороны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410501",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410501",
+      "published_at": "2026-12-12T04:54:50+00:00",
+      "text": "🚨 ВС РФ сегодня ночью нанесли удары по объектам транспортной и энергетической инфраструктуры, задействованным в интересах ВСУ, сообщили в МО.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351460",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351460",
+      "published_at": "2026-12-12T04:51:27+00:00",
+      "text": "Крупные взрывы произошли на промышленном заводе неподалеку от столицы Белграда, передает агентство BNO. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410500",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410500",
+      "published_at": "2026-12-12T04:51:01+00:00",
+      "text": "Для покупки книг в России нужно ввести аналог \"Пушкинской карты\", чтобы ею смогли пользоваться молодежь и пожилые люди. Об этом ТАСС заявил Сергей Миронов. По мнению депутата, эта мера поможет стимулировать продажи художественной литературы. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118287",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118287",
+      "published_at": "2026-12-12T04:44:58+00:00",
+      "text": "☂️ Погода на Юге России утром 12 декабря: ☁️ В Донецке - 4°, пасмурно. ☁️ В Луганске - 6°, пасмурно. ❄️ В Ростове-на-Дону: - 6°, небольшой снег. ⛅️ В Херсоне + 1°, облачно с прояснениями. ☁️ В Запорожье + 3°, пасмурно. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201560",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201560",
+      "published_at": "2026-12-12T04:41:12+00:00",
+      "text": "🇷🇸 A series of powerful explosions occurred at a military factory near Belgrade, Serbia. Local media reports that the facility in Baric was producing explosives. There is currently no information available about the cause of the incident or any casualties. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201559",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201559",
+      "published_at": "2026-12-12T04:37:38+00:00",
+      "text": "🇺🇦 🇷🇺 The SBU is conducting searches at the headquarters of the \"North\" operational command in Chernigov following the explosion in Kiev, which resulted in the deaths of Ukrainian officers, according to sources in Russian law enforcement agencies, RIA Novosti reports 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -129,60 +278,114 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410494",
+      "id": "tass_agency/410499",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410494",
-      "published_at": "2026-12-12T03:47:01+00:00",
-      "text": "Качественная отечественная новогодняя атрибутика стала почти роскошью, следует поддержать российских производителей новогодних искусственных елей, игрушек и атрибутики с помощью субсидий. Об этом заявил ТАСС депутат Каплан Панеш (ЛДПР).",
+      "url": "https://t.me/tass_agency/410499",
+      "published_at": "2026-12-12T04:36:01+00:00",
+      "text": "ЕС продолжит агрессивную риторику против России и после смены фон дер Ляйен. Экономика Европы уверенно переходит на военную логику развития, заявил в беседе с ТАСС доктор политических наук Александр Ирхин. \"Военные заводы запускаются не для того, чтобы потом производить детские игрушки, — это тоже бизнес, бизнес дорогой и технологоемкий, и он рассчитан на дальнейшие военно-политические сценарии и дивиденды от них\".",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53936",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53936",
-      "published_at": "2026-12-12T03:41:07+00:00",
-      "text": "❗️ Several explosions have occured in Barič, southwest of Belgrade, Serbia, cause Unknown. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410493",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410493",
-      "published_at": "2026-12-12T03:22:01+00:00",
-      "text": "Бывший депутат Вадим Белоусов объявлен в международный розыск, сообщают правоохранительные органы.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410492",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410492",
-      "published_at": "2026-12-12T03:08:01+00:00",
-      "text": "▶️ Краснокнижных джейранов, не обитающих на территории России, впервые зафиксировали в Туве. Об этом говорится в сообщении республиканского Госкомохотнадзора. Видео: Официальный канал Государственного комитета по охране объектов животного мира Республики Тыва в \"Максе\"/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236646",
+      "id": "boris_rozhin/236654",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236646",
-      "published_at": "2026-12-12T03:03:01+00:00",
-      "text": "На вооружении ВС Буркина-Фасо наряду с ЗРК «Тяньлун-30» впервые замечена китайская система ПВО средней дальности LY-80EV — экспортная версия ЗРК Хунци-16B НОАК. Дальность стрельбы LY-80EV составляет около 70 км. @china3army",
+      "url": "https://t.me/boris_rozhin/236654",
+      "published_at": "2026-12-12T04:33:01+00:00",
+      "text": "«БАРС — Рубикон Севастополь»: защитим небо Севастополя вместе! В Севастополе формируется новое добровольческое подразделение Министерства обороны РФ — «БАРС — Рубикон Севастополь». Его главная задача — работа с беспилотными системами и перехват БПЛА. Это реальная возможность внести свой вклад в безопасность родного города. Подбор кандидатов на должности: ✅ операторы БПЛА; ✅ специалисты РЛС; ✅ сапёры; ✅ водители (категории B и C). Важны не только навыки, но и личные качества: ответственность, техническая подкованность и умение быть частью команды. Условия: денежное довольствие — от 200 тысяч рублей; продовольственное и вещевое обеспечение; социальные гарантии. Вы заключаете добровольческий контракт с государством и получаете шанс защищать рубежи Севастополя, применяя свои знания и опыт там, где они действительно нужны. Есть вопросы по требованиям и условиям службы? Звоните: 📞 +7 (985) 650‑72‑45 Поделитесь этим постом с теми, кому важна судьба города — возможно, именно ваш знакомый станет частью этой важной миссии.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20103",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20103",
+      "published_at": "2026-12-12T04:26:08+00:00",
+      "text": "JUST IN: 🇷🇸 Massive explosion at explosives factory near Belgrade, Serbia. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410498",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410498",
+      "published_at": "2026-12-12T04:22:01+00:00",
+      "text": "Зарубежные мессенджеры собирают данные о россиянах, сообщил начальник отдела МВД России Антон Растащенов: \"Мы все переписываемся в зарубежных мессенджерах. Конечно же, сбор информации там происходит. Как она может быть использована — это уже второй вопрос. Но то, что сбор информации присутствует, конечно, с этим стоит согласиться\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410497",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410497",
+      "published_at": "2026-12-12T04:13:47+00:00",
+      "text": "▶️ Азаров в интервью ТАСС указал на отсутствие единства в администрации Трампа по Украине. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351459",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351459",
+      "published_at": "2026-12-12T04:12:42+00:00",
+      "text": "Российские войска навели умные снаряды на базы ВСУ под Харьковом. Бойцы уничтожили пять пунктов дислокации противника с помощью высокоточных снарядов «Краснополь», рассказал РИА Новости командир с позывным Тайсон. Поражение каждого объекта представляет собой сложную спланированную операцию, включающую обнаружение целей разведкой и совместную работу беспилотников с самоходными установками. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410496",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410496",
+      "published_at": "2026-12-12T04:07:09+00:00",
+      "text": "🚨 Над Тульской областью за ночь уничтожены 88 украинских БПЛА, сообщил губернатор.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236647",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236647",
+      "published_at": "2026-12-12T04:03:01+00:00",
+      "text": "Ликвидированные иностранные наёмники бойцами ВС РФ на одном из участков фронта. 1. Карлос Лопес (Колумбия) 2. Жозе Эскобар (Колумбия) 3. Дидьер Аредондо(Колумбия) 4. Стивен Замбрано (Колумбия) 5. Хейсон Меза (Колумбия) 6. Жавьер Гомез (Колумбия) 7.Андерсон Пиамба (Колумбия)",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410495",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410495",
+      "published_at": "2026-12-12T04:01:01+00:00",
+      "text": "Январскую пенсию уже в декабре получат пенсионеры, чья выплата поступает на банковский счет в первые десять дней месяца. Об этом ТАСС рассказала депутат Дарья Лантратова (\"Единая Россия\").",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
