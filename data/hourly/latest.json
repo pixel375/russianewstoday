@@ -1,57 +1,57 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-12T10",
-  "generated_at_utc": "2026-12-12T11:02:25.117988+00:00",
-  "window_start_utc": "2026-12-12T10:00:00+00:00",
-  "window_end_utc": "2026-12-12T11:00:00+00:00",
+  "hour_id": "2026-12-12T11",
+  "generated_at_utc": "2026-12-12T12:02:18.162242+00:00",
+  "window_start_utc": "2026-12-12T11:00:00+00:00",
+  "window_end_utc": "2026-12-12T12:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -99,55 +99,258 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 4
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 19,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 19,
-    "retained_without_keyword_match": 13,
+    "raw_posts": 28,
+    "relevant_posts": 5,
+    "editorial_pool_posts": 28,
+    "retained_without_keyword_match": 22,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 19,
-    "candidate_posts": 19
+    "deduplicated_posts": 27,
+    "candidate_posts": 27
   },
   "posts": [
     {
-      "id": "tass_agency/410541",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410541",
-      "published_at": "2026-12-12T10:53:01+00:00",
-      "text": "▶️ ВС РФ ударили с помощью \"Герани-4 сикер\" и \"Герани-5 сикер\" по эстакаде Днепровской ГЭС в районе Запорожья, сообщает МО. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "id": "donbassr/118308",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118308",
+      "published_at": "2026-12-12T11:59:57+00:00",
+      "text": "Херсонская область аварийно обесточена из-за технологического нарушения в энергосистеме , – сообщает филиал АО «Юго-Западная ЭСК «Херсонэнерго». Донбасс решает в MАX",
       "text_truncated": false,
-      "related_urls": [],
+      "related_urls": [
+        "https://t.me/tass_agency/410544"
+      ],
       "event_signals": [
-        "strike",
-        "zaporizhzhia"
+        "energy"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351479",
+      "id": "rian_ru/351481",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351479",
-      "published_at": "2026-12-12T10:48:19+00:00",
-      "text": "Финляндия построит новые оборонительные сооружения на границе с Россией. Как пишет Yle, их разместят на отдельных участках границы. Начнут с \"пробных\" площадок, где появятся зоны с противотанковыми рвами, заграждениями и системами вооружения. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351481",
+      "published_at": "2026-12-12T11:58:17+00:00",
+      "text": "Водой и собачьим кормом запасается британский премьер, опасаясь ЧС. \"У меня имеется очень большой запас бутилированной воды Highland Spring... А еще у нас много корма для домашних животных\", - заявил Бернем газете Telegraph. В октябре правительство страны запустило кампанию \"Будь готов\", рекомендовав каждой семье держать дома запас на трое суток: воду, еду, наличные, радиоприемник и фонарик. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36366",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36366",
-      "published_at": "2026-12-12T10:47:19+00:00",
-      "text": "📝 Bang on Novaya Zemlya: media effect 📝 Nuclear tests against the backdrop of discussions on the security of Kaliningrad Region may appear appropriate not only from a political perspective, but also from a media standpoint, and not only in terms of influencing the European population. In recent years, the phrase \"red line\" in the domestic information space has unfortunately become a negative cliché. As a result, almost any statements or threats directed at third countries are perceived exclusively in this light. There is only one way to fix this — demonstrative actions following public statements. This way, the average person will understand that everything is not limited to threatening rhetoric directed at opponents. 🖍 Tests on Novaya Zemlya (especially if the center of the testing ground features mockups of London or Paris streets) will best demonstrate the seriousness of intentions regarding possible encroachments on Russia's westernmost region. You have to admit, everything will be clear there without words. Moreover, while this is admittedly the most graphic method, it is not the only one. Using USVs to escort vessels in the Baltic or reciprocal inspections of NATO country vessels for compliance with environmental requirements will also not go unnoticed. ❗️ As demonstrated by the example of combating Ukrainian shipping in the Black Sea (including strikes on vessels in Romanian and Bulgarian waters), only such an approach works. And a pleasant bonus — the population will be able to perceive the phrase \"red line\" in its original meaning. #Kaliningrad #mediatechnologies #EU #Russia ✉️ MAX 💸 Support us Original msg",
+      "id": "intelslava/99592",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99592",
+      "published_at": "2026-12-12T11:57:06+00:00",
+      "text": "🇺🇸 🇺🇦 🇪🇺 🇷🇺 ⚡ Vladimir Zelensky’s risky and desperate actions - which extend the Ukrainian conflict to other countries - will alienate Europe from Ukraine, causing Kiev to lose a strategic ally, columnist Ted Snyder said in an article for the magazine The American Conservative. According to the expert, Ukraine’s drone attack on the Libyan port of Benghazi and incidents in the Gulf of Finland have raised the stakes, fueling divisions among Ukraine’s traditional partners. “As its desperation grows, Ukraine is acting more recklessly. By bringing the war to the Mediterranean, Ukraine has signaled that, if the Europeans won’t enter the war on their own initiative, then he is willing to bring the war to Europe,” Snyder writes. He notes that such a “strategy is more likely to scare Europe off than to draw Europe in.” @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201577",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201577",
+      "published_at": "2026-12-12T11:54:20+00:00",
+      "text": "🇷🇸 A fire broke out at another defence industry facility in Serbia, but it was successfully extinguished, the Glas Šumadije news portal reported. The fire at the Zastava Tervo factory in Kragujevac was brought under control. No one was injured. The fire affected…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78804",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78804",
+      "published_at": "2026-12-12T11:54:20+00:00",
+      "text": "В Чернигове сильный пожар после взрыва. По цели прилетела реактивная \"Герань\". Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410546",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410546",
+      "published_at": "2026-12-12T11:48:01+00:00",
+      "text": "Власти Финляндии намерены построить оборонительные укрепления на отдельных участках границы с Россией, заявил командующий сухопутными силами страны Паси Вялимяки. Он отметил, что план предусматривает создание нескольких оборонительных зон, в том числе с противотанковыми рвами, заграждениями и системами вооружений. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236705",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236705",
+      "published_at": "2026-12-12T11:47:01+00:00",
+      "text": "Во Вьетнаме впервые показали российский тактический терминал ТТ-Е. На выставке Vietnam Defence Expo 2026 в Ханое наш холдинг Росэл представил новинку для военных – тактический терминал ТТ-Е. Он объединяет сразу несколько функций: - работает с электронными картами любых форматов (в том числе без интернета); - точно определяет координаты по системам ГЛОНАСС и GPS; - обменивается оперативной информацией и ставит задачи подразделениям прямо в полевых условиях. Устройство легко интегрируется с другими комплексами связи и внешними гаджетами. ТТ-Е позволяет объединять в контур управления подразделения различных родов войск, включая пехоту, операторов беспилотников и средства радиоэлектронной борьбы. Это обеспечивает оперативный обмен данными между участниками боевых действий, сокращает время принятия решений и доведения приказов до исполнителей. @rostecru",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201572",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201572",
+      "published_at": "2026-12-12T11:46:31+00:00",
+      "text": "🇷🇸 Over 1,000 injured in explosion at Serbian defense plant near Belgrade More than 1,000 people injured in the explosions at the Prva Iskra defense plant in Barič, near Belgrade, have been treated in the city's hospitals, Serbia's Health Ministry says. 122…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31074",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31074",
+      "published_at": "2026-12-12T11:43:01+00:00",
+      "text": "Gerans push logistics past its limit Geran-4 Seeker and Geran-5 Seeker kamikaze UAV teams hit the spillway bridge of the Dnipro Hydroelectric Power Plant near Zaporozhye. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118307",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118307",
+      "published_at": "2026-12-12T11:42:35+00:00",
+      "text": "Родственники иностранных наемников, воюющих в рядах ВСУ, обращаются в российские органы власти с просьбами помочь найти пропавших без вести или установить судьбу погибших , – рассказал Денис Пушилин во время встречи с иностранными журналистами. « Украина пытается привлекать наемников из ряда латиноамериканских стран в том числе. Поэтому у нас есть масса обращений о поисках пропавших, погибших и прочих. А люди даже не осознают, допустим, в Колумбии, где они воевали. То есть они воевали стороне противника, а обращаются к нам », – объяснил глава ДНР. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201570",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201570",
+      "published_at": "2026-12-12T11:42:17+00:00",
+      "text": "🇷🇸 Over 1,000 injured in explosion at Serbian defense plant near Belgrade More than 1,000 people injured in the explosions at the Prva Iskra defense plant in Barič, near Belgrade, have been treated in the city's hospitals, Serbia's Health Ministry says. 122 of them have been admitted, including 41 children, and one child is in intensive care. The first blast hit the plant at around 3:30 a.m. on Saturday, followed by a series of further detonations. It was heard across the region, damaged almost every house in Barič and forced the evacuation of the whole village. A state of emergency has been declared in nearby Obrenovac. Officials have confirmed deaths, including one firefighter, but haven't given a final toll. Defense Minister Bratislav Gašić said a \"small number\" of employees were among the victims. Rescuers and the army are searching damaged homes for people trapped under rubble. Prva Iskra is a state-owned company founded in 1938 that produces high explosives for military and civilian use. The cause of the explosion is still unknown. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410545",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410545",
+      "published_at": "2026-12-12T11:39:01+00:00",
+      "text": "Бернэм не исключил призыв молодежи в ряды вооруженных сил, если Великобритания будет вовлечена в крупный военный конфликт. Ранее министр обороны Уэз Стритинг заявил, что Соединенное Королевство должно быть готово к войне к 2030 году.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236704",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236704",
+      "published_at": "2026-12-12T11:33:01+00:00",
+      "text": "Прилет в Днепропетровске рано утром 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53945",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53945",
+      "published_at": "2026-12-12T11:32:15+00:00",
+      "text": "❗️ 🤡 The Polish Foreign Minister, Radosław Sikorski, said that the presence of Russian tactical nuclear weapons and their delivery systems in the Kaliningrad region would pose a real threat to Europeans, according to Onet. \"This is a real threat, not something we have simply imagined,\" he said at a joint press conference with Kaja Kallas. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20107",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20107",
+      "published_at": "2026-12-12T11:28:47+00:00",
+      "text": "JUST IN: 🇺🇸 🇨🇺 US reportedly tells Cuban leaders to step down or face a military invasion. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53944",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53944",
+      "published_at": "2026-12-12T11:25:04+00:00",
+      "text": "❗️ The phone call between Donald Trump and Zelensky on December 11th was reportedly tense, according to Axios. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410543",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410543",
+      "published_at": "2026-12-12T11:22:01+00:00",
+      "text": "Несколько человек погибли, 700 пострадали при взрыве на оборонном предприятии в Сербии. Главное: ▪ Взрыв произошел утром на оборонном предприятии \"Прва искра — Наменска\" в населенном пункте Барич под Белградом, сообщил портал Telegraf; ▪ И. о. министра обороны…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118306",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118306",
+      "published_at": "2026-12-12T11:20:15+00:00",
+      "text": "Расчеты российских БПЛА поразили эстакаду Днепровской ГЭС в районе Запорожья. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236703",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236703",
+      "published_at": "2026-12-12T11:17:01+00:00",
+      "text": "ВСУ ударили по гражданским в ЛНР: погиб 20-летний водитель, ранен 16-летний подросток — Пасечник Беспилотник атаковал легковой автомобиль на участке дороги Селезнёвка — Малоивановка. Глава республики сообщил, что водитель, 20-летний парень, погиб на месте. Второй жертвой атак стал 16-летний велосипедист, получивший ранения в Троицком округе.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -156,167 +359,25 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236701",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236701",
-      "published_at": "2026-12-12T10:47:01+00:00",
-      "text": "Пожар произошел на оборонном заводе Zastava Tervo в сербском Крагуеваце. Огонь охватил 2 тыс.квадратных метров территории предприятия, однако его удалось локализовать. Обошлось без жертв. Так бывает... 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103348",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103348",
-      "published_at": "2026-12-12T10:45:10+00:00",
-      "text": "Херсонское направление Наши фронтовики делятся динамичными кадрами боевой работы в зоне ответственности 18-й ОА ГВ «Днепр», на которых, по сообщению источника, запечатлено поражение теплоэлектроцентрали. В ролике представлены как кадры нанесения огневого поражения по объекту, так и результаты последующего объективного контроля. ✨ Отопительный сезон уже в самом разгаре, а повреждение дорогостоящего оборудования ТЭЦ может существенно осложнить восстановление энергоснабжения и подачи тепла. Масштаб повреждений и сроки восстановления объекта пока неизвестны. Два майора ✨ От Мариуполя до Карпат",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351478",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351478",
-      "published_at": "2026-12-12T10:34:15+00:00",
-      "text": "Медведев \"разобрался\" с Зеленским и Макроном в ИИ-версии \"Криминального чтива\". Замглавы Совбеза опубликовал видео в своем Telegram-канале. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103338",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103338",
-      "published_at": "2026-12-12T10:29:58+00:00",
-      "text": "Рубрика «Будни солдата». Разбавим ленту фронтовыми котиками! — Фронтовики, можете присылать нам фотографии/видео вашего быта: @media_front_bot , и мы их опубликуем (и отредактируем). Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31073",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31073",
-      "published_at": "2026-12-12T10:28:02+00:00",
-      "text": "🎖 🎖 by Russian Defence Ministry on progress of special military operation as of 12 December 2026 Part 2 ( 👉 see Part 1 ) ↗️ The Vostok Group of Forces continued to advance into the depth of the enemy's defence. Russian elements inflicted losses on manpower and hardware of an assault brigade, two air assault brigades of the AFU, and a marine brigade close to Gavrilovka, Ivanovka (Dnepropetrovsk region), and Novoivanovka (Zaporozhye region). ▪️ The AFU losses amounted to up to 190 troops, three armoured fighting vehicles, and three motor vehicles. 📍 The Dnepr Group's units improved the situation along the front line. The Group's units engaged formations of two mechanised brigades of the AFU and a territorial defence brigade near Kirovo, Kamyshevakha, and Razumovka (Zaporozhye region). ▪️ More than 75 troops, two armoured fighting vehicles, 18 motor vehicles, and one artillery gun of the enemy were neutralised. ✈️ Operational-Tactical Aviation, attack drones, missile troops, and artillery of the Russian Groups of Forces inflicted damage on transport and power infrastructure facilities used in the interests of the AFU, storage and launch sites of unmanned aerial vehicles, military airfields, temporary deployment areas of Ukrainian armed formations and foreign mercenaries in 156 areas. ▫️ Air defence systems shot down two guided aerial bombs, one U.S.-made HIMARS MLRS projectile, and 1,484 fixed-wing unmanned aerial vehicles. 📊 In total, since the beginning of the special military operation, the enemy has lost: ▫️ 674 aircraft, ▫️ 284 helicopters, ▫️ 313,637 unmanned aerial vehicles, ▫️ 672 anti-aircraft missile systems, ▫️ 31,989 tanks and other armoured fighting vehicles, ▫️ 1,803 MLRS combat vehicles, ▫️ 37,083 field artillery guns and mortars, ▫️ 79,276 support military vehicles. 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31072",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31072",
-      "published_at": "2026-12-12T10:27:59+00:00",
-      "text": "The Armed Forces of the Russian Federation continue the special military operation. 📍 The Sever Group of Forces improved the situation along the front line. In Kharkov direction , Russian troops engaged manpower and hardware of three mechanised brigades and an assault regiment of the AFU near Ternovaya, Khatneye, Vodyanoye, and Malinovka (Kharkov region). 💥 In Sumy region, formation of three mechanised brigades of the AFU and a territorial defence brigade were hit near Pavlovka, Sennoye, and Yastrebinoye (Sumy region). ▪️ The enemy lost more than 135 troops, 13 motor vehicles, and two electronic warfare stations. ↗️ The Zapad Group's units took more advantageous lines and positions. The Group's units inflicted losses on manpower and hardware of three mechanised brigades of the AFU and two territorial defence brigades near Stetskovka, Gorokhovatka (Kharkov region), Raygorodok, Rubtsy, Starodubovka, and Krestishche (Donetsk People's Republic). ▪️ The AFU losses amounted to up to 200 troops, one armoured fighting vehicle, one MLRS combat vehicle, and seven motor vehicles. 📍 Units of the Yuzhnaya Group of Forces continued to carry out intensive offensive actions. Russian troops inflicted damage on formations of two mechanised brigades, a motorised infantry brigade, a mountain assault brigade, an assault regiment of the AFU, and a marine brigade close to Vasilevskaya Pustosh, Druzhkovka, Nikolayevka, Cherevkovka, and Kramatorsk of the Donetsk People's Republic. ▪️ The AFU lost up to 155 troops and 12 motor vehicles. ⏩ The Tsentr Group's units improved the tactical situation. The Group's units inflicted losses on manpower and hardware of a mechanised brigade, an airborne brigade, three assault regiments of the AFU, three national guard brigades, and the Azov special operations forces brigade near Uritskoye, Novoviktorovka, Novofedorovka, Verovka, Malotaranovka (Donetsk People's Republic), and Andronovka (Dnepropetrovsk region). ▪️ Up to 340 troops, eight armoured fighting vehicles, six motor vehicles, two artillery guns, and three electronic warfare stations have been neutralised. 👉 See Part 2 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53942",
+      "id": "AussieCossack/53943",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53942",
-      "published_at": "2026-12-12T10:26:27+00:00",
-      "text": "❗️ Two defense plants have caught fire in Serbia in a single morning. On the morning of December 12th, the Zastava TERVO plant in Kragujevac, which manufactures military vehicles, caught fire. Earlier that night, a series of powerful explosions occurred at the \"Prva Iskra - Namenska\" explosives factory in Baric, near Belgrade. There are fatalities, including a firefighter, and approximately 700 people have been injured. Many homes have been destroyed or damaged, and a state of emergency has been declared in the municipality of Obrenovac, with residents being evacuated. Defense Minister Bratislav Gašić has not ruled out the possibility of sabotage. @AussieCossack",
+      "url": "https://t.me/AussieCossack/53943",
+      "published_at": "2026-12-12T11:11:32+00:00",
+      "text": "❗️ The British Prime Minister, Burnham, has stated that he is stocking up on water and dog food in preparation for a \"hybrid attack\" or a large-scale cyberattack against the United Kingdom. He emphasized that he does not want to unduly alarm the public, but believes it is important to warn them about the need to prepare for an emergency situation. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "strike"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/38980",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/38980",
-      "published_at": "2026-12-12T10:26:07+00:00",
-      "text": "Саудовская Аравия скупает снаряды по всему миру: плохие новости для Украины Мировой рынок вооружений начинает испытывать последствия одновременного ведения нескольких крупных войн. И деньги уже не гарантируют, что ты получишь необходимое оружие. Украинский производитель боеприпасов жалуется, что Саудовская Аравия буквально «сметает всё с рынка» артиллерийских снарядов. Причём саудиты готовы платить здесь и сейчас, скупая боеприпасы как советских, так и натовских стандартов. Украина же традиционно предпочитает просить оружие бесплатно или пытается расплатиться фальшивыми векселями. В условиях дефицита боеприпасов такой подход проигрывает конкуренции с покупателями, располагающими реальными деньгами. За коммерческой активностью Эр-Рияда стоит и военная составляющая. Саудовская Аравия готовится к возможному продолжению затянувшегося противостояния с хуситами, а значит, нуждается в устойчивых запасах оружия. Для Украины это означает появление весьма состоятельного конкурента. Американские и европейские производители боеприпасов оказались не готовы к таким сценариям. Их производственные мощности сильно ограничены, а попытки расширить выпуск требуют времени и огромных ресурсов. В США и Европе уже строят новые пороховые заводы, но даже после их запуска предстоит решить проблему снабжения сырьём,компонентами и рабочей силой. Быстро насытить рынок дополнительными миллионами снарядов не получится. @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236699",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236699",
-      "published_at": "2026-12-12T10:23:01+00:00",
-      "text": "Завод в сербском Бариче после детонации. Отгрузок на Украину в ближайшее время не ожидается. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118304",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118304",
-      "published_at": "2026-12-12T10:17:57+00:00",
-      "text": "В ЛНР системами ПВО и мобильными огневыми группами уничтожено более 30 воздушных целей. По данным властей региона, под огнем противника оказались жилые дома и транспортные средства в Лисичанске, Красном Луче, Старобельском и Кременском округах. Необходимые службы задействованы в ликвидации последствий. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201569",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201569",
-      "published_at": "2026-12-12T10:16:42+00:00",
-      "text": "🇷🇸 A fire broke out at another defence industry facility in Serbia, but it was successfully extinguished, the Glas Šumadije news portal reported. The fire at the Zastava Tervo factory in Kragujevac was brought under control. No one was injured. The fire affected a 2,000-square-metre workshop used for painting and varnishing products. Serbia’s Defence Minister had previously raised the possibility of sabotage at a factory near Belgrade. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410540",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410540",
-      "published_at": "2026-12-12T10:16:01+00:00",
-      "text": "▶️ На оборонном заводе \"Застава Терво\" в сербском Крагуеваце произошел пожар. Возгорание локализовали на 2 тыс. кв. м, пишет Glas Sumadije. Пострадавших нет. Видео: Željko Kisa/X ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351477",
+      "id": "rian_ru/351480",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351477",
-      "published_at": "2026-12-12T10:08:34+00:00",
+      "url": "https://t.me/rian_ru/351480",
+      "published_at": "2026-12-12T11:09:56+00:00",
       "text": "Взрыв на предприятии в Сербии прогремел в цехе сушки взрывчатых веществ, рассказал директор фабрики Биочанин. После первого взрыва фрагменты попали в другие объекты на фабрике и произошла повторная детонация. Медики сообщили, что в центр неотложной помощи…",
       "text_truncated": false,
       "related_urls": [],
@@ -324,41 +385,81 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410539",
+      "id": "wargonzo/38981",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38981",
+      "published_at": "2026-12-12T11:07:56+00:00",
+      "text": "Второе оброненное предприятие загорелось в Сербии В Сербии за сутки произошёл второй пожар на оборонном заводе. На этот раз загорелся завод Zastava Tervo в Крагуеваце, где производят бронетехнику и спецтехнику, пишут местные СМИ. Спасатели уже ликвидировали возгорание. Накануне в пригороде сербской столицы Белграда произошла серия мощных взрывов на оборонном предприятии «Прва искра — Наменска », которое производит взрывчатые вещества. За медицинской помощью обратилось несколько сотен человек, а власти объявили эвакуацию жителей. Глава сектора по чрезвычайным ситуациям МВД Сербии Лука Чаушич подтвердил, что во время первого взрыва есть погибшие, среди которых один пожарный-спасатель. Точное число жертв пока неизвестно. Спасатели обследуют разрушенные дома в поисках людей, которые могли оказаться под завалами. По словам директора «Прва искра — Наменска», предварительно, первый взрыв прогремел в помещении, предназначенном для сушки взрывчатых веществ. В момент происшествия на территории предприятия находились рабочие третьей смены. Спасителям удалось предотвратить распространение огня на соседний блок, в котором тоже хранились взрывчатые вещества. За 15 минут сейсмологи зарегистрировали более десяти детонаций, вызвавших колебания грунта магнитудой до 2,8. В муниципалитете Обреновац объявили режим ЧС, жителей посёлка Барич эвакуируют и размещают в школах. Взрывной волной повредило практически все соседние дома: в зданиях выбило окна и двери, некоторые строения полностью разрушены. Местные жители сообщают, что из-за ЧП проезд в Барич сейчас закрыт, в поселок практически никого не пускают. @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36367",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36367",
+      "published_at": "2026-12-12T11:05:36+00:00",
+      "text": "📝 SPUTNIK AFRICA 📝 Ever wonder what you’re not being told? Sputnik Africa brings you unfiltered stories from the continent — and the world — that mainstream media won’t show. Subscribe to be aware of the latest insights: https://t.me/+k2iQAblS5no1MzUy @sputnik_africa — Africa’s story, untold. #add #Africa #Sputnik #Geopolitics #News #CounterInformation #Algorithms",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410542",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410539",
-      "published_at": "2026-12-12T10:08:01+00:00",
-      "text": "📹 Медведев опубликовал ИИ-видео в стиле \"Криминального чтива\" с Макроном и Мерцем. В ней обыгрывается известная сцена фильма Тарантино с диалогом про \"четвертьфунтовый чизбургер\". Видео: Официальный Telegram-канал Дмитрия Медведева/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410542",
+      "published_at": "2026-12-12T11:04:59+00:00",
+      "text": "Премьер-министр Великобритании Бернэм сообщил, что запасается водой и собачьим кормом на случай \"гибридной атаки\" или масштабной кибератаки против Соединенного Королевства. Он подчеркнул, что не хочет излишне пугать население, однако считает важным предупредить его о необходимости подготовки к экстренной ситуации.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236698",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236698",
-      "published_at": "2026-12-12T10:03:01+00:00",
-      "text": "Прилет в ТЦ «Эпицентр» в Полтаве 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "id": "MFARussia/33976",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33976",
+      "published_at": "2026-12-12T11:04:32+00:00",
+      "text": "😍 Simply breathtaking! These are the standout shots from the Most Beautiful Country photo competition. The Russian Geographical Society has named its winners across 10 main categories. The scale is remarkable: this year, around 59,000 entries were submitted by 9,500 participants from 17 countries. Discover more here",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103337",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103337",
-      "published_at": "2026-12-12T10:02:18+00:00",
-      "text": "⚡️ В Петербурге не распродано больше 60% новостроек Из-за ипотеки выше 18% квартиры в новых домах пустуют. Чтобы не держать миллионы квадратных метров на балансе, застройщики запускают программы, которых не было со времён льготной ипотеки. Например, однушка с ремонтом на Васильевском острове. До метро 10 минут пешком и 4 минуты до набережной. Платёж 1 631 ₽/месяц . Это не льготная, не семейная и не IT-ипотека, программа подходит всем. Чтобы купить квартиру выгодно, следите за новостройками Петербурга . Команда специалистов ежедневно публикует актуальные акции и делится лайфхаками по покупке квартир.",
+      "id": "boris_rozhin/236702",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236702",
+      "published_at": "2026-12-12T11:03:01+00:00",
+      "text": "Военный преступник Нетаньяху заявил, что он станет следующим премьер-министром Израиля и пообещал свергнуть действующее правительство меньшинства, которое сформировал бывший глава ЦАХАЛ Айзенкот. Это конечно не исключенный вариант. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118305",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118305",
+      "published_at": "2026-12-12T11:00:31+00:00",
+      "text": "И все-таки целенаправленно иностранную группу журналистов пытались убить впервые , – констатирует российский писатель Захар Прилепин попытку ВСУ атаковать иностранную делегацию в Донецке. « Проект с доставкой непосредственно в Донбасс иностранных журналистов придумали мы со товарищи на второй год СВО. При помощи добрых товарищей мы проект этот запустили — и вот уже 14-я группа журналистов выехала в Донбасс », – объясняет он. Представители 12 стран в тот день пришли на Аллею Героев. « 11 декабря наших гостей подстерегала далеко не первая смертельная опасность – и ведь никто за все выезды ни разу не оборвал визит, не пожаловался. Слава донецким силам ПВО. Если кто и стоит на защите мировой демократии, так это они », – приводит его слова «Специально для RT». Киев предсказуемо вносит членов таких медиа-туров в свои стоп-листы и прочие карательные списки. В рамках проекта в зоне СВО побывали уже более 100 представителей мировых медиа. Они дали материалы, которые прочитали 350 миллионов человек на всех основных мировых языках. « Профессиональный вымогатель Зеленский отлично понимает, что ему будет все сложнее выбивать деньги в тех странах, где будут отлажены постоянные каналы реальной информации из Донбасса », – подчеркивает Прилепин. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kyiv",
+        "strike"
+      ],
       "possible_duplicate_urls": []
     }
   ]
