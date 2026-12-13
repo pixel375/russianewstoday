@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-13T15",
-  "generated_at_utc": "2026-12-13T16:07:45.240049+00:00",
-  "window_start_utc": "2026-12-13T15:00:00+00:00",
-  "window_end_utc": "2026-12-13T16:00:00+00:00",
+  "hour_id": "2026-12-13T17",
+  "generated_at_utc": "2026-12-13T18:04:02.128476+00:00",
+  "window_start_utc": "2026-12-13T17:00:00+00:00",
+  "window_end_utc": "2026-12-13T18:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 4
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -93,215 +93,45 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 30,
-    "relevant_posts": 13,
-    "editorial_pool_posts": 30,
-    "retained_without_keyword_match": 17,
+    "raw_posts": 25,
+    "relevant_posts": 11,
+    "editorial_pool_posts": 25,
+    "retained_without_keyword_match": 14,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 30,
-    "candidate_posts": 30
+    "deduplicated_posts": 24,
+    "candidate_posts": 24
   },
   "posts": [
     {
-      "id": "DDGeopolitics/201722",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201722",
-      "published_at": "2026-12-13T15:58:14+00:00",
-      "text": "🇺🇦 A series of strikes using Russian Geran-4 and Geran-5 jet-powered UAVs reportedly targeted the cable-stayed bridge in Zaporizhye 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118366",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118366",
-      "published_at": "2026-12-13T15:54:01+00:00",
-      "text": "На выставке \"Хоровод\" в Национальном центре \"Россия\" в Москве представили стенд ДНР. \"Донбасс знают как край шахтеров и металлургов. Хочется, чтобы как можно больше людей открывали для себя и его культуру –музыку Сергея Прокофьева, наследие Александра Ханжонкова, народные промыслы и семейные традиции\", – отметил депутат Госдумы Сергей Добровольский. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351546",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351546",
-      "published_at": "2026-12-13T15:53:22+00:00",
-      "text": "Новый премьер Израиля Айзенкот выступил против новой атаки на Иран. План нападения, как утверждает израильский 14-й канал, ранее поддержала не только армия страны, но и США. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236838",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236838",
-      "published_at": "2026-12-13T15:40:18+00:00",
-      "text": "КСИР показал обломки очередного американского БПЛА MQ-9 Reaper сбитого в небе над провинции Бушер",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410677",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410677",
-      "published_at": "2026-12-13T15:37:01+00:00",
-      "text": "Новый премьер Израиля Айзенкот отверг согласованный с США план нового удара по Ирану , утверждает 14-й канал израильского телевидения. Ранее экс-премьер Нетаньяху настаивал на необходимости снова атаковать Иран, ссылаясь на угрозы, якобы исходящие от Тегерана. Он, в частности, убеждал Айзенкота сформировать широкую коалицию и правительство национального единства в том числе с целью скорейшей атаки. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118365",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118365",
-      "published_at": "2026-12-13T15:36:01+00:00",
-      "text": "Мирная жительница погибла, еще семь человек ранены в Белгородской области в результате атак ВСУ, сообщили в региональном оперштабе. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99646",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99646",
-      "published_at": "2026-12-13T15:35:33+00:00",
-      "text": "🇺🇦 Another evacuation of a wounded Ukrainian soldier from the front line, this time by an \"Ayudag-6\" heavy hexacopter. #info #UAV",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351545",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351545",
-      "published_at": "2026-12-13T15:33:50+00:00",
-      "text": "Пьяный житель Эстонии угнал машину полицейских, которые отправились его спасать. Как пишет ERR, ночью поступил вызов, что нетрезвый мужчина идет по шоссе в холод и снег, и полицейские отправились спасать его от обморожения. Однако тот, завидев \"спасателей\", убежал в лес. Там он обошел преследователей и вернулся к шоссе, где сел в полицейскую машину и уехал. Правда, недалеко – он быстро врезался в дорожные знаки. Угонщика доставили в вытрезвитель и завели на него дело по статье о неправомерном использовании чужого имущества. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103387",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103387",
-      "published_at": "2026-12-13T15:32:41+00:00",
-      "text": "🐒 💥 Обезьяна с ядерной гранатой Первый вице-премьер – министр энергетики Денис Шмыгаль заявил, что Украина приступила к проектированию собственного завода по производству ядерного топлива для атомных электростанций. Уже идёт разработка проектной документации для строительства предприятия. Завод будет работать по технологиям американской компании 🇺🇸 Westinghouse . Его расположат рядом с Южно-Украинской АЭС (Вознесенский район Николаевской области). Кабмин ещё в марте 2026 одобрил размещение там технологического комплекса по производству тепловыделяющих сборок (ТВС). Цель – создать полный цикл: добыча урана 🤩 производство уранового концентрата 🤩 обогащение 🤩 изготовление готового ядерного топлива. Само обогащение уранового концентрата на первом этапе будет происходить в 🇨🇦 Канаде на мощностях компании Cameco. ✨ Ранее, эксперименты 🇺🇸 Westinghouse и 🇺🇦 Энергоатома по замене российских тепловыделяющих сборок на американские привёл к системным авариям на Запорожской и Южноукраинской АЭС , что до сих пор создаёт угрозу техногенных аварий. ❗ Показательно, что новый завод собираются строить не в западных областях , где расположены Хмельницкая и Ровенская АЭС, а в Николаевской области – подальше от стран 🇪🇺 ЕС ( ⚡️ видимо запретили еврохозяева). Новые эксперименты, как минимум, создадут угрозу техногенных аварий , а в перспективе – повысят вероятность бесконтрольного распространения ядерных материалов и создания ядерного оружия. ✨ ⭐️ Главарь террористической организации «Украина» Зеленский неоднократно заявлял о желании иметь ядерное оружие , а его полевые командиры уже в открытую заявляют о возможности нашпиговать ядерными отходами дроны , которые направить на территорию 🇷🇺 России в качестве «грязной бомбы». Два майора Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "energy",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/39005",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39005",
-      "published_at": "2026-12-13T15:27:01+00:00",
-      "text": "Беспилотная эвакуация: технология спасения или инструмент пропаганды В сети появляется всё больше кадров эвакуации украинских солдат с помощью тяжёлых дронов. ВСУ используют для этого специализированные беспилотные платформы, способные перевозить раненых на значительные расстояния. Один из таких аппаратов – StarGate украинской компании SkyFall. По сообщениям противника, в нескольких недавних случаях с его помощью удалось вывезти раненых военнослужащих. В одном из эпизодов заявленная дистанция до места эвакуации составила около 30 км. Применение тяжёлых эвакуационных дронов постепенно выходит за рамки единичных экспериментов. Украинская сторона сообщает уже о девяти новых успешных операциях и расширении практики. Однако такие вылеты требуют участия не только расчётов самих коптеров, но и подразделений разведки и прикрытия. В частности, для защиты маршрутов, по имеющимся сообщениям, привлекаются ударные и разведывательные беспилотники. Большой дрон легко сбить, особенно в светлое время суток, поэтому каждая отдельная эвакуация превращается в сложную операцию с участием нескольких подразделений. Впрочем, эффектные кадры не должны создавать впечатление, будто тяжёлые дроны уже способны заменить обычную эвакуационную группу. Каждый такой вылет требует подготовки маршрута, разведки, прикрытия и согласованных действий разных подразделений. Сделать подобные операции повседневной практикой невозможно. Но человеческая жизнь бесценна, и ради спасения даже одного бойца командование может задействовать значительные силы и средства. Украинская сторона подчёркивает именно эту готовность не оставлять раненых и тем самым превращает реальные эвакуационные операции ещё и в инструмент пропаганды, которым вероятно пытается сгладить эффект от ежедневных кадров с насильственной «бусификацией», пыточными камерами и прочими ужасами. @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351544",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351544",
-      "published_at": "2026-12-13T15:26:43+00:00",
-      "text": "Один человек погиб из-за атак ВСУ в Белгородской области, еще семь ранены, сообщил оперштаб региона. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20123",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20123",
-      "published_at": "2026-12-13T15:24:14+00:00",
-      "text": "JUST IN: 🇮🇱 Israel's new Prime Minister Gadi Eisenkot rejects US-backed plan to strike Iran. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99645",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99645",
-      "published_at": "2026-12-13T15:22:15+00:00",
-      "text": "🇷🇸 ⚡️ The Serbian publication Vaseljenska raises the question of how Zdravko Ponoš—a former Chief of the General Staff who has held no positions in the security sector for many years—obtained detailed information regarding shipments from the \"Prva Iskra\" plant in Barič. Following the explosion, Ponoš wrote on X that 16 tons of the explosive PETN were scheduled to be transported from the plant on December 14 at 9:30 a.m., bound for Horgoš on the Hungarian border, with a Czech company serving as the carrier. He further claimed that 16 tons of TNT had already been shipped from Barič to an airport on December 4. Stating that this shipment \"will not take place,\" he suggested that investigators look into the matter. Vaseljenska seeks to determine who else had access to this information—including \"Studentska lista,\" a political movement supported by Ponoš that won the October 25 elections—and whether foreign intelligence services might have been involved. The publication also raises a second point: about a week before the explosion, \"Studentska lista\" had announced a halt to the production of weapons for Israel. *Vaseljenska* questions whether the potential act of sabotage could have been a message to the new government, demanding the lifting of export restrictions and the fulfillment of existing contracts. Acting Minister of Defense Bratislav Gašić has not ruled out the possibility of sabotage, while the military counterintelligence service has stated that it possesses no information to support such a theory. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36388",
+      "id": "rybar_in_english/36391",
       "channel": "rybar_in_english",
       "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36388",
-      "published_at": "2026-12-13T15:21:15+00:00",
+      "url": "https://t.me/rybar_in_english/36391",
+      "published_at": "2026-12-13T17:56:27+00:00",
+      "text": "📝 On the successes of Russian students 📝 Russian olympiad participants have added another achievement to their collection, this time at competitions among students from the world's leading universities. At the first International Student Olympiad on Artificial Intelligence (ICAIC), held from December 6-12 in Singapore, the team from Central University won gold in the team competition, as well as one gold and two silver medals in the individual standings. The competition proved serious: 95 students from 34 universities in 23 countries, including Oxford, MIT, Munich Technical University, and China's Tsinghua University. 🔻 Who brought Russia the medals? ▪️ Semyon Rodionov from Novosibirsk — gold in the individual standings. ▪️ Mikhail Vershinin from Novosibirsk and Nikita Estekhin from Ufa — silver medals. ▪️ Another silver in the team competition was won by first-year MIPT students Kirill Labzin, Stepan Kulibaba, and Makar Baderko. Many of these young people represented Russia at international school olympiads just a few months ago. And it's gratifying to see that, having enrolled in Russian universities, they continue to show such high results. ❗️ Now an equally important task is to keep these bright minds in the country . The world's largest technology companies are hunting for such specialists and can offer high salaries, well-equipped laboratories, and enormous computing resources. As Oleg Tsarev correctly notes , in Russia it is necessary to create appropriate conditions for talented young people starting from their student years: involve them in serious research projects, provide necessary equipment, pay their work fairly, and give them the opportunity to pursue their own developments. We would very much like that in a few years we could write with the same pride about the scientific discoveries these young people make in Russian laboratories. #Russia ✉ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201726",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201726",
+      "published_at": "2026-12-13T17:53:33+00:00",
       "text": "📝 But where do you get TNT? 📝 On the consequences of explosions at a Serbian plant The explosion at the Serbian defense enterprise Prva Iskra became the most discussed event of recent days. And there are good reasons for it: apart from the terrible tragedy that claimed lives, the shutdown of the plant became a serious problem for the European defense industry, which is already struggling to increase ammunition production. A WSJ columnist drew attention to the fact that after the explosion, the only major TNT producer in Europe outside Russia apparently remains the Polish plant Nitro-Chem . Only the author overlooks the Turkish company MKE , which also falls into this category. And within the EU itself, Polish Nitro-Chem remained the only enterprise of such scale even before the explosions in Serbia, where they produce about 10,000 tons of TNT annually and plan to double production volumes within three to four years. 🖍 But even with limited alternatives available, Europeans will indeed find it difficult to replace the Serbian plant. In Sweden , Finland and Greece , they are building new plants and resuming work at old ones, and none of these enterprises have yet begun TNT production. Meanwhile, European plans to increase ammunition production often focus on expanding the capacity of enterprises producing shells directly, while the capabilities of explosives manufacturers remain limited . And this is at a time when Europeans need not only to replenish their own stocks but also to continue supplying ammunition to so-called Ukraine. ❗️ In the case of Serbia, it remains to be seen how much the sharp increase in orders in recent years affected compliance with technological processes at the enterprise in Baric. But it is already clear that the costs of production stoppage will be borne not only by the Serbs themselves but also by foreign customers of their defense industry. And Europeans can conclude as many new ammunition production contracts as they want without corresponding expansion of explosives output — meeting the stated deadlines will not become any easier . #EU #Serbia #Poland ✉ MAX 💸 Support us Original msg",
       "text_truncated": false,
       "related_urls": [],
@@ -309,223 +139,306 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236837",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236837",
-      "published_at": "2026-12-13T15:21:01+00:00",
-      "text": "Большое интервью зам.министра обороны РФ Криворучко о развитии наземных и воздушных беспилотных систем, а также о борьбе с беспилотниками противника.",
+      "id": "intelslava/99656",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99656",
+      "published_at": "2026-12-13T17:49:26+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Russian UAV operators from the 35th Army, part of the Vostok (East) Group of Forces, destroyed nine Ukrainian unmanned ground vehicles (UGVs) in the Zaporozhye direction. The vehicles were designed to deliver ammunition, evacuate wounded soldiers and provide support to infantry units. All nine were destroyed, according to the Russian military. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351553",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351553",
+      "published_at": "2026-12-13T17:48:43+00:00",
+      "text": "До 13 выросло число погибших на оборонном предприятии под Белградом, сообщила пожарная служба Сербии. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201721",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201721",
-      "published_at": "2026-12-13T15:20:38+00:00",
-      "text": "🇺🇸 🇺🇦 This American mercenary has learnt the slogan “Ukraine above all” Remind you of someone ? 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118364",
+      "id": "donbassr/118372",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118364",
-      "published_at": "2026-12-13T15:20:01+00:00",
-      "text": "Мирный житель ранен в результате атаки БПЛА в Кировском районе Донецка, сообщил глава города Алексей Кулемзин. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118372",
+      "published_at": "2026-12-13T17:48:01+00:00",
+      "text": "Полевая лаборатория: развернута на базе одного из инженерно-саперных батальонов группировки \"Центр\". Здесь инженеры дорабатывают системы управления дронами и печатают на 3D-принтерах нужные детали. Отдельно изучаются трофейные БПЛА. Специалисты разбирают их, считывают с плат управления прошивки и перенастраивают наши \"птички\", чтобы обходить системы РЭБ врага. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410684",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410684",
+      "published_at": "2026-12-13T17:44:53+00:00",
+      "text": "▶ Пожар на оборонном предприятии под Белградом взят под контроль, но остаточные детонации продолжаются, сообщил и. о. президента Сербии Александар Чупич. Видео: TaraBull/X ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236850",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236850",
+      "published_at": "2026-12-13T17:40:27+00:00",
+      "text": "1. Операторы БпЛА 35 армии группировки \"Восток\" уничтожили 9 единиц НРТК ВСУ. Девять машин, которые должны были подвозить боеприпасы, эвакуировать раненых и прикрывать пехоту, теперь — металлолом. Запорожское направление. 2. Работа 14 гвардейской бригады спецназа группировки \"Восток\" по автомобильной технике противника в Днепропетровской области. @voin_dv",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103388",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103388",
+      "published_at": "2026-12-13T17:32:33+00:00",
+      "text": "Наши близкие отражавшие сегодня массированный налет БПЛА Хорнет и Фпв на Донецком направлении. Вы лучшие братья 🤙 🤙 🤙 https://t.me/lpr1_treugolnik",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "donetsk",
-        "drone",
-        "strike"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78838",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78838",
-      "published_at": "2026-12-13T15:16:40+00:00",
-      "text": "Коммодор Королевского военно-морского флота Великобритании в отставке Стив Джерми: - Будь я русским военным и получи я добро на удары по Германии, я бы сосредоточился на трех типах целей. Военные базы, командные центры и энергетическая инфраструктура. Бил бы по ней точно так же, как русские сейчас бьют по украинской. Например, гиперзвуковыми ракетами или конвенциональной баллистикой, против которых нет приема. А значит удары заведомо будут успешными. Немцам нечем их отражать. Итак, давайте представим, что такое нападение случилось. Что сделает Германия в первую очередь? Задействует Статью №5 Устава НАТО. И будет ждать, как и весь немецкий народ, что все члены НАТО как один немедленно обрушатся на Россию. Но в Статье №5 про это не говорится. Там речь о том, что каждый член Альянса должен принять решение, которое сочтет для себя наилучшим. Думаю, в нашем случае некоторые страны скажут: «Спасибо, нет. Нам этого не надо. Мы не хотим связываться с Россией и не хотим оказаться в роли немцев. Будь я во главе британского Генштаба, именно это бы и советовал премьер-министру. Потому что нам нечем защититься от подобных ударов. А теперь вопрос на миллион – впишутся ли американцы? Печенкой чую, что нет. Не захотят вступать в войну со страной, у которой больше всего ядерных зарядов, некоторые из которых обладают чудовищной разрушительной силой. Не захотят вступать в войну со страной, у которой более крупная группировка сил ядерного сдерживания, чем у Америки. Думаю, здравый смысл в США возобладает. Теперь вопрос. Готовы ли будут Британия и Франция применить свои ядерные средства в ответ на конвенциональное нападение России на Германию? Или спросим иначе: готовы ли будут Британия и Франция обречь свои страны на самоубийство? Потому что если они применят ЯО против России, нам конец. Очень надеюсь, что президент Франции и премьер-министр Великобритании будут больше заинтересованы в спасении своих народов, чем в самоубийственной атаке на Россию. Вопрос открытый. Я поставил его в статью «Грядущая война с Россией». Ответить на него трудно. И меня очень беспокоят перспективы горизонтальной эскалации (включения в конфликт новых участников). Коза в MAX",
+      "id": "wargonzo/39010",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39010",
+      "published_at": "2026-12-13T17:32:17+00:00",
+      "text": "Ракетный комплекс «Сармат» заступил на боевое дежурство Новейший стратегический ракетный комплекс «Сармат» поставлен на боевое дежурство, об этом заявил Владимир Путин. «Буквально недавно, пару месяцев назад Вооруженные силы Российской Федерации и предприятия промышленности справились с поставленной задачей и поставили на боевое дежурство новый, новейший комплекс, ракетный комплекс стратегического назначения «Сармат», – сообщил российский лидер. Президент напомнил, что суммарная мощность доставляемого «Сарматом» боезаряда более чем в четыре раза превышает показатели западных аналогов. При этом Россия продолжает повышать уровень оснащения и улучшать боевые качества своих войск, в том числе стратегических сил. «Сармат» обладает уникальными характеристиками, позволяющими ей гарантированно преодолевать любые существующие и перспективные системы противоракетной обороны. Это самая мощная ракета с наибольшей в мире дальностью поражения целей, которая значительно усилит боевую мощь стратегических ядерных сил нашей страны. @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53972",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53972",
+      "published_at": "2026-12-13T17:31:28+00:00",
+      "text": "❗️ Another angle of the devastating explosion of the armaments factory in Serbia. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351551",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351551",
+      "published_at": "2026-12-13T17:24:57+00:00",
+      "text": "Украинский кризис станет одной из главных тем саммита G20 в Майами, считает Telegraph. \"Трамп прилагает огромные усилия, чтобы помочь завершить этот конфликт, и я уверен, что он захочет обсудить этот вопрос, как и другие мировые лидеры\", - сказал собеседник издания. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20127",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20127",
+      "published_at": "2026-12-13T17:24:44+00:00",
+      "text": "JUST IN: 🇺🇸 New \"highly contagious\" COVID variant spreads across the United States, causing cases to surge. Experts say the variant is \"very, very contagious\" with symptoms like fatigue, fever, headache, and severe sore throat. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410683",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410683",
+      "published_at": "2026-12-13T17:24:01+00:00",
+      "text": "🏅 Школьники из РФ завоевали 11 медалей Международной астрономической олимпиады, сообщили в секретариате вице-премьера Чернышенко. Участники сборной команды России получили большинство золотых наград и завоевали первое место в командном зачете.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99655",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99655",
+      "published_at": "2026-12-13T17:23:36+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ During the day, Russia’s armed forces continued striking Ukrainian infrastructure and energy sector facilities and vehicles used in the interests of the Ukrainian army, the Russian Defense Ministry said. As a result of the strikes, the following targets were hit: ▪️ a logistics center near the settlement of Nerubaiskoye in the Odessa Region used to store military equipment ▪️ a 330kV power substation in the settlement of Velikaya Berezovitsa in the Ternopol Region, a 150kV power substation in the settlement of Apostolovo in the Dnepropetrovsk Region, and a 110kV power substation in the city of Vinnitsa ▪️ a railway engine in the settlement of Verkhovtsevo in the Dnepropetrovsk Region that was used to transport military cargoes. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "energy",
-        "missile",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/DDGeopolitics/201725"
+      ]
+    },
+    {
+      "id": "boris_rozhin/236849",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236849",
+      "published_at": "2026-12-13T17:20:18+00:00",
+      "text": "После взрыва на заводе в Сербии Польша осталась единственным крупным производителем тротила в Европе за пределами России, — журналист Wall Street Journal. Отмечается, что новые предприятия только строятся, а дефицит взрывчатых материалов ощущается на фоне войны и перевооружения Европы. @infantmilitario",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99654",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99654",
+      "published_at": "2026-12-13T17:19:32+00:00",
+      "text": "🇷🇸 ⚡️ One of the potential causes of the devastating explosions at the \"Prva Iskra\" (First Spark) factory near Belgrade may have been a violation of safety regulations: in recent months, the explosives manufacturing plant had accumulated stocks of product that exceeded safe limits - the Financial Times reports. The facility had been operating at such an intense pace that the buildup of explosives even prompted complaints from the labor union. While the definitive cause of the blasts has yet to be established, security measures have since been tightened at all military facilities and defense industry plants across the country. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20126",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20126",
+      "published_at": "2026-12-13T17:16:33+00:00",
+      "text": "JUST IN: 🇨🇳 China executes former government official for accepting $325,000,000 in bribes. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201725",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201725",
+      "published_at": "2026-12-13T17:16:32+00:00",
+      "text": "❗️ Today, during the daytime, the Armed Forces of the Russian Federation carried out strikes using unmanned aerial vehicles against transport, logistics, and energy infrastructure facilities used in the interests of the AFU. 💥 The following targets were hit : ▫️ in Velikaya Berezovitsa , Ternopol region, a 330 kV power substation , ▫️ in Apostolovo , Dnepropetrovsk region, a 150 kV power substation , ▫️ in Vinnitsa , a 110 kV power substation. They supplied facilities of the Ukrainian defence industry; ▫️ Near Nerubayskoye , Odessa region, a logistics centre used for storing military equipment; ▫️ in Verkhovtsevo , Dnepropetrovsk region, a railway locomotive , used for transporting military cargo. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/mod_russia_en/31095"
+      ],
+      "event_signals": [
+        "energy",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/intelslava/99655"
+      ]
+    },
+    {
+      "id": "donbassr/118371",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118371",
+      "published_at": "2026-12-13T17:16:01+00:00",
+      "text": "В течение дня российская ПВО перехватила и уничтожила 17 украинских беспилотников самолетного типа над территориями регионов РФ и над акваторией Черного моря, сообщили в Минобороны. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410682",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410682",
+      "published_at": "2026-12-13T17:16:01+00:00",
+      "text": "Средства ПВО за день сбили 17 украинских БПЛА над регионами РФ, сообщили в Минобороны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99653",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99653",
+      "published_at": "2026-12-13T17:15:32+00:00",
+      "text": "🇯🇵 ⚡️ — Japan is set to significantly increase its military spending, allocating $411 billion over the next five years to arms procurement and strengthening its domestic defence industry. The record-breaking sum represents an increase of approximately 50% over the current budget. Prime Minister Sanae Takaichi said total defence spending, including additional security-related expenditures, will reach 90 trillion yen ($558 billion). @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "procurement"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410681",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410681",
+      "published_at": "2026-12-13T17:11:01+00:00",
+      "text": "🚨 Число погибших при взрыве на оборонном предприятии под Белградом возросло до 13, сообщает МВД Сербии. Видео: ТАСС/Reuters/CCTV ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236848",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236848",
+      "published_at": "2026-12-13T17:04:13+00:00",
+      "text": "Похождения в Орехово. Часть 2 Штурмовики 42 дивизии получили команду не трогать «звезд онлайн шоу», которые пробирались в город около двух суток и понаблюдать за их задачей с помощью Мавика. Обнулив одного из боевой тройки после сожжения российского триколора, наши операторы ФПВ-дронов решили показать оставшимся хохлам местные достопримечательности и погонять их по городу. Изрядно вымотавшись от экскурсии по русскому городу Орехов, хохол решил все-таки устроить привал в одном из домиков, куда и были направлены боевые птицы наших дроноводов. Три жизни за одно видео. Три абсолютно бессмысленные смерти в попытке отменить действительность, ради постановочного цирка. Такими категориями мыслит руководство ВСУ. @russian_airborne",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410680",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410680",
+      "published_at": "2026-12-13T17:00:01+00:00",
+      "text": "Главные новости к этому часу: ▪️ \"Сармат\" поставлен на боевое дежурство, заявил Путин. ▪️ Песков подтвердил ТАСС, что Путин примет участие в саммите G20 дистанционно. ▪️ ВС РФ поразили логистический центр в Одесской области, заявили в Минобороны. ▪️ Умер сидевший на параде Победы с Путиным ветеран. ТАСС публикует выдержку из разговора Путина со Знаменским. ▪️ Одного из разработчиков автомобилей \"Аурус\" Ендачева отправили под домашний арест. ▪️ Новый премьер Израиля отверг согласованный с США план нового удара по Ирану, утверждает 14-й канал израильского телевидения. ▪️ Премьер Эстонии поспорил с депутатами в парламенте из-за закрытия границы с РФ. ▪️ Экс-премьера Британии Кэмерона могут исключить из Палаты лордов за прогулы, пишет Financial Times. ▪️ Умер актер сериала \"Кармелита\" Николай Лекарев, сообщили ТАСС в театре \"Ромэн\". ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa",
         "strike"
       ],
       "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410676",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410676",
-      "published_at": "2026-12-13T15:14:01+00:00",
-      "text": "Более 110 тыс. жителей Артема Приморского края остались без холодной воды из-за аварии на магистральном водоводе. Организована проверка, сообщает прокуратура.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201720",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201720",
-      "published_at": "2026-12-13T15:11:24+00:00",
-      "text": "🇷🇺 🇺🇦 Time to meet Bandera 💥 The Yuzhnaya Group’s artillery crews eliminated enemy manpower hiding under ground. 📍 Kramatorsk direction 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99644",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99644",
-      "published_at": "2026-12-13T15:11:10+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ This week, Russian forces carried out about 1,740 drone strikes, nearly 1,500 aerial bombs, and more than 80 missiles of various types against Ukraine, according to Zelensky. In just the past night, damage to critical infrastructure was recorded in Zaporozhye, Chernigov, Nikolayev, Dnepropetrovsk, Chernovtsy, and Ternopol regions. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/intelslava/99641"
-      ]
-    },
-    {
-      "id": "tass_agency/410675",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410675",
-      "published_at": "2026-12-13T15:09:01+00:00",
-      "text": "Сборная России по хоккею не выступит в Евротуре до 2031 года. Федерации хоккея Финляндии, Швеции, Чехии и Швейцарии договорились продлить соглашение на проведение турнира с участием четырех сборных до конца сезона-2030/31, сообщает Финский хоккейный союз. Ранее в Евротуре принимали участие команды России, Финляндии, Швеции и Чехии. Сборная РФ выигрывала турнир 9 раз и делит первое место с Финляндией. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99643",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99643",
-      "published_at": "2026-12-13T15:08:02+00:00",
-      "text": "🇵🇱 🇷🇸 🇪🇺 After the explosion at a factory in Serbia, Poland has remained the only major producer of TNT in Europe outside Russia, according to a Wall Street Journal journalist. It is noted that new facilities are only being built, and the shortage of explosive materials is being felt amid the war and Europe's rearmament.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31094",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31094",
-      "published_at": "2026-12-13T15:04:36+00:00",
-      "text": "Artillery fire masters ▫️ Servicemen of the 288th Guards Artillery Brigade (Zapad Group of Forces) were presented with state and departmental awards. Also en français ➡️",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236836",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236836",
-      "published_at": "2026-12-13T15:04:03+00:00",
-      "text": "«Операция „Ы“ и другие приключения техники» Парковка, поездка по лесу, ночной полёт — на первый взгляд, ничего необычного. Однако события этой недели развивались совсем не по запланированному сценарию. Пикап остался на стоянке, две роботизированные платформы не завершили свои маршруты, миномётная позиция была поражена, а из двух «Баб-Яг» одна не завершила полёт, другая — даже не успела взлететь. В недельной подборке — видеоматериалы боевой работы операторов БпЛА 41 и 22 мсп 72 мсд 44 Армейского корпуса . Шесть эпизодов. Земля и воздух. День и ночь. Как всё происходило — смотрите в кадре. @armycorp44",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118363",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118363",
-      "published_at": "2026-12-13T15:04:01+00:00",
-      "text": "Ни шанса на спасение на Краматорском направлении. Расчеты артиллерии \"Южной\" группировки ликвидировали живую силу противника, укрывшуюся под землей. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78837",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78837",
-      "published_at": "2026-12-13T15:03:59+00:00",
-      "text": "Показательный авиаудар серией ФАБ с УМПК по ПВД противника в н.п. Качкаровка Бериславского района Херсонской области на берегу Днепра. На объекте размещался пункт управления подразделения БпЛА ВСУ. Кошмарили наш берег. Теперь ПУ нет. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410674",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410674",
-      "published_at": "2026-12-13T15:01:01+00:00",
-      "text": "⚖️ Суд отправил под домашний арест исполнительного директора НАМИ Ендачева , следует из электронной картотеки Тверского суда Москвы, с которой ознакомился ТАСС. Ендачева обвиняют в особо крупном мошенничестве. Он является одним из разработчиков автомобилей \"Аурус\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "sap_gov_ua/4648",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4648",
-      "published_at": "2026-12-13T15:00:08+00:00",
-      "text": "День 13 адвент-календаря 💫 Шість років позбавлення волі: вирок ексголові ДФС «Викрили, і що далі? Де заслужене покарання?» — саме ці запитання ми чуємо найчастіше. Тож наступні кілька днів розповідатимемо про справи, у яких уже винесено обвинувальні вироки, та про реальні наслідки для тих, кого суд визнав винними. У квітні Апеляційна палата ВАКС засилила вирок колишньому голові Державної фіскальної служби Роману Насірову. Суд визнав його винним у зловживанні службовим становищем у межах так званої «газової справи» на понад 2 млрд грн збитків та призначив покарання — 6 років позбавлення волі. ➡ ️Більше про справу #адвенткалендар #результати",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99641",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99641",
-      "published_at": "2026-12-13T15:00:02+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ Putin gave an order to the snow, and it attacked the anti-drone nets in Zaporozhye. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/intelslava/99644"
-      ]
     }
   ]
 }
