@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-12T22",
-  "generated_at_utc": "2026-12-12T23:01:49.054199+00:00",
-  "window_start_utc": "2026-12-12T22:00:00+00:00",
-  "window_end_utc": "2026-12-12T23:00:00+00:00",
+  "hour_id": "2026-12-12T23",
+  "generated_at_utc": "2026-12-13T00:03:49.335444+00:00",
+  "window_start_utc": "2026-12-12T23:00:00+00:00",
+  "window_end_utc": "2026-12-13T00:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -51,7 +51,7 @@
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -105,175 +105,76 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 13,
+    "raw_posts": 5,
     "relevant_posts": 2,
-    "editorial_pool_posts": 13,
-    "retained_without_keyword_match": 11,
+    "editorial_pool_posts": 5,
+    "retained_without_keyword_match": 3,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 13,
-    "candidate_posts": 13
+    "deduplicated_posts": 5,
+    "candidate_posts": 5
   },
   "posts": [
     {
-      "id": "bricsnews/20117",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20117",
-      "published_at": "2026-12-12T22:53:41+00:00",
-      "text": "JUST IN: 🇮🇱 Israel's former National Security Minister Itamar Ben-Gvir hit by water cannons as police attempt to disperse protesters and rioters. @BRICSNews",
+      "id": "boris_rozhin/236764",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236764",
+      "published_at": "2026-12-12T23:33:01+00:00",
+      "text": "Власти Финляндии намерены построить оборонительные укрепления на отдельных участках границы с Россией — командующий сухопутными силами страны \"План предусматривает создание нескольких оборонительных зон, в том числе с противотанковыми рвами, заграждениями и системами вооружений\", — отметил Паси Вялимяки.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99626",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99626",
-      "published_at": "2026-12-12T22:41:14+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — 12 people were injured in a Ukrainian Armed Forces attack on the town of Valuyki in Belgorod Oblast and are receiving medical assistance, the regional governor said. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "id": "tass_agency/410599",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410599",
+      "published_at": "2026-12-12T23:31:57+00:00",
+      "text": "Суд отказал Блиновской в отсрочке от наказания, сославшись на обеспеченный уход за ее детьми со стороны близких. Об этом говорится в имеющихся у ТАСС судебных документах. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351509",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351509",
+      "published_at": "2026-12-12T23:15:12+00:00",
+      "text": "«Позвоните Зеленскому». Экс-премьер Италии Конте призвал прекратить поставки оружия Украине, передает издание IL Fatto Quotidiano. По словам политика, итальянцы оказались в ситуации войны у своего порога, несмотря на то, что уже четыре с половиной года отправляют оружие и помощь Киеву, не имея при этом никакого влияния на Украину. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410596",
+      "id": "tass_agency/410598",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410596",
-      "published_at": "2026-12-12T22:41:01+00:00",
-      "text": "📸 Виктория Рожинская из Новосибирска стала победительницей национального конкурса красоты \"Мисс Россия — 2026\", передает корреспондент ТАСС. Победительницу наградили денежным призом в размере миллиона рублей и автомобилем. Фото: Евгений Мессман/ТАСС",
+      "url": "https://t.me/tass_agency/410598",
+      "published_at": "2026-12-12T23:11:01+00:00",
+      "text": "Идеально ровные блестящие икринки могут быть признаком подделки деликатеса , сообщили ТАСС в региональном управлении Роспотребнадзора. По словам собеседника агентства, в первую очередь при выборе икры необходимо: ▪️ Проверить наличие кода маркировки \"Честный знак\". Он подтверждает легальность товара; ▪️ Уточнить вид рыбы — горбуша, кета, нерка, кижуч. Просто \"лососевой икры\" не бывает; ▪️ Осмотреть икринки: у натуральных есть темное пятнышко, а размеры и оттенки немного различаются. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53962",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53962",
-      "published_at": "2026-12-12T22:40:59+00:00",
-      "text": "❗️ JD Vance says Russia fell to communism and Germany fell to fascism. PS. I would argue that Russia fell to capitalism in 1991. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20116",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20116",
-      "published_at": "2026-12-12T22:39:11+00:00",
-      "text": "JUST IN: 🇨🇦 🇮🇳 Canada and India officially sign trade and defense deals to strengthen relations. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53961",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53961",
-      "published_at": "2026-12-12T22:36:50+00:00",
-      "text": "❗️ A French military Lockheed C-130 Hercules just took off from Sydney airport flying low over the CBD in the direction of New Zealand. It is currently the number 2 most tracked aircraft on earth right now. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236762",
+      "id": "boris_rozhin/236763",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236762",
-      "published_at": "2026-12-12T22:33:01+00:00",
-      "text": "Оптоволоконщики ГВ \"Южная\" продолжают инспектировать складские помещения в Дружковке. На этот раз в ангаре на окраине города обнаружена РСЗО БМ-21 \"Град\" ВСУ. В результате серии ударов установка уничтожена. Последний дрон фиксирует уничтожение РСЗО и дополнительно забирает тяжелый гексакоптер противника. Геопривязка @lost_armour",
+      "url": "https://t.me/boris_rozhin/236763",
+      "published_at": "2026-12-12T23:02:01+00:00",
+      "text": "ГРУДА ПЕПЛА И ПЛАТЫ: ОЧЕРЕДНОЙ РАЗГРОМ ТЕХНИКИ И РОБОТОВ ВСУ. Любая попытка противника использовать колесную или беспилотную технику в зоне контроля заканчивается одинаково — превращением в искореженный металлолом. На свежих кадрах — закономерный итог планомерной зачистки. На этот раз под точный удар попала очередная партия вражеских ресурсов. В дымящийся остов превратился пикап боевиков, а следом на свалку отправились сразу три наземных роботизированных комплекса. Хваленая электроника снова оказалась бессильна перед огнем наших расчетов. Небо на замке, а каждая дорога пристреляна. Продолжаем методично выбивать технический потенциал ВСУ, лишая врага транспорта, аппаратуры и единого шанса выжить. @kcaebirds",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
         "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201642",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201642",
-      "published_at": "2026-12-12T22:22:05+00:00",
-      "text": "🇱🇧 Meanwhile in Southern Lebanon... 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201639",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201639",
-      "published_at": "2026-12-12T22:19:14+00:00",
-      "text": "🇷🇸 Novak Djokovic Foundation steps in after deadly blasts at Serbian arms factory The Novak Djokovic Foundation says it will send part of its funds to organizations working on the ground in Barič so aid reaches affected families as fast as possible. It will also set up a helpline to help parents and children cope with trauma, and help rebuild the area's damaged preschool buildings once conditions allow. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410595",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410595",
-      "published_at": "2026-12-12T22:19:01+00:00",
-      "text": "Известный по роли террориста Ули в фильме \"Крепкий орешек\" голливудский актер и каскадер Аль Леонг умер в возрасте 74 лет, сообщил журнал The Hollywood Reporter.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53960",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53960",
-      "published_at": "2026-12-12T22:17:43+00:00",
-      "text": "❗️ Fmr Trump advisor Steve Cortez: \"The ungrateful Volodymyr Zelensky continues to disrespect the United States and whine shamefully.\" @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201638",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201638",
-      "published_at": "2026-12-12T22:04:04+00:00",
-      "text": "🇮🇱 Itamar Ben Gvir, former Israeli National Security Minister and war criminal, crashed out at tonight's rally against the Eisenkot government. He threatened that his camp will \"paralyze the country\" if necessary. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236761",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236761",
-      "published_at": "2026-12-12T22:03:01+00:00",
-      "text": "На выставке «Интерполитех‑2026» показали робототехнический комплекс (РТК) с модулем для инженерных работ. РТК применяют для установки каркасно‑модульных инженерных конструкций (КМИК) они защищают маршруты военной техники от БПЛА. В состав КМИК входят противодроновая сеть, винтовые сваи и оголовники с тросовой фиксацией. Комплекс оснащён сменными модулями для бурения грунта и вкручивания свай. Его используют для инженерных (бурение, земляные работы, вывоз грунта) и логистических задач. Основные характеристики: - масса 780 кг; -грузоподъёмность 700 кг; - запас хода 30 км (на бездорожье — 25 км); -габариты 1,51 × 1,96 × 0,97 м; - два электродвигателя по 5,5 кВт; - дистанционное управление через выносную антенну. @battle_technic",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
       ],
       "possible_duplicate_urls": []
     }
