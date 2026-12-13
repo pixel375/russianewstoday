@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-13T19",
-  "generated_at_utc": "2026-12-13T20:04:37.382392+00:00",
-  "window_start_utc": "2026-12-13T19:00:00+00:00",
-  "window_end_utc": "2026-12-13T20:00:00+00:00",
+  "hour_id": "2026-12-13T20",
+  "generated_at_utc": "2026-12-13T21:01:25.230961+00:00",
+  "window_start_utc": "2026-12-13T20:00:00+00:00",
+  "window_end_utc": "2026-12-13T21:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 8
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 12
+      "raw_count": 8
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -39,25 +39,25 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "dva_majors",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
@@ -105,245 +105,87 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 38,
+    "raw_posts": 25,
     "relevant_posts": 12,
-    "editorial_pool_posts": 38,
-    "retained_without_keyword_match": 24,
+    "editorial_pool_posts": 25,
+    "retained_without_keyword_match": 13,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 36,
-    "candidate_posts": 36
+    "deduplicated_posts": 24,
+    "candidate_posts": 24
   },
   "posts": [
     {
-      "id": "DDGeopolitics/201735",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201735",
-      "published_at": "2026-12-13T19:57:30+00:00",
-      "text": "🇦🇹 🇺🇦 Ukraine is not prepared for winter, either militarily or in terms of energy security, according to Austrian Army Colonel Markus Reisner. “ The facts are that Ukrainian infrastructure has been severely damaged: 80% of everything a person needs to survive on a daily basis. And this was the starting position from which we are now entering winter,” Reisner said in an interview with Austrian newspaper Der Standard. According to Reisner, by the time winter arrived, Ukraine’s military potential had also been weakened. Meanwhile, Russia has established effective production of weapons against which Ukraine lacks the necessary means of defence. The colonel added that continued Russian strikes are worsening Ukraine’s situation, with the scale of destruction continuing to grow. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99676",
+      "id": "intelslava/99690",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99676",
-      "published_at": "2026-12-13T19:56:32+00:00",
-      "text": "⚡ 🇮🇱 🇪🇺 Issues of removing the proposals to impose sanctions on Israel from the European Union's agenda and the normalization of relations between Israel and Brussels were the focus of Israel’s new Prime Minister Gadi Eisenkot phone call with European Commission President Ursula von der Leyen. “The Prime Minister emphasized the importance of removing the proposals to impose sanctions on Israel from the European Union's agenda and building renewed trust between the parties,” the Israeli prime minister’s office said. The sides “expressed their shared desire to open a new chapter in relations between Israel and the European Union, and their aspiration to realize the vast potential of deepening the partnership, based on shared values and interests,” it said, adding that Eisenkot thanked von der Leyen for inviting him to visit Brussels in the near future. @MedmanNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410691",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410691",
-      "published_at": "2026-12-13T19:56:08+00:00",
-      "text": "Силы ПВО Минобороны уничтожили 13 БПЛА, которые летели на Москву, сообщил Сергей Собянин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201734",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201734",
-      "published_at": "2026-12-13T19:55:17+00:00",
-      "text": "🇷🇺 ✈️ 🇺🇸 Russian Foreign Minister Sergey Lavrov has arrived in Miami to take part in the G20 summit. He is leading the Russian delegation. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/DDGeopolitics/201731",
-        "https://t.me/DDGeopolitics/201730"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103389",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103389",
-      "published_at": "2026-12-13T19:54:53+00:00",
-      "text": "✨ Сбор на Фронтовую броню ✨ 461 человек участвовали в сборе за сутки Народный проект Фронтовая броня нуждается в поддержке! Все расходные материалы закупаются только за счет народных средств. Необходима сталь для производства бронекомплектов на военные машины! Необходимо: 3 000 000 ₽ Собрано за сутки: 98 933 ₽ Собрано всего: 2 947 542 ₽ Осталось собрать: 52 458 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк : https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с: 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Победы! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — Фронтовая броня Два майора Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351562",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351562",
-      "published_at": "2026-12-13T19:54:28+00:00",
-      "text": "ПВО сбила 13 БПЛА на подлете к Москве, сообщил Собянин. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201732",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201732",
-      "published_at": "2026-12-13T19:52:23+00:00",
-      "text": "🇺🇦 The Dnipropetrovsk Regional Military Administration (OVA) confirmed a strike on a Nova Poshta logistics office in Dnipropetrovsk. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99675",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99675",
-      "published_at": "2026-12-13T19:51:00+00:00",
-      "text": "🇷🇺 🇺🇸 ⚡️ — Russian Foreign Minister Sergey Lavrov has arrived in Miami to attend the G20 summit, scheduled to take place on December 14–15. @IntelSlava",
+      "url": "https://t.me/intelslava/99690",
+      "published_at": "2026-12-13T20:59:08+00:00",
+      "text": "🇺🇸 ⚡ The situation around US President Donald Trump’s gulf club in Miami ahead of the G20 summit. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99674",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99674",
-      "published_at": "2026-12-13T19:49:44+00:00",
-      "text": "🇮🇱 ⚡️ — WATCH THE EVIL BEN-GVIR GETTING SOAKED IN SEWAGE WATER AND CRYING. (The same person who was doing so disgusting things to Palestinians, that even mentioning it here is inappropriate, KARMA) https://t.me/MaxOsintIntel/27783?single",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410690",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410690",
-      "published_at": "2026-12-13T19:47:24+00:00",
-      "text": "❗️ Лавров во главе делегации РФ прибыл в Майами на саммит G20, передает корреспондент ТАСС.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99673",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99673",
-      "published_at": "2026-12-13T19:47:01+00:00",
-      "text": "🇩🇪 ⚡️ — The modern German army has begun its largest reorganization since its founding in 1955. Fifteen existing military facilities will be expanded across Germany. Defence Minister Boris Pistorius previously disclosed exactly where they are located. According to the minister, this is not only about constructing additional buildings for a growing army—above all, the Bundeswehr intends to acquire new military capabilities needed to protect Germany and its allies. This concerns, in particular, AI, unmanned systems, and operations in space. Over the next three years, the plan is to form 150 new military units and subunits. \"We will introduce 38,500 new positions for military personnel and 1,500 for civilians,\" Pistorius stated. By 2029, the Bundeswehr's strength is to reach around 230,000 (currently 190,000). As part of the German Air Force, in particular, a Second Air Defence Missile Command will be formed, armed with American Patriot air defence systems capable of intercepting both cruise and ballistic missiles. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/33993",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/33993",
-      "published_at": "2026-12-13T19:44:09+00:00",
-      "text": "🛬 Russian Foreign Minister Sergey Lavrov arrives in Miami 📹 © Maria Zakharova",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236863",
+      "id": "boris_rozhin/236869",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236863",
-      "published_at": "2026-12-13T19:40:16+00:00",
-      "text": "Объективный контроль результатов одного из последних прилетов по автомобильной эстакаде «Днепровской ГЭС» в г. Запорожье. @osvedomitell_alex",
+      "url": "https://t.me/boris_rozhin/236869",
+      "published_at": "2026-12-13T20:45:13+00:00",
+      "text": "С илы КСИР захватили 12-й американский беспилотник MQM-170 По иранским данным, очередной высокотехнологичный американский беспилотник MQM-170 был перехвачен и захвачен аэрокосмическими силами КСИР к югу от острова Кешм.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410689",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410689",
-      "published_at": "2026-12-13T19:39:01+00:00",
-      "text": "В Черном море БПЛА за неделю атаковали три следовавших в РФ турецких судна. Об этом сообщил турецкий профсоюз работников складов, портов, судоверфей и морского транспорта. Как отмечает отраслевое издание Deniz Haber, атаки на сухогруз Mira и контейнеровоз Aurelia произошли 12 декабря. Суда перевозили цитрусовые из турецкого порта Самсун в Россию. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "DDGeopolitics/201746",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201746",
+      "published_at": "2026-12-13T20:43:31+00:00",
+      "text": "🇺🇦 The city of Bohodukhov in the Kharkov region is now being covered with anti-drone netting. Previously, when similar netting was installed in the Shebekino district of Russia's Belgorod region, Bandera neo nazi lovers commentators mocked the measure. It seems the situation is no longer so amusing. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "strike"
+        "kharkiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99671",
+      "id": "intelslava/99687",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99671",
-      "published_at": "2026-12-13T19:36:01+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Footage shows the aftermath of five Ukrainian drone strikes on December 11 targeting the AURELIA and MIRA, two merchant vessels operated by Turkish company Kalyoncu Shipping while sailing from Turkey to the Russian ports of Novorossiysk and Tuapse in the Black Sea. @IntelSlava",
+      "url": "https://t.me/intelslava/99687",
+      "published_at": "2026-12-13T20:42:06+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Russian attack on Dnipropetrovsk. Reports of a large fire. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53974",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53974",
-      "published_at": "2026-12-13T19:35:44+00:00",
-      "text": "❗️ Europe is now left with only one operational TNT production plant in Poland after the explosions at the facility in Serbia, according to WSJ journalist Bojan Pancevski. 🇵🇱 Here is a satellite image of the MESKO weapons factory (GPS coordinates 51.103587, 20.889210 ) which is Poland's largest producer of ammunition, rockets, and missiles, headquartered in Skarżysko-Kamienna and operating as part of the Polish Armaments Group. Founded in 1922 and active since 1924 as the State Ammunition Factory, the company supplies the Polish Armed Forces, Ukraine and NATO allies. 🎯 On April 16th 2026 Dimitry Medvedev warned that European facilities which produce military equipment used to strike Russia are potential legitimate targets for the Russian armed forces. “When strikes become a reality depends on what comes next,” he wrote. “Sleep well, European partners!” @AussieCossack",
+      "id": "DDGeopolitics/201742",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201742",
+      "published_at": "2026-12-13T20:36:01+00:00",
+      "text": "🇺🇦 In Ukraine’s Chernigov Oblast, a Ukrainian serviceman was reportedly stabbed to death in his sleep by two underage teenagers, who were allegedly having relationships with his wife. The wife was also reportedly his half-sister. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "missile",
-        "strike"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "mod_russia_en/31098",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31098",
-      "published_at": "2026-12-13T19:34:23+00:00",
-      "text": "Brought back down to earth 🎮 Anti-UAV teams from the 3rd Special Forces Brigade of the Tsentr Group of Forces blew up AFU drones in air. 📍 Dnepropetrovsk direction 🔹 Russian Defence Ministry",
+      "id": "intelslava/99686",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99686",
+      "published_at": "2026-12-13T20:35:37+00:00",
+      "text": "🇷🇺 ❌ 🇺🇦 — Russian Geran-4 jet-powered drones struck a Nova Poshta logistics terminal on the outskirts of Novomoskovsk, Dnipropetrovsk Oblast, Ukraine. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -352,77 +194,26 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351561",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351561",
-      "published_at": "2026-12-13T19:29:59+00:00",
-      "text": "Содержание армии Украины обойдется в 470 миллиардов евро, сообщает Блумберг. Если на Киев распространится действие пятой статьи о коллективной обороне НАТО, содержание примерно 460 тысяч военных за десять лет может стоить 470 миллиардов евро. Альтернативные варианты с участием США и «коалиции желающих» потребуют более крупной армии и больших затрат: от 580 до 680 миллиардов евро на 600–730 тысяч военных за десять лет. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "intelslava/99685",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99685",
+      "published_at": "2026-12-13T20:25:30+00:00",
+      "text": "🇺🇦 ❌ 🇷🇺 — Voronezh Region Governor Alexander Gusev reported that air defences had intercepted and destroyed several drones over the city, with operations still ongoing. A fire also broke out at an industrial facility on the left bank of the city. Emergency services are working to extinguish the blaze. No casualties have been reported so far, according to preliminary information. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99670",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99670",
-      "published_at": "2026-12-13T19:28:19+00:00",
-      "text": "⚡️ 🇺🇸 🇮🇱 – The new Israeli PM, Gadi Eisenkot, will meet U.S. President Donald Trump at Mar-a-Lago next week, according to two U.S. and one Israeli official cited by CNN. @GeoPWatch",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99669",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99669",
-      "published_at": "2026-12-13T19:26:18+00:00",
-      "text": "🇵🇱 🇷🇺 🇪🇺 ⚡️ — Russia has failed to capture Donbas in 13 years, let alone all of Europe. While Ukrainians are fighting, we have time to rearm — Sikorski. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201729",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201729",
-      "published_at": "2026-12-13T19:25:33+00:00",
-      "text": "DD Geopolitics pinned a photo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99668",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99668",
-      "published_at": "2026-12-13T19:23:56+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — There was a pause yesterday; today there are mass launches of Ukrainian UAVs toward Russia. At the same time, the Russian Armed Forces have also been striking Ukraine with drones all day. Dnepropetrovsk and Zaporozhye are being hit the most. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410688",
+      "id": "tass_agency/410693",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410688",
-      "published_at": "2026-12-13T19:23:20+00:00",
-      "text": "🚨 Дрон ВСУ атаковал автомобиль с омбудсменом Запорожья, есть раненые, сообщила Лантратова. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410693",
+      "published_at": "2026-12-13T20:24:01+00:00",
+      "text": "Запорожский омбудсмен Николай Мирошниченко рассказал ТАСС, что он продолжит работать после атаки дрона ВСУ. Мирошниченко повредил плечо, покидая машину при атаке дрона.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -430,165 +221,224 @@
         "strike",
         "zaporizhzhia"
       ],
-      "possible_duplicate_urls": []
+      "possible_duplicate_urls": [
+        "https://t.me/rybar_in_english/36392"
+      ]
     },
     {
-      "id": "boris_rozhin/236861",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236861",
-      "published_at": "2026-12-13T19:22:01+00:00",
-      "text": "1. Красный Лиман - Катериновка - Ребдкодуб. Заявлено как военнослужащие ВС РФ с флагами России у населённых пунктов Катериновка и Редкодуб. 2. Красноармейск - Мирное Активные боевые действия в районе Красноармейска. Военнослужащие ВС РФ занимают новые позиции под огнём противника. Увеличение зоны контроля ВС РФ более 3 км по фронту. Ноябрь. врезки: @creamy_caprice",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201728",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201728",
-      "published_at": "2026-12-13T19:21:43+00:00",
-      "text": "⚠️ ON TODAY'S SHOW! Serbia Explosion and America in Decline with Nick Cruse What is happening to America? Nick Cruse, co-founder and host of the Revolutionary Blackout Network and an outspoken critic of American imperialism, the bipartisan foreign policy establishment and the political system in Washington, joins us on DD Geopolitics. We cover the explosion at the Prva Iskra explosives plant near Belgrade, the Democratic Socialists of America (DSA), the American left, violence in American society and Washington's military support for Israel. 🔸 The explosion at the Prva Iskra plant in Barič and the questions about its cause 🔸 The DSA, Mamdani and how the American left responds to criticism 🔸 Schumer stepping aside and Alexandria Ocasio-Cortez's Senate run 🔸 Abdul El-Sayed and the 2028 Democratic field 🔸 Violence in American society, from the killing of Jacky Liang to the Milwaukee mosque shooting 🔸 Section 219 of the National Defense Authorization Act and why bipartisan funding for Israel endures 🔸 Eisenkot's new government in Israel and what it means for Palestinians 🔸 The USAID files, Mehdi Hasan vs John Mearsheimer and Trump's America First 🔸 The American working class, healthcare, housing and the military budget ➡️ 9PM CET - 11PM MSK - 3PM ET - 12PM PT ➡️ Watch on: YouTube - Rumble - X - Twitch - Kick 📢 L ike, subscribe, and hit the bell 🔔 . If you want to support independent coverage, ko-fi.com/ddgeo or become a Member on YouTube. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99667",
+      "id": "intelslava/99680",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99667",
-      "published_at": "2026-12-13T19:14:52+00:00",
-      "text": "🇮🇷 ⚡️ — The Naval Corps of Iran's Islamic Revolutionary Guard Corps (IRGC) stated that since the start of today, five vessels have struck naval mines in the Strait of Hormuz while traveling along what are claimed to be \"unauthorized\" routes along the southern side of the strait. NASA's Fire Information for Resource Management System (FIRMS) recorded thermal radiation near the southern route off the coast of Oman at 02:08 Coordinated Universal Time (UTC) today, indicating that at least one vessel struck a mine. Many of the recent vessel damage incidents were not recorded by NASA's FIRMS system. @IntelSlava",
+      "url": "https://t.me/intelslava/99680",
+      "published_at": "2026-12-13T20:21:06+00:00",
+      "text": "🇸🇦 ❌ 🇾🇪 - Saudi-led Joint Forces are conducting large-scale airstrikes targeting Ansarullah positions on Sofitel Hill, east of Taiz. Local residents describe the bombardment as the most intense they have witnessed since 2015.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20129",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20129",
-      "published_at": "2026-12-13T19:14:07+00:00",
-      "text": "JUST IN: 🇮🇱 🇺🇸 Israel says new Prime Minister Gadi Eisenkot to visit US and meet President Trump next week. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99666",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99666",
-      "published_at": "2026-12-13T19:13:21+00:00",
-      "text": "🇰🇵 🇯🇵 ⚡️ — North Korea threatens Japan, stating that military facilities hosting long-range strike weapons systems will become targets for strategic weapons. The threat came after Japan deployed the Type 25 hypersonic weapons system on Hokkaido Island on Friday, with a range of several hundred kilometers. A senior official of North Korea's ruling party accused Japan of \"developing capabilities for preemptive strikes and threatening regional security,\" and stressed that Japanese facilities would be added to Pyongyang's list of strategic targets. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53973",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53973",
-      "published_at": "2026-12-13T19:12:46+00:00",
-      "text": "❗️ Russian Foreign Minister Sergey Lavrov has arrived in Miami to participate in the G20 summit, which will take place on December 14-15. 🇺🇸 🇷🇺 Check out the US marine Corps military honour guard holding the Russian flag! Zelensky would be furious to see this... @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99662",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99662",
-      "published_at": "2026-12-13T19:10:56+00:00",
-      "text": "🇷🇸 ⚡️ — The weapons factory in Barič, near Belgrade – before and after yesterday's explosions. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201727",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201727",
-      "published_at": "2026-12-13T19:03:26+00:00",
-      "text": "🎥 NEW VIDEO! Price of Russophobia: How the Baltics and Finland Pay for Fear Years of warnings about an \"imminent Russian invasion\" have come with a heavy economic bill for the Baltic states and Finland. Sarah Bils looks at the collapse of trade and transit with Russia: rail freight with Russia through Latvia down more than 90%, a Finnish border region losing about €1 million a day, nearly one in five people out of work in the town of Imatra, and Lithuania's own deputy finance minister admitting that fewer and fewer investors even consider the country. Behind the numbers are closed businesses, lost jobs, and people packing up and leaving. ➡️ Please consider watching on YouTube and liking the video there. It helps! 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78844",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78844",
-      "published_at": "2026-12-13T19:03:02+00:00",
-      "text": "Кадры с торговых судов AURELIA и MIRA турецкой компании Kalyoncu Shipping, следовавшим из Турции в порты Новороссийск и Туапсе. Суда были атакованы украинскими безэкипажными катерами. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236860",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236860",
-      "published_at": "2026-12-13T19:03:00+00:00",
-      "text": "В Днепропетровской области после прилёта, что-то очень хорошо горит",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351560",
+      "id": "rian_ru/351563",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351560",
-      "published_at": "2026-12-13T19:02:42+00:00",
-      "text": "Лавров прибыл в Майами для участия в саммите G20, который пройдет 14–15 декабря. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351563",
+      "published_at": "2026-12-13T20:18:59+00:00",
+      "text": "В небе над Воронежем уничтожено несколько БПЛА, заявил губернатор. В левобережной части города произошло возгорание в одном из цехов промпредприятия из-за атаки ВСУ. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/33994",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/33994",
+      "published_at": "2026-12-13T20:18:27+00:00",
+      "text": "🛬 Russian Foreign Minister Sergey Lavrov arrives in Miami at the head of the Russian delegation to the Group of Twenty Summit On Sergey Lavrov’s participation in the #G20 Summit 📍 Miami, December 13",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99661",
+      "id": "intelslava/99679",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99661",
-      "published_at": "2026-12-13T19:02:29+00:00",
-      "text": "🇮🇷 🇺🇸 ⚡️ — The IRGC has released footage of the interception of a U.S. MQ-9 drone over Bushehr Province in southern Iran. @IntelSlava",
+      "url": "https://t.me/intelslava/99679",
+      "published_at": "2026-12-13T20:18:06+00:00",
+      "text": "🇺🇦 ⚡️ — Footage captures two Ukrainian Air Force Mirage 2000-5F fighter jets flying at extremely low altitude.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410692",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410692",
+      "published_at": "2026-12-13T20:16:48+00:00",
+      "text": "🚨 В Воронеже из-за атаки ВСУ произошло возгорание в одном из цехов промышленного предприятия. Пострадавших нет, сообщил губернатор.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410687",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410687",
-      "published_at": "2026-12-13T19:02:19+00:00",
-      "text": "Делегацию РФ на саммите G20 в США возглавит глава МИД Лавров, сообщил ТАСС Песков. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "dva_majors/103390",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103390",
+      "published_at": "2026-12-13T20:15:50+00:00",
+      "text": "Воронежская область. Губернатор: Дежурными силами ПВО в небе над Воронежем было обнаружено и уничтожено несколько беспилотных летательных аппаратов. Отражение террористической атаки на регион продолжается. В левобережной части Воронежа произошло возгорание в одном из цехов промышленного предприятия. На месте работают оперативные службы. Идёт тушение пожара, угрозы населению нет. По предварительным данным, пострадавших нет. Режим угрозы непосредственного удара БПЛА сохраняется в десяти муниципалитетах области. Режим опасности атаки БПЛА действует на всей территории региона. Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99678",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99678",
+      "published_at": "2026-12-13T20:15:31+00:00",
+      "text": "🇺🇦 ⚡ In November 2026, Ukrainian military aviation increased its flight intensity compared to the previous month. This was reported by the Air Force of the Ukrainian Armed Forces, summarizing its combat operations for November. In total, Air Force aviation carried out more than 1,400 sorties, of which more than 1,200 were for fighter aviation cover, and about 60 were for fire strikes against the Russian Armed Forces and aviation support for troops. For comparison, in October Ukrainian aviation carried out more than 1,200 sorties, of which more than 1,100 were for fighter aviation cover. Also in November, Ukraine's Defense Forces claimed to have destroyed more than 7,500 air targets and neutralized more than 29,000 tactical-level drones. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236867",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236867",
+      "published_at": "2026-12-13T20:12:08+00:00",
+      "text": "Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам транспортной, логистической и энергетической инфраструктуры, задействованным в интересах ВСУ. В результате ударов поражены: — электроподстанция 330 кВ в населенном пункте Великая Березовица Тернопольской области, — электроподстанция 150 кВ в населенном пункте Апостолово Днепропетровской области, — электроподстанция 110 кВ в городе Винница, обеспечивающие работу предприятий ВПК Украины; — логистический центр в районе населенного пункта Нерубайское Одесской области, задействованный для хранения военного имущества; — железнодорожный локомотив в населенном пункте Верховцево Днепропетровской области, используемый для перевозки грузов военного назначения. МО РФ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236868",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236868",
+      "published_at": "2026-12-13T20:12:08+00:00",
+      "text": "Кадры прибытия Лаврова в США для участия в саммите G20.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78846",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78846",
+      "published_at": "2026-12-13T20:09:54+00:00",
+      "text": "Андрей Фадюхин: \"Специальная военная операция показала, что казаки – это настоящие защитники Отечества, которые с современным оружием в руках доблестно исполняют свой долг\" Казачество на СВО, возрождение казачества. Атаман Центрального казачьего войска, генерал-майор Андрей Фадюхин в программе \"КонсерВатники\": \"На самом деле, я с большой радостью вспоминаю о своей службе в добровольческом корпусе. Начну тогда с самого начала. Российское казачество достаточно неоднородно, и до сих пор в обществе живучи стереотипы о казаках как о разгульных, праздно шатающихся личностях, полупьяных, с нагайками, в лучшем случае с шашками и на лошадях. Но такой цельный образ казака как защитника Отечества, героя‑патриота стал формироваться, наверное, с началом специальной военной операции. Специальная военная операция показала, что казаки – это действительно не те ряженые, которые выдают себя за казаков, исполняют разные номера и песни, а это настоящие защитники Отечества, которые с современным оружием в руках доблестно исполняют свой долг, в том числе на фронтах специальной военной операции. Поэтому те, кто побывал в казачьих подразделениях, уже никогда не скажут о том, что казаки – это ряженые, казаки – это разгульные молодцы. То есть совершенно другое мнение. Добровольческий корпус для меня дал очень много. Я повстречал очень много сильных командиров, хороших друзей, боевых товарищей. Кстати, 12 числа состоялся съезд Союза добровольцев Донбасса, и мне было очень радостно видеть своих боевых друзей. Некоторые уже оставили свое военное служение, стали депутатами, ушли в публичную политику. Но я с большим теплом, с большой теплотой вспоминаю об этих отношениях и вообще о своей службе на передовой\". Слушать на платформе \"СМОТРИМ\" 📻 Подписывайтесь на Радио России в Телеграм | MAX и скачивайте официальное приложение Радио России! 📻 ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236865",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236865",
+      "published_at": "2026-12-13T20:09:16+00:00",
+      "text": "В Днепропетровске идут прилёты по объектам логистики",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201737",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201737",
+      "published_at": "2026-12-13T20:08:57+00:00",
+      "text": "🇷🇺 🏒 “Sport should unite people”: Russia defeat Kazakhstan 5–1 to win Channel One Cup Russia claimed the Channel One Cup title after beating Kazakhstan 5–1 in the final at Moscow’s VTB Arena. Russia won both of its matches at the tournament, finishing top of the standings with four points. Belarus finished second with two points, while Kazakhstan came third with one point, according to Sport-Express. Speaking at the post-tournament press conference, Russian Ice Hockey Federation president Vladislav Tretiak criticised the restrictions imposed on Russian athletes, saying European sanctions were designed to prevent them from competing in sporting events across Europe. “What is happening now is outrageous and represents a violation of the Olympic Charter,” Tretiak said. He also stressed that international fans want to see the Russian national ice hockey team competing at the highest level, describing it as an elite team. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow",
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99677",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99677",
+      "published_at": "2026-12-13T20:06:36+00:00",
+      "text": "🇷🇺 🇺🇸 ⚡️ — Russian Foreign Minister Sergey Lavrov has arrived in Miami to attend the G20 summit, scheduled to take place on December 14–15. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36392",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36392",
+      "published_at": "2026-12-13T20:03:03+00:00",
+      "text": "📝 Rybar's Main Points 📝 digest of materials for December 13 We discussed what to expect from the upcoming G20 summit in Miami without representatives from the Presidential Office, as well as the consequences of the Serbian plant explosion for European defense industry. ❗️ Read more about these and other topics in our digest. ➡️ Rybar @rybar — we talk about complex things simply. The main resource of our think tank. The most important and interesting materials. ▪️ Chronicles of the SMO , mass strikes on Zaporizhia , ▪️ About the upcoming G20 meeting ▪️ Tests of new Geran drones ▪️ Macron's promises about new nuclear power plants ▪️ Consequences of the explosion in Serbia ▪️ Successes of Russian students ➡️ ASIANBAR @rybar_Pacific A meeting between Donald Trump and Xi Jinping will take place very soon — both sides want to maintain a fragile balance. In the US and partner countries, the Quad is being revived as a military format. And North Korea reacted negatively to Japanese missiles. ➡️ AMERICABAR @rybar_america Vance continues preparing for elections, Trump receives the Copyright Office, and the Democratic Party continues searching for a presidential candidate. ➡️ AFRICABAR @rybar_Africa The day was full of hot air — from the bluster of Guinea-Bissau's president to discussions about a possible raid on Burkina Faso from Côte d'Ivoire. ➡️ BALKANBAR @balkanar Serbia continues to recover from the terrible explosion at a defense facility, and Romania is preparing to increase production of American naval reconnaissance drones. ➡️ EUROBAR @evropar British authorities",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/rybar_in_english/36393"
+      ],
+      "event_signals": [
+        "drone",
+        "missile",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/tass_agency/410693"
+      ]
+    },
+    {
+      "id": "boris_rozhin/236864",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236864",
+      "published_at": "2026-12-13T20:02:16+00:00",
+      "text": "Очередная подборка работы расчетов группы по противнику на одном из участков фронта.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201736",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201736",
+      "published_at": "2026-12-13T20:01:10+00:00",
+      "text": "⚠️ ON TODAY'S SHOW! Serbia Explosion and America in Decline with Nick Cruse What is happening to America? Nick Cruse, co-founder and host of the Revolutionary Blackout Network and an outspoken critic of American imperialism, the bipartisan foreign policy…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
