@@ -1,0 +1,479 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-13T09",
+  "generated_at_utc": "2026-12-13T10:02:20.840807+00:00",
+  "window_start_utc": "2026-12-13T09:00:00+00:00",
+  "window_end_utc": "2026-12-13T10:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 7
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 1,
+      "raw_count": 4
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 4
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 3
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 26,
+    "relevant_posts": 16,
+    "editorial_pool_posts": 26,
+    "retained_without_keyword_match": 10,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 26,
+    "candidate_posts": 26
+  },
+  "posts": [
+    {
+      "id": "tass_agency/410643",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410643",
+      "published_at": "2026-12-13T09:58:02+00:00",
+      "text": "✈ Самолет радиоэлектронной разведки США замечен у западного побережья Черного моря. Об этом сообщил ТАСС источник в авиадиспетчерских службах. Он напомнил, что самолет данного типа способен вести разведку на расстоянии нескольких сотен километров. Всего же в мире находится в эксплуатации только два борта этой модификации, и одной из их функций является наблюдение за системами ПВО и ракетными запусками. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118346",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118346",
+      "published_at": "2026-12-13T09:52:13+00:00",
+      "text": "🔴 🔴 🔴 🔴 🔴 🔴 Подразделения «Южной» группировки войск продолжают наступление в районах Семеновки, Дружковки, Николаевки, Беленького, Черевковки, Василевской Пустоши и Краматорска в ДНР , – сообщили в российских силовых структурах. За сутки ВСУ там потеряли более 170 военнослужащих, две боевые бронемашины HMMWV производства США, 30 автомобилей, два орудия полевой артиллерии, машину РСЗО «Град», три станции радиоэлектронной борьбы и радиолокационную станцию контрбатарейной борьбы. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410642",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410642",
+      "published_at": "2026-12-13T09:49:01+00:00",
+      "text": "Около 67 тыс. абонентов остались без электричества в Черниговской области Украины в результате повреждения энергетического объекта, сообщает \"Черниговоблэнерго\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103377",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103377",
+      "published_at": "2026-12-13T09:45:14+00:00",
+      "text": "Жители Украины продолжают страдать от войны Блокнот пропагандиста",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201687",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201687",
+      "published_at": "2026-12-13T09:44:03+00:00",
+      "text": "🇺🇦 The entire Zhitomyr region of Ukraine was left without electricity for three hours, according to Zhitomyroblenergo, which attributed the outage to technical work on the power grid. Meanwhile, in the Ternopol region, a Russian Armed Forces strike on an energy facility was reported. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201686",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201686",
+      "published_at": "2026-12-13T09:43:10+00:00",
+      "text": "🇪🇪 Estonian Prime Minister clashes with MPs over proposed closure of the border with Russia. Estonian Prime Minister Kristen Michal faced criticism from parliamentarians over the proposed closure of the country’s border with the Russian Federation. “As far as we know, the saboteurs who allegedly carried out these acts of sabotage are not from Russia. Therefore, closing the border with the Russian Federation will not help neutralise the security threat,” said Varro Vooglaid, a member of the Conservative People’s Party of Estonia. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351532",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351532",
+      "published_at": "2026-12-13T09:42:10+00:00",
+      "text": "Более 33 миллионов рублей выманили аферисты у пенсионерки из Москвы. Как рассказали в прокуратуре, женщина смогла \"отбиться\" от одного телефонного мошенника, но поверила второму, представившегося силовиком. Она забрала из своего почтового ящика телефон и сообщила о деньгах, полученной от продажи квартиры. Потом она начала передавать деньги курьерам, называвшим кодовые слова. Конверты с наличкой она меняла на пустые флешки – так жулики усыпляли ее бдительность. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201685",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201685",
+      "published_at": "2026-12-13T09:40:59+00:00",
+      "text": "🇺🇦 Strikes have been carried out in Zaporozhye 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410641",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410641",
+      "published_at": "2026-12-13T09:39:06+00:00",
+      "text": "Власти Нарвы получили от правительства Эстонии в 10 раз меньше запрошенной помощи после закрытия границы с РФ. Об этом заявил председатель городского собрания Урбо Ваарманн: \"Но основные вопросы — это предприниматели, это чтобы сюда новый поток приехал, и…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201683",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201683",
+      "published_at": "2026-12-13T09:39:02+00:00",
+      "text": "🇺🇦 In Zaporozhye, anti-drone nets collapsed under the weight of heavy snowfall. This has significantly disrupted traffic. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201682",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201682",
+      "published_at": "2026-12-13T09:36:38+00:00",
+      "text": "🇩🇪 AfD opens up a 10-point lead over Merz’s CDU/CSU bloc in latest polling. According to Bild, citing figures from polling institute INSA, the Alternative for Germany (AfD) has reached 29% support among German voters, while the CDU/CSU bloc led by Chancellor Friedrich Merz has fallen to 19%. The figures follow AfD’s victory in the Saxony-Anhalt state elections. The Conversation previously observed that AfD’s electoral success “strengthens the feeling that Merz’s days are numbered.” 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/38996",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/38996",
+      "published_at": "2026-12-13T09:35:05+00:00",
+      "text": "Трамп отказал Украине в ракетах для Patriot и потребовал «быстрого соглашения» с Путиным Телефонный разговор Дональда Трампа и Владимира Зеленского, состоявшийся накануне 11 декабря, и длившийся около 50 минут, проходил в напряжённой атмосфере. Согласно данным Financial Times, со ссылкой на украинских и европейских чиновников, Трамп неоднократно требовал от Зеленского быстро договориться с Россией и в нескольких эпизодах прямо призывал украинского президента «отправиться в российскую столицу». Когда Зеленский поднял вопрос о дополнительных ракетах-перехватчиках для систем Patriot, Трамп дал понять, что новых поставок ожидать не следует. Это не изолированный эпизод: США уже задерживали передачу около 60 ракет-перехватчиков, предназначенных для Украины, а Зеленский ранее признавал, что поставки перехватчиков для ПВО прекратились ещё в сентябре. Отказ в ракетах для Patriot наносит прямой удар по способности Украины защищать энергетическую инфраструктуру в зимний период. Одновременно давление Трампа с требованием «быстрого соглашения» – самый сильный на сегодняшний день сигнал о возможном изменении позиции Вашингтона в сторону принудительной заморозки конфликта. Если Белый дом последовательно увязывает военную помощь с готовностью Киева идти на переговоры, это меняет не только тактику, но и стратегический баланс: Украина может быть вынуждена вести диалог с позиции слабости, а не с позиции сохранённых оборонных возможностей. Для Европы это означает, что бремя поддержки Киева может сместиться на Брюссель и Берлин в тот момент, когда общественная поддержка в Германии уже снижается. Вопрос, который теперь стоит на повестке: последует ли за отказом в Patriot сокращение других критических поставок – в первую очередь артиллерийских боеприпасов и средств ПВО средней дальности. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kyiv",
+        "missile",
+        "negotiation",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/rybar_in_english/36379"
+      ]
+    },
+    {
+      "id": "DDGeopolitics/201681",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201681",
+      "published_at": "2026-12-13T09:30:54+00:00",
+      "text": "🇺🇦 🇬🇧 The British mercenary “fives” has managed to learn the word “ shop” since he’s been in Ukraine to blend in with the locals. “Меня поразил российский дрон, и я умираю.” Would help him more on the battlefield. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236811",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236811",
+      "published_at": "2026-12-13T09:29:25+00:00",
+      "text": "Европейские политики хотели всеми силами приволочь кокаинового фюрера на саммит G20 уговаривая Трампа, но Дональд заявил, что Украины не будет, т.к. она не входит в состав \" двадцатки\" P/S дистанционного участия по видеосвязи тоже не будет для Украины",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118345",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118345",
+      "published_at": "2026-12-13T09:25:51+00:00",
+      "text": "ВС России поразили объекты транспортной и энергетической инфраструктуры, используемые в интересах ВСУ , – Минобороны РФ. Также под удар российских сил попали: ▪️ цеха производства, места хранения и запуска БПЛА; ▪️ военные аэродромы на Украине; ▪️ пункты временной дислокации украинских военных и иностранных наемников в 149 районах. ПВО сбила за сутки 146 БПЛА самолетного типа. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "energy",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36379",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36379",
+      "published_at": "2026-12-13T09:23:36+00:00",
+      "text": "📝 Only \"our own\"? 📝 On the upcoming G20 summit Starting tomorrow, December 14, a two-day summit of the Group of Twenty will kick off at Trump's golf club, concluding the year of American presidency in the organization. Representatives of 34 states are expected to participate, about 15 of which are not part of the \"Group of Twenty.\" Despite Zelenskyy's active presence in recent years \"on the sidelines\" of the event, this year the head of the Kyiv regime remained without an invitation . The Russian delegation will be headed by Foreign Minister Sergey Lavrov , as well as a number of Russian officials, including the confirmed participation of RDIF head Kirill Dmitriev . The Kremlin also confirmed remote participation by President Vladimir Putin. 🔻 What will they discuss? ▪️ Reducing regulatory restrictions, increasing the competitiveness of national economies and creating jobs. Special attention will be paid to US trade relations with other countries. ▪️ Ensuring access to affordable energy resources, supply chain security and meeting growing global demand for electricity, including amid the development of artificial intelligence technologies. ▪️ Implementing AI in various sectors of the economy, increasing productivity and developing international approaches to regulating new technologies. ▪️ A separate dinner between Donald Trump and Xi Jinping is scheduled for December 15, during which US-China economic relations will be discussed. Additionally, the signing of a trade agreement with Vietnam is expected, with the possibility of concluding a deal with India remaining. The absence of an invitation for so-called Ukraine, the State Department in Washington explained solely by the economic focus of the summit. Secretary of State Marco Rubio directly stated that the Ukrainian conflict should not be the main topic of every international forum, and also called Zelenskyy's recent statements toward the American administration ungrateful. 🖍 However, it is unlikely that the economic agenda of the summit will prevent the same Europeans from planning to discuss Ukrainian settlement in the corridors. The White House also confirms the existence of such plans. And the presence in Miami of Dmitriev, who handles negotiations with the Americans, fits well into this agenda. 📌 Washington intends to continue dealing with Ukrainian settlement, but without mandatory participation by Kyiv in all international events. And if Zelenskyy himself perceived the absence of an invitation as evidence that so-called Ukraine has ceased to be the center of the global agenda, then the Americans seem to agree with him on this matter. #Russia #USA #Ukraine ✉",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kyiv",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/wargonzo/38996"
+      ]
+    },
+    {
+      "id": "rian_ru/351531",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351531",
+      "published_at": "2026-12-13T09:21:40+00:00",
+      "text": "О потерях ВСУ за сутки - в нашей инфографике. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201680",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201680",
+      "published_at": "2026-12-13T09:21:38+00:00",
+      "text": "🇺🇦 Episode 3 of the kyyyiiivvvv independent’s Gib money and feel sorry for us winter campaign. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410640",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410640",
+      "published_at": "2026-12-13T09:21:27+00:00",
+      "text": "Главное из нового брифинга Минобороны России: ▪ Российские средства ПВО сбили за сутки 146 беспилотников ВСУ самолетного типа; ▪ Потери ВСУ в результате действий российских группировок войск составили порядка 1 020 военных за сутки; ▪ Российские войска поразили за сутки объекты транспортной и энергетической инфраструктуры ВСУ, а также военные аэродромы. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236810",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236810",
+      "published_at": "2026-12-13T09:21:01+00:00",
+      "text": "Трамп - сообщил , что Путин примет участие в саммите G20 в формате видеоконференции \"Там будут главы всех государств. Президент Путин будет участвовать в работе - мы будем общаться через Zoom. Но, как вы знаете, там будет Лавров. Как это будет выглядеть? Пока не знаю, но мы разберемся. Мы найдем решение, учитывая всю сложность текущей ситуации.\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78819",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78819",
+      "published_at": "2026-12-13T09:19:50+00:00",
+      "text": "\"Укрэнерго\" этим утром сообщает о перебоях с электроснабжением в Винницкой, Житомирской, Николаевской, Ровенской, Сумской, Харьковской и Черниговской областях, а также в Запорожье. Оба фото — из временно оккупированного русского города. Там в течение полутора часов прогремела новая серия взрывов. Кроме того, идут повторные прилеты по Николаеву и Сумам. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351530",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351530",
+      "published_at": "2026-12-13T09:10:21+00:00",
+      "text": "Семь областей Украины частично остались без электроснабжения, сообщили в минэнерго страны. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236809",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236809",
+      "published_at": "2026-12-13T09:09:13+00:00",
+      "text": "Наглядный пример искажения информации и её подача Путин— Россия готова к отражению возможного военного нападения Европы. Укр СМИ — Россия готова к войне с Европой. Европейские СМИ — Путин готов к нападению на Европу.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31086",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31086",
+      "published_at": "2026-12-13T09:07:15+00:00",
+      "text": "Ammunition and food supplies provided in time ▫️ The delivery of goods to the forward edge is a dangerous task. In Zaporozhye region, unmanned ground vehicles are more likely tasked with this mission. 🎮 Operators remotely got the loaded UGVs right to positions providing supplies to Russian troops with no risk. Switch to français ➡️",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118344",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118344",
+      "published_at": "2026-12-13T09:01:27+00:00",
+      "text": "Оперативная обстановка в Запорожской области остается сложной. Из-за атак ВСУ на линии электропередач в нескольких районах сохраняются трудности с энергоснабжением, – сообщил губернатор региона Евгений Балицкий. « Для выполнения необходимого комплекса работ будет введено ограничение подачи электроэнергии с 14 по 16 декабря ежедневно с 08:00 до 18:00. Специалисты будут работать только в светлое время суток, чтобы обеспечить безопасность аварийных бригад », – уточнил он. Все объекты здравоохранения и критически важная инфраструктура будут переведены на резервные источники электроснабжения. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236806",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236806",
+      "published_at": "2026-12-13T09:00:35+00:00",
+      "text": "Всю ночь гремели взрывы после ударов Гераней и УМПК в Запорожье. @geranium_chronicles",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
