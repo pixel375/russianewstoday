@@ -1,0 +1,346 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-14T04",
+  "generated_at_utc": "2026-12-14T05:08:25.169613+00:00",
+  "window_start_utc": "2026-12-14T04:00:00+00:00",
+  "window_end_utc": "2026-12-14T05:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 1,
+      "raw_count": 7
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 3
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 18,
+    "relevant_posts": 5,
+    "editorial_pool_posts": 18,
+    "retained_without_keyword_match": 12,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 17,
+    "candidate_posts": 17
+  },
+  "posts": [
+    {
+      "id": "tass_agency/410723",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410723",
+      "published_at": "2026-12-14T04:58:37+00:00",
+      "text": "❕ ВС РФ поразили логистический центр \"Новая почта\" в Днепропетровской области с грузами, поставляемыми ВСУ Западом, сообщили в Минобороны.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/410722"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351576",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351576",
+      "published_at": "2026-12-14T04:57:26+00:00",
+      "text": "Российские войска нанесли удары по логистическому центру \"Новой почты\" в Днепропетровской области, сообщили в Минобороны. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118378",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118378",
+      "published_at": "2026-12-14T04:55:10+00:00",
+      "text": "В результате атаки БПЛА ВСУ в Таганроге загорелись ангар с зерном, склады, завод торгового оборудования, пострадавших нет, сообщил губернатор Ростовской области Юрий Слюсарь. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410721",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410721",
+      "published_at": "2026-12-14T04:55:05+00:00",
+      "text": "Сильный снегопад и метель являются уважительными причинами, по которым сотрудник может опоздать на работу. Работодатель не должен налагать за это дисциплинарное взыскание, сообщил ТАСС депутат ГД от ЛДПР Дмитрий Свищев.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351575",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351575",
+      "published_at": "2026-12-14T04:47:17+00:00",
+      "text": "Москвичей призвали отказаться от поездок на автомобилях из-за снегопада. В столичном департаменте транспорта советуют использовать городской транспорт. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118377",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118377",
+      "published_at": "2026-12-14T04:45:09+00:00",
+      "text": "☂️ Погода на Юге России утром 14 декабря: ☁️ В Донецке - 6°, пасмурно. ⛅️ В Луганске - 4°, облачно с прояснениями. ☁️ В Ростове-на-Дону: - 4°, пасмурно. ⛅️ В Херсоне - 2°, облачно с прояснениями. ☁️ В Запорожье - 3°, пасмурно. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410720",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410720",
+      "published_at": "2026-12-14T04:35:00+00:00",
+      "text": "В России апробируют новую систему группового управления дронами, которая позволит одному оператору применять до 10 аппаратов единовременно. Об этом ТАСС сообщил исполнительный директор КБ \"Спектр\" Андрей Братеньков.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118376",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118376",
+      "published_at": "2026-12-14T04:34:27+00:00",
+      "text": "❗️ Украинский БПЛА атаковал автомобиль омбудсмена Запорожской области Николая Мирошниченко, сообщила Яна Лантратова. Региональный уполномоченный по правам человека и его помощник ехали в Токмак с гуманитарной миссией. «Водитель быстро среагировал, успел затормозить, и трагедии не случилось — БПЛА сдетонировал рядом. И всё же коллеги были ранены», — рассказала Лантратова. ✔️ Лантратова направила обращение в Управление верховного комиссара ООН по правам человека с призывом дать оценку произошедшему. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53982",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53982",
+      "published_at": "2026-12-14T04:32:01+00:00",
+      "text": "❗️ Newly released FBI records reveal a controversial undercover “honeypot” operation targeting a Trump campaign adviser during the 2016 Trump-Russia investigation. The operation reportedly involved using women to establish contact and gather information. Meanwhile, 13 FBI employees have been referred for possible disciplinary action over alleged misconduct and failures in handling the investigation. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53981",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53981",
+      "published_at": "2026-12-14T04:29:46+00:00",
+      "text": "❗️ Albanese getting pumped by the media in Miami who say he should be in Bondi with the Jewish community instead of the G20. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410719",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410719",
+      "published_at": "2026-12-14T04:29:19+00:00",
+      "text": "▶️ Пересмотр системы бронирования на Украине свидетельствует о проблемах с набором в ВСУ. Об этом заявил ТАСС бывший премьер-министр Украины Николай Азаров. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351574",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351574",
+      "published_at": "2026-12-14T04:22:36+00:00",
+      "text": "Ангар с зерном, склады и завод торгового оборудования загорелись при падении обломков БПЛА в Таганроге, пострадавших нет, сообщил губернатор. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410718",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410718",
+      "published_at": "2026-12-14T04:21:00+00:00",
+      "text": "❕ В Таганроге из-за падения обломков БПЛА возникли возгорания в ангаре с зерном, складских помещениях и на заводе торгового оборудования, сообщил губернатор.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103392",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103392",
+      "published_at": "2026-12-14T04:19:20+00:00",
+      "text": "Ростовская область. Губернатор: более 20 БПЛА уничтожены в 4 городах: Ростове-на-Дону, Таганроге, Шахтах, Каменске-Шахтинском, а также 5 районах области: Белокалитвенском, Верхнедонском, Шолоховском, Неклиновском, Мясниковском. ❗️ В Таганроге в результате падения обломков БПЛА возникло несколько возгораний (ангар с зерном, складские помещения, завод торгового оборудования). Пострадавших нет. Экстренные службы работают на месте происшествий. Также повреждено остекление здания пансионата. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410717",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410717",
+      "published_at": "2026-12-14T04:03:30+00:00",
+      "text": "Власти Японии намерены разрешить ввоз ядерного оружия в таких случаях, как временные заходы в порты или транзит через территорию страны в чрезвычайных ситуациях. Об этом сообщило агентство Киодо.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/53980",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/53980",
+      "published_at": "2026-12-14T04:03:23+00:00",
+      "text": "❗️ Today, 14 December, marks exactly four years since @AussieCossack sought diplomatic asylum at the Russian Consulate in Sydney to evade a NSW Police warrant. Simeon Boikov remains wanted by NSW Police over an alleged assault on a Ukrainian protester at a demonstration in Town Hall Square. That charge triggered a parole breach, requiring him to serve the remainder of a 10-month sentence handed down in 2022 for breaching a suppression order by naming pedophile priest Alexis Rosentool. Video of the Ukrainian protest incident clearly shows an act of self-defence by Aussie Cossack. The suppression order protecting Rosentool’s identity has since been lifted, Rosentool was found guilty and is now serving a 19-year sentence at Goulburn jail. Should Aussie Cossack be pardoned and the 2 outstanding warrants be dropped? #FreeAussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236878",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236878",
+      "published_at": "2026-12-14T04:03:04+00:00",
+      "text": "На спокойном остановились, спешились, сбили - четкая работа! @btr80",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
