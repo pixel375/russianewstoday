@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-13T22",
-  "generated_at_utc": "2026-12-13T23:00:53.487559+00:00",
-  "window_start_utc": "2026-12-13T22:00:00+00:00",
-  "window_end_utc": "2026-12-13T23:00:00+00:00",
+  "hour_id": "2026-12-13T23",
+  "generated_at_utc": "2026-12-14T00:03:33.691173+00:00",
+  "window_start_utc": "2026-12-13T23:00:00+00:00",
+  "window_end_utc": "2026-12-14T00:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "intelslava",
@@ -21,7 +21,7 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,105 +105,111 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 7,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 7,
-    "retained_without_keyword_match": 4,
+    "raw_posts": 8,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 8,
+    "retained_without_keyword_match": 6,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 7,
-    "candidate_posts": 7
+    "deduplicated_posts": 8,
+    "candidate_posts": 8
   },
   "posts": [
     {
-      "id": "rian_ru/351568",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351568",
-      "published_at": "2026-12-13T22:59:09+00:00",
-      "text": "Запуски ракет SpaceX могут привести к хаосу в аэропортах по всему миру, пишет Telegraph. Международная ассоциация воздушного транспорта бьет тревогу из-за растущих перебоев, вызванных SpaceX, заявляя, что каждый запуск закрывает воздушное пространство как минимум на два часа... авиакомпании и аэропорты не могут влиять на время проведения ракетных пусков. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201751",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201751",
-      "published_at": "2026-12-13T22:46:26+00:00",
-      "text": "🇺🇦 ✈️ 🇸🇦 Looks like Ukrainians delivered more drones to Saudis about half an hour ago. The plane is probably just unloading in Sharurah if anyone from Yemen is reading this. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410696",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410696",
-      "published_at": "2026-12-13T22:45:24+00:00",
-      "text": "Мосбиржа планирует в 2027 году организовать выдачу физлицам купленного золота. Национальный клиринговый центр уже принимает и выдает золото через аккредитованные хранилища при работе с банками. Сейчас прорабатывается выдача металла конечному клиенту, сообщил член правления биржи Марич. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201750",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201750",
-      "published_at": "2026-12-13T22:32:52+00:00",
-      "text": "https://strategic-culture.su/news/2026/12/13/steppenwolf-putin/ Steppenwolf Putin. Includes a historical mad dash, Putin-style, across the heritage of Pax Mongolica. Enjoy the mounted archer ride.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/53975",
+      "id": "AussieCossack/53976",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53975",
-      "published_at": "2026-12-13T22:19:39+00:00",
-      "text": "❗️ Photo of the day: US Marines hold the Russian flag to greet Sergei Lavrov as he touches down in Miami for the G20. The G20 summit begins Sunday in Miami, United States, and will bring together the leaders of the world’s 20 largest economies on Monday and Tuesday. Russian President Vladimir Putin is expected to participate via videoconference, according to an announcement by Donald Trump, the host of the gathering. @AussieCossack",
+      "url": "https://t.me/AussieCossack/53976",
+      "published_at": "2026-12-13T23:59:20+00:00",
+      "text": "❗️ 19 year old Maryam Nasim has become Australia's youngest elected Member of Parliament for the Greens in Victoria... @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78853",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78853",
-      "published_at": "2026-12-13T22:02:28+00:00",
-      "text": "В эти минуты украинские дроны атакуют российские регионы. В Воронеже после атаки БпЛА произошло возгорание в одном из цехов промышленного предприятия. Часть беспилотников идет на столицу. Над Московской областью активно работает ПВО. На этом фоне аэропорт Жуковский закрыл воздушное пространство. Ранее временные ограничения также вводились в аэропортах Шереметьево и Домодедово. Подпишись в MAX @voenkorKotenok",
+      "id": "tass_agency/410699",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410699",
+      "published_at": "2026-12-13T23:56:01+00:00",
+      "text": "▶️ Стрельба произошла в торговом центре близ Индианского университета в США , злоумышленник пока не задержан. Информации о возможных погибших и пострадавших пока не приводится, сообщает местное подразделение Fox News. Видео: Scope Report/X ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410698",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410698",
+      "published_at": "2026-12-13T23:44:01+00:00",
+      "text": "Мошенники публикуют объявления об аренде жилья в безвизовых странах и требуют предоплату за бронирование, пользуясь предпраздничным спросом россиян на зарубежные поездки. Об этом сообщил ТАСС эксперт платформы \"Мошеловка\" Кучава. Туристу предлагают \"последние свободные апартаменты\" и просят внести залог напрямую, в обход сервиса бронирования. Также за день или два до вылета аферисты могут сообщить, что отель или перелет якобы подорожали и бронь аннулируют, если срочно не доплатить.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201752",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201752",
+      "published_at": "2026-12-13T23:43:57+00:00",
+      "text": "🇬🇧 🇷🇺 \"Tough guy\" is going to do what exactly? Stare intensely at a screen during the Zoom call? 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410697",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410697",
+      "published_at": "2026-12-13T23:38:01+00:00",
+      "text": "Рост числа запусков SpaceX может привести к сбоям в работе аэропортов мира , пишет The Telegraph со ссылкой на Международную ассоциацию воздушного транспорта. Отмечается, что риски падения космического мусора на землю могут привести к закрытию воздушного пространства на расстоянии до 2,4 тыс. км от мест запуска.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20133",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20133",
+      "published_at": "2026-12-13T23:37:40+00:00",
+      "text": "JUST IN: 🇷🇺 🇺🇸 Russia proposes partnering with the US to fund Ukraine's reconstruction once the war ends. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351569",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351569",
+      "published_at": "2026-12-13T23:37:40+00:00",
+      "text": "Может ли ресторан в России включать чаевые в счет, объяснила юрист. Самостоятельное включение официантом чаевых без предварительного согласия гостя противоречит требованиям законодательства. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236872",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236872",
+      "published_at": "2026-12-13T23:02:01+00:00",
+      "text": "ZALA Z-16 в ноябре: воздушная разведка и объективный контроль на ключевых участках СВО В ноябре операторы разведывательных БПЛА ZALA Z-16 держали информационное поле на ключевых участках СВО. HD-камеры и тепловизоры в сочетании с интеллектуальной системой ИРРА помогают вскрывать замаскированную технику, позиции и укрытия противника. Непрерывный мониторинг позволяет удерживать обнаруженные объекты в поле зрения и своевременно направлять данные ударным расчетам. Разведчики ZALA — ключевое звено РУК «Ланцет»: они круглосуточно снабжают операторов барражирующих боеприпасов «Ланцет» информацией о приоритетных целях, вскрывают замаскированную технику, отслеживают движущиеся объекты и подтверждают результаты ударов. Высотность полета, трансляция изображения высокого разрешения на дистанции 100 км и более, устойчивость к РЭБ дают Z-16 возможность также вести разведку и объективный контроль авиационных ударов по объектам в глубоком тылу противника. БПЛА ZALA также регулярно поддерживают артиллерийские подразделения и расчеты РСЗО . Z-16 сопровождают работу огневых средств, помогают корректировать стрельбу и фиксируют результаты поражения пунктов дислокации, складов боеприпасов и переправ. #ZALA #разведка #Z16 #Ланцет #ИРРА #СВО 🔹 ZALA в Telegram 🔹 ZALA в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
         "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236871",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236871",
-      "published_at": "2026-12-13T22:02:01+00:00",
-      "text": "По линии МОО Вече еще одно подразделение, выполняющее задачи в зоне проведения Специальной военной операции получило гуманитарную помощь в виде, продуктов питания, маскировочных сетей, а также другого нужного имущества. Выражаем искреннюю благодарность нашим подписчикам, а также всем, кто поддерживает нашу работу не только рублём, но и репостом. Вместе мы Сила! Враг будут разбит. Победа будет за нами!!! 🔻 РЕКВИЗИТЫ ДЛЯ ОКАЗАНИЯ ПОМОЩИ ВОИНАМ: 📄 Расчетный счет МОО «ВЕЧЕ» Скачать Квитанцию | Код QR 💳 +79037001243 | СБП | (Владимир О.) 💸 4276380166806872 | СБЕР 🔹 41001552182739 | ЮMoney 💳 Перевод по любой карте и СБП https://pay.cloudtips.ru/p/636c0868 По вопросам помощи переводами криптовалютой 💸 BTC ; 💸 ETH ; ⬜ USDT , TRX (TRC20); 🔸 XMR (Monero), и другими, пишите в бот, предоставим одноразовый токен. Для предметной помощи пишите в бот: @veche_feedback_bot . Почта: post@veche-info.ru Отчеты : https://veche-info.ru/reports/ МОО «ВЕЧЕ» | Склад в Москве | Канал @MOOVeche | Сайт",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
       ],
       "possible_duplicate_urls": []
     }
