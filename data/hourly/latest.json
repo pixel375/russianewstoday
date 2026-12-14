@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-14T21",
-  "generated_at_utc": "2026-12-14T22:08:22.446228+00:00",
-  "window_start_utc": "2026-12-14T21:00:00+00:00",
-  "window_end_utc": "2026-12-14T22:00:00+00:00",
+  "hour_id": "2026-12-14T22",
+  "generated_at_utc": "2026-12-14T23:07:54.987096+00:00",
+  "window_start_utc": "2026-12-14T22:00:00+00:00",
+  "window_end_utc": "2026-12-14T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
@@ -27,13 +27,13 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -105,229 +105,34 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 23,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 23,
-    "retained_without_keyword_match": 15,
+    "raw_posts": 12,
+    "relevant_posts": 5,
+    "editorial_pool_posts": 12,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 21,
-    "candidate_posts": 21
+    "deduplicated_posts": 12,
+    "candidate_posts": 12
   },
   "posts": [
     {
-      "id": "intelslava/99792",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99792",
-      "published_at": "2026-12-14T21:55:06+00:00",
-      "text": "🇺🇸 🇹🇷 ⚡️ — U.S. President Donald Trump on Turkey and the S-400 situation: They want the F-35, and they've agreed to do what is necessary to get there, which is the S-400, you know all about it. It's been going on for years. And they want F-16s too. And now…",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/intelslava/99788"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410871",
+      "id": "tass_agency/410876",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410871",
-      "published_at": "2026-12-14T21:54:06+00:00",
-      "text": "В РФ запустят мониторинг отпуска лекарств по электронным рецептам, сообщили в пресс-службе кабмина. Постановление подписал Мишустин. Эксперимент пройдет на добровольной основе с 15 декабря по 30 ноября 2027 года. При этом он не будет распространяться на…",
+      "url": "https://t.me/tass_agency/410876",
+      "published_at": "2026-12-14T22:50:30+00:00",
+      "text": "\"Новости либерального зазеркалья\": Мария Захарова иронично прокомментировала сообщения о планах властей Женевы лечить наркозависимость кокаином. \"Понятное дело, что Зеленский им ближе — буквально соседи по дорожке\", — сказала она, отметив, что с 2027 года страдающим кокаиновой зависимостью планируется \"орошать ротовую полость\" этим же наркотиком. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99791",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99791",
-      "published_at": "2026-12-14T21:49:01+00:00",
-      "text": "🇺🇦 Residents of Kryvyi Rih intervened to stop recruitment officers from taking a man away. The officers tried to forcibly remove the man from a gas station, but people at the scene stepped in and stopped them.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99790",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99790",
-      "published_at": "2026-12-14T21:41:59+00:00",
-      "text": "🇺🇸 🇬🇧 🇷🇺 🇺🇦 ⚡️ — U.S. President Donald Trump on the Russo-Ukrainian war: Reporter: UK PM Burnham says only Putin can end the war. Trump: It takes two to tango. Zelensky needs to work on it, also. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410870",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410870",
-      "published_at": "2026-12-14T21:37:01+00:00",
-      "text": "❗️ Россия готовится сделать заявление по поводу возможности перемирия в СВО на католическое Рождество, заявил Песков.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99789",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99789",
-      "published_at": "2026-12-14T21:35:20+00:00",
-      "text": "🇺🇸 ⚡️ — SpaceX's Falcon 9 rocket successfully launched the classified USSF-321 mission for the U.S. Space Force on December 13, 2026, deploying a group of national-security satellites into polar low Earth orbit. The mission, also designated TH-4, lifted off from Vandenberg Space Force Base in California. It is the fourth launch associated with the Space Force's Space-Based Airborne Moving Target Indicator (SB-AMTI) program, which aims to establish a persistent global capability to detect and track airborne targets, including aircraft, drones and cruise missiles. The payload is believed to include Starshield satellites, SpaceX's national-security satellite platform. The system is intended to complement existing airborne surveillance capabilities by providing space-based tracking and supporting data integration. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236990",
+      "id": "boris_rozhin/236993",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236990",
-      "published_at": "2026-12-14T21:34:01+00:00",
-      "text": "После перемирия на Украине боевые действия возобновятся с новой силой, считает военный эксперт Борис Рожин Перемирие не изменит ситуацию на фронте. Обе стороны используют паузу для ротации войск и пополнения запасов, отметил Рожин. По его мнению, Киев и Европа хотят потянуть время до смены состава Конгресса США, чтобы получить больше денег и оружия. \"Никто там всерьёз о мире даже не задумывается. Это фикция\", — подчеркнул он. ✅ Полный выпуск смотрите в ВК и RUTUBE 📌 Подписаться на Радио Sputnik в МАКС",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410869",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410869",
-      "published_at": "2026-12-14T21:29:18+00:00",
-      "text": "✈️ \"Аэрофлот\" с 15 декабря открывает продажу субсидированных билетов на лето 2027 года. Пассажирам доступны билеты на даты с 28 марта.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201875",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201875",
-      "published_at": "2026-12-14T21:28:07+00:00",
-      "text": "LIVESTREAM ALERT: Join Danny Haiphong at 6pm eastern 12 midnight CET TONIGHT Dec 14th! Danny does a deep dive into the latest on US-Iran escalations, particularly the latest Iranian attack on a US base overnight, MBS in hiding, and why this war is far from over. Watch here: https://www.youtube.com/live/sccRVi9rrZ4",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99786",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99786",
-      "published_at": "2026-12-14T21:25:44+00:00",
-      "text": "🇺🇸 ⚡️ — President Trump pictured enjoying the speeches of G20 leaders in Miami.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78878",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78878",
-      "published_at": "2026-12-14T21:21:17+00:00",
-      "text": "Молодежная сборная Эстонии U20 выиграла ЧМ по хоккею в дивизионе 1B. Победу молодые эстонцы отметили композицией «Седая ночь» Юрия Шатунова на чистом русском языке. Вратари: Симон Сильдре. Тимур Алиходжин. Защитники — 7: Александр Маслов. Доминик Лухт. Матвей Каламеэс. Павел Таммерт. Йеспер Марист. Никита Антонов. Георгий Лавриненко. Нападающие — 13: Аким Фролков. Александер Кудевийта. Арсений Кольцов. Артём Абельянов. Андрей Филоник. Артём Орлов. Артём Тимофеев. Андрей Пепеляев. Максим Колненков. Иван Мишин. Роман Мыстковски. Руслан Хейтков. Тристан Коокмаа. У Каи Каллас — диарея. В Киеве — траур. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99785",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99785",
-      "published_at": "2026-12-14T21:20:49+00:00",
-      "text": "🇺🇸 🇹🇷 ⚡️ — U.S. President Trump held a bilateral meeting with Turkish President Recep Tayyip Erdoğan on the sidelines of the G20 summit. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/intelslava/99784"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351626",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351626",
-      "published_at": "2026-12-14T21:15:19+00:00",
-      "text": "Режимы прекращения огня могут перерасти в постоянный мир между Россией и Украиной, считает Трамп. \"Ну, это возможно\", - ответил Трамп на вопрос, могут ли такие режимы прекращения огня перерасти в постоянный мир. Он добавил, что сейчас удалось достичь три договоренности о прекращении огня, и выразил надежду, что их удастся сделать постоянными. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54028",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54028",
-      "published_at": "2026-12-14T21:14:13+00:00",
-      "text": "❗️ Reporter: \"Have you spoken to Biden?\" Trump: \"I don't want to get into it. I don't want to embarrass him.\" @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201874",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201874",
-      "published_at": "2026-12-14T21:13:06+00:00",
-      "text": "🇺🇸 🇺🇦 Trump on Ukraine: We would like to see a permanent ceasefire. We will try. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410868",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410868",
-      "published_at": "2026-12-14T21:13:01+00:00",
-      "text": "Киев на деньги Западной Европы ведет охоту на российских корреспондентов, стремясь \"заглушить\" голоса тех, кто доносит правду до мира. Об этом говорится в комментарии Марии Захаровой ко Дню памяти журналистов, погибших при исполнении профессиональных обязанностей.…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78877",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78877",
-      "published_at": "2026-12-14T21:12:35+00:00",
-      "text": "В оккупированном Запорожье в районе мостов и ГЭС раздаются взрывы. Фиксируются возгорания на месте прилётов. Подпишись в MAX @voenkorKotenok",
+      "url": "https://t.me/boris_rozhin/236993",
+      "published_at": "2026-12-14T22:45:11+00:00",
+      "text": "ВС РФ продвинулись до Малокатериновки и Речного на Запорожском направлении. врезки: @divgen",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -336,63 +141,140 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99783",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99783",
-      "published_at": "2026-12-14T21:09:26+00:00",
-      "text": "🇺🇦 🇺🇸 ⚡️ — Zelensky says the U.S. is holding up deliveries of interceptor missiles for Ukraine's NASAMS and Patriot air defense systems. Missile deliveries for NASAMS have been pushed back to January due to software issues in the US, according to Zelensky.…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410867",
+      "id": "tass_agency/410875",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410867",
-      "published_at": "2026-12-14T21:08:05+00:00",
-      "text": "Киев на деньги Западной Европы ведет охоту на российских корреспондентов , стремясь \"заглушить\" голоса тех, кто доносит правду до мира. Об этом говорится в комментарии Марии Захаровой ко Дню памяти журналистов, погибших при исполнении профессиональных обязанностей. Преступления Украины против журналистов происходят при попустительстве международных чиновников, отметила она.",
+      "url": "https://t.me/tass_agency/410875",
+      "published_at": "2026-12-14T22:43:06+00:00",
+      "text": "Медиарегулятор Франции Arcom оштрафовал телеканал CNews на €400 тыс. за освещение конфликта на Украине . Об этом говорится в опубликованном на сайте регулятора решении. Речь идет о передачах, в которых обсуждались причины конфликта, расширение НАТО на восток, распространение неонацистской идеологии, коррупция в окружении Зеленского, а также роль европейских стран в украинском урегулировании. Утверждается, что высказывания участников во многом совпадали с официальной позицией властей РФ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "corruption"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201873",
+      "id": "intelslava/99793",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99793",
+      "published_at": "2026-12-14T22:39:09+00:00",
+      "text": "🇮🇱 ❌ 🇱🇧 🇱🇧 — The Israeli Air Force (IAF) struck underground Hezbollah weapons storage facilities in the Bekaa Valley tonight, including a site previously used for missile production. The IDF said the strikes followed numerous reports from Lebanese residents living near one of the facilities. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236992",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236992",
+      "published_at": "2026-12-14T22:35:01+00:00",
+      "text": "Уникальные кадры поражения ПУ БпЛА 122 обр, с помощью 3 ФАБ-500 с УМПК н.п. Качкаровка Херсонской области. @The_Wrong_Side",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410874",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410874",
+      "published_at": "2026-12-14T22:34:16+00:00",
+      "text": "Международная морская организация ООН осуждает атаку Украины на порт Бенгази в Ливии. Об этом заявил ее генсек Арсенио Домингес, отвечая на вопрос ТАСС. Он отметил, что ни одна страна не имеет причины атаковать невинных моряков торгового флота. ✔️ Подпишись…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410873",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410873",
+      "published_at": "2026-12-14T22:27:01+00:00",
+      "text": "📷 \"Взяла дама в оборот неплохую компанию\": Мария Захарова опубликовала фото Лаврова с Рубио, Фиданом и коллегами из арабских стран на полях саммита G20 в Майами. Фото: Telegram-канал Марии Захаровой",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78879",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78879",
+      "published_at": "2026-12-14T22:19:09+00:00",
+      "text": "Ближневосточные ресурсы подтверждают, что Турция начала процесс передачи С-400 в Индонезию. Ранее Белый дом увязал отказ от приобретения российских систем ПВО с возвращением Анкары в программу, которая предполагает получение Турцией истребителей F-35. Сами турки, признавая продажу С-400, не уточняли, в какую именно страну они отправятся. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410872",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410872",
+      "published_at": "2026-12-14T22:19:01+00:00",
+      "text": "Лавров на полях саммита G20 встретился с премьер-министром Норвегии Стёре, заявили в МИД РФ. Встреча прошла по инициативе норвежской стороны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351627",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351627",
+      "published_at": "2026-12-14T22:13:30+00:00",
+      "text": "Оттепель начнется в Москве в пятницу. Как рассказали в столичном метеобюро, воздух прогреется до плюс 3 градусов. Это станет началом довольно длительного периода, и двумя-тремя днями оттепель не ограничится. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201876",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201873",
-      "published_at": "2026-12-14T21:06:21+00:00",
-      "text": "❌ On the eve of the G20 summit, London has taken yet another unfriendly step against our country, announcing new illegal sanctions under the pretext of a cyberattack on the British energy sector. The notorious phrase “highly likely” has been replaced with “almost certainly” . As usual, no evidence has been presented. We consider such accusations groundless. We would remind the British side that a special mechanism is in place for exchanging information on cyber incidents – the Global Intergovernmental Points of Contact Directory. Far greater damage is being done to the British energy sector by the UK government's confrontational course, including the unlawful targeting of vessels carrying energy supplies, than by “Russian hackers”, on whom it is convenient to blame all problems.",
+      "url": "https://t.me/DDGeopolitics/201876",
+      "published_at": "2026-12-14T22:12:29+00:00",
+      "text": "🇸🇩 Sudan's army hits a UAE-backed RSF formation with a Turkish Akinci drone Video shows Rapid Support Forces fighters lined up in formation when a Sudanese Air Force Bayraktar Akinci strikes them. The \"Rapid Support Forces\" weren't so rapid to react, and dozens are reported killed and wounded. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "sanctions"
+        "drone",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "MFARussia/34019",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34019",
-      "published_at": "2026-12-14T21:04:20+00:00",
-      "text": "🎙 Russian Foreign Ministry Spokeswoman Maria Zakharova's statement on the Day of Remembrance of Journalists Killed in the Line of Duty (December 15, 2026) 💬 On December 15, our country pays tribute to media professionals who lost their lives in the line of duty . This commemorative date was established by the Russian Union of Journalists 35 years ago to honour the memory of journalists, camera operators and photojournalists who risked their lives to bring objective information to the wider public and whose lives were tragically cut short while on assignment. We extend our sincere condolences to their families and loved ones. ❗️ Journalism is a profession that carries a special responsibility , requiring courage and dedication in both wartime and peacetime. Today, Russian media professionals face not only new challenges but also unprecedented technological and geopolitical pressure from the “collective West”. Alongside what have already become commonplace manifestations of totalitarian censorship – the blocking of media outlets, the revocation of accreditations and the imposition of illegitimate sanctions – journalists in certain countries are subjected to threats and the use of force. In an attempt to silence those who bring the truth to the world, the neo-Nazi Kiev regime, funded by Western European countries that champion freedom of speech from the high rostrums of international organisations , is deliberately hunting down Russian correspondents . 🕯 Victims of the barbaric attacks by the Ukrainian militants include: • Igor Kornelyuk • Anton Voloshin • Andrey Stenin • Anatoly Klyan • Daria Dugina • Oleg Klokov • Maxim Fomin (Vladlen Tatarsky) • Rostislav Zhuravlev • Boris Maksudov • Semyon Yeryomin • Valery Kozhin • Nikita Tsisagi • Yulia Kuznetsova • Alexander Martemyanov • Alexander Fedorchak • Andrey Panov • Anna Prokofyeva • Nikita Goldin • Ivan Zuev More than a dozen media professionals have been wounded. Behind each name is a human being, a personal story, a life and a professional career. The word “PRESS” on a bulletproof vest no longer affords journalists protection. On the contrary, it makes them a “legitimate” target for Ukrainian militants . As recently as December 11, Ukrainian militants accustomed to firing at media professionals attempted to attack a group of foreign correspondents from the US, France, Britain, India, Colombia, Pakistan, Bulgaria, Venezuela, Iran, Indonesia, Madagascar and Malaysia on the Alley of Heroes in Donetsk using an attack drone, which was fortunately intercepted and neutralised in time. ☝️ The Kiev regime’s crimes against journalists are being committed amid the inaction of international officials tasked with “serving” the cause of press freedom and media safety. In reality, they often find neither words of sympathy nor the courage to raise their voices against the heinous crimes committed against members of the media community. <…> 👉 Despite the “cold silence” of international bodies, the Russian Side will continue to fight to preserve the memory of murdered Russian correspondents . At international fora, we will consistently advocate for the safety of journalists and demand condemnation of crimes committed against them, without distinction of any kind. Read in full #NoStatuteOfLimitations",
+      "id": "boris_rozhin/236991",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236991",
+      "published_at": "2026-12-14T22:01:01+00:00",
+      "text": "\"Ночные охотники\" на запорожском направлении устроили адскую ночь противнику во время ротации ВСУ. Во время ночной охоты подразделения БПЛА, где служат и новосибирские бойцы, сожгли боевую бронированную машину \"Казак\". Также точными ударами ликвидированы пикап во время ротации и наземный робототехнический комплекс – вражеский беспилотный аппарат для логистики или эвакуации. Бойцы подразделения БПЛА, среди которых служат и новосибирцы, показали, как \"ночные охотники\" уничтожают технику противника. Народный фронт обеспечивает бойцов \"птичками\" и расходниками, чтобы \"ночные охотники\" били врага без промаха.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "donetsk",
         "drone",
-        "kyiv",
-        "sanctions",
-        "strike"
+        "strike",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     }
