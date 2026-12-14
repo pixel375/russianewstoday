@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-14T02",
-  "generated_at_utc": "2026-12-14T03:06:14.861259+00:00",
-  "window_start_utc": "2026-12-14T02:00:00+00:00",
-  "window_end_utc": "2026-12-14T03:00:00+00:00",
+  "hour_id": "2026-12-14T03",
+  "generated_at_utc": "2026-12-14T04:02:32.878018+00:00",
+  "window_start_utc": "2026-12-14T03:00:00+00:00",
+  "window_end_utc": "2026-12-14T04:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 8
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -105,124 +105,135 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 9,
+    "raw_posts": 10,
     "relevant_posts": 0,
-    "editorial_pool_posts": 9,
-    "retained_without_keyword_match": 9,
+    "editorial_pool_posts": 10,
+    "retained_without_keyword_match": 10,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 9,
-    "candidate_posts": 9
+    "deduplicated_posts": 10,
+    "candidate_posts": 10
   },
   "posts": [
     {
-      "id": "tass_agency/410708",
+      "id": "tass_agency/410716",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410708",
-      "published_at": "2026-12-14T02:55:23+00:00",
-      "text": "Трамп уверен, что участники саммита G20 будут вести себя уважительно во время предстоящего на встрече выступления Путина в онлайн-режиме. Об этом он заявил, отвечая на вопрос журналиста о возможной реакции британского премьер-министра Энди Бернэма на выступление президента РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20137",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20137",
-      "published_at": "2026-12-14T02:54:05+00:00",
-      "text": "JUST IN: 🇰🇼 Kuwait intercepts drone attack. @BRICSNews",
+      "url": "https://t.me/tass_agency/410716",
+      "published_at": "2026-12-14T03:58:51+00:00",
+      "text": "🚨 Шесть БПЛА сбиты над территорией Тульской области ночью. Пострадавших нет, сообщил губернатор Дмитрий Миляев.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "strike"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/53979",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/53979",
-      "published_at": "2026-12-14T02:43:36+00:00",
-      "text": "❗️ First time in the sun after 71.5 hours of lockdown since Friday 11th December 2pm. 💪 When I'm locked down I respond by doing jail style training even harder. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410707",
+      "id": "tass_agency/410715",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410707",
-      "published_at": "2026-12-14T02:28:50+00:00",
-      "text": "▶️ Не менее 14 человек погибли в результате землетрясения на северо-западе Китая, сообщило агентство Xinhua со ссылкой на местные власти. 66 человек пострадали, сообщает CCTV. Видео: ТАСС/Reuters/Xinhua News Agency ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410715",
+      "published_at": "2026-12-14T03:51:00+00:00",
+      "text": "МВД сообщило о схеме обмана участников СВО от лица \"правоохранителей\". Злоумышленники звонят и угрожают удержанием единовременной выплаты в 195 тыс. рублей якобы за дисциплинарное взыскание и предлагают перевести накопления на \"безопасный счет\".",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351572",
+      "id": "tass_agency/410714",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410714",
+      "published_at": "2026-12-14T03:42:35+00:00",
+      "text": "Трамп заявил, что рассчитывает связаться с Путиным во время саммита Группы двадцати во Флориде.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410713",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410713",
+      "published_at": "2026-12-14T03:38:05+00:00",
+      "text": "Инженера из России обнаружили мертвым в жилом комплексе АЭС \"Руппур\" в Бангладеш, сообщает The Daily Times of Bangladesh со ссылкой на полицию. Тело 45-летнего Максима Жирякова было найдено в его комнате в жилом комплексе. Сотрудники службы безопасности…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351573",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351572",
-      "published_at": "2026-12-14T02:28:06+00:00",
-      "text": "Не менее 14 человек погибли при землетрясении на северо-западе Китая, передает Синьхуа. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351573",
+      "published_at": "2026-12-14T03:34:40+00:00",
+      "text": "У представителей каких профессий повышен риск деменции, рассказала врач. Повышенный риск когнитивных нарушений есть у людей, длительное время занятых монотонным, рутинным трудом, не требующим активной интеллектуальной деятельности, обучения и решения новых задач. Отдельного внимания заслуживают люди, работающие в ночные смены: медицинские работники, сотрудники транспортной отрасли, промышленных предприятий. Хронический дефицит сна и нарушение циркадных ритмов могут способствовать повышению риска когнитивных нарушений, в том числе деменции. Также в группу повышенного риска входят профессиональные спортсмены контактных видов спорта, деятельность которых связана с повторными сотрясениями мозга. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410706",
+      "id": "tass_agency/410712",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410706",
-      "published_at": "2026-12-14T02:11:00+00:00",
-      "text": "▶️ Новороссийские десантники уничтожили пункты управления БПЛА вблизи Запорожья, сообщили в Минобороны России. Видео: Минобороны РФ/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/410712",
+      "published_at": "2026-12-14T03:34:00+00:00",
+      "text": "▶️ Колумбийцев заманивают в ВСУ ложными обещаниями того, что те попадут в российскую армию. Об этом сообщил ТАСС блогер из Колумбии Хон Альваро Фореро Эррера. Видео: Сергей Гаврилюк/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "drone",
-        "zaporizhzhia"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236875",
+      "id": "tass_agency/410711",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410711",
+      "published_at": "2026-12-14T03:26:51+00:00",
+      "text": "✈ Индийская авиакомпания IndiGo отменила 281 рейс из-за технических неполадок, вызванных сбоем в работе Microsoft, сообщила газета The Economic Times. Предыдущий глобальный сбой, случившийся в ноябре, привел к нарушению работы сервисов почти на 18 часов. Проблема затронула как минимум 74 страны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410710",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410710",
+      "published_at": "2026-12-14T03:21:00+00:00",
+      "text": "Беременных и несовершеннолетних нельзя привлекать к работе в праздники даже с их согласия , а инвалидов и родителей малолетних детей — только при отсутствии медицинских противопоказаний. Об этом ТАСС сообщил член ОП РФ Евгений Машаров.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236877",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236875",
-      "published_at": "2026-12-14T02:03:01+00:00",
-      "text": "Эвакуация жителей Константиновки силами \"Южной\" группировки: как это было .",
+      "url": "https://t.me/boris_rozhin/236877",
+      "published_at": "2026-12-14T03:06:01+00:00",
+      "text": "Энтони Скарамуччи, американский управляющий инвестиционными фондами и медийная персона: Война с Ираном обошлась Соединённым Штатам в 600 миллиардов долларов — 60 миллиардов долларов прямых военных расходов, включая затраты на корабли, транспортные самолёты, оборудование и ракеты. — 20 миллиардов долларов на ликвидацию последствий разрушения военных баз в западной части Персидского залива. — 160 миллиардов долларов энергетических издержек, которые легли на плечи всех американских семей. Это эквивалентно 2400 долларам на каждое домохозяйство. — 330 миллиардов долларов дополнительных расходов, вызванных ростом доходности 10-летних казначейских облигаций США на 110 базисных пунктов. Это повышение отразилось на национальном долге, ипотечных кредитах, задолженности по кредитным картам и потребительских займах. @parstodayrussian",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "energy",
+        "missile"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351571",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351571",
-      "published_at": "2026-12-14T02:02:13+00:00",
-      "text": "Эксперт назвала неуместные подарки для \"Тайного Санты\". Нежелательно дарить косметику, парфюмерию и средства гигиены: антивозрастной крем воспринимается как бестактный намек, гель для душа – как дежурная покупка у кассы супермаркета, а духи, купленные наугад, нарушают личные границы. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410705",
+      "id": "tass_agency/410709",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410705",
-      "published_at": "2026-12-14T02:01:05+00:00",
-      "text": "Магазины, которые обязаны применять кассу, должны выдавать чек и при оплате по QR-коду. Об этом ТАСС рассказал депутат Станислав Дружинин (\"Новые люди\"). По его словам, нельзя просто заменить кассу переводами и считать, что все оформлено правильно.",
+      "url": "https://t.me/tass_agency/410709",
+      "published_at": "2026-12-14T03:06:00+00:00",
+      "text": "▶️ Макрон и Бернэм являются ксенофобами после их фразы в стенограмме разговора, что \"русские всегда останутся азиатами\". Такое мнение в беседе с ТАСС высказал писатель Захар Прилепин. Видео: Юрий Гончар/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
