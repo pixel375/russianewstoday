@@ -1,57 +1,57 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-15T15",
-  "generated_at_utc": "2026-12-15T16:41:17.840416+00:00",
-  "window_start_utc": "2026-12-15T15:00:00+00:00",
-  "window_end_utc": "2026-12-15T16:00:00+00:00",
+  "hour_id": "2026-12-15T16",
+  "generated_at_utc": "2026-12-15T17:05:28.596784+00:00",
+  "window_start_utc": "2026-12-15T16:00:00+00:00",
+  "window_end_utc": "2026-12-15T17:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 8
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 4
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -93,7 +93,7 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "donbassr",
@@ -105,73 +105,147 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 37,
-    "relevant_posts": 12,
-    "editorial_pool_posts": 37,
-    "retained_without_keyword_match": 25,
+    "raw_posts": 30,
+    "relevant_posts": 11,
+    "editorial_pool_posts": 30,
+    "retained_without_keyword_match": 19,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 37,
-    "candidate_posts": 37
+    "deduplicated_posts": 30,
+    "candidate_posts": 30
   },
   "posts": [
     {
-      "id": "tass_agency/411013",
+      "id": "tass_agency/411021",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411013",
-      "published_at": "2026-12-15T15:59:56+00:00",
-      "text": "❗️ Согласование обмена пленными было очень сложным, Киев \"трудно отвечал\" и понадобились лишние недели на утверждение списков, заявил Песков. Он добавил, что в ходе согласования обмена пленными были ситуации, когда Киев настаивал на меньшем количестве людей.",
+      "url": "https://t.me/tass_agency/411021",
+      "published_at": "2026-12-15T16:56:09+00:00",
+      "text": "🚨 Тело погибшего обнаружено и извлечено при разборе завалов в доме в Верхней Салде Свердловской области после взрыва газа, подтвердили в ГУ МВД.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201931",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201931",
+      "published_at": "2026-12-15T16:52:05+00:00",
+      "text": "🇷🇺 President Vladimir Putin revealed that he personally added the line “It was so, it is so, and it will always be so” to the lyrics of the Russian national anthem. ‘Так было, так есть и так будет всегда’. Эту строчку ваш покорный слуга написал своей рукой.’ 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411020",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411020",
+      "published_at": "2026-12-15T16:51:01+00:00",
+      "text": "▶️ Возвращающийся из плена российский боец позвонил отцу и пообещал связаться с ним, как будет дома. Момент удалось снять корреспонденту ТАСС на белорусско-украинской границе. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201930",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201930",
+      "published_at": "2026-12-15T16:48:22+00:00",
+      "text": "🇷🇺 🇺🇦 “We know what you have been through. We know how much your loved ones are waiting for you.” Around 1,000 people are expected to be returned as part of the prisoner exchange, according to Yana Lantratova. “That is the figure announced. Today, 500. We will see what the number will be tomorrow.” The second day of the prisoner exchange between Russia and Ukraine is scheduled to take place on 16 December. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54059",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54059",
+      "published_at": "2026-12-15T16:48:17+00:00",
+      "text": "❗️ Ursula Von Der Leyen is going to visit Serbia on Thursday to evaluate the damage done to her weapons factories. 🤔 Very suspicious... @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118479",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118479",
+      "published_at": "2026-12-15T16:47:04+00:00",
+      "text": "В результате атаки беспилотника ВСУ в Грайвороне ранен мирный житель, – сообщили в оперативном штабе Белгородской области. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/39063",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39063",
-      "published_at": "2026-12-15T15:58:23+00:00",
-      "text": "А сугроб-то ненастоящий! Боевик ВСУ решил, что зимняя маскировка — это его конёк, и превратился в сугроб, надеясь переждать опасность. Но от наблюдательного оператора БпЛА 22 мсп 72 мсд 44 Армейского корпуса никому не скрыться. С дрона это «укрытие» смотрелось особенно убого, поэтому по нему быстро отработали. Не изучал маскировку, будешь уничтожен! 📩 Передать информацию, вопрос или обращение 📲 Читать нас в MAX 44 Армейский корпус — верность присяге, несокрушимость духа! 🛡",
+      "id": "DDGeopolitics/201929",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201929",
+      "published_at": "2026-12-15T16:46:01+00:00",
+      "text": "🇺🇸 🇺🇦 Trump stated that the Narcoführer would have to make certain concessions. He cited the peace agreement signed by Pashinyan and Aliyev as an example. ‘Tough, resilient, very smart people. And they sat down at the negotiating table and said: “This is absurd. We must find a solution.” President Putin and President Zelensky must do exactly the same. It could take 10 minutes. This is a much more complex deal than that one. You know that deal as well as I do. I mean, that deal is not complicated. Here, certain concessions will have to be made. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351676",
+      "id": "rian_ru/351680",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351676",
-      "published_at": "2026-12-15T15:57:13+00:00",
-      "text": "Что известно о взрыве в доме в Верхней Салде к этой минуте: 🔹 Предварительная причина – взрыв бытового газа. Один человек погиб, двое пострадали. 🔹 Перекрытия одного из подъездов обрушились со второго по пятый этажи. 🔹 О ситуации на месте ЧП с места будет…",
+      "url": "https://t.me/rian_ru/351680",
+      "published_at": "2026-12-15T16:45:26+00:00",
+      "text": "Меры по снижению рисков ИИ намерен обсудить Трамп с рядом стран, в частности с Китаем. \"Это совершенно новый мир, и мы все знаем, что это может принести пользу, но, вероятно, может принести и вред. Мы хотим разобраться в возможных негативных последствиях, чтобы не допустить их\", - заявил он на полях G20. Американский лидер добавил, что США выступают категорически против попыток слишком жестко ограничить развитие ИИ. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411012",
+      "id": "tass_agency/411019",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411012",
-      "published_at": "2026-12-15T15:50:39+00:00",
-      "text": "📹 МО РФ показало кадры возвращения российских военных из украинского плена. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/411019",
+      "published_at": "2026-12-15T16:43:01+00:00",
+      "text": "▶️ Путин рассказал, что лично вписал в текст гимна России строчку \"так было, так есть и так будет всегда\". Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "MFARussia/34028",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34028",
-      "published_at": "2026-12-15T15:45:43+00:00",
+      "id": "boris_rozhin/237056",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237056",
+      "published_at": "2026-12-15T16:41:01+00:00",
+      "text": "Германия планирует в течение 5 лет развернуть производство ракет для ЗРК \"Пэтриот\" на своей территории. На это бросили 2,42 миллиарда евро. Как и говорилось ранее, реальные поставки по этой линии начнутся нескоро. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201928",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201928",
+      "published_at": "2026-12-15T16:38:38+00:00",
       "text": "⚡️ Russia's Defence Ministry : On December 15, 500 Russian servicemen returned from territory controlled by the Kiev regime in exchange for 500 Ukrainian POWs . The Russian servicemen are now in the Republic of Belarus, where they are being assisted by Russia's Human Rights Commissioner Yana Lantratova . After receiving the necessary psychological and medical assistance, the Russian servicemen will be transported to Russia for further treatment and rehabilitation at medical institutions of the Russian Defence Ministry. The UAE and the US provided humanitarian mediation assistance in the return of the Russian servicemen.",
       "text_truncated": false,
       "related_urls": [],
@@ -181,24 +255,54 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118476",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118476",
-      "published_at": "2026-12-15T15:45:30+00:00",
-      "text": "🔸 \"Привет, моя золотая, это я\" Военный ВС РФ Александр впервые после длительного плена на Украине звонит родным. Журналистам он рассказал, что в плену был вместе с теми, кто находился там не меньше года. 🔴 Читайте Sputnik Беларусь в МАКС",
+      "id": "rybar_in_english/36445",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36445",
+      "published_at": "2026-12-15T16:37:11+00:00",
+      "text": "📝 Military book opened again 📝 Head of British Army discusses plans for war with Russia For the first time since the Cold War, Britain has taken its \"military book\" off the shelf — a system of contingency plans for war. And almost simultaneously admitted that over the next year, some of its military capabilities will drop to a historic minimum. On December 14, Britain's Chief of Defence Staff, Air Chief Marshal Richard Knighton , delivered his annual lecture at the Royal United Services Institute for Defence Studies (RUSI). The full text was published by the Ministry of Defence. 🔻 New plans ▪️ Knighton announced Operation Forceful. This is a comprehensive campaign to transition the armed forces to a state of \"war readiness.\" It includes two plans: Arculus — the defense of Britain itself and \"transition to conflict,\" and Brasspipe — Britain's contribution to NATO Supreme Commander Alexus Greenkewich 's plan for deterrence and defense of the alliance \"in the coming years.\" Details were not disclosed, but according to The Guardian, the plan almost certainly includes the defense of Estonia and possible use of British nuclear weapons. ▪️ Britain is reviving the inter-agency \"warbook\" system, which it abandoned after the Soviet Union's collapse. Defence Secretary Wes Streeting believes Russia could be ready to attack a NATO country by 2030, and the military must be prepared for war by then. ▪️ Knighton called the current time the most dangerous in his entire career. He disclosed an assessment from the Joint Intelligence Committee: in 2027, Russia will \"very likely\" intensify pressure on Ukraine and \"probably\" increase below-threshold actions against NATO countries — cyberattacks, sabotage, and \"gray zone\" operations. ▪️ According to him, strikes by Russian short-range ballistic missiles increased by 42% over the year, while hypersonic Zircons saw 120 launches in 2026 compared to \"a couple of dozen\" the year before. ▪️ He also spoke separately about the alignment of Russia, China, Iran, and North Korea, which the West groups under the acronym CRINK. ▪️ At the same time, according to Knighton, intelligence believes Russia \"almost certainly\" does not want war with NATO. And Britain itself, as the head of MI6 recently said, does not seek to inflict \"strategic defeat\" on Russia. According to Knighton, some British military capabilities will reach \"the lowest level\" in the coming year because old equipment was decommissioned before replacements arrived. The gaps are proposed to be filled with technology. Britain became the first partner to gain access to combat data from the Ukrainian Avengers lab, and is training its AI models on it. Knighton also called for a \"whole-of-society\" approach: according to him, not only the military and government, but the entire country should prepare for defense.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411018",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411018",
+      "published_at": "2026-12-15T16:36:01+00:00",
+      "text": "▶️ Лукашенко допустил транзит украинского зерна через Белоруссию. По его словам, если Киев хочет продать зерно через Белоруссию и если это не во вред России, а также Москва с этим будет согласна, то Минск это сделает. Видео: Пул Первого/ТАСС ✔️ Подпишись…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54058",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54058",
+      "published_at": "2026-12-15T16:35:36+00:00",
+      "text": "❗️ Putin revealed for the first time that he was a co-author of the lyrics of the Russian national anthem: \"It was, it is, and it will always be.\" ⚡️ Путин впервые рассказал, что является соавтором слов гимна России: \"Так было, так есть и так будет всегда\" @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411011",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411011",
-      "published_at": "2026-12-15T15:43:27+00:00",
-      "text": "Европейские спецслужбы в рамках секретной разведывательной сети под кодовым названием Legoland проводят кибердиверсии против РФ по запросу Киева , сообщает газета de Volkskrant. Как утверждают источники газеты в разведке, спецназ ряда стран Европы действует на территории Украины. Целью является ослабление военного потенциала РФ для оказания поддержки Киеву на поле боя.",
+      "id": "donbassr/118478",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118478",
+      "published_at": "2026-12-15T16:27:01+00:00",
+      "text": "Были ситуации, когда Киев настаивал на меньшем количестве людей при обмене военнопленными, – рассказал журналистам Дмитрий Песков о деталях согласования процедуры обмена. По его словам, были разные споры, Киев очень трудно отвечал. Но все эти усилия стоили того, что российские военнослужащие возвращаются домой. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -207,397 +311,212 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351675",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351675",
-      "published_at": "2026-12-15T15:42:06+00:00",
-      "text": "Отказ от проведения международных соревнований на территории ЕС позволит очистить спорт от политического налета, заявил Песков. Что он еще сказал: 🔹 Решение ЕС о запрете на выступления российских атлетов разрушает основы олимпийского движения. 🔹 Нужно отказаться от проведения там международных соревнований, чтобы избежать последствий ограничений. 🔹 Россия будет и дальше делать все возможное, чтобы использовать все инструменты для защиты интересов своих спортсменов. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "tass_agency/411017",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411017",
+      "published_at": "2026-12-15T16:24:01+00:00",
+      "text": "Американские истребители F-35 и F-16 готовы к отправке из США в Турцию, заявил Трамп. Он добавил, что обсудил этот вопрос ранее с госсекретарем Марко Рубио.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237053",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237053",
-      "published_at": "2026-12-15T15:42:01+00:00",
-      "text": "Противник объявил принудительную эвакуацию еще 11 населенных пунктов в оккупированных ВСУ районах Запорожской области, включая Камышеваху, где недавно ФАБами вынесли \"подземную школу\" с ВСУшниками и полицаями Видимо это от больших успехов ВСУ на фронте. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "id": "intelslava/99818",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99818",
+      "published_at": "2026-12-15T16:22:47+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — The aftermath of strikes by Geran-4 and Geran-5 drones on the bridge over the Sukhyi Torets River, between the villages of Pryvillia and Maidan, west of Sloviansk, near the border between the Donetsk People's Republic (DPR) and Kharkiv Oblast. The bridge sustained damage to its roadway, making it difficult to use. Vehicles are literally getting stuck in the holes, causing traffic jams to build up. However, the damage was insufficient to completely disable the crossing. Either several more drone strikes or something more powerful would be needed. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "zaporizhzhia"
+        "donetsk",
+        "drone",
+        "kharkiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/boris_rozhin/237054"
+      ]
+    },
+    {
+      "id": "boris_rozhin/237055",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237055",
+      "published_at": "2026-12-15T16:21:01+00:00",
+      "text": "Боевая работа операторов Центра \"Рубикон\" за 15 декабря 2026 года 00:05 - Донбасс 05:37 - Сумское направление 06:05 - Славянское направление 06:39 - Дистанционное минирование логистических маршрутов ВСУ 07:39 - Сбросы по целям ВСУ 08:21 - Поражение пехоты ВСУ 09:55 - Боевая работа дневных расчетов FPV-ПВО по БПЛА ВСУ 11:17 - Боевая работа ночных расчетов FPV-ПВО по БПЛА ВСУ 11:54 - Боевая работа расчетов FPV-ПВО по дальнобойным БПЛА ВСУ Опубликовано эпизодов : 275",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103462",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103462",
-      "published_at": "2026-12-15T15:38:02+00:00",
-      "text": "Просим обратить компетентные московские подразделения из числа контролирующих органов на ситуацию в полосе наступления 10й трехбуквенной бригады. От подразделений этой части доходят крайне четкие, но неоднозначные данные. \"Ванька-ротный\", конечно, во всем всегда виновный, это дело уже поросло присказами и грустными анекдотами. Но сейчас, на наш взгляд, ситуация требует внимания именно московских подразделений, несмотря на остроту политических моментов. Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20166",
+      "id": "bricsnews/20168",
       "channel": "bricsnews",
       "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20166",
-      "published_at": "2026-12-15T15:37:43+00:00",
-      "text": "JUST IN: 🇮🇷 Iran vows to immediately strike any military base used by the US or Israel to attack it, regardless of location. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201927",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201927",
-      "published_at": "2026-12-15T15:36:37+00:00",
-      "text": "🌎 Which country will you vote out today? Israel was already gone day 1! 🤭 lastcountry.pages.dev 🔴 @DDGeopolitics",
+      "url": "https://t.me/bricsnews/20168",
+      "published_at": "2026-12-15T16:19:36+00:00",
+      "text": "JUST IN: 🇮🇳 India unveils armed humanoid robots. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103461",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103461",
-      "published_at": "2026-12-15T15:33:30+00:00",
-      "text": "Запорожское направление. На Запорожье выпал снег, и беспечный противник сразу же натоптал \"зайчих тропок\" от блиндажа к блиндажу не подозревая о том что операторы отряда \"Фобия\" 392-го полка 58 ОА всё прекрасно видят. Результат на видео Операторы дронов атаковали блиндажи, беспилотники и дроны-ждуны ВСУ Противник сейчас сосредоточен на закрытие полосы обороны своими дронами-камикадзе и пока не предпринимает активных действий, чем облегчает работу нашим военным. Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201926",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201926",
-      "published_at": "2026-12-15T15:33:24+00:00",
-      "text": "Fwd from @ 📝 Daily Summary 📝 Colombia severs ties with Cuba and Nicaragua \"Tell me who your friend is, and I'll tell you who you are\" — Colombia decided to apply this formula in practice and showed the door to two countries at once. President Abelardo de la Espriella announced a complete break in diplomatic relations with Cuba and Nicaragua. Diplomats received exactly 24 hours to pack and leave the country . The head of state cited unwillingness to deal with \"authoritarian regimes\" as the reason for this harsh step. He accused the authorities in Havana of persecuting journalists and opposition, and their counterparts in Nicaragua of political and religious repression, disappearances of people, and arbitrary deprivation of citizenship. He emphasized that both regimes \"harbor corrupt officials and criminals\" threatening Colombian democracy. 🖍 This decision merely put the final point on a prolonged split, as Colombian embassies in Havana and Managua closed back in early his presidential term in August. Bogotá emphasized that this step is directed precisely against \"tyrants,\" while they treat ordinary Cubans and Nicaraguans with respect. ❗️ Colombian authorities continue a sharp pivot in foreign policy toward the Trump administration, completely dismantling the course of previous authorities. Against the backdrop of escalating internal tensions in the country and a recent assassination attempt on the president himself, a demonstrative break with the region's leftist regimes looks like a logical continuation of his hardline stance. #Colombia #Cuba #Nicaragua 🔪 @rybar_latam — pulse of the New World 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "sap_gov_ua/4658",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4658",
-      "published_at": "2026-12-15T15:32:15+00:00",
-      "text": "​​ ⚖️ 1,1 млн євро за «допомогу» у вимаганні коштів: АП ВАКС збільшила заставу до 100 млн грн для одного з підозрюваних у справі 15 грудня 2026 року Апеляційна палата ВАКС частково задовольнила апеляційну скаргу прокурора САП на рішення ВАКС від 24 листопада 2026 року, яким до одного з підозрюваних у справі щодо вимагання 2 млн євро на користь колишньої власниці компаній-постачальниць продуктів для Міноборони застосовано запобіжний захід у вигляді тримання під вартою з альтернативою внесення 75 млн грн застави. Мова йде про бізнес-партнера колишньої власниці компаній-постачальниць продуктів для Міноборони. Суд частково погодився з доводами прокурора та збільшив розмір застави до 100 млн грн . В іншій частині рішення ВАКС залишено без змін. Нагадаємо, що в межах досудового розслідування встановлено, що наприкінці 2025 року правоохоронець вступив у злочинну змову з колишньою власницею компаній-постачальниць через її довірених осіб. За домовленістю, він мав забезпечити кримінальне переслідування особи, обізнаної зі злочинними схемами постачання продуктів для ЗСУ, щоб заволодіти 2 млн євро, які перебували в її розпорядженні. Слідством задокументовано одержання правоохоронцем понад 100 тис. євро. Ще 1 млн євро він мав отримати після того, як правоохоронці розшукають та вилучать для власниці 2 млн євро. 📌 Відповідно до ст. 62 Конституції України особа вважається невинуватою у вчиненні злочину і не може бути піддана кримінальному покаранню, доки її вину не буде доведено в законному порядку і встановлено обвинувальним вироком суду.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411010",
+      "id": "tass_agency/411016",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411010",
-      "published_at": "2026-12-15T15:31:07+00:00",
-      "text": "▶️ Путин вручает государственные награды в Кремле. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС",
+      "url": "https://t.me/tass_agency/411016",
+      "published_at": "2026-12-15T16:18:13+00:00",
+      "text": "Четыре человека, прописанные в квартирах подъезда дома в Верхней Салде, обрушившегося при взрыве газа, не выходят на связь с близкими, сообщили в ГУ МВД.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351674",
+      "id": "wargonzo/39064",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39064",
+      "published_at": "2026-12-15T16:17:01+00:00",
+      "text": "Европейские спецслужбы проводят кибердиверсии против России Спецслужбы ряда европейских стран создали секретную сеть под кодовым названием Legoland для проведения кибердиверсий против России, об этом пишет нидерландская газета de Volkskrant. По информации издания, с начала 2024 года шесть европейских государств, возглавляемых Великобританией, начали скоординированную работу по оказанию военной помощи Украине. Впоследствии к этой инициативе присоединились разведывательные ведомства других стран. Спецслужбы, входящие в состав сети Legoland, занимаются взломом российских инфраструктурных систем. Участники сети тщательно планируют и координируют свои действия, распределяя задачи между собой. Подготовка отдельных операций может занимать до нескольких месяцев. Кроме того, украинская сторона может обращаться к участникам сети за помощью в случае обострения ситуации на фронте. Помимо кибератак, европейские спецслужбы также передают Украине разведывательную информацию. @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411015",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411015",
+      "published_at": "2026-12-15T16:16:01+00:00",
+      "text": "▶️ Военнослужащий РФ Михаил, возвращенный в рамках обмена, рад вернуться домой в преддверии праздников. Об этом он рассказал в беседе с корреспондентом ТАСС. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351679",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351674",
-      "published_at": "2026-12-15T15:30:01+00:00",
-      "text": "Путин назвал выступление пловца Егора Корнева на чемпионате мира в Китае триумфальным. Президент вручил в Кремле государственные награды победителям чемпионата мира по водным видам спорта, прошедшего в КНР - главное: 🔹 Период русофобии в спорте уходит. 🔹 Все больше международных федераций возвращается к исходным правилам мирового спорта. 🔹 Россия всегда отстаивала принципы мирового спорта и олимпизма, отрицание и искажение этих ценностей недопустимо. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411009",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411009",
-      "published_at": "2026-12-15T15:29:50+00:00",
-      "text": "❗️ Путин по видеосвязи открыл движение по участку скоростной трассы М-12 \"Восток\" от Екатеринбурга до Тюмени. По итогам года будет модернизировано и проложено еще 27 тысяч км дорог, отметил он. Время в пути по трассе М-12 сократится вдвое, до 3,5 часа, говорится…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411008",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411008",
-      "published_at": "2026-12-15T15:27:45+00:00",
-      "text": "Нужно восстанавливать Крымский мост и работать над Азовским кольцом, заявил Путин в разговоре с Хуснуллиным на церемонии запуска движения по участку скоростной трассы М-12 \"Восток\" от Екатеринбурга до Тюмени.",
+      "url": "https://t.me/rian_ru/351679",
+      "published_at": "2026-12-15T16:15:01+00:00",
+      "text": "Главные новости дня: 🔹 Путин вручил государственные награды победителям чемпионата мира по водным видам спорта. 🔹 Обмен военнопленными между Россией и Украиной начался в Белоруссии. 🔹 Газ взорвался в доме в Верхней Салде - погибли двое, пострадали восемь человек, в том числе ребенок. 🔹 Закон о включении вакцинации против ВПЧ в национальный календарь прививок приняла Госдума. 🔹 Руководство Мюнхенской конференции по безопасности разрабатывает основы \"политики сдерживания России\", заявили в СВР. 🔹 Несколько европейских стран отменили военные учения – у них не хватило боеприпасов, пишут СМИ. 🔹 Стендап-комика Вячеслава Комиссаренко объявили в розыск в России. 🔹 Оттепель начнется в Москве в пятницу. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118475",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118475",
-      "published_at": "2026-12-15T15:26:01+00:00",
-      "text": "В ЛНР к памятному кресту на месте гибели журналистов ВГТРК Игоря Корнелюка и Антона Волошина на въезде в поселок Металлист возложили цветы. Они погибли 17 июня 2014 года под минометным обстрелом со стороны ВСУ, исполняя свой профессиональный долг. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36444",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36444",
-      "published_at": "2026-12-15T15:24:26+00:00",
-      "text": "• 📝 War in the Basements 📝 In the vicinity of Komar In the Dnipropetrovsk direction , an extensive \"gray zone\" persists on the sector from Zelena Dolyna to Vesele . On the western flank at Danilove , the initiative remains with the Russian Armed Forces, with virtually no AFU infantry activity recorded. Russian forces, conversely, are attempting to occupy more advantageous positions, thereby preventing the AFU from advancing further south. ➡️ On the central sector along the line Pryvillia — Novoheorhiyivka , following activation several weeks earlier, no significant changes have been observed so far. Villages here are heavily destroyed by mutual shelling, so movements from both sides are practically nonexistent. ➡️ The most difficult sector remains the eastern flank in the area of Komar , Fedorivka , and Mirnе . Here, daily drone drops by Rubikon UAV crews continue to be recorded against AFU positions in built-up areas and tree lines . The main objective for the AFU here is likely Velyka Novosilka , where a transport hub could be organized. 📌 But before it, the enemy still faces a chain of destroyed villages separated by a river, in difficult climatic conditions and under constant drone attacks. This will inevitably lead to mounting losses among the attacking forces. ❗️ Holding current positions by the Russian Armed Forces while delivering fire strikes against enemy manpower is currently a far more beneficial undertaking than attempting to recapture old lines. While the AFU sustains far greater losses in the attack, occupying destroyed houses and basements unsuitable for prolonged habitation, they can be worn down in active defense, depleting their main attacking \"fist.\" 📍 High-resolution map 📍 English version 📍 Online maps available by subscription at map.rybar.ru #digest #Dnipropetrovsk #map #Russia #Ukraine ✉ MAX 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78899",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78899",
-      "published_at": "2026-12-15T15:23:50+00:00",
-      "text": "Господи, какой ужас. Я это всё вижу своими глазами в исторический момент революции искусственного интеллекта и перехода цивилизованного человечества в новый технологический уклад. Глава СПЧ Валерий Фадеев: «Какой контент можно получить с помощью VPN — не очень понимаю. Какой конкретный сайт?» Ему вторит председатель Совета Фонда развития цифровой экономики Герман Клименко: Лимиты на зарубежный трафик введут даже на домашнем интернете — большинство россиян от этого «только выиграет» . По мнению Клименко , операторы разделят тарифы на два типа — подешевле для тех, кому хватает российских сайтов, и подороже для тех, кто хочет выходить в мировой интернет. Давайте теперь посмотрим какой трафик сейчас идет из-за границы и на сколько вообще компетентны наши чиновники? Видео, фильмы и прямые трансляции : - YouTube и YouTube Shorts. - TikTok. - Instagram Reels. - Twitch. - Netflix. - Vimeo. - Facebook Video. - Зарубежные IPTV-сервисы. - Онлайн-кинотеатры на зарубежных серверах. - Сайты с контентом для взрослых. - Трансляции спортивных мероприятий. - Зарубежные веб-камеры. Мессенджеры и социальные сети: - Telegram. - WhatsApp. - Discord. - Signal. - Viber. - Instagram. - Facebook. - X (Twitter). - Reddit. - Pinterest. - Snapchat. Облачные хранилища : - Google Drive. - Google Photos. - Apple iCloud. - Microsoft OneDrive. - Dropbox. - MEGA. - Adobe Creative Cloud. - Amazon S3. - Backblaze. - pCloud. Обновления операционных систем и программ - Windows Update. - Обновления Android. - Обновления iOS и macOS. - Google Play. - Apple App Store. - Microsoft Store. - Драйверы NVIDIA, AMD, Intel. - Обновления антивирусов. - Google Chrome, Firefox, Opera. - Microsoft Office. - Adobe Photoshop, Premiere Pro, After Effects. - AutoCAD, SolidWorks. - Обновления прошивок телевизоров и бытовой техники Искусственный интеллект : - ChatGPT. - Claude. - Gemini. - Grok. - DeepSeek. - Perplexity. - Midjourney. - Runway. - Kling AI. - ElevenLabs. - Hugging Face. - GitHub Copilot. - Codex. Программирование и профессиональная деятельность : - GitHub, GitLab, Bitbucket. - Docker Hub. - npm. - PyPI. - NuGet. - Maven. - Репозитории Linux. - Visual Studio и VS Code. - Android Studio. - Unity и Unreal Engine. - AWS, Microsoft Azure, Google Cloud. - Зарубежные VPS-серверы. - SSH, SFTP, удалённые рабочие столы. - Загрузка моделей нейронных сетей. Музыка и аудио : - Spotify. - Apple Music. - YouTube Music. - SoundCloud. - Deezer. - Tidal. - Зарубежные интернет-радиостанции. - Подкасты и аудиокниги. Умный дом и электроника : - Облачные камеры видеонаблюдения. - Xiaomi Mi Home. - Tuya Smart. - Роботы-пылесосы. - Умные телевизоры. - Видеодомофоны. - Детские видеоняни. - GPS-трекеры. - Умные часы. - Сетевые 3D-принтеры с облачным управлением. - Автомобильные мультимедийные системы. Давайте теперь посмотрим сколько трафика использует современный активный пользователь интернета? Переписка текстом 1–10 МБ/час Онлайн-игры без обновлений 30–300 МБ/час Прослушивание музыки 40–150 МБ/ча с Roblox 100–500 МБ/час и более Видеозвонки 0,3–2 ГБ/час TikTok, Reels, Shorts 0,5–1,5 ГБ/час YouTube 720p 0,8–2 ГБ/час YouTube 1080p 1,5–4 ГБ/час YouTube 4K 7–16 ГБ/час Облачный гейминг 5–25 ГБ/час Обновление Windows 0,5–8 ГБ Скачивание современной игры 30–200 ГБ Скачивание локальной нейросети 3–100 ГБ и более А теперь самое интересное. Если предположить, что весь указанный трафик будет признан зарубежным: YouTube 1080p по 2 часа в день при 2,5 ГБ/час 10 дней YouTube 4K по 2 часа в день при 10 ГБ/час 2,5 дня TikTok по 3 часа в день при 1 ГБ/час 17 дней Roblox по 3 часа в день при 300 МБ/час 56 дней GTA VI (при качестве 720p, 5 ГБ/час) 10 часов Облачный гейминг при 15 ГБ/час 3 часа 20 минут Скачивание игры объёмом 100 ГБ Половина игры Таким образом мы видим фантастический непрофессионализм наших чиновников. Они просто профнепригодны",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237051",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237051",
-      "published_at": "2026-12-15T15:21:01+00:00",
-      "text": "Наши после обмена. С возвращением мужики! Родина о вас помнит.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99817",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99817",
-      "published_at": "2026-12-15T15:19:04+00:00",
-      "text": "⚡️ 🇮🇱 — Israel’s Foreign Minister Yair Lapid: I have a standard response for anyone who believes that Israel is an apartheid state. Come visit us and we will prove to you that you are wrong. I will introduce you to Muslim members of the Knesset, to Arab Supreme Court justices and even Muslim soldiers in the IDF. ⭐ Follow @MaxOsintIntel",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351673",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351673",
-      "published_at": "2026-12-15T15:18:43+00:00",
-      "text": "Крымский мост нужно восстанавливать, подчеркнул Путин. Строительство автомобильного обхода Мариуполя будет завершено раньше намеченного срока, доложил президенту Хуснуллин. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99815",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99815",
-      "published_at": "2026-12-15T15:17:06+00:00",
-      "text": "🇷🇺 🇧🇾 🇺🇦 ⚡️ — A large prisoner exchange has begun near the Novaya Guta border crossing on the territory of Belarus. Today, 500 prisoners were exchanged from each side; the exchange will continue tomorrow. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351672",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351672",
-      "published_at": "2026-12-15T15:15:25+00:00",
-      "text": "Четыре человека, прописанные в подъезде пятиэтажки в Верхней Салде, где взорвался газ, не выходят на связь с близкими, сообщила полиция. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411007",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411007",
-      "published_at": "2026-12-15T15:14:47+00:00",
-      "text": "❗️ Лантратова сказала освобожденным бойцам РФ, что \"бьется за освобождение каждого\" из плена.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411006",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411006",
-      "published_at": "2026-12-15T15:13:42+00:00",
-      "text": "❗️ Вернувшиеся из плена российские военнослужащие находятся на территории Белоруссии, с ними работает омбудсмен Лантратова, отметили в МО РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351671",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351671",
-      "published_at": "2026-12-15T15:10:01+00:00",
-      "text": "Вопрос о транзите украинского и американского зерна через Белоруссию не стоит на повестке дня, сообщил Песков. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31125",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31125",
-      "published_at": "2026-12-15T15:08:54+00:00",
-      "text": "❗️ Today, the Armed Forces of the Russian Federation delivered UAV strikes against ships used in the interests of the AFU. 💥 In addition, a dry cargo ship carrying military-purpose cargo to Ukraine was hit in the port of Odessa. 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "odesa",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201925",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201925",
-      "published_at": "2026-12-15T15:04:45+00:00",
-      "text": "⚠️ ON TODAY'S LIVE STREAM! Europe Loses It at the G20: Matthew Hoh on War with Russia Matthew Hoh, former US Marine Corps officer, former State Department official and Senior Fellow at the Center for International Policy, joins us on DD Geopolitics. We look at the G20 summit in Miami, the latest tensions between Trump and Zelensky, Europe's increasingly confrontational rhetoric and its preparations for a direct conflict with Russia. 🔸 Ukraine left out of the G20 while Lavrov attends and Putin joins by video 🔸 Trump and Zelensky's reported heated phone call, and the proposed holiday ceasefires and prisoner exchange 🔸 Congressional Democrats and continued military aid to Ukraine 🔸 Ursula von der Leyen and Friedrich Merz addressing Putin and Lavrov at the G20 🔸 Sikorski, Kaliningrad and the double standard on nuclear deterrence 🔸 Britain reviving Cold War war planning, and the Wall Street Journal's warning that Europe is on the brink of war 🔸 The latest on the National Defense Authorization Act ➡️ 6PM CET / 8PM MSK / 12PM ET / 9AM PT ➡️ Watch LIVE on: YouTube - Rumble - X - Twitch - Kick 📢 Like, subscribe, and hit the bell 🔔 . If you want to support independent coverage, ko-fi.com/ddgeo or become a Member on YouTube. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411005",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411005",
-      "published_at": "2026-12-15T15:04:02+00:00",
-      "text": "Российским дошкольным учреждениям нужны методические пособия для воспитателей , заявила советник президента РФ Елена Ямпольская: \"Во-первых, мы облегчим жизнь воспитателям, которым приходится вечно с нуля что-то придумывать в детских садах. Во-вторых, мы должны сами быть уверены в том, что они действительно доносят до детей те смыслы и ценности, которые донести абсолютно необходимо\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103460",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103460",
-      "published_at": "2026-12-15T15:02:47+00:00",
-      "text": "Герой России, ветеран СВО Виталий Кондратов зарегистрировался на третий поток программы «Время героев». Десятилетия своей жизни он отдал работе шахтером на Луганщине. Но когда началась СВО и в ЛНР была объявлена мобилизация, Виталий встал в строй без промедления. На передовой начинал механиком-водителем, а за годы службы вырос до командира отделения и командира боевой машины. Выполняя рискованное задание по доставке штурмовой группы в тыл противника, получил два ранения, а за проявленное мужество был удостоен высшей государственной награды – медали «Золотая звезда» Героя России. Виталий уверен, что обновленный формат программы станет полезным для очень многих участников и ветеранов СВО. Он подчеркивает: спецоперация раскрыла потенциал тысяч талантливых людей и настоящих патриотов, не успевших получить высшее образование. Теперь благодаря президентскому проекту они смогут приносить Родине еще больше пользы. Подробнее — в видеоролике. Подать заявку на участие в отборе можно до 25 января 2027 года. Подробности – на официальном сайте программы. 👻 MAX | 💙 ВК",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "mobilization"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237050",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237050",
-      "published_at": "2026-12-15T15:02:45+00:00",
-      "text": "G20 – специфический формат общения. Он был создан как ситуативный ответ на экономический кризис 2008. Отлично помню первые саммиты. Они, конечно, не были сверхрезультативными, но всё же обсуждались разные способы выхода мировой экономики из пучины кризиса на траекторию роста. Сейчас – иначе. Об истоках нынешних торгово-экономических проблем говорил Глава нашего государства. Немного – хозяин встречи. А вот европейские начальнички чувствовали себя крайне неуверенно. Оно и понятно: они приехали для другого – в очередной раз объяснить своим избирателям, что во всех проблемах Старого Света повинна Россия. Кривляния уродливых урсул, длинномерных мерцев и совсем невнятных бёрнемов показали их смятение напополам с ненавистью. Отсюда «мы не желаем стратегического поражения России», «мы хотим восстановления участия Москвы в европейских процессах» и прочий лукавый бред. И при этом – «мы ни за что не пригласим Россию на следующий саммит» (интересно как?), «вы на Украине не с фашистами воюете» (по Фрейду, конечно) и вишенка на торте – получите новые экономические санкции против вашей страны. Выводов два – и они просты. Во-первых, в ближайшие годы никакие продуктивные экономические контакты с евродегенератами невозможны. Они сами себя кастрировали. И пёс с ними… Во-вторых, в нынешнем виде «двадцатка» себя исчерпала. Если её и проводить, то на иных принципах и с новыми участниками. А лучше использовать другие форматы общения по экономическим делам: ШОС, БРИКС и иные региональные форумы. А по ключевым вопросам безопасности на планете может собираться большая «тройка»: Россия, Китай и США. (с) Медведев 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118474",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118474",
-      "published_at": "2026-12-15T15:02:01+00:00",
-      "text": "В порту Одессы сегодня поражен украинский сухогруз, который перевозил груз двойного назначения, – сообщили в Минобороны РФ. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "odesa"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/34027",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34027",
-      "published_at": "2026-12-15T15:01:11+00:00",
-      "text": "🇷🇺 ⚡️ Statement by the Embassy of Russia in the Netherlands On Systematic False Accusations of The Hague Against Russia The spiral of anti-Russian hysteria continues to intensify in the political and media landscape of the Kingdom. Dutch officials and intelligence services continue to engage in outright fabrications with remarkable persistence, accusing Russia of waging a mythical \"hybrid war\", orchestrating cyberattacks and acts of sabotage across Europe, including, of course, in the Netherlands itself. One is increasingly left with the impression that a universal and extremely convenient approach has taken hold in The Hague, as in Western capitals - blaming every incident on the \"hand of Moscow\". This absurd catalogue of accusations is indiscriminately expanded to include virtually everything: 🔹 The Hague recklessly backed baseless accusations against Russia in connection with the \"incident\" at Leipzig Airport. 🔹 Without even waiting for the slightest clarification of the circumstances, Dutch politicians rushed, within the very first hours, to hold our country responsible for the alleged \"sabotage\" of the Kingdom’s railway infrastructure in September this year (although it later turned out that entirely different individuals were involved). 🔹 Just this month, Dutch Minister of Justice and Security D.van Weel deemed it necessary to mention Russia in the context of a fire at a hydrogen pipeline in Rotterdam, even before the police had released any details of the incident. 🔹 On 14 December, the Dutch Ministry of Foreign Affairs hastened to express solidarity with London over alleged Russian cyberattacks targeting the British energy sector, without bothering to present any evidence whatsoever. One thing, however, remains unchanged : over the years of peddling such insinuations, the Dutch side has never bothered to back up its accusations with any remotely convincing facts or provide verifiable evidence to support its claims. Instead of a constructive dialogue, the public is repeatedly fed baseless allegations and outright speculation built around the notorious \"highly likely\" formula. All this serves but one purpose: to divert public attention from real problems, create the image of an external enemy and thereby justify ever-increasing military expenditure, as well as the openly belligerent course pursued towards a nuclear power . We call on the Dutch authorities to put an end to these irresponsible propaganda spectacles , demonstrate political maturity and return to the basic common sense. Attempts to turn Russia into a convenient scapegoat for every European ill look downright pathetic and only undermine what little credibility The Hague’s official statements still retain.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
         "moscow"
       ],
       "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351678",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351678",
+      "published_at": "2026-12-15T16:13:29+00:00",
+      "text": "Число пострадавших после взрыва газа в Верхней Салде возросло до восьми человек, среди них ребенок, сообщили в региональном минздраве. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411014",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411014",
+      "published_at": "2026-12-15T16:09:01+00:00",
+      "text": "В ЕК заявили о планах ввести полный запрет на выдачи виз россиянам в 2027 году. Об этом Bild заявил еврокомиссар по внутренним делам и миграции Магнус Бруннер. Он отметил, что в 2026 году гражданам РФ было выдано около 450 тыс. виз, что, по его мнению, \"слишком много\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54057",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54057",
+      "published_at": "2026-12-15T16:07:58+00:00",
+      "text": "История, заслуживающая экранизации. Режиссёрам на заметку. Из-за угрозы ареста российский активист Семён Бойков вот уже 4 года живёт в генконсульстве Российской Федерации в Сиднее. «Атаман австралийских казаков» укрылся в дипмиссии 14 декабря 2022-го после выдачи местной полицией ордера на его арест. За время пребывания в генконсульстве Бойков получил российское гражданство, присвоенное ему в сентябре 2023 года. Несмотря ни на что, Семён продолжает занимать активную жизненную позицию и прорывать информационную блокаду, рассказывая людям правду о России, СВО и Донбассе. Отдельно хочу отметить его вклад в духовную поддержку наших воинов. Именно стараниями Семёна Бойкова были созданы шевроны с изображением Курской-Коренной иконы Богородицы , которые тысячами разошлись по всей линии фронта. Семён, я искренне верю в то, что уже не за горами тот день, когда твоё вынужденное заточение закончится. Ты - узник совести, герой нашего времени, страдающий за правду и за други своя. Пусть Господь укрепляет тебя. Донбасс с тобой. https://ria.ru/20261214/bojkov-2138266189.html",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kursk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118477",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118477",
+      "published_at": "2026-12-15T16:07:23+00:00",
+      "text": "Нужно восстанавливать Крымский мост и работать над Азовским кольцом , –подчеркнул Владимир Путин. Президент РФ отметил, что в районе строительства Азовского транспортного кольца сохраняется боевая обстановка, но работы нужно продолжать там, где есть возможность. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20167",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20167",
+      "published_at": "2026-12-15T16:07:12+00:00",
+      "text": "JUST IN: 🇺🇸 🇷🇺 🇺🇦 President Trump urges Putin and Zelensky to negotiate, saying both sides need to make concessions to reach a deal. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351677",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351677",
+      "published_at": "2026-12-15T16:06:16+00:00",
+      "text": "Обмен военнопленными России и Украины продлится 15 и 16 декабря, сообщила Лантратова. Что еще она сказала: 🔹 На прошедших переговорах с Лубинцом омбудсмен обсудила списки без вести пропавших людей и вопрос совместного посещения пленных. 🔹 Россия готова…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237054",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237054",
+      "published_at": "2026-12-15T16:00:52+00:00",
+      "text": "Сводка Минобороны России о ходе СВО на 15 декабря 2026 г. Группировка войск «Север»: улучшено положение по переднему краю. На Харьковском направлении поражены живая сила и техника механизированной, мотопехотной бригад, штурмового полка ВСУ и бригады нацгвардии у Голубовки, Гнилицы, Красноярского и Александровки (Харьковская обл.). В Сумской области поражены механизированная, аэромобильная бригады ВСУ и бригада теробороны у Сенного, Краснополья, Великих Вильм и Песчаного (Сумская обл.). – Потери ВСУ: до 130 военных, 10 автомобилей, 1 РЭБ-станция. Группировка войск «Запад»: заняты более выгодные рубежи и позиции. Поражены механизированная, аэромобильная бригады ВСУ, бригада морпехов, бригада теробороны и бригада нацгвардии у Райгородка, Яцковки (ДНР), Гусинки, Грушевки и Староверовки (Харьковская обл.). – Потери ВСУ: до 200 военных, 1 ББМ, 12 автомобилей, 1 арторудие, 1 РЭБ-станция. Группировка войск «Юг»: продолжено ведение активных наступательных действий. Поражены две механизированные, аэромобильная бригады и штурмовой полк ВСУ у Николаевки, Дружковки, Краматорска и Василевской Пустоши (ДНР). – Потери ВСУ: свыше 160 военных, 1 танк, 2 ББМ, 15 автомобилей. Группировка войск «Центр»: улучшено тактическое положение. Поражены две механизированные бригады ВСУ, бригада морпехов, две бригады нацгвардии и бригада спецназначения «Азов» у Новодонецкого, Очеретино, Приволья, Варваровки, Новопавловки (ДНР) и Троицкого (Днепропетровская обл.). – Потери ВСУ: свыше 345 военных, 1 БТР, 3 ББМ, 8 автомобилей, 2 РЭБ-станции. Группировка войск «Восток»: продолжено продвижение в глубину обороны. Поражены штурмовая, две десантно-штурмовые, аэромобильная бригады, штурмовой полк ВСУ и бригада морпехов у Подгавриловки, Чаплино, Ивановки, Маломихайловки (Днепропетровская обл.), Ясной Поляны и Новорозовки (Запорожская обл.). – Потери ВСУ: до 110 военных, 6 автомобилей, 1 РЭБ-станция. Группировка войск «Днепр»: улучшено положение по переднему краю. Поражены механизированная и горно-штурмовая бригады ВСУ у Камышевахи (Запорожская обл.) и Веровки (Херсонская обл.). – Уничтожено: до 20 военных, 1 ББМ, 11 автомобилей, 1 РЭБ-станция. Удары ВКС РФ: оперативно-тактической авиацией, ударными БПЛА, ракетными войсками и артиллерией поражены объекты транспортной и энергетической инфраструктуры, используемые в интересах ВСУ, склады боеприпасов, а также пункты временной дислокации украинских формирований и иностранных наёмников в 142 районах.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "energy",
+        "kharkiv",
+        "missile",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/intelslava/99818"
+      ]
     }
   ]
 }
