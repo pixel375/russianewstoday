@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-15T11",
-  "generated_at_utc": "2026-12-15T12:07:00.245626+00:00",
-  "window_start_utc": "2026-12-15T11:00:00+00:00",
-  "window_end_utc": "2026-12-15T12:00:00+00:00",
+  "hour_id": "2026-12-15T12",
+  "generated_at_utc": "2026-12-15T13:02:08.236046+00:00",
+  "window_start_utc": "2026-12-15T12:00:00+00:00",
+  "window_end_utc": "2026-12-15T13:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 11
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
@@ -39,13 +39,13 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 7
     },
     {
       "handle": "rian_ru",
@@ -57,31 +57,31 @@
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -93,287 +93,162 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 28,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 28,
-    "retained_without_keyword_match": 20,
+    "raw_posts": 36,
+    "relevant_posts": 11,
+    "editorial_pool_posts": 36,
+    "retained_without_keyword_match": 25,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 28,
-    "candidate_posts": 28
+    "deduplicated_posts": 36,
+    "candidate_posts": 36
   },
   "posts": [
     {
-      "id": "tass_agency/410973",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410973",
-      "published_at": "2026-12-15T11:58:45+00:00",
-      "text": "Депутаты Госдумы приняли проект обращения к Путину с просьбой рассмотреть возможность создания оргкомитета по увековечению памяти Феликса Дзержинского.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410972",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410972",
-      "published_at": "2026-12-15T11:54:01+00:00",
-      "text": "⚖️ Суд оставил в силе второй приговор \"ангарскому маньяку\" Михаилу Попкову за убийство двух человек. Его осудили на 10 лет лишения свободы, говорится в сообщении объединенной пресс-службы судов. ✔ Подпишись на ТАСС в Max",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99809",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99809",
-      "published_at": "2026-12-15T11:51:33+00:00",
-      "text": "🇺🇸 ⚡️ — The U.S. Department of Defense has awarded Northrop Grumman a $141 million contract to carry out upgrades on 19 U.S. Air Force B-2A Spirit stealth bombers. The work will involve repairs to the exhaust systems of the bombers' General Electric F118-GE-100 engines. It will be performed at Northrop Grumman facilities in El Segundo, California, with completion expected by December 2031. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20163",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20163",
-      "published_at": "2026-12-15T11:47:55+00:00",
-      "text": "JUST IN: LNG tanker catches fire after being struck by a projectile in the Strait of Hormuz. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410971",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410971",
-      "published_at": "2026-12-15T11:44:01+00:00",
-      "text": "Германия, Нидерланды, Испания и Швеция разместили заказ на ракеты GEM-T для систем ПВО Patriot на $2,42 млрд, они будут производиться в Германии. Об этом сообщило агентство НАТО по обеспечению и закупкам. Контракт будет рассчитан на 5 лет и позволит приобретать ракеты-перехватчики более эффективно.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118462",
+      "id": "donbassr/118466",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118462",
-      "published_at": "2026-12-15T11:43:01+00:00",
-      "text": "Пять школ и три детских сада в Алчевске, Краснодоне, Первомайске, Старобельске и Брянке с начала года капитально отремонтировали в ЛНР, сообщил глава республики Леонид Пасечник. С начала года в регионе модернизировали 36 общеобразовательных учреждений и 19 детских садов, уточнил он Пасечник отметил, что при ремонте учреждений образования в регионе подходят комплексно: строители не просто меняют кровлю, окна, систему отопления, проводку, полностью обновляют внутренние пространства и \"наполняют их смысловыми элементами\". ✔️ Всего в регионе действуют 529 школ, 339 детских садов, 74 организации дополнительного образования и 60 колледжей. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118466",
+      "published_at": "2026-12-15T12:58:01+00:00",
+      "text": "Госдума приняла во втором и третьем чтениях законопроект, которым предлагается дать межведомственной комиссии полномочия подтверждать периоды прохождения военной службы для назначения пенсии проживающим в Донбассе, если они не могут подтвердить их документально. Сейчас межведомственная комиссия при отсутствии документов может подтверждать стаж работы для проживавших на территориях ЛНР, ДНР и Украины на основании показаний свидетелей, знающих гражданина по совместной работе и располагающих документами о своей работе у того же работодателя в тот же период. ◾️ Однако эти полномочия не распространяются на подтверждения периодов прохождения военной службы. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237031",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237031",
-      "published_at": "2026-12-15T11:41:01+00:00",
-      "text": "Инициатива ограничения зарубежного интернет-трафика в России должна быть детально аргументирована для всех, кого это затрагивает (с) Песков Полагаю, наверху вопрос о том, что зарубежный трафик будет ограничен уже решен и сейчас вопрос идет по сути о реализации уже принятого принципиального решения. Речь видимо теперь идет лишь о лимитах ограничения и \"аргументации для всех\", чтобы не вызвать слишком большого недовольства по факту его введения. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201898",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201898",
-      "published_at": "2026-12-15T11:39:58+00:00",
-      "text": "🇺🇸 🇩🇪 Trump jokes about Merz's Putin outburst at G20 During his toast at the Mar-a-Lago banquet for G20 leaders, Trump looked around for German Chancellor Friedrich Merz. \"Where are you? You really went after somebody today, didn't you?\" Earlier that day Merz had gone after Putin, who addressed the Miami summit by video. Merz claimed Putin cut the call right after his own speech. \"That speaks volumes about his communication style. He doesn't listen, he talks,\" Merz said. Putin had raised the reform of Ukraine's Constitutional Court, and Merz accused him of stalling and coming up with new pretexts that put negotiations out of reach. Kremlin spokesman Dmitry Peskov said Merz had it wrong. Summit rules only put Putin on screen during his own speech, he explained, but Putin followed the session from the start and kept listening to the speakers for about half an hour after he finished. 🔴 @DDGeopolitics",
+      "id": "wargonzo/39060",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39060",
+      "published_at": "2026-12-15T12:55:14+00:00",
+      "text": "В Ростове-на-Дону прошел XI Съезд Союза добровольцев Донбасса. Более 600 добровольцев со всей России собрались вместе, чтобы обсудить ключевые направления работы. Открыл Съезд Председатель Правления Союза добровольцев Донбасса Александр Бородай: «На сегодняшний день специальная военная операция – это история, в которую втянут весь мир, это глобальное противостояние, которое влияет на судьбу всего человечества. И в жизни практически каждого из нас нет ничего более значимого, чем участие в этом событии, чем определение судьбы нашей Родины и всего мира». В адрес делегатов поступила телеграмма с приветствием от Президента России Владимира Путина. Зачитал документ заместитель полномочного представителя Президента в Южном федеральном округе Владимир Гурба: «Сегодня многие из вас вместе с однополчанами продолжают достойно выполнять задачи в ходе специальной военной операции, сражаются с нацизмом, защищают Отечество. Вы активно участвуете в масштабной работе по возрождению Донбасса и Новороссии, восстановлению наших исторических территорий, их интеграции в единое государственное пространство России. Особенно отмечу востребованную деятельность Союза, направленную на этическое воспитание молодежи, реализацию волонтерских проектов, поддержку раненых героев, помощь семьям погибших и боевых товарищей». На Съезде также прозвучало обращение главы Республики Крым Сергея Аксенова – документ зачитал Андрей Пинчук. Председатель Высшего Совета СДД Константин Малофеев подчеркнул, что сегодня как никогда нужно защищать интересы нашего государства и Союз добровольцев стоит на передовом краю этой борьбы. Численность Союза добровольцев Донбасса сегодня составляет более 30 тысяч человек, среди них участники СВО, ветераны ополчения, волонтеры. В активном режиме действуют 63 региональных и 29 муниципальных отделений. На Съезде исполнительный директор СДД Андрей Пинчук представил отчет о проделанной работе. За последний год от СДД на фронт отправились 4712 человек. Только за 2026 год региональными отделениями было отправлено 136 гуманитарных конвоев, в том числе автотранспорт, генераторы, дроны, средства радиоэлектронной борьбы, средства связи и др. Кроме того, увеличилось количество членов СДД в органах власти. 57 депутатов различных уровней являются членами СДД. Представители Союза входят в состав 31 общественного совета при губернаторах регионов. По сравнению с VIII созывом Государственной Думы увеличилось число депутатов-добровольцев. В настоящее время в IX созыве Государственной Думы работают четыре члена СДД. Руководитель медико-социального отдела СДД Ольга Кулыгина выступила с отчетом о медицинской и социальной деятельности организации. Руководитель Ростовского регионального отделения Александр Субботин рассказал о работе, которая ведется по патриотическому воспитанию молодежи. Среди почетных гостей Съезда также выступили заместитель командира по военно-политической работе Добровольческого корпуса МО РФ Анатолий Бибилов, Митрополит Донецкий и Мариупольский Владимир, Председатель Парламента Херсонской области Татьяна Томилина, депутат Государственной Думы Алексей Журавлев. Во второй части Съезда отличившимся добровольцам были вручены государственные награды: ордена Мужества, медали ордена «За заслуги перед Отечеством», медали «За отвагу», медали «За храбрость» I и II степени, награды Республики Крым: ордена «За верность долгу», медали «За мужество и доблесть», медали Добровольческого корпуса «За безупречную службу в Добровольческом корпусе», нагрудные знаки Комитета Государственной Думы по обороне «За укрепление обороноспособности государства», а также три Цареградских креста I степени.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "negotiation"
+        "crimea",
+        "donetsk",
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410970",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410970",
-      "published_at": "2026-12-15T11:32:17+00:00",
-      "text": "❗️ Лантратова встретилась с украинским омбудсменом Лубинцом в Белоруссии, где ожидается обмен пленными между РФ и Украиной, сообщает корреспондент ТАСС.",
+      "id": "DDGeopolitics/201910",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201910",
+      "published_at": "2026-12-15T12:53:50+00:00",
+      "text": "🇺🇸 At the G20 summit in Miami, Trump arranged the family photo his own way. Xi Jinping stood on his right, Turkey's Erdogan on his left, and Argentina's Milei directly behind him. British Prime Minister Andy Burnham ended up in the back row next to Japan's Sanae Takaichi, even though Britain hosts the next G20 in 2027 and the incoming host normally stands beside the host. According to Bloomberg, Burnham came to Miami intent on criticizing Russia. Canada's Mark Carney also stood further back. Former US ambassador to China Nicholas Burns complained to CNN that the front row was full of \"authoritarians\", while America's friends were stuck at the back. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351656",
+      "id": "DDGeopolitics/201909",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201909",
+      "published_at": "2026-12-15T12:52:20+00:00",
+      "text": "🇷🇺 Fireworks Banned in 12 Russian Regions During New Year Celebrations The use of fireworks and pyrotechnics has been banned or restricted in 12 regions of Russia during the New Year holiday period. In some regions, the restrictions apply temporarily during the festive season, while in others, the bans have been in force for several years and remain in effect until further notice. According to an infographic published by Izvestia , the restrictions cover the Tver, Kaluga, Bryansk, Belgorod, Penza, Lipetsk, Volgograd and Rostov regions, as well as the Republic of Crimea, Sevastopol, the Chuvash Republic and the Republic of Adygea. The restrictions have different timeframes. In Kaluga, Chuvashia and Volgograd, the temporary bans run from December 2026 into January 2027. In other regions, restrictions remain in place until specific security regimes are lifted or further official decisions are issued. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410980",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410980",
+      "published_at": "2026-12-15T12:52:05+00:00",
+      "text": "Трамп полагает, что никогда не нравился американскому журналисту Такеру Карлсону. Американский лидер назвал Карлсона непоследовательным человеком и удивился, что тот недоволен политикой нынешней администрации США, в том числе военной операцией против Ирана.…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351659",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351656",
-      "published_at": "2026-12-15T11:27:43+00:00",
-      "text": "Крупнейший обмен пленными между Россией и Украиной ожидается на белорусско-украинской границе 15-16 декабря, пишет Белта. Он пройдет под патронажем Лукашенко. UPD: Российская делегация во главе с Лантратовой прибыла в Белоруссию. 🔹 Подписаться / Мы в…",
+      "url": "https://t.me/rian_ru/351659",
+      "published_at": "2026-12-15T12:51:03+00:00",
+      "text": "Детсадам в России нужны методические пособия для воспитателей, считает Ямпольская. Во-первых, так сотрудникам будет проще работать – сейчас им приходится \"вечно придумывать что-то с нуля\", пояснила она. Во-вторых, мы должны сами быть уверены в том, что они действительно доносят до детей те смыслы и ценности, которые донести абсолютно необходимо 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410969",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410969",
-      "published_at": "2026-12-15T11:26:58+00:00",
-      "text": "📹 Российская делегация во главе с Яной Лантратовой прибыла в Гомель для проведения обмена пленными с Украиной, сообщает БелТА. Видео: Официальный Telegram-канал \"БЕЛТА\" ✔️ Подпишись на ТАСС в \"Максе\"",
+      "id": "DDGeopolitics/201908",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201908",
+      "published_at": "2026-12-15T12:49:06+00:00",
+      "text": "🇬🇧 UK Bill Could See Parents and Siblings Face Up to Five Years in Prison for Preventing Children from Changing Gender Attempts to prevent children from changing their gender could lead to prison sentences of up to five years, including for parents, brothers and sisters. The bill was drafted by the Labour Party and has not yet been passed, according to The Telegraph . Under the proposed legislation, criminal proceedings could be initiated if resistance from relatives is deemed to constitute “cruel treatment”. Criminal liability would apply from the age of 10. Mary-Ann Stephenson, head of the Equality and Human Rights Commission, said the proposed ban must be formulated “very carefully” to avoid criminalising ordinary parental behaviour. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410968",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410968",
-      "published_at": "2026-12-15T11:26:01+00:00",
-      "text": "\"Вы сегодня действительно на кого-то набросились, не так ли?\" Трамп обратился к Мерцу после прозвучавшей от него критики в адрес Путина на саммите G20 в Майами. Хозяин Белого дома намекнул на резкие замечания канцлера ФРГ, пишет The New York Times. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118461",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118461",
-      "published_at": "2026-12-15T11:25:20+00:00",
-      "text": "В ДНР без отопления остаются 283 многоквартирных дома, 8 лечебных учреждений, 15 учебных заведений и 16 предприятий соцсферы , – сообщили в Ситуационном штабе региона. В шести городах республики приостановлена работа 26 котельных. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351655",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351655",
-      "published_at": "2026-12-15T11:22:24+00:00",
-      "text": "На месте трагедии в Таганроге после атаки ВСУ найдены еще двое погибших, сообщил Слюсарь. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "DDGeopolitics/201907",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201907",
+      "published_at": "2026-12-15T12:46:31+00:00",
+      "text": "🔴 🟢 🇲🇩 Maia Sandu Strips 41 Transnistrian Residents of Moldovan Citizenship Moldovan President Maia Sandu has revoked the Moldovan citizenship of 41 residents of Transnistria. Those affected reportedly previously served in Transnistria’s security and military structures. Earlier, Sandu stated that many Moldovans deserved to lose their citizenship because of their alleged “disrespect” towards the country and actions considered harmful to the state. In December 2025, legislation came into force granting the Moldovan president authority to make decisions on the revocation of citizenship. According to the report, Sandu has repeatedly used these powers against individuals who criticise the current government, work in Transnistrian state institutions, or provide assistance to the armed forces of Russia 🇷🇺 , the Donetsk People’s Republic (DPR) or the Lugansk People’s Republic (LPR). 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "donetsk"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237030",
+      "id": "tass_agency/410979",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410979",
+      "published_at": "2026-12-15T12:45:34+00:00",
+      "text": "Российскую вакцину от ВПЧ со следующего года добавят в национальный календарь профилактических прививок, сообщил Мурашко. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201906",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201906",
+      "published_at": "2026-12-15T12:42:43+00:00",
+      "text": "🇷🇺 🇧🇾 🇺🇦 Yana Lantratova Meets Ukrainian Ombudsman Ahead of Major POW Exchange. Russian State Duma deputy and Russian human rights ombudswoman Yana Lantratova met with Ukrainian Parliamentary Commissioner for Human Rights Dmytro Lubinets in Gomel, Belarus, ahead of the start of a large-scale prisoner-of-war exchange between Russia and Ukraine. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237035",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237030",
-      "published_at": "2026-12-15T11:21:01+00:00",
-      "text": "Комар . Противник продолжает попытки атаковать по открытке малыми группами в направлении нп. Отрадное , наши воины все группы минусуют, потери у врага тут большие. Ситуация остаётся тяжёлой. Данные: @zovpobedy",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410967",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410967",
-      "published_at": "2026-12-15T11:20:37+00:00",
-      "text": "Региональный режим ЧС ввели в Таганроге Ростовской области после атаки ВСУ 9 декабря, говорится в распоряжении губернатора Слюсаря.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78889",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78889",
-      "published_at": "2026-12-15T11:17:14+00:00",
-      "text": "В ВПК отчитались о поставках в войска боевой машины пехоты БМП-1М. Написали, что её глубоко модернизировали. Это подразумевает постановку на БМП модуля «Берег-1», который повышает огневые возможности и позволяет поражать цели на большей дальности. Кстати, модуль этот с модернизированной системой управления огнем и управляемым вооружением «Корнет», как и модуль «Бережок» на БМП-2, и правда, не плох. Не случайно, его заприметили китайцы и стали ставить на свою броню. Наши коробки китайцам не нужны и задаром, а вот модули сгодятся. А теперь о неприятном, ведь кто-то должен говорить правду. Несмотря на «глубокую», «масштабную», «тотальную» (можно подсказать варианты) модернизацию, БМП-1, которую разрабатывать начали ещё при Сталине, а выпускать стали в 1966 г., является глубоко и безнадежно устаревшей машиной войны прошлого века. По факту, да простят меня за сугубо личную оценку, это гроб на гусеницах. По ТТХ и наставлениям, в десантном отделении должно размещаться полноценное мотострелковое отделение с командиром во главе. А по факту там уже пятерым, которые даже без брони и не в полной снаряге, тесно. Вести хоть какой-то прицельный огонь (а не имитировать его) из бойниц — нереально. Броня пробивается крупнокалиберным пулеметом. Верхние люки максимально неудобны для эвакуации, как и кормовые. К тому же в люках на корме расположены баки для топлива, которые при попадании туда кумулятивного заряда, закупоривают выход десанта. И тогда десантное отделение превращается в братскую могилу. Не случайно во вражеских боевых наставлениях еще прошлого века указывалось бить и по корме советских БМП тоже, чтобы сжечь личный состав. Но это, как говорится, лирика. Проблема в том, что БМП-1 не используется и не может быть использована в СВО по прямому предназначению в виду непригодности. Выдвигаться на ней на рубеж развертывания смерти подобно в прямом смысле. Но по странному стечению обстоятельство после почти пяти лет кровопролитной войны у нас продолжают клепать и поставлять эти артефакты прошлого в войска и подают это как достижение ВПК. По мне, так позор. Предлагаю уважаемому главному инженеру Курганмашзавода, который делает БМП-1, отобрать десять сотрудников из конструкторов, инженеров, экипироваться, вооружиться, и попробовать провести время в десантном отделении БМП-1М на ходу. Как вариант, провести загрузку и высадку отделения по нормативам, отработать ведение огня в ходе движения и т.д. Об испытаниях в зоне СВО даже не заикаюсь, понимая, что людей надо беречь. Ну хотя бы на полигоне попробовать. Ещё раз — почему устаревшие БМП продолжают поступать в войска, вызывая головную боль у командиров тактического уровня? Ведь трофеи в виде «Бреди» и М-113 им притащили на тралах для изучения и оперативных решений. Но почему никто ничего не желает менять? Говорят: критикуя — предлагай. У нас есть проблема и с БТР, которые практически не используются в Спецоперации по той же причине — уязвимость (слабая броня и незащищенность), слабое вооружение, неудобство в размещении личного состава и т.д. Однако ещё на форуме «Армия-2023» (этот формат так нравился предыдущему руководству МО) был представлен новый образец четырехосного БТР, разработанный специалистами в Нижнем Новгороде. У машины (на фото) усилены протитвоминная защита, броня впереди, на бортах и в задней части. Двигатель перемещен в переднюю часть, а десантное отделение получило люки в корме, позволяющие мотострелкам удобно грузиться и покидать БТР. Да, до откидывающейся аппарели руки не дошли, но изменения налицо. Прошло 3 года, но БТР так и не поступил в войска. К чему была демонстрация выставочных образцов? Чтоб радовать глаз потенциальным покупателям из Азии и Африки, которых на нашу броню всё меньше и меньше? Вопросы, а в ответ бронетанковое молчание гигантов ВПК с отчетами о массовых поставках в войска… Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201897",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201897",
-      "published_at": "2026-12-15T11:16:59+00:00",
-      "text": "⚠️ ON TODAY'S SHOW! G20 in Miami: Does It Still Matter? Live with Einar Tangen Einar Tangen, Senior Fellow at the Europe Asia Center and Chairman of Asia Narratives, joins us on DD Geopolitics on the last day of the G20 in Miami. We discuss his speech From Resistance to Creation: A Global South Agenda for a New Architecture, and what it means for US-China relations, Europe and Russia. 🔸 Does the G20 still matter, and what would a Trump-Xi G2 mean for Europe? 🔸 From Resistance to Creation, Einar's Global South agenda for a new architecture 🔸 China's four global initiatives and the rights to development, security and health 🔸 Commodity bourses and patient capital for Africa and Latin America 🔸 Washington's security approach to US-China engagement, from Nvidia chips to the Connected Vehicle Security Act 🔸 Europe between Washington and Beijing, from ASML to battery passport rules 🔸 The Russia-China economic relationship and the commodity sovereignty problem 🔸 What building a new architecture could look like in five years ➡️ 3PM CET / 5PM MSK / 9AM ET / 6AM PT ➡️ Watch LIVE on: YouTube - Rumble - X - Twitch - Kick 📢 Like, subscribe, and hit the bell 🔔 . If you want to support independent coverage, ko-fi.com/ddgeo or become a Member here on YouTube. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201896",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201896",
-      "published_at": "2026-12-15T11:16:44+00:00",
-      "text": "🇺🇸 🇺🇦 USAID assisted in the development and adoption of the Ukrainian media law in 2022, TASS was told by the International Fact-Checking Association. Within the framework of the USAID-promoted Media Program in Ukraine, the development of the media sector was directly linked to “countering Russian influence and supporting European integration.” 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410966",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410966",
-      "published_at": "2026-12-15T11:12:01+00:00",
-      "text": "USAID содействовало разработке и принятию украинского закона о медиа в 2022 году, сообщили ТАСС в Международной ассоциации по фактчекингу. В рамках продвигаемой USAID Media Program in Ukraine развитие медиасектора напрямую связывалось с \"противодействием российскому влиянию и поддержкой европейской интеграции\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31122",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31122",
-      "published_at": "2026-12-15T11:10:41+00:00",
-      "text": "Sever Group's units leaves enemy no chance 💥 Strike drone teams of the Sever Group of Forces destroyed enemy UAV control posts and manpower in Sumy region. Switch to français ➡️",
+      "url": "https://t.me/boris_rozhin/237035",
+      "published_at": "2026-12-15T12:41:01+00:00",
+      "text": "Хуситы вчера сбили тяжелый турецкий разведывательно-ударный дрон \"Байрактар Акинчи\", некоторое количество который \"друг Реджеп\" поставил бин Салману. В плане уничтожения тяжелых дронов у хуситов все давно отработана, поэтому туркам сразу показывают, что их дроны в Йемене будут сбивать также, как и все остальные. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -383,64 +258,141 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351654",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351654",
-      "published_at": "2026-12-15T11:10:15+00:00",
-      "text": "Оттепель, которая придет в Москву в пятницу, продлится больше недели, прогнозируют синоптики. На выходных температура приблизится к рекорду для этих дат – воздух, вероятно, прогреется до +4. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201895",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201895",
-      "published_at": "2026-12-15T11:08:48+00:00",
-      "text": "🇬🇧 Britain has drawn up two plans for a potential military conflict with Russia for the first time since the Cold War, The Guardian reports. They were presented by the Chief of the Defence Staff, Richard Knighton. The first plan, Arculus, concerns the defence of the United Kingdom itself. The second, Brasspipe, outlines Britain’s contribution to NATO’s deterrence and defence over the next several years. Earlier, Knighton predicted that Britain’s military strength would fall to its lowest level in 2027. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410965",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410965",
-      "published_at": "2026-12-15T11:06:15+00:00",
-      "text": "🚨 Число пострадавших после взрыва газа в доме в Верхней Салде выросло до 9, сообщили ГУ МЧС.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118457",
+      "id": "donbassr/118465",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118457",
-      "published_at": "2026-12-15T11:05:26+00:00",
-      "text": "📸 Старый фотоальбом. Донецк в эпоху развитого социализма. Столица Донбасса в 1970-х годах стала одним из самых \"зеленых\" промышленных городов СССР. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118465",
+      "published_at": "2026-12-15T12:40:33+00:00",
+      "text": "«Елка» получила автоматическое наведение? Такой вывод можно сделать из фотографии новых зенитных контейнеров FPV-дронов \"Ёлка\" Как видно, в дежурном режиме они помещены в пусковые контейнеры с интегрированной системой наблюдения и целеуказания. ✔️ Вероятно, такая конструкция может работать как автоматическая наблюдательная и ударная позиция для уничтожения небольших БПЛА. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "donetsk"
+        "drone",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/39057",
+      "id": "DDGeopolitics/201905",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201905",
+      "published_at": "2026-12-15T12:40:14+00:00",
+      "text": "🇷🇺 Russian Radio-Technical Troops Maintain 24-Hour Surveillance of Airspace Russian military personnel serving in the Radio-Technical Troops of the Aerospace Forces provide continuous monitoring of the country’s airspace, detecting UAVs and missiles at considerable distances and passing information to air defence units. On 15 December, Russia’s Day of the Radio-Technical Troops, military personnel spoke to Izvestia about their duties and the training of future specialists. One of Russia’s most powerful radar systems, the Nebo-UM , is reportedly capable of detecting targets at distances of up to 400 kilometres. According to Izvestia correspondent Alexander Safiulin, it is currently being used primarily to detect ballistic missiles and large enemy UAVs. Such systems are deployed in the Kursk, Bryansk and Belgorod regions. The unified radar network allows personnel to monitor the air situation around the clock. Particular importance is placed on detecting smaller targets, including cruise missiles and quadcopter-type drones. Since the beginning of the special military operation, the working methods of radio-technical units have been repeatedly revised, with changes also introduced to military training. At the Yaroslavl Higher Military Air Defence School, future specialists train on simulators designed to reproduce the conditions of operating at a combat duty station. Cadet Matvey Kuzmin explained how aircraft are identified on the radar display, with hostile aircraft marked in blue and assigned an identification number. Their information includes azimuth, distance, altitude and speed. According to the report, Russian radio-technical personnel process more than 10,000 radar observations every day , identifying potentially dangerous aerial objects among the incoming data. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kursk",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410978",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410978",
+      "published_at": "2026-12-15T12:39:18+00:00",
+      "text": "Глава фирмы Pop Mart, выпускающей Лабубу, потерял $16 млрд из-за падения интереса к ней, сообщает журнал Forbes. В последние месяцы продажи резко упали, что привело к снижению стоимости акций компании. По данным журнала, Ван Нин, владеющий долей примерно в 46% в компании (что оценивается в $11,1 млрд), в 2025 году располагал $27 млрд. В тот период его состояние на какое-то время превысило состояние основателя Alibaba Джека Ма. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54056",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54056",
+      "published_at": "2026-12-15T12:37:17+00:00",
+      "text": "❗️ The seating arrangement of leaders in the group photo at the G20 revealed Trump's attitude towards them. According to Bloomberg, Xi Jinping and Erdogan were in the front row, while Andy Burnham was in the background, \"who came to Miami with the intention of criticizing Russia.\" Ursula von der Leyen and Sanae Takaiti were standing next to him. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351658",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351658",
+      "published_at": "2026-12-15T12:28:03+00:00",
+      "text": "Вакцинацию против ВПЧ включили в национальный календарь прививок - закон приняла Госдума. Это позволит россиянам сделать прививку бесплатно. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201904",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201904",
+      "published_at": "2026-12-15T12:27:50+00:00",
+      "text": "🇹🇭 Thailand to Introduce 450-Baht Tourist Entry Fee Thailand has approved a new tourist entry fee of 450 baht per person (approximately 1,100 Russian rubles). The fee will be valid for 30 days from the date of a tourist’s first entry into the country. According to Thai media outlet Thai PBS, the new rules will come into effect 180 days after publication in the Royal Gazette, with implementation expected around mid-2027. The measure has not yet come into force 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39058",
       "channel": "WarGonzo",
       "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39057",
-      "published_at": "2026-12-15T11:03:01+00:00",
-      "text": "Взрывы в Сербии усугубили дефицит взрывчатки в Европе: под угрозой производство боеприпасов для Украины Серия мощных взрывов на оборонном предприятии Prva Iskra в сербском городе Барич привела к гибели 14 человек и ранениям более 1,7 тысячи. Взрывы произошли 12 декабря, практически полностью разрушив производственный комплекс и повредив жилые дома. 14 декабря правительство Сербии объявило технологическую катастрофу на территориях муниципалитетов Обреновац и Чукарица, а также запросило международную помощь. 15 декабря Евросоюз активировал механизм гражданской защиты для направления специалистов и мобильных лабораторий. Последствия катастрофы выходят за пределы Сербии: Prva Iskra выпускала тротил, гексоген и другие взрывчатые вещества, необходимые для производства боеприпасов. По данным Reuters, после остановки сербского предприятия среди основных оставшихся европейских производителей тротила – польская Nitro-Chem и турецкая MKE. При этом потребности Европы оцениваются примерно в 30 тысяч тонн в год, тогда как собственные поставки могут обеспечить лишь около 20 тысяч тонн. Таким образом, разрушение завода способно дополнительно осложнить и без того напряжённую ситуацию с обеспечением европейской оборонной промышленности взрывчатыми веществами. Для Украины это создаёт дополнительные сложности с поставками артиллерийских боеприпасов, в том числе калибра 155 мм, производство которых зависит от доступности взрывчатки. Причины взрывов пока не установлены: прокуратура продолжает расследование, однако сербская военная разведка заявила об отсутствии доказательств диверсии. Версию преднамеренного вмешательства власти не исключают, но говорить о подтверждённой атаке на европейскую оборонную промышленность не спешат. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "url": "https://t.me/wargonzo/39058",
+      "published_at": "2026-12-15T12:27:21+00:00",
+      "text": "Россия и Украина проводят крупнейший обмен пленными с начала СВО 15-16 декабря в Республике Беларусь состоится крупнейший с начала СВО обмен военнопленными между Россией и Украиной. По данным СМИ, каждая страна вернет домой по 1702 человека. Российская делегация, возглавляемая уполномоченным по правам человека Яной Лантратовой, уже прибыла в Минск. Инициатива провести обмен до Рождества была выдвинута президентом России Владимиром Путиным во время телефонного разговора с президентом США Дональдом Трампом. На территории республики также находится украинский омбудсмен Дмитрий Лубинец. «За этим обменом — большая совместная работа. Благодарю Президента России, Министерство обороны России, все профильные службы, Республику Беларусь и президента страны Александра Лукашенко за содействие нашей гуманитарной миссии», – сообщила Лантратова. Белорусская сторона полностью взяла на себя организацию этого гуманитарного процесса. Была выстроена вся необходимая логистическая цепочка: от приема самолетов в аэропорту Гомеля до сопровождения колонн автобусов к пункту пропуска «Новая Гута». @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201903",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201903",
+      "published_at": "2026-12-15T12:26:14+00:00",
+      "text": "🇷🇺 🇺🇦 The Highway to Hell in Odessa 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410977",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410977",
+      "published_at": "2026-12-15T12:26:05+00:00",
+      "text": "Расположение лидеров на общем фото G20 показало отношение к ним Трампа. Как пишет Bloomberg, в первом ряду оказались Си Цзиньпин и Эрдоган, а на заднем плане стоял Энди Бернэм, \"который приехал в Майами с намерением раскритиковать Россию\". С ним рядом были Урсула фон дер Ляйен и Санаэ Такаити.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237034",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237034",
+      "published_at": "2026-12-15T12:21:01+00:00",
+      "text": "Корпус стражей исламской революции Ирана заявил, что минувшей ночью два нефтяных танкера взорвались и загорелись после того, как наткнулись на морские мины в водах к северу от порта Хасаб и к востоку от пролива Ормуз. В заявлении говорилось, что суда нарушили установленные ограничения, и что эти инциденты подчеркивают риски, связанные с прохождением по несанкционированным маршрутам в проливе Ормуз. В заявлении также содержалась критика заявлений командиров Центрального командования США относительно этого водного пути. @genshtab24",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118464",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118464",
+      "published_at": "2026-12-15T12:20:27+00:00",
+      "text": "❗️ Число жертв террористической атаки ВСУ на Таганрог 9 декабря возросло до 17 человек, сообщил губернатор Ростовской области Юрий Слюсарь. Один из пострадавших при атаке мужчин скончался в московской больнице, рассказал он, Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -449,26 +401,181 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237029",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237029",
-      "published_at": "2026-12-15T11:01:26+00:00",
-      "text": "А это уже работа вышеупомянутого \"Байрактар Акинчи\", только уже не в Йемене, а в Судане. Помимо бин Салмана, \"друг Реджеп\" поставил некоторое количество этих же дронов суданским военным, которые используют их в гражданской войне против Сил Быстрого Реагирования, которыми командует Дагло (его спонсируют эмиратчики). В данном случае в условиях отсутствия серьезного противодействия ПВО СБР, турецкий дрон поражает построение солдат СБР (несколько десятков убитых и раненых). Как и многие турецкие дроны линейки \"Байрактаров\", они себя хорошо чувствуют на ТВД с слабым или отсутствующим ПВО. Там, где они встречают серьезную ПВО (как на Украине или в Йемене), им многое не светит. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "id": "tass_agency/410976",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410976",
+      "published_at": "2026-12-15T12:18:05+00:00",
+      "text": "📹 Минимум два человека, в том числе ребенок, погибли при взрыве у полицейского участка в Пакистане, сообщает Dawn со ссылкой на власти региона. Взрывное устройство было заложено в моторикшу, припаркованную у здания участка. Ранены восемь человек. Видео: Pakistan Defence/X ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201901",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201901",
+      "published_at": "2026-12-15T12:14:58+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Ukrainian sources claim a new Geran-5 variant, the \"K5\", has a heavier warhead and a longer wingspan, and say it's reportedly been named \"Pelargonia\". The video shows a new angle of the damage these strikes did to the road overpass at the Dneproges hydroelectric dam in Zaporozhye. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "strike",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201894",
+      "id": "DDGeopolitics/201900",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201894",
-      "published_at": "2026-12-15T11:00:17+00:00",
-      "text": "🇬🇧 ‘Scared schoolboy’ - British TV channel Channel 5 mocks Bernham’s speech at the G20. ‘I don’t think he actually spoke out against Putin in the end. And honestly, I feel a bit sorry for him. He found himself in a very awkward position. He is a newcomer to this political stage. He looked a bit like a scared schoolboy. He kept glancing at Trump, who, as you know, currently holds a very influential position.’ 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201900",
+      "published_at": "2026-12-15T12:12:19+00:00",
+      "text": "DD Geopolitics pinned a photo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410975",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410975",
+      "published_at": "2026-12-15T12:11:22+00:00",
+      "text": "▶️ Кадры встречи Лантратовой с украинским омбудсменом Лубинцом в Белоруссии. Видео: Алексей Жуков/Галина Евдокимова/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410974",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410974",
+      "published_at": "2026-12-15T12:07:01+00:00",
+      "text": "Кабмин Таиланда одобрил проект постановления о введении туристического сбора в размере $13 для иностранцев. Об этом сообщил телеканал Thai PBS. Оплаченный сбор будет действовать в течение 30 дней с момента первого въезда, позволяя иностранцам многократно пересекать границу Таиланда без повторной оплаты. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36436",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36436",
+      "published_at": "2026-12-15T12:07:00+00:00",
+      "text": "• Fwd from @ 📝 Shipbuilding has a future 📝 How New Delhi wants to compete with China India has decided to take up its own shipbuilding, and this is far from just an economic matter. Amid US-China rivalry, the country wants to stop depending on foreign shipyards and strengthen its navy. To this end, the country has already approved an industry support program worth $7.35 billion and actively invites giants from South Korea and Japan . Although the task remains massive. China remains the world's largest ship supplier, with local shipyards relying on a gigantic domestic ecosystem. India will not be able to replicate such scale in the coming years, so the goal is more modest: to occupy key niches and establish its own production. South Korean companies with the necessary technologies have become New Delhi's main partners. The most ambitious project is building a shipyard from scratch in Tamil Nadu together with HD KSOE . In parallel, Samsung Heavy Industries is negotiating the production of tankers and gas carriers based on Indian Swan Defence . 📌 Japan could also play a role. Tokyo leads in ship engines and energy-saving systems, and is already discussing joint military shipbuilding with India. However, Japanese business is extremely demanding on quality and timelines, so Indian shipyards still need to prove their reliability. 🖍 But such plans face serious problems. India still lacks its own production of ship steel, engines, electronics and navigation systems. Therefore, the fastest commercial success may come not from building ships, but from ship repair right along the busy routes of the Indian Ocean. ❗️ The global market is unlikely to split into Chinese and Indian-Korean-Japanese camps. This is about cautious diversification within old ties. But if India manages to build a network of reliable suppliers and proves commercial viability, the country will be able to turn its advantageous position into real leverage over the region. High-resolution infographic English version #India #China #SouthKorea #Japan 🏮 @rybar_pacific — your ticket to Pacific chaos 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237033",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237033",
+      "published_at": "2026-12-15T12:02:57+00:00",
+      "text": "Colonelcassad pinned a video",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237032",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237032",
+      "published_at": "2026-12-15T12:02:52+00:00",
+      "text": "Сбор на автоколонну 7 Первая есть, купили сегодня. По заявкам подразделений необходима техника повышенной проходимости под МОГи. Желательно пикапы , на них же и будем устанавливать турели. Автоколонна 6 состоялась, машины розданы в войска. Сбер: 2202206862634560 Валентина К СБП: +79185778057 Валентина К (сбер/альфа/втб) Канал в ТГ https://t.me/katya_valya_dnr Канал в МАХ https://max.ru/katya_valya_dnr",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103456",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103456",
+      "published_at": "2026-12-15T12:02:02+00:00",
+      "text": "В сети появились кадры работы бойцов « БАРС-Брянск » по отражению очередной атаки вражеских БПЛА, снятые местными жителями. На этот раз хотелось бы обратить внимание не на саму работу бойцов, а на поведение очевидцев происходящего. Уважаемые читатели, если над вашей головой работают пулемёты или беспилотники-перехватчики, стоять на улице и снимать происходящее на телефон далеко не лучшая затея. Стоит понимать, что уничтоженный в воздухе беспилотник никуда не исчезает, а его обломки падают на землю. Сколько уже было случаев, когда в результате этого страдали мирные жители. ✨ При отражении воздушной атаки необходимо укрыться в помещении, держаться подальше от окон и дождаться отбоя тревоги. Рисковать собственным здоровьем и жизнью ради интересного видео точно не стоит. Берегите себя и своих близких. Два майора ✨ Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20164",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20164",
+      "published_at": "2026-12-15T12:01:40+00:00",
+      "text": "JUST IN: 🇷🇺 🇺🇸 Russia's Foreign Minister Lavrov seen chatting with Elon Musk, Marco Rubio and Steve Witkoff at Mar-a-Lago during G20 summit. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351657",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351657",
+      "published_at": "2026-12-15T12:01:28+00:00",
+      "text": "Власти Таиланда одобрили туристический сбор – уплатить надо будет по 13 долларов с человека. Для тех, кто прилетает в страну на самолете, стоимость автоматически включат в авиабилет. Точную дату, с которой мера начнет действовать, пока не определили. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201899",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201899",
+      "published_at": "2026-12-15T12:01:15+00:00",
+      "text": "🇵🇱 Sikorski says war in Ukraine could last ten years Polish Foreign Minister Radosław Applebaum Sikorski told Chatham House that the war in Ukraine could go on for a decade. \"I've said from the very start that colonial wars like this usually last around ten years. Look at France in Algeria or Indochina, or the British in North America,\" Sikorski said. He argued that the imperial power has to accept, psychologically, that its former colony wants independence and is ready to die for it, and that this takes about ten years. Sikorski didn't say when he starts counting. Crimea rejoined Russia 12 years ago, and ten years from the start of the SMO would take the war to 2032, six more years from now. 🐻 Calling it a colonial war is delusional, as usual for Sikorski. France and Britain sent settlers and armies across oceans to rule peoples with nothing in common with them. Russia is fighting for Russian-speaking regions that were part of the same state for centuries and voted to rejoin it. If he wants to talk about colonial wars, he could start with the countries that hosted him in London. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118463",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118463",
+      "published_at": "2026-12-15T12:00:47+00:00",
+      "text": "21 мирный житель ранен, пять – погибли в ДНР за неделю в результате атак ВСУ , – сообщили в аппарате уполномоченного по правам человека в регионе. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "sap_gov_ua/4655",
+      "channel": "sap_gov_ua",
+      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "url": "https://t.me/sap_gov_ua/4655",
+      "published_at": "2026-12-15T12:00:06+00:00",
+      "text": "​​ Цивільна конфіскація: САП домоглася реального стягнення з колишнього Міністра понад 4 млн грн Колишній Міністр аграрної політики та продовольства України В. Коваль добровільно виконав рішення суду після постанови Апеляційної палати ВАКС та сплатив до державного бюджету 4 353 176 грн. Це стало можливим завдяки злагодженій роботі прокурора САП, детективів НАБУ та фахівців НАЗК, а також журналістському розслідуванню «Слідство.Інфо». Під час моніторингу способу життя урядовця та аналізу майнового стану його родини було встановлено, що у 2021 році його родичка набула у власність квартиру площею понад 170 кв. м. в одному з елітних житлових комплексів у місті Києві загальною вартістю 8,1 млн грн. Цією нерухомістю фактично користувалася сім’я посадовця. Водночас ані родина посадовця, ані їхня родичка не мали можливості в повному обсязі набути цей об’єкт нерухомості за рахунок законних доходів. У вересні 2026 року Вищий антикорупційний суд задовольнив позов прокурора САП, визнав необґрунтованою частину вартості активу – 53,15 % квартири та постановив стягнути в дохід держави її грошовий еквівалент – 4 353 176 грн. У грудні 2026 року Апеляційна палата ВАКС залишила це рішення без змін, після чого воно набрало законної сили. Реальне надходження коштів до бюджету підтверджує дієвість механізму цивільної конфіскації, який дозволяє стягувати на користь держави активи, законність походження яких не підтверджена, або їх вартість. Загалом САП подано 111 позовів про визнання активів необґрунтованими та їх стягнення в дохід держави на загальну суму близько 580 млн грн .",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
