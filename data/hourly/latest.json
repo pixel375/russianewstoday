@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-15T21",
-  "generated_at_utc": "2026-12-15T22:03:10.050202+00:00",
-  "window_start_utc": "2026-12-15T21:00:00+00:00",
-  "window_end_utc": "2026-12-15T22:00:00+00:00",
+  "hour_id": "2026-12-15T22",
+  "generated_at_utc": "2026-12-15T23:01:34.783804+00:00",
+  "window_start_utc": "2026-12-15T22:00:00+00:00",
+  "window_end_utc": "2026-12-15T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 13
+      "raw_count": 6
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 2
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -33,7 +33,7 @@
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 8
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,103 +105,72 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 31,
-    "relevant_posts": 18,
-    "editorial_pool_posts": 31,
-    "retained_without_keyword_match": 13,
+    "raw_posts": 20,
+    "relevant_posts": 12,
+    "editorial_pool_posts": 20,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 31,
-    "candidate_posts": 31
+    "deduplicated_posts": 19,
+    "candidate_posts": 19
   },
   "posts": [
     {
-      "id": "DDGeopolitics/201981",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201981",
-      "published_at": "2026-12-15T21:55:34+00:00",
-      "text": "🇮🇷 🇺🇸 The US drone Iran yoinked out of the Strait of Hormuz today. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201980",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201980",
-      "published_at": "2026-12-15T21:52:12+00:00",
-      "text": "🇷🇺 ✈️ 🇺🇦 Aircraft carrying Russian servicemen released from Ukrainian captivity have landed in the Moscow region. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201979",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201979",
-      "published_at": "2026-12-15T21:51:18+00:00",
-      "text": "🇺🇦 Footage has emerged showing today’s strikes in Zaporozhye. Various sources report that the strikes targeted the area around the Vantovy Bridge. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201978",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201978",
-      "published_at": "2026-12-15T21:51:14+00:00",
-      "text": "🇮🇷 Mohsen Rezaei, Secretary of Iran's Supreme National Security Council: \"Alongside measures to neutralize the blockade, steps to BREAK it are already underway. The armed forces have received their orders, and the next steps will be carried out according to a predetermined timeline.\" 🔴 @DDGeopolitics",
+      "id": "tass_agency/411075",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411075",
+      "published_at": "2026-12-15T22:53:01+00:00",
+      "text": "❗️ Зеленский потерял четверть территории Украины, при нем погибли, возможно, около миллиона ее граждан, заявил Трамп. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99857",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99857",
-      "published_at": "2026-12-15T21:49:20+00:00",
-      "text": "🇷🇺 ⚡ The Group of 20 (G20) has outlived its usefulness, Russian Security Council Deputy Chairman Dmitry Medvedev said. “The G20 has exhausted itself in its current form. Further meetings of the group would require different principles and new participants,” he wrote on the Max social media platform. Medvedev believes that the Shanghai Cooperation Organization (SCO) and BRICS are better suited for discussing economic issues, while Russia, China and the United States could address security matters in a trilateral format. @IntelSlava",
+      "id": "DDGeopolitics/201989",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201989",
+      "published_at": "2026-12-15T22:52:16+00:00",
+      "text": "🇺🇸 Trump responds to Zelensky saying he's ready to step down: \"Well, then he should do it.\" Trump says the US held elections through numerous wars without delaying them, and that if you didn't, \"you'd just start a war and you could be president or whatever it is forever.\" He says Zelensky started with a whole country and now has 25% less of it. Probably over a million people have been killed, maimed or badly wounded, and many others have fled. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201977",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201977",
-      "published_at": "2026-12-15T21:48:49+00:00",
-      "text": "🇺🇦 The Powder Puff Führer on US air defense deliveries: \"The problem isn't only that we haven't received any anti-ballistic missiles from the Americans since September. Zero.\" 🔴 @DDGeopolitics",
+      "id": "tass_agency/411074",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411074",
+      "published_at": "2026-12-15T22:48:01+00:00",
+      "text": "❗️ Зеленскому следует провести выборы, если он действительно серьезно к этому готов, а не просто декларировать готовность, заявил Трамп.",
       "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
+      "related_urls": [
+        "https://t.me/tass_agency/411073"
       ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201976",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201976",
-      "published_at": "2026-12-15T21:46:43+00:00",
-      "text": "🇺🇦 The drug addict on Trump's call for him to go to Moscow: \"It's like telling him to come to Kiev. He will never come to Kiev, and I will never go to Moscow, because it's not serious.\" 🔴 @DDGeopolitics",
+      "id": "tass_agency/411072",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411072",
+      "published_at": "2026-12-15T22:43:01+00:00",
+      "text": "❗️ Вариант вступления Украины в НАТО давно является для России неприемлемым, это не какое-то новое требование, заявил Трамп. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411071",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411071",
+      "published_at": "2026-12-15T22:40:01+00:00",
+      "text": "Трамп заявил, что стремится к сделке по Украине, а не к тому, чтобы критиковать Москву или Киев.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -211,340 +180,182 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201975",
+      "id": "DDGeopolitics/201988",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201975",
-      "published_at": "2026-12-15T21:45:46+00:00",
-      "text": "🇺🇦 The Narcoführer on Trump's \"it takes two to tango\" remark: \"Let's be honest. If you want peace, you don't start a war. If you start a war, it's not about peace. We are ready for this tango, as President Trump put it. I don't really want to dance. I'm not in the mood for it, sorry. But by the way, I think I used to be a very good dancer.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99856",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99856",
-      "published_at": "2026-12-15T21:45:43+00:00",
-      "text": "⚡ 🇳🇱 🇪🇺 🇺🇦 Special forces personnel from a number of European countries are operating on the territory of Ukraine, Dutch newspaper de Volkskrant reported based on its own investigation. The article says that forces from belonging to European intelligence network Legoland, established to coordinate anti-Russian cyber sabotage, are present on the territory of Ukraine. Specific tasks and the extent to which their activities are linked to the network’s operations, remain unknown, the newspaper wrote. The Defense Ministry of the Netherlands refrained from commenting on the specifics.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201974",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201974",
-      "published_at": "2026-12-15T21:44:16+00:00",
-      "text": "🇺🇦 The Narcoführer on Russia's demand for Donbass: \"Russia wants Donbass, publicly and privately. But in their talks with the United States, their formula, of course, is that if we leave Donbass, they will stop the war. Nobody on our side trusts them. It's a pity that our partners believe them when they say they'll stop the war once they occupy Donbass, or once we leave and they take it. We don't trust them. That's why we keep raising the question of who will give Ukraine security guarantees that they won't keep going. Otherwise, why did they come to our capital in 2022?\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201973",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201973",
-      "published_at": "2026-12-15T21:42:55+00:00",
-      "text": "🇷🇺 Russia’s Foreign Minister Lavrov: The British are renowned for their ability to interfere in everything and anything. This is, in any case, direct involvement in military hostilities. We have warned about this repeatedly, and our patience is not endless. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99855",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99855",
-      "published_at": "2026-12-15T21:38:07+00:00",
-      "text": "🇷🇺 ⚡ The Perm, the first submarine to carry Tsirkon hypersonic missiles as part of its standard armament, has arrived at a Northern Fleet base, the fleet’s press office reported. Its crew will soon conduct a series of training exercises, after which the submarine will join the fleet’s permanent readiness forces. @IntelSlava",
+      "url": "https://t.me/DDGeopolitics/201988",
+      "published_at": "2026-12-15T22:39:58+00:00",
+      "text": "🇺🇸 Trump: \"Look, Putin could knock out Kiev. He's got a lot of missiles. He could do things that would be really terrible. I'm not even going to mention what else he could do.\" Trump says it's a good thing Putin has someone neutral to talk to, and that the world might be in World War III if it weren't for him. He also says he has been tough on Putin, pointing to the Javelins he sent Kiev, and calls his relationships with Putin and Xi, who has \"500 brand-new nuclear warheads,\" a positive. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "kyiv",
         "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99854",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99854",
-      "published_at": "2026-12-15T21:37:07+00:00",
-      "text": "🇩🇪 🇺🇦 ⚡ Vladimir Zelensky demonstrates rage and despair in his statements because he was not invited to the G20 summit, said Reinhard Lauterbach, a columnist for the German newspaper Junge Welt. “Vladimir Zelensky is an experienced showman, so he has a sense of drama. But what he has recently presented demonstrates a kind of rage born of despair,” the story says. “He even dared to silence the current US Secretary of State, saying in that interview that ‘if Marco Rubio cannot give an answer that will satisfy Ukraine, he had better keep quiet. In parallel with these statements, Zelensky is doing everything possible to disrupt any potential peace negotiations even before they begin.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201972",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201972",
-      "published_at": "2026-12-15T21:36:18+00:00",
-      "text": "🇺🇦 Zelensky told Reuters he's ready to step down and not run in future elections if Russia agrees to end the war. \"If we end the war with the Russians, yes, I'm ready not to run, because elections are not my goal,\" he said. He also said Trump asked him last week to go to Moscow for talks with Putin. Zelensky refused and said he would only meet Putin in a neutral country. British tabloid Financial Times reported that during a tense 50-minute call on December 11, Trump raised his voice, told Zelensky to \"go to Moscow\" to negotiate directly with Putin, and signaled that Kiev would get no new Patriot missiles. Zelensky also brushed off the illegitimacy of his government, which Putin pointed out again at the G20 summit on Monday, and claimed Moscow is using it as an excuse to drag out the conflict. Zelensky's presidential term ran out in May 2024. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile",
-        "moscow",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/DDGeopolitics/201971"
-      ]
-    },
-    {
-      "id": "rian_ru/351696",
+      "id": "rian_ru/351698",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351696",
-      "published_at": "2026-12-15T21:32:59+00:00",
-      "text": "Киев долго и трудно согласовывал списки обмена пленными, рассказал Песков. Российские военные после обмена звонят домой - своим матерям, женам и детям. Некоторые не сдерживают слез, другие признаются, что не могут поверить в собственное возвращение и с нетерпением…",
+      "url": "https://t.me/rian_ru/351698",
+      "published_at": "2026-12-15T22:38:40+00:00",
+      "text": "Зеленскому следует провести выборы, заявил Трамп. Что еще президент США сказал по теме Украины: ▪️ Напомнил Украине, что в Соединенных Штатах выборы проводились в том числе во время военных конфликтов. ▪️ Путин стремится к урегулированию на Украине больше Зеленского. ▪️ Зеленский не хочет сделки по урегулированию из-за денег, поступающих от Европы. ▪️ Зеленский выступал с невыполнимыми требованиям по \"возвращению\" Крыма и вступлению Украины в НАТО. ▪️ При Зеленском погибло около миллиона украинцев, также он потерял 25% территории страны. ▪️ Дела у Зеленского идут плохо. ▪️ Все в НАТО знали, что Украине не быть в альянсе. ▪️ Вопрос о том, что Украина не станет членом НАТО, был решен давно. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "crimea"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411067",
+      "id": "tass_agency/411070",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411067",
-      "published_at": "2026-12-15T21:32:29+00:00",
-      "text": "▶️ Вернувшиеся из плена российские военнослужащие поблагодарили Минобороны РФ и всех, кто участвует в организации обменов. Видео: Минобороны России/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78917",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78917",
-      "published_at": "2026-12-15T21:32:07+00:00",
-      "text": "Гауляйтер Терехов заявил о ночном бомбовом ударе по Киевскому району Харькова. Последствия уточняются. Подпишись в MAX @voenkorKotenok",
+      "url": "https://t.me/tass_agency/411070",
+      "published_at": "2026-12-15T22:36:01+00:00",
+      "text": "❕ РФ готова к продолжению переговоров с США и Украиной, заявил Лавров.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv",
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99853",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99853",
-      "published_at": "2026-12-15T21:31:20+00:00",
-      "text": "🇱🇾 🇷🇺 🇺🇦 ⚡ Libyan House of Representatives Speaker Al-Salheen Abdelnabi stated that Vladimir Zelensky had declared war on his country without justification. “What fault do the Libyans bear in a war being waged far from their territory? The audacity of Zelensky, a puppet of the West, has reached the point where he has expanded the scope of the war, which has now reached our country,” he said during a meeting with Russian State Duma Speaker Vyacheslav Volodin in Moscow. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237082",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237082",
-      "published_at": "2026-12-15T21:31:01+00:00",
-      "text": "В Тульской области открыли секцию адаптивного бокса для участников спецоперации. Работает она на «Тула-Арене», запись идет через социального координатора в филиале фонда «Защитники Отечества». Тренировки по пятницам и воскресеньям, занятия бесплатные. Организаторы – фонд, центр поддержки «Герой 71» и Центр адаптивных видов спорта. Направление для региона новое. Развивать его начал Валерий Копичников, руководитель клуба «Легенда» и адаптивных единоборств в Тульском филиале РСБИ. Это важная деталь. Идея пришла не сверху, а от практика, который видит, чего людям не хватает. Такие проекты обычно и живут дольше всего. Почему именно бокс? По-моему, выбор очень точный. Для человека, вернувшегося с фронта, спорт – это не про нормативы и медали. Это способ вернуть контроль над телом, выстроить режим и найти место, где тебя понимают без лишних объяснений. Бокс дает все сразу: нагрузку, дисциплину, возможность выплеснуть напряжение. А адаптивный значит, что программу подбирают под конкретные травмы, а не заставляют подстраиваться под программу. Это хорошо видно по словам самих ветеранов. Павел Ломинцев рассказывает, что бокс помогает разрядиться и дает заряд бодрости на всю неделю, а упражнения и тренажеры подбирают с учетом ранений. Вадим Фомин 12 лет занимался борьбой и давно хотел подтянуть боксерские навыки, теперь такая возможность появилась. Второй пример мне нравится даже больше, т.к. человек просто занимается любимым делом. Губернатор Дмитрий Миляев в своем канале подчеркивает , что работа по привлечению ветеранов в спорт идет системно, а новые секции будут открываться и дальше. Для региона, где к поддержке участников СВО подходят не по остаточному принципу, это логичный шаг. Сначала помощь с документами и выплатами, потом возвращение к нормальной жизни, и спорт здесь работает как мостик между первым и вторым. Мы много говорим о выплатах и льготах, и это правильно. Но не менее важно, чтобы у ребят после возвращения был свой круг, своя площадка и свой ритм.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99852",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99852",
-      "published_at": "2026-12-15T21:30:44+00:00",
-      "text": "🇱🇻 ⚡ Gas reserves in the Baltic states’ only underground storage facility are at their lowest level in six years, Gazprom reported. Since early December, gas has been withdrawn from the Incukalns storage facility at a high pace. Its filling level is currently around 48%, according to data from Conexus Baltic Grid, the operator of Latvia’s gas transmission system and underground gas storage facility. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78916",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78916",
-      "published_at": "2026-12-15T21:27:02+00:00",
-      "text": "Зеленский феерит снова, заявив, что готов уйти в отставку и не баллотироваться на следующих выборах, если будет остановлена война. Ещё похвастал, что отказал Трампу в поездке в Москву, но готов встретиться с Президентом России на нейтральной территории. Гопак с галушками в лапсердаке. Сами придумали законы, запрещающие переговоры с Россией и сами их же отменят. Чтобы что? Что потом принять снова? Очень серьезная страна, состоявшееся государство с 200-тысячелетней историей. Политикум, экспертиза, видение будущего. Только с носа капает время от времени. Беда в том, эта клоунада убивает людей пачками. Украинцев там не жалко, а русских — тем паче… Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
         "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78914",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78914",
-      "published_at": "2026-12-15T21:20:44+00:00",
-      "text": "Вчера вечером в Киеве под \"дружественный\" огонь ПВО попали местные жители. Во время отражения ракетного удара по объекту энергетики одна из зенитных ракет ЗРК ПВО отклонилась от курса и поразила людное место у станции метро \"Почайна\". Сообщается о семи погибших. На фото — фрагмент зенитной ракеты AIM-7 \"Sparrow\", которые поступили на вооружение ВСУ от западных партнеров. Используется в ЗРК ПВО типа \"FrankenSAM\" и на воздушных носителях F-15 и F-16. В том числе на Украине зафиксированы случаи отклонения \"Sparrow\" от курса и поражения поверхности в хаотичном порядке. Подпишись в MAX @voenkorKotenok",
+      "id": "DDGeopolitics/201987",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201987",
+      "published_at": "2026-12-15T22:32:06+00:00",
+      "text": "🇺🇸 Trump on Crimea: \"Crimea is sort of like the Florida, because it's south, it fronts on four sides on the oceans, various oceans.\" Those various oceans are the Black Sea and the Sea of Azov. 🤷‍♂️ 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "kyiv",
-        "missile",
-        "strike"
+        "crimea"
       ],
-      "possible_duplicate_urls": [
-        "https://t.me/voenkorKotenok/78913"
-      ]
+      "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411066",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411066",
-      "published_at": "2026-12-15T21:18:01+00:00",
-      "text": "▶️ Лантратова рассчитывает на возвращение 1 000 российских военнослужащих за два дня масштабного обмена. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "id": "DDGeopolitics/201986",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201986",
+      "published_at": "2026-12-15T22:24:44+00:00",
+      "text": "🇺🇦 Zelensky told Reuters he's ready to step down and not run in future elections if Russia agrees to end the war. \"If we end the war with the Russians, yes, I'm ready not to run, because elections are not my goal,\" he said. He also said Trump asked him last…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78913",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78913",
-      "published_at": "2026-12-15T21:08:00+00:00",
-      "text": "Украинские спикеры объясняют фишку смены тактики ВС РФ при ударах по энергетике Украины. Человек по фамилии Попенко, представляющий ущемленных потребителей коммунальных услуг Украины, пояснил, что вместо выборочных ударов теперь предпринимаются попытки одновременно вывести из строя несколько подстанций, обеспечивающих передачу электроэнергии от АЭС до Киева. Почему-то складывается впечатление, что каждый из спикеров, беседуя, что-то держит за обеими щеками. Не разберешь, какие у них там при Зеленском нравы и каких сообществ обычаи. Подпишись в MAX @voenkorKotenok",
+      "id": "tass_agency/411069",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411069",
+      "published_at": "2026-12-15T22:24:01+00:00",
+      "text": "США на протяжении уже нескольких месяцев не поставляют Украине ракеты-перехватчики для систем ПВО, сообщил Зеленский в интервью Reuters.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "kyiv",
-        "strike"
+        "missile"
       ],
-      "possible_duplicate_urls": [
-        "https://t.me/voenkorKotenok/78914"
-      ]
+      "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201971",
+      "id": "bricsnews/20172",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20172",
+      "published_at": "2026-12-15T22:16:41+00:00",
+      "text": "JUST IN: 🇺🇸 🇬🇱 President Trump says \"Greenland is now ours.\" @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351697",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351697",
+      "published_at": "2026-12-15T22:14:42+00:00",
+      "text": "Трамп поблагодарил Россию и Украину за перемирие на католическое рождество. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201984",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201971",
-      "published_at": "2026-12-15T21:05:44+00:00",
-      "text": "🇺🇦 Confidence in negotiations is fading in Kiev as Trump takes steps perceived as favouring Russia. Ukrainian officials reportedly increasingly believe that Washington is placing Moscow’s interests ahead of Ukraine. According to the NYT, Zelensky’s perceived snub at the G20 summit and Trump’s announcement of a holiday ceasefire without Kiev’s participation were seen as signs of this shift. Kiev also believes Washington is pressuring Ukraine to end the conflict on terms favourable to Russia. Delays in Patriot missile deliveries and restrictions on the use of Starshield are cited as potential instruments of US leverage. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201984",
+      "published_at": "2026-12-15T22:13:57+00:00",
+      "text": "🇺🇦 Ukrainians are generally happy that Zelensky said he would resign. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile",
-        "moscow",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/DDGeopolitics/201972"
-      ]
+      "event_signals": [],
+      "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99850",
+      "id": "intelslava/99859",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99850",
-      "published_at": "2026-12-15T21:05:12+00:00",
-      "text": "🇷🇺 According to the enemy, the new \"Geran-5 K5\" (\"Герань-5 К5\") modification with a powerful warhead and a larger wingspan is reportedly called \"Pelargoniya\" (\"Пеларгония\"). The video shows a new angle on the aftermath of these missiles' hits on the road overpass of the Dnieper hydroelectric plant in Zaporozhye. #info #Geran #Cruise_Missile #architecture",
+      "url": "https://t.me/intelslava/99859",
+      "published_at": "2026-12-15T22:11:10+00:00",
+      "text": "🇺🇸 ⚡️ — The positioning of world leaders in the G20 “family photo” in Miami reflects their standing with US President Donald Trump , Bloomberg reported. Chinese President Xi Jinping stood to Trump’s right in the front row, while Turkish President Recep Tayyip Erdogan stood to his left. Meanwhile, UK Prime Minister Andy Burnham was relegated to the back row. He arrived in Miami determined to criticize Russia’s special military operation, the report said. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "missile",
-        "zaporizhzhia"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "MFARussia/34031",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34031",
-      "published_at": "2026-12-15T21:05:01+00:00",
-      "text": "🎙 Remarks by Russia's Foreign Minister Sergey Lavrov at the Second Plenary Session “Energy Abundance” on the margins of the G20 Summit (Miami, December 15, 2026) 💬 Sergey Lavrov: The global economy is entering an era of enormous energy consumption , in which conventional approaches to managing supply and demand no longer work. The development of advanced industries, high-speed transport and data centres requires power generation and grid infrastructure on an entirely different scale . The G20’s task today is not to divide limited resources into good and bad ones, but 👉 to pave the way towards genuine energy abundance through technology and common sense . We welcome the inclusion of this issue on the agenda of the Second Plenary Session. Moving to a qualitatively new level is impossible without respecting the sovereign right of states to determine their own energy mix . Each country has its own unique circumstances, economic considerations and development goals. <…> ☝️ Pipelines, like all other energy infrastructure, must be reliably protected against unlawful interference and artificial barriers , not to mention terrorist attacks and acts of sabotage – such as the one targeting the northern route of the Nord Stream gas pipeline in Germany’s territorial waters – as well as energy sanctions, which more often than not harm those who impose them. This was precisely the case with the EU’s policy. The EU has imposed a record number of sanctions on Russia and set itself the goal of completely phasing out Russian energy supplies, yet has failed to disclose how much this will cost European households . The Joint Declaration adopted by the Leaders of Russia, China and the US in Shenzhen on November 19 emphasises the need to expand energy production and ensure stable supplies in the interests of all countries . This approach differs significantly from that pursued by the EU. It is based on equitable access to energy resources, which should put an end to energy poverty . The future of the energy sector requires fair and rational rules. Energy policy decisions must be free from external control and pressure. Producing countries must not be relegated to the role of mere suppliers of raw materials . They must be involved in creating added value, which will only enhance the reliability and stability of supply chains. Data centres also require energy on an entirely different scale. The same applies to expertise and resources. 🇷🇺 Russia is a reliable energy supplier. Our country has considerable potential in this area. As President Vladimir Putin stated yesterday via videoconference, Russia has never breached a single contract or agreement. *** In conclusion, allow me to touch upon some of yesterday’s statements that had little to do with our agenda and reflected rather aggressive positions on the Ukrainian crisis . I will not respond to them. I am sure that anyone who has followed developments over the past 12 years has a clear understanding of what is happening. However, there is one remark by German Chancellor Friedrich Merz that I would like to address. He said that Nazism no longer existed in Ukraine, Germany or Europe. ❗️ I will make sure to send your office a collection of videos, photographs and other materials that will provide a detailed picture of what is actually happening in Ukraine and the true nature of Zelensky’s Nazi regime. Read in full",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "sanctions",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411065",
+      "id": "tass_agency/411068",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411065",
-      "published_at": "2026-12-15T21:05:01+00:00",
-      "text": "Реакции США на озвученное Дмитриевым предложение о совместном фонде для восстановления региона после украинского конфликта пока не было, заявил Песков.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201969",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201969",
-      "published_at": "2026-12-15T21:03:46+00:00",
-      "text": "🇺🇦 Russian Missile strikes in Dnepropetrovsk. 🔴 @DDGeopolitics",
+      "url": "https://t.me/tass_agency/411068",
+      "published_at": "2026-12-15T22:10:20+00:00",
+      "text": "▶️ Ракеты, которые Киев представляет как собственные разработки, на деле производятся в Великобритании. Об этом в интервью ТАСС заявил военный эксперт Ксавье Моро. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile",
-        "strike"
+        "kyiv",
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201968",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201968",
-      "published_at": "2026-12-15T21:02:36+00:00",
-      "text": "🇷🇺 Russian Foreign Minister Sergey Lavrov on British Prime Minister Andy Burnham's statement that the UK does not want a strategic defeat of Russia: \"The motives behind this statement, which is unusual for the British, stem from the leaked conversation between Burnham and Macron.\" 🔴 @DDGeopolitics",
+      "id": "intelslava/99858",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99858",
+      "published_at": "2026-12-15T22:06:21+00:00",
+      "text": "🇦🇹 ⚡️ — Austrian army armored vehicle storage base. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237081",
+      "id": "DDGeopolitics/201983",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201983",
+      "published_at": "2026-12-15T22:01:36+00:00",
+      "text": "🇷🇺 🇬🇧 🇺🇦 Sergey Lavrov, Russia’s Foreign Minister, has The Kyivvvvvv Independent’s stroller-in-chief Chris York on strings. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237083",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237081",
-      "published_at": "2026-12-15T21:01:01+00:00",
-      "text": "РАДИОПЕРЕХВАТ с Рубцовского направления: в 60-й омбр ВСУ сложилась тяжёлая обстановка. Согласно радиоперехвату, командование бригады принуждает подчиненных отдавать банковские карты с ПИН-кодами, а после отправляет на самоубийственные задачи из которых никто не возвращается. В основе данной схемы лежит циничный и корыстный умысел: погибшие и пропавшие без вести военнослужащие уже не смогут сообщить о совершённых в отношении них противоправных действиях, а их командиры, рассчитывая избежать ответственности, намерены продолжать использовать денежные средства подчинённых в собственных интересах. @frontline_pvt",
+      "url": "https://t.me/boris_rozhin/237083",
+      "published_at": "2026-12-15T22:01:01+00:00",
+      "text": "ОАК передала МО РФ партию истребителей-бомбардировщиков Су-34, сообщили в Ростехе. Эти машины прошли весь цикл необходимых наземных и летных заводских испытаний и отправились к месту несения службы. @vestiru",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
