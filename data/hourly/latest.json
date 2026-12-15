@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-15T00",
-  "generated_at_utc": "2026-12-15T01:07:34.191460+00:00",
-  "window_start_utc": "2026-12-15T00:00:00+00:00",
-  "window_end_utc": "2026-12-15T01:00:00+00:00",
+  "hour_id": "2026-12-15T01",
+  "generated_at_utc": "2026-12-15T02:02:15.650154+00:00",
+  "window_start_utc": "2026-12-15T01:00:00+00:00",
+  "window_end_utc": "2026-12-15T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -21,19 +21,19 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 8
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "voenkorKotenok",
@@ -105,113 +105,192 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 8,
-    "relevant_posts": 1,
-    "editorial_pool_posts": 8,
-    "retained_without_keyword_match": 7,
+    "raw_posts": 17,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 17,
+    "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 8,
-    "candidate_posts": 8
+    "deduplicated_posts": 14,
+    "candidate_posts": 14
   },
   "posts": [
     {
-      "id": "AussieCossack/54033",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54033",
-      "published_at": "2026-12-15T00:50:42+00:00",
-      "text": "❗️ Donald and Melania Trump greet Russian Foreign Minister Sergei Lavrov at the dinner for G20 leaders @AussieCossack",
+      "id": "tass_agency/410891",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410891",
+      "published_at": "2026-12-15T01:59:01+00:00",
+      "text": "📹 Падение рождаемости на Украине до 120 тыс. детей в год ставит на ней крест, заявил ТАСС эс-премьер страны Николай Азаров. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/54032",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54032",
-      "published_at": "2026-12-15T00:38:04+00:00",
-      "text": "❗️ Notice Italian Prime Minister Meloni's body language during Albanese's speech to the G20 😂 @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236999",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236999",
-      "published_at": "2026-12-15T00:34:22+00:00",
-      "text": "Анимированная схема ударов по территории Украины 07:30 13 декабря 2026 – 07:30 14 декабря 2026 года.",
+      "id": "tass_agency/410890",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410890",
+      "published_at": "2026-12-15T01:53:01+00:00",
+      "text": "\"Мы готовы к переговорам с вами. Но вы должны остановиться\": Мерц заявил о желании вернуться к тесным отношениям Европы с Россией, увязав этот процесс с полным прекращением боевых действий на Украине в начале 2027 года. \"Вы — большая европейская страна. И мы хотим, чтобы вы снова стали частью этого политического порядка мира и свободы\", — сказал он на саммите G20.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/54031",
+      "id": "AussieCossack/54035",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54031",
-      "published_at": "2026-12-15T00:33:29+00:00",
-      "text": "❗️ Russian envoy Dmitriev calls Boris Johnson a crazy and irresponsible warmonger. @AussieCossack",
+      "url": "https://t.me/AussieCossack/54035",
+      "published_at": "2026-12-15T01:50:29+00:00",
+      "text": "❗️ Domestic violence abuse survivor Macron arrives with his \"partner\" at Trump's G20 dinner. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/AussieCossack/54034"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410889",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410889",
+      "published_at": "2026-12-15T01:45:09+00:00",
+      "text": "📹 Разведчик ВС РФ месяц ходил в форме ВСУ для маскировки. Об этом боец группировки \"Север\" с позывным Немец рассказал в беседе с ТАСС. Видео: Алена Хлевнюк/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201877",
+      "id": "bricsnews/20158",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20158",
+      "published_at": "2026-12-15T01:44:28+00:00",
+      "text": "JUST IN: 🇷🇺 🇺🇸 Russian Foreign Minister Lavrov arrives at US President Donald Trump's Mar-a-Lago residence for G20 dinner. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/bricsnews/20157",
+        "https://t.me/bricsnews/20156"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410888",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410888",
+      "published_at": "2026-12-15T01:37:01+00:00",
+      "text": "Российские гостиницы с 1 марта 2027 года должны будут размещать на табличках у входа QR-коды для быстрой проверки \"звездности\" . Это следует из утвержденного правительством РФ документа, с которым ознакомился ТАСС. С 2025 года гостиницы, санатории, базы отдыха, кемпинги обязательно проходят классификацию и включаются в реестр. В карточках также должна быть информация о возможности заселения через \"Макс\", о сезонности объекта, о доступности для инвалидов.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410887",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410887",
+      "published_at": "2026-12-15T01:24:01+00:00",
+      "text": "📹 В центре Майами в связи с проведением саммита G20 полностью перекрывают дорожное движение на время проезда кортежей иностранных делегаций. Видео: Денис Соловых/Дмитрий Кирсанов/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410886",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410886",
+      "published_at": "2026-12-15T01:19:01+00:00",
+      "text": "\"Сумасшедший, безответственный разжигатель войны Борис\": Дмитриев прокомментировал публикацию экс-премьера Великобритании Джонсона, в которой тот раскритиковал заявление Бернэма об отсутствии стремления Британии к стратегическому поражению РФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201878",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201877",
-      "published_at": "2026-12-15T00:32:43+00:00",
-      "text": "🌍 \"Last Country Standing\": an online game where the internet votes countries off the map, and Israel was out on day one Someone made a website called Last Country Standing. Every day, players vote to eliminate one country from the world map, and it goes on until only one is left. Votes stay hidden until the daily reveal, when the top five are shown. The first reveal is in, and it wasn't close. Israel was voted out with 561,024 votes , almost ten times more than the runner-up. ℹ️ Palau in second place may not be random. The small Pacific nation is one of the handful of countries that keeps voting with Israel and the US at the UN on Palestine, including against a Gaza ceasefire. More than half a million votes on day one, and Israel was out by a landslide. 🔗 lastcountry.pages.dev 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/201878",
+      "published_at": "2026-12-15T01:17:59+00:00",
+      "text": "🌍 \"Last Country Standing\": an online game where the internet votes countries off the map, and Israel was out on day one Someone made a website called Last Country Standing. Every day, players vote to eliminate one country from the world map, and it goes on…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/410883",
+      "id": "tass_agency/410885",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/410883",
-      "published_at": "2026-12-15T00:17:01+00:00",
-      "text": "Мария Захарова предложила \"таблетки от русофобии\" тем, кто не нашел Лаврова на фото саммита G20 в Майами. На ней были только главы государств, отметила она: \"Вместе с Сергеем Лавровым на этой фотографии отсутствуют: первый вице-премьер Испании Карлос Куэрпо, наследный принц Абу-Даби шейх Халед бен Мухаммед бен Заид Аль Нахайян, министр иностранных дел Саудовской Аравии Фейсал ибн Фархан Аль Сауд, хотя на саммит они прибыли\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410882",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410882",
-      "published_at": "2026-12-15T00:04:01+00:00",
-      "text": "Крупнейшие российские операторы мобильной связи договорились с Samsung о доступе к 5G в РФ, сообщили РБК.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236998",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236998",
-      "published_at": "2026-12-15T00:01:01+00:00",
-      "text": "Уничтоженная мобильная огневая группа (МОГ) ВСУ в районе мостов в Запорожье. Источник",
+      "url": "https://t.me/tass_agency/410885",
+      "published_at": "2026-12-15T01:14:01+00:00",
+      "text": "В США гражданина РФ обвинили в сговоре с целью нарушения санкций против российского государственного банка развития ВЭБ. РФ, сообщает американский Минюст. В случае признания виновны Антону Залесову, имеющему двойное гражданство РФ и США, может грозить до 20 лет заключения под стражей и штраф до $250 тыс.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "zaporizhzhia"
+        "sanctions"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/34020",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/34020",
+      "published_at": "2026-12-15T01:10:54+00:00",
+      "text": "📹 Russia's Foreign Minister Sergey Lavrov arrived at the Mar-a-Lago residence for a gala dinner as part of the #G20 Summit, where he was welcomed by US President Donald Trump and First Lady Melania Trump 📍 Miami, December 14, 2026 © US State Department",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410884",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410884",
+      "published_at": "2026-12-15T01:07:14+00:00",
+      "text": "▶️ Часть новогодних праздников следует перенести на май, заполнив перерыв между двумя майскими периодами отдыха. Об этом в интервью ТАСС заявил лидер \"Справедливой России\" Миронов. Видео: Александра Горошилова/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237000",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237000",
+      "published_at": "2026-12-15T01:04:01+00:00",
+      "text": "Чжухай. Китайского робопса адаптировали под борьбу с беспилотниками, оснастив его вращаемым боевым модулем с двумя дронами-перехватчиками и ИИ-системой поиска целей. @china3army",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351629",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351629",
+      "published_at": "2026-12-15T01:02:42+00:00",
+      "text": "Лавров коротко пообщался с Трампом перед ужином в Мар-а-Лаго. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
