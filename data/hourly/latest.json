@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-14T23",
-  "generated_at_utc": "2026-12-15T00:03:05.515036+00:00",
-  "window_start_utc": "2026-12-14T23:00:00+00:00",
-  "window_end_utc": "2026-12-15T00:00:00+00:00",
+  "hour_id": "2026-12-15T00",
+  "generated_at_utc": "2026-12-15T01:07:34.191460+00:00",
+  "window_start_utc": "2026-12-15T00:00:00+00:00",
+  "window_end_utc": "2026-12-15T01:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "intelslava",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -105,22 +105,46 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 9,
+    "raw_posts": 8,
     "relevant_posts": 1,
-    "editorial_pool_posts": 9,
-    "retained_without_keyword_match": 8,
+    "editorial_pool_posts": 8,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 9,
-    "candidate_posts": 9
+    "deduplicated_posts": 8,
+    "candidate_posts": 8
   },
   "posts": [
     {
-      "id": "tass_agency/410881",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410881",
-      "published_at": "2026-12-14T23:42:04+00:00",
-      "text": "Масштаб разрушений от атак ВСУ в ЛНР сопоставим с ситуацией в секторе Газа и Сирии. Об этом заявил ТАСС американский антивоенный активист Кеннет Николс О'Киф, прибывший в ЛНР в рамках программы \"Иностранные журналисты за Россию\": \"Я должен сказать, я был шокирован увидеть то, что мы увидели несколько дней назад. <...> Каждое здание, буквально каждое, разрушено и непригодно для жизни\".",
+      "id": "AussieCossack/54033",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54033",
+      "published_at": "2026-12-15T00:50:42+00:00",
+      "text": "❗️ Donald and Melania Trump greet Russian Foreign Minister Sergei Lavrov at the dinner for G20 leaders @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54032",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54032",
+      "published_at": "2026-12-15T00:38:04+00:00",
+      "text": "❗️ Notice Italian Prime Minister Meloni's body language during Albanese's speech to the G20 😂 @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236999",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/236999",
+      "published_at": "2026-12-15T00:34:22+00:00",
+      "text": "Анимированная схема ударов по территории Украины 07:30 13 декабря 2026 – 07:30 14 декабря 2026 года.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -129,99 +153,65 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20155",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20155",
-      "published_at": "2026-12-14T23:38:43+00:00",
-      "text": "JUST IN: 🇺🇸 🇻🇳 President Trump officially signs US trade deal with Vietnam at G20 summit. @BRICSNews",
+      "id": "AussieCossack/54031",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54031",
+      "published_at": "2026-12-15T00:33:29+00:00",
+      "text": "❗️ Russian envoy Dmitriev calls Boris Johnson a crazy and irresponsible warmonger. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/236997",
+      "id": "DDGeopolitics/201877",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201877",
+      "published_at": "2026-12-15T00:32:43+00:00",
+      "text": "🌍 \"Last Country Standing\": an online game where the internet votes countries off the map, and Israel was out on day one Someone made a website called Last Country Standing. Every day, players vote to eliminate one country from the world map, and it goes on until only one is left. Votes stay hidden until the daily reveal, when the top five are shown. The first reveal is in, and it wasn't close. Israel was voted out with 561,024 votes , almost ten times more than the runner-up. ℹ️ Palau in second place may not be random. The small Pacific nation is one of the handful of countries that keeps voting with Israel and the US at the UN on Palestine, including against a Gaza ceasefire. More than half a million votes on day one, and Israel was out by a landslide. 🔗 lastcountry.pages.dev 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410883",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410883",
+      "published_at": "2026-12-15T00:17:01+00:00",
+      "text": "Мария Захарова предложила \"таблетки от русофобии\" тем, кто не нашел Лаврова на фото саммита G20 в Майами. На ней были только главы государств, отметила она: \"Вместе с Сергеем Лавровым на этой фотографии отсутствуют: первый вице-премьер Испании Карлос Куэрпо, наследный принц Абу-Даби шейх Халед бен Мухаммед бен Заид Аль Нахайян, министр иностранных дел Саудовской Аравии Фейсал ибн Фархан Аль Сауд, хотя на саммит они прибыли\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/410882",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/410882",
+      "published_at": "2026-12-15T00:04:01+00:00",
+      "text": "Крупнейшие российские операторы мобильной связи договорились с Samsung о доступе к 5G в РФ, сообщили РБК.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/236998",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236997",
-      "published_at": "2026-12-14T23:33:44+00:00",
-      "text": "15 декабря 2026 года в 17.30 в фойе Большого зала Театра Российской Армии состоится открытие фотовыставки «По следам Святой Анны», посвящённой легендарной полярной экспедиции Георгия Брусилова и истории освоения Арктики. В экспозиции будут представлены редкие архивные фотографии начала XX века, уникальные артефакты, поднятые со дна Карского моря, личные вещи полярников и фотографии современных исследователей, прошедших маршрутом легендарной экспедиции Альбанова. Автор фоторабот — полярник, путешественник и фотограф Владимир Мельник, участник историко-мемориальной экспедиции «По следам двух капитанов». Выставка продолжает историю грандиозной премьеры 96-го театрального сезона Театра Армии – мюзикла «Святая Анна» на музыку народного артиста России Максима Дунаевского, премьера которого состоялась 8 ноября 2025 года. В экспозицию войдут 10 фотохолстов, исторические справки и QR-коды, открывающие доступ к цифровому архиву и онлайн-каталогу экспонатов. Проект реализуется при поддержке экспертного центра «ПОРА», автор проекта – Анна Шевченко.",
+      "url": "https://t.me/boris_rozhin/236998",
+      "published_at": "2026-12-15T00:01:01+00:00",
+      "text": "Уничтоженная мобильная огневая группа (МОГ) ВСУ в районе мостов в Запорожье. Источник",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410880",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410880",
-      "published_at": "2026-12-14T23:29:05+00:00",
-      "text": "Мошенники предлагают \"содействие\" в решении судебных вопросов за определенную сумму. Это может привести не только к потере денег, но и повлечет ответственность, сообщил ТАСС член ОП РФ Машаров. От имени якобы работников судебной системы РФ аферисты рассылают сообщения и осуществляют звонки участникам судебных разбирательств. Затем они требуют передать предоплату наличными курьеру и пропадают.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410879",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410879",
-      "published_at": "2026-12-14T23:23:58+00:00",
-      "text": "▶️ Лавров усмехнулся после слов Мерца об отсутствии нацистов на Украине и в ФРГ на пленарном заседании саммита G20 в Майами. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410878",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410878",
-      "published_at": "2026-12-14T23:17:01+00:00",
-      "text": "ФАС сообщает о завершении 31 декабря переходного периода, в течение которого меры ответственности за распространение рекламы в Telegram и YouTube не применялись. С 1 января реклама в них будет запрещена.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351628",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351628",
-      "published_at": "2026-12-14T23:15:59+00:00",
-      "text": "Полное солнечное затмение произойдет 2 августа 2027 года, рассказал астрофизик. Это будет самое длительное до конца столетия затмение - 6 минут 23 секунды. Охотники за затмениями со всего мира уже давно активно скупают туры и места в отелях Египта, Туниса, Марокко. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/410877",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/410877",
-      "published_at": "2026-12-14T23:04:18+00:00",
-      "text": "Фон дер Ляйен и Каллас пошли дальше Гитлера, запретив российским спортсменам участвовать в соревнованиях на территории ЕС, заявила Мария Захарова. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/236996",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/236996",
-      "published_at": "2026-12-14T23:02:01+00:00",
-      "text": "Южный фланг: приоритеты расставлены Решение Таджикистана сделать приоритетом укрепление границы с Афганистаном в период своего председательства в ОДКБ можно рассматривать как демонстрацию готовности республики брать на себя ответственность за безопасность всего Центральноазиатского региона коллективной безопасности. Напомним, что граница Таджикистана с Афганистаном составляет около 1344 км, что делает ее самой протяженной южной границей ОДКБ. Фактически именно таджикский участок остается первой линией защиты от угроз, связанных с незаконным оборотом наркотиков, контрабандой оружия и проникновением экстремистских группировок в страны ЦА. Поэтому укрепление этого направления отвечает интересам не только Душанбе, но и России, Казахстана, Беларуси и других союзников. Председательство в ОДКБ дает Душанбе возможность не просто участвовать в коллективных решениях, а формировать повестку организации. Если Таджикистан сможет добиться дополнительных программ по оснащению пограничных войск, проведению совместных учений и модернизации инфраструктуры на южном направлении, это укрепит его позиции как одного из ключевых государств системы региональной безопасности В условиях нестабильности в Афганистане организация получает четкий стратегический ориентир. Вместо распыления ресурсов внимание концентрируется на наиболее уязвимом участке внешнего периметра. @Belarus_VPO",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
       "possible_duplicate_urls": []
     }
   ]
