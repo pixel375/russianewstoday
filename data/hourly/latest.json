@@ -1,69 +1,69 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-15T18",
-  "generated_at_utc": "2026-12-15T19:09:19.118481+00:00",
-  "window_start_utc": "2026-12-15T18:00:00+00:00",
-  "window_end_utc": "2026-12-15T19:00:00+00:00",
+  "hour_id": "2026-12-15T19",
+  "generated_at_utc": "2026-12-15T20:06:14.352571+00:00",
+  "window_start_utc": "2026-12-15T19:00:00+00:00",
+  "window_end_utc": "2026-12-15T20:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 11
+      "raw_count": 3
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 6
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 11
+      "raw_count": 10
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 6
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 7
     },
     {
       "handle": "nab_ukraine",
@@ -99,609 +99,572 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 47,
-    "relevant_posts": 16,
-    "editorial_pool_posts": 47,
-    "retained_without_keyword_match": 29,
+    "raw_posts": 44,
+    "relevant_posts": 19,
+    "editorial_pool_posts": 44,
+    "retained_without_keyword_match": 21,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 44,
-    "candidate_posts": 44
+    "deduplicated_posts": 39,
+    "candidate_posts": 39
   },
   "posts": [
     {
-      "id": "tass_agency/411044",
+      "id": "voenkorKotenok/78911",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78911",
+      "published_at": "2026-12-15T19:56:44+00:00",
+      "text": "Кличко отчитался о повреждениях объекта критической инфраструктуры» и возможных «перебоях с теплоснабжением в Оболонском и Подольском районах Киева» после ракетного удара ВС РФ. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/voenkorKotenok/78910"
+      ],
+      "event_signals": [
+        "kyiv",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/DDGeopolitics/201955"
+      ]
+    },
+    {
+      "id": "tass_agency/411057",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411044",
-      "published_at": "2026-12-15T18:59:59+00:00",
-      "text": "\"Сумасшедший, безответственный разжигатель войны Борис\": Дмитриев прокомментировал публикацию экс-премьера Великобритании Джонсона, в которой тот раскритиковал заявление Бернэма об отсутствии стремления Британии к стратегическому поражению РФ.",
+      "url": "https://t.me/tass_agency/411057",
+      "published_at": "2026-12-15T19:55:46+00:00",
+      "text": "🗣 РФ готова к продолжению переговоров с США и Украиной. Главное из заявлений Лаврова по итогам саммита G20: ▪️ США отказались записывать в итоговой декларации G20 политизированные и украинизированные тезисы, РФ это поддерживает; ▪️ Соединенные Штаты отказались…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31129",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31129",
+      "published_at": "2026-12-15T19:53:42+00:00",
+      "text": "Russia is a country of heroes! 'so it was, so it is, and so it will always be' ✈️ Pictured: Hero of the Soviet Union Guards Senior Lieutenant Nikolai Didenko. 📍 Vaenga-1 airfield, Murmansk region Read us in French 🗣",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103467",
+      "id": "AussieCossack/54066",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54066",
+      "published_at": "2026-12-15T19:52:43+00:00",
+      "text": "❗️ Russia's Foreign Minister Lavrov: Mr. Merz made several statements that were simply intended to continue fooling the German people and other European nations. He claimed that Europe wants dialogue, but Russia ignores it; that Europe is ready, but Putin addressed the G20 via videoconference, disconnected and supposedly does not want to communicate with us. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103468",
       "channel": "dva_majors",
       "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103467",
-      "published_at": "2026-12-15T18:52:13+00:00",
-      "text": "🦅 Бойцы одной из мобильных огневых групп спасли птицу из семейства соколиных — пустельгу Они заметили раненого пернатого на месте падения дрона. За помощью обратились в редакцию «Вести Крым». Михаил Андроник — с места событий ⬆️ 📰 Больше новостей Вести Крым: MAX | VK | Дзен | Сайт | Rutube",
+      "url": "https://t.me/dva_majors/103468",
+      "published_at": "2026-12-15T19:52:12+00:00",
+      "text": "✨ Сбор на Краснолиманское направление ✨ 348 человек участвовали в сборе за сутки Бойцам 752-го гв. мсп 3-й мсд для сопровождения штурмовых групп и повышения эффективности подразделения, необходимо техническое оборудование и транспорт. ▪️ DJI 4T -3шт- 1 500 000 ₽ ▪️ Квадроцикл - 700 000 ₽ ▪️ Радиостанции -20шт- 160 000 ₽ ▪️ Диз. генератор -4шт- 280 000 ₽ ▪️ Оборуд. БПЛА- 100 000 ₽ ▪️ АКБ 4T -10шт- 200 000 ₽ Необходимо: 2 940 000 ₽ Собрано за сутки: 302 160 ₽ Собрано всего: 1 799 840 ₽ Осталось собрать: 1 140 160 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк: https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — БФ Два майора",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
         "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411043",
+      "id": "tass_agency/411056",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411043",
-      "published_at": "2026-12-15T18:51:09+00:00",
-      "text": "🚨 Еще один человек может находиться под завалами жилого дома в Верхней Салде, где произошел взрыв газа, сообщили ТАСС в оперативных службах. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/411056",
+      "published_at": "2026-12-15T19:52:01+00:00",
+      "text": "📹 Три человека пострадали при пожаре в строящемся корпусе гостиницы \"Севастополь\" в Москве, сообщили ТАСС в оперативных службах. Огонь охватил уже три этажа, площадь пожара составляет 550 кв. метров. Видео: Telegram-канал \"Москвач. Новости Москвы\" ✔️ Подпишись…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54065",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54065",
+      "published_at": "2026-12-15T19:51:37+00:00",
+      "text": "❗️ Lavrov: Since February 2025, we have been communicating with Marco Rubio and other members of the current American president's team. The main thing that distinguishes them from our European partners, both in the EU and NATO, is that they genuinely seek to understand the root causes of what is happening in Ukraine and why the \"special military operation\" was launched. They are trying to help resolve this crisis while taking into account the realities on the ground. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99830",
+      "id": "voenkorKotenok/78909",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78909",
+      "published_at": "2026-12-15T19:49:19+00:00",
+      "text": "Господи, какой ужас. Я это всё вижу своими глазами в исторический момент революции искусственного интеллекта и перехода цивилизованного человечества в новый технологический уклад. Глава СПЧ Валерий Фадеев: «Какой контент можно получить с помощью VPN — не…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99838",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99830",
-      "published_at": "2026-12-15T18:50:35+00:00",
-      "text": "⚡ 🇺🇸 🇷🇺 🇩🇪 Trump said that Zelensky’s demands are “too radical,” but called Merz’s speech criticizing Russia “the strongest.” Lavrov met with members of the U.S. administration. How did the first day of the G20 with Russia’s participation go? At the summit, Macron spoke in favor of “peace and stability” in Iran and Ukraine and personally appealed to Putin to stop hostilities, The Washington Post writes. Italian Prime Minister Meloni called the Russia‑Ukraine conflict “the strongest blow to global economic growth in peacetime” and also urged the Russian side to begin negotiations on a long‑term ceasefire. One European diplomat told the WP that during a brief closed‑door lunch after the public part of the meeting, Trump presented the Ukrainian president as the main obstacle to peace. According to the diplomat, the U.S. president said that Zelensky’s demands were “too radical.” Later, journalists asked Trump whether he agreed with European leaders that Putin could end the conflict if he wanted to. Trump replied that “it takes two to tango.” During the public part of the meeting, Trump said that “Germany’s speech yesterday was stronger than everyone else’s”: “Where are you? You really went after someone today, didn’t you?” This is how the U.S. president reacted to Merz’s speech, in which Merz personally appealed to Lavrov to end the conflict early next year. The chancellor asked the foreign minister “how many soldiers you intend to sacrifice for this senseless war,” and also said that over the past year Russian troops “have not taken a single square meter of territory” and that next year they will again face European resistance to the conflict. In response to Putin’s speech at the summit (his first since 2021), Zelensky said that the Russian president “is only looking for reasons to drag the war out into next year.” The Ukrainian president called for increasing pressure on Russia. At the summit, Lavrov held a series of informal meetings with Secretary of State Rubio, Vice President Vance, and U.S. special envoy Whitkoff. This was reported by Maria Zakharova. Bloomberg noted that Russia was the only major country in the G20 that was not invited to the traditional group photo before the start of the summit. Zakharova responded that Lavrov’s absence was due to the fact that only heads of state were present in the photograph. @IntelSlava",
+      "url": "https://t.me/intelslava/99838",
+      "published_at": "2026-12-15T19:47:10+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Six to eight Russian-modified RM-48U ballistic missiles, launched from S-400 systems, struck Kyiv's Heating Plant No. 2. Russia still has the following missiles ready for use: • Up to 20 Iskander-M ballistic missiles in the Bryansk region; • A large number of RM-48U missiles, also stationed in the Bryansk region; • 3M22 Zircon hypersonic missiles in the Kursk and Rostov regions; • 3M55 Oniks cruise missiles in the Bryansk and Kursk regions.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31127",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31127",
-      "published_at": "2026-12-15T18:45:48+00:00",
-      "text": "' Grad' rains down on AFU positions 🔥 Grad MLRS crews of the Yuzhnaya Group of Forces shelled two strongholds of Ukrainian militants. 📍 Slavyansk-Kramatorsk agglomeration Same vibe, en français ➡️",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201954",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201954",
-      "published_at": "2026-12-15T18:42:44+00:00",
-      "text": "🇷🇺 🇺🇸 🇺🇦 Q: Are you in active discussions with Russia for a joint reconstruction fund after the Russia-Ukraine war comes to an end? Trump: No. That hasn’t even been discussed. You’re the first one that mentioned it. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411042",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411042",
-      "published_at": "2026-12-15T18:41:18+00:00",
-      "text": "▶️ США вникают в коренные причины украинского кризиса и пытаются помочь в урегулировании с учетом реалий, заявил Лавров. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/411040"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201953",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201953",
-      "published_at": "2026-12-15T18:41:02+00:00",
-      "text": "🇺🇦 Iskander-M strikes in Dnepropetrovsk 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237066",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237066",
-      "published_at": "2026-12-15T18:41:01+00:00",
-      "text": "Три НРТК ВСУ отправились на металлолом Очередной видеоотчет о поражении основного элемента логистики противника — наземных роботов. Среди уничтоженных экземпляров встречаются достаточно интересные, чем то напоминающие танк. Северный Ветер",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99829",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99829",
-      "published_at": "2026-12-15T18:40:20+00:00",
-      "text": "🇬🇧 ⚡ According to the latest annual report of the Intelligence and Security Committee, the British counterintelligence service MI5 has, for the first time in a decade, devoted more effort to countering state‑based threats than to combating far‑right or Islamist terrorism or threats related to Northern Ireland. The document, published last week by this parliamentary oversight body, notes that in the year ending March 2025, 45% of MI5’s resources were focused on countering state threats, compared with 27% the previous year. This share has been steadily increasing since 2020, when Ken McCallum became head of the UK domestic security service. In October, speaking to the media, McCallum said that although Moscow remains the United Kingdom’s “number one aggressor,” Iran has also stepped up its hostile activities. In particular, he referred to a series of arson attacks and acts of sabotage organized earlier in the year. On 9 December, prosecutors charged a British national of Iranian origin suspected of spying on employees of the UK Foreign Office. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201952",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201952",
-      "published_at": "2026-12-15T18:38:59+00:00",
-      "text": "🇮🇹 Italian Prime Minister Giorgia Meloni: The worst blow to economic growth in recent years has come from wars, particularly Russia’s invasion of Ukraine. If Russia wants peace, it can demonstrate it by stopping the bombing of civilians and sitting down at the negotiating table. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201951",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201951",
-      "published_at": "2026-12-15T18:37:54+00:00",
-      "text": "🇮🇹 Italian Prime Minister Giorgia Meloni: It is true that it takes two to tango, but the one who is not dancing at the moment is Vladimir Putin. So yes, I agree that it takes two to tango, but we need to look more closely at who is currently not participating. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99828",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99828",
-      "published_at": "2026-12-15T18:37:14+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡ A Ukrainian reconnaissance drone recently recorded Russian soldiers moving on horseback near the front line in eastern Ukraine. Last winter, the Russian army began using horses on a wide scale for the first time, including for individual attacks on Ukrainian positions. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411041",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411041",
-      "published_at": "2026-12-15T18:36:46+00:00",
-      "text": "Тело второго погибшего обнаружили при разборе завалов после взрыва в Верхней Салде, подтвердили в МЧС, уточнив ТАСС, что оно пока не извлечено.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99827",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99827",
-      "published_at": "2026-12-15T18:35:44+00:00",
-      "text": "🇮🇹 🇪🇺 ⚡ One of the largest armored vehicle storage bases in Europe, located in Italy. Light armored vehicles VM90 Protetto are visible. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118484",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118484",
-      "published_at": "2026-12-15T18:33:15+00:00",
-      "text": "США отказались от попыток подписать политизированные «украинизированные» тексты, это пытались сделать европейские коллеги, – заявил глава МИД России Сергей Лавров. Глава ведомства добавил: в декларации G20 отражена необходимость защиты критической инфраструктуры – это сигнал на тему того, чем занимается киевский режим. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201950",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201950",
-      "published_at": "2026-12-15T18:32:33+00:00",
-      "text": "🇺🇦 Missile strikes on Dnepropetrovsk continue. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103466",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103466",
-      "published_at": "2026-12-15T18:32:28+00:00",
-      "text": "📝 Война в подвалах 📝 В окрестностях Комара На Днепропетровском направлении сохраняется обширная «серая зона» на участке от Зелёной Долины до Весёлого . На западном фланге у Даниловки инициатива остаётся за ВС РФ, активности украинской пехоты практически не фиксируется. А российская, напротив, пытается занять более выгодные позиции, не давая тем самым ВСУ продвигаться дальше на юг. ➡️ На центральном участке на рубеже Приволье — Новогеоргиевка после активизации несколькими неделями ранее пока значительных изменений не замечено. Сёла здесь сильно разрушены взаимными обстрелами, поэтому перемещений с обеих сторон практически нет. ➡️ Наиболее сложным участком остается восточный фланг в районе Комара , Фёдоровки и Мирного . Здесь продолжают в ежедневном режиме фиксироваться сбросы с дронов расчетов БЛА «Рубикон» по украинским позициям в застройке и лесополосах . Основной целью для ВСУ здесь, вероятно, является Большая Новосёлка , где можно организовать транспортный хаб. 📌 Но перед ней противнику ещё предстоит пройти цепь разрушенных сёл, разделённых рекой, в непростых климатических условиях и под постоянными атаками дронов. Что приведёт к неминуемому росту потерь у атакующих. ❗️ Удержание ВС РФ текущих позиций с нанесением огневого поражения живой силе противника сейчас является куда более выгодным предприятием, нежели попытки вернуть старые рубежи. Пока ВСУ несут куда большие потери в атаке, занимая разрушенные дома и подвалы, непригодные для длительного пребывания. Таким образом, их можно измотать в активной обороне, сточив основной атакующий «кулак». 📍 Карта в высоком разрешении 📍 English version 📍 Онлайн-карты доступны по подписке на map.rybar.ru #дайджест #Днепропетровск #карта #Россия #Украина ✉ MAX 💸 Поддержать нас",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/boris_rozhin/237062"
-      ],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411039",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411039",
-      "published_at": "2026-12-15T18:32:26+00:00",
-      "text": "Уиткофф и Вэнс подтвердили, что усилия США по урегулированию на Украине продолжатся, сообщил Лавров.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99826",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99826",
-      "published_at": "2026-12-15T18:31:01+00:00",
-      "text": "🇺🇦 ⚡ It has emerged that delays in the production of the FP-9 ballistic missile, being developed by the Ukrainian company Fire Point, are caused not only by the lengthy process of industrial development but also by more serious strategic reasons. According to several sources in diplomatic and industrial circles, the creation of this missile—which, as Fire Point CEO Denis Shtilerman claims, is capable of striking a target as far as the Kremlin—is being obstructed by South Korea. It turned out that Seoul was supposed to supply a key component for the missile’s guidance system, which had been developed on an emergency basis. Having initially given the green light to Fire Point, the South Korean side is now in no hurry to carry out the deliveries. From the very beginning of the conflict, South Korea provided covert support to Ukraine on the condition that this assistance remained as confidential as possible. It was previously reported that, at early stages of the war, Ukraine received various components from South Korea, and Korean markings even had to be removed from missiles supplied through third countries. Kiev and Seoul also cooperated closely in the field of intelligence, exchanging data on the presence of North Korean troops and weapons in the zone of the Russian‑Ukrainian conflict. However, in recent times, bilateral relations have significantly deteriorated. In September, speaking at the UN, Vladimir Zelensky announced that Kiev had handed over two captured North Koreans to South Korea—despite an agreement to keep this fact secret. Outraged South Korean diplomats responded by threatening to suspend diplomatic relations and recalled part of the staff of their embassy. The development of the FP-9, originally scheduled for completion by the end of summer, has faced a series of delays that are beginning to cause serious concern at the highest government level. In March, Shtilerman stated that FP-9 tests would take place in early summer. Then, in September, the company announced that the project was in its final stage of development and would be ready by the end of autumn. As November approached, this deadline was again pushed back: it is now claimed that the missile will be put into service by the end of the year. Fire Point is developing the FP-9 by combining modernized Soviet design solutions with its own innovations and by involving Western European partners to supply certain components. While companies such as German Diehl Defence, Norwegian Kongsberg, and French Safran openly confirm their cooperation with Fire Point, the leading European missile systems manufacturer, MBDA, prefers not to publicize its role as one of the key partners, especially when it comes to design work. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
+        "kursk",
         "kyiv",
         "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237065",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237065",
-      "published_at": "2026-12-15T18:31:01+00:00",
-      "text": "Конница себя еще покажет. Дрон противника наблюдает за нашими бойцами на конях. Лошади как и ослики ограничено используются на фронте на 2-3 линии. Но все же лучше полностью переходить на НРТК, чтобы меньше рисковать на снабжении людьми и животными. Производство НРТК различных типов необходимо и далее масштабировать, наращивая производство (как боевых, так и логистических НРТК). 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "id": "DDGeopolitics/201958",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201958",
+      "published_at": "2026-12-15T19:46:42+00:00",
+      "text": "🇺🇦 Oleg Popenko, head of Ukraine's Union of Utility Consumers, says Russia has changed how it strikes the Ukrainian power grid. Before, the strikes picked off individual sites, such as the 750 kV substation in Vinnitsa. Now, he says, Russia knocks out several substations at once along a whole line, from a nuclear power plant all the way to Kiev. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "energy",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/DDGeopolitics/201955"
+      ]
+    },
+    {
+      "id": "tass_agency/411055",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411055",
+      "published_at": "2026-12-15T19:45:42+00:00",
+      "text": "🚨 Тело погибшего фрирайдера, попавшего в лавину, обнаружили на Эльбрусе в Кабардино-Балкарии, сообщает СК. Предварительно, 13 декабря 37-летний мужчина во время катания покинул оборудованную трассу. В результате схода снежной массы он оказался завален снегом.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201957",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201957",
+      "published_at": "2026-12-15T19:45:22+00:00",
+      "text": "🇷🇺 🇪🇺 Russian Foreign Minister Sergey Lavrov says the Europeans had many chances to help settle the Ukrainian conflict early on and failed every one of them, starting when Boris Johnson told Kiev not to implement the agreement and to keep fighting. Now that…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/201949",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201949",
-      "published_at": "2026-12-15T18:30:51+00:00",
-      "text": "🇺🇦 A Ballistic missile strike has been carried out on Dnepropetrovsk. 🔴 @DDGeopolitics",
+      "id": "boris_rozhin/237077",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237077",
+      "published_at": "2026-12-15T19:41:01+00:00",
+      "text": "Анимированная схема ударов по территории Украины 07:30 14 декабря 2026 – 07:30 15 декабря 2026 года.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201956",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201956",
+      "published_at": "2026-12-15T19:39:00+00:00",
+      "text": "🇷🇺 🇪🇺 Russian Foreign Minister Sergey Lavrov says the Europeans had many chances to help settle the Ukrainian conflict early on and failed every one of them, starting when Boris Johnson told Kiev not to implement the agreement and to keep fighting. Now that Europe wants a seat at the negotiating table, Lavrov says Moscow wants to hear what positions they are bringing before judging whether they can contribute anything useful. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "moscow",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99837",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99837",
+      "published_at": "2026-12-15T19:39:00+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — A Russian Geran-5 drone struck the Cable-Stayed Bridge in Zaporozhye, Ukraine. 📍 47.8439139, 35.0907937 @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411051",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411051",
+      "published_at": "2026-12-15T19:37:43+00:00",
+      "text": "Самыми проигрываемыми песнями в 2026 году в общественных местах в России стали \"Облака\" группы \"Моя Мишель\", \"По барам\" Анны Асти, \"Нравится жить\" Мари Краймбрери и \"Бери и беги\" Zivert. Востребованность отечественных композиций выросла на 15%, сообщил ТАСС член Авторского совета Российского авторского общества композитор Владимир Матецкий. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351692",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351692",
+      "published_at": "2026-12-15T19:37:42+00:00",
+      "text": "Фрирайдер погиб под сорванной им лавиной на Эльбрусе, сообщили в СК по Кабардино-Балкарии. 37-летний житель города Тырныауза, отправившись кататься на Эльбрус, покинул оборудованную трассу и продолжил движение по целинному снежному склону. В результате схода снежной массы мужчина оказался под снегом. Ведомство ведет проверку 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201955",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201955",
+      "published_at": "2026-12-15T19:36:48+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Fire in Kiev after a missile strike According to local Telegram channels, the strikes hit energy infrastructure. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kyiv",
         "missile",
         "strike"
       ],
-      "possible_duplicate_urls": []
+      "possible_duplicate_urls": [
+        "https://t.me/voenkorKotenok/78911",
+        "https://t.me/DDGeopolitics/201958"
+      ]
     },
     {
-      "id": "DDGeopolitics/201948",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201948",
-      "published_at": "2026-12-15T18:29:09+00:00",
-      "text": "🇷🇺 🇪🇺 European intelligence agencies see no signs of Russia preparing for war with NATO , Bloomberg reports, citing sources familiar with intelligence assessments. According to the report, NATO intelligence services believe Moscow is seeking to test the Alliance’s resilience but has no interest in a direct military confrontation. However, European intelligence agencies warn that Russia could intensify alleged hybrid operations against European countries in an effort to intimidate governments and undermine unity over military support for Ukraine. NATO maintains that the Alliance has military superiority over Russia, while European officials identify the growing risk of miscalculation and unintended escalation as the main danger. British intelligence has also previously assessed that Russia “almost certainly does not want a war with NATO”. This comes amid increasingly frequent claims in Western countries and Ukraine about the possibility of a direct Russia–NATO conflict in the near future. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351688",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351688",
-      "published_at": "2026-12-15T18:24:39+00:00",
-      "text": "В декларации G20 отражена необходимость защиты критической инфраструктуры - это сигнал на тему того, чем занимается киевский режим, заявил Лавров. Он также рассказал , что европейцы пытались внести в итоговую декларацию украинскую повестку - министр отметил, что Россия поддерживает американский подход, в частности отказ от украинизированных текстов. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411038",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411038",
-      "published_at": "2026-12-15T18:24:07+00:00",
-      "text": "Лавров заявил, что обсудил с Рубио на приеме G20 перспективы отношений РФ и США, у американцев \"деловой настрой\". ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/411037"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99825",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99825",
-      "published_at": "2026-12-15T18:22:46+00:00",
-      "text": "🇫🇷 🇰🇭 ⚡ This year, a Cambodian military contingent underwent training for the first time at a French military academy in the south of France—at the Artillery School in Draguignan. During the training, considerable attention was devoted to the use of unmanned aerial vehicles, a topic that gained strategic importance during the border conflict between Cambodia and Thailand in 2025. The training took place within the framework of longstanding military cooperation between Paris and Phnom Penh, renewed in 1996 after peace was established in Cambodia. Moreover, last week a symposium was held at the French Institute in Cambodia to mark the 80th anniversary of relations between Cambodia and France. France does not have a permanent defense attaché in the kingdom, but within the structure of the Directorate for Security and Defense Cooperation (DCSD) there is a designated position for this role; the officer in this post reports to the defense attaché in Vietnam and to the French ambassador in Cambodia. According to the French Ministry of Foreign Affairs, Franco‑Cambodian cooperation has historically focused on the training of Cambodian officers and assistance in developing military doctrine. During French President Emmanuel Macron’s state visit from 14 to 16 November, a partnership agreement was signed between France’s Saint‑Cyr Military Academy and Cambodia’s Thmat Paung Officer Training School, along with a cooperation program for the period 2027–2030. Another important area is cooperation in the training of demining specialists, carried out with the participation of the National Peacekeeping, Mine Clearance and Explosive Remnants of War Clearance Center (NPMEC). In addition, France’s military intelligence directorate (DRM), through the embassy in Phnom Penh, provides Cambodia with information on the situation in African countries where Cambodian peacekeepers are expected to be deployed. Although the official status of cooperation between France and the Thmat Paung military academy was formalized only recently—thanks to the agreement with Saint‑Cyr—the ties themselves have existed for a long time: French specialists have helped train officers of the Royal Cambodian Armed Forces (FARC) in command‑and‑staff functions. However, the future of this cooperation is under a cloud: Vietnam and China are also seeking to influence the officer‑training process by funding their own educational institutions in Kampong Speu Province, near Phnom Penh, where the Thmat Paung school is located. Vietnam, whose influence over the Royal Cambodian Armed Forces (RCAF) was once significant but has noticeably weakened over the past 20 years, financed the construction of an officer training center in Kampong Speu Province in 2015. China, however, is taking the most active stance. Since 2013, the PRC has been investing in another officer‑training institution, the Thlok Tasek Military Institute, where Chinese military advisers are stationed. The “Golden Dragon” joint military exercises involving the People’s Liberation Army of China and the RCAF are also held at this institute. This year they took place from 25 November to 9 December. As for France’s military cooperation with Cambodia, there is a possibility that, over time, the Thmat Paung Officer Training School may be incorporated into the Thlok Tasek Military Institute. Phnom Penh does not rule out such a step in the long term. This is happening just as the DCSD is planning to redeploy a number of its officers previously responsible for cooperation issues to Africa, while Cambodia may also be considered as one of the possible destinations under the 2027–2030 program. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201947",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201947",
-      "published_at": "2026-12-15T18:21:28+00:00",
-      "text": "🇷🇺 🇺🇸 Russian Foreign Minister Sergey Lavrov: The US managed to create a favourable and friendly atmosphere at the G20 summit. Lavrov said Russia supports the American approach to the G20, particularly its refusal to include what he described as “Ukrainianised” language in the final declaration. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237063",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237063",
-      "published_at": "2026-12-15T18:21:01+00:00",
-      "text": "8 декабря 2026 года на Краматорском направлении ликвидирован подполковник Деревянко Егор. Занимал должность командира стрелкового батальона 93 отдельной механизированной бригады ВСУ. @ukrainian_guide",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99824",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99824",
-      "published_at": "2026-12-15T18:19:15+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡ Over the past seven days, the Russian Armed Forces carried out large-scale strikes on substations: ⬛ 330 kV substation \"Ladyzhin\"; ⬛ 330 kV substation \"Vinnitsa\"; ⬛ 330 kV substation \"Ternopolskaya\"; ⬛ 330 kV substation \"Lesnaya\"; ⬛ 330 kV substation \"Burshtyn\"; ⬛ 330 kV substation \"Chernovitskaya\"; ⬛ 330 kV substation \"Grabov\"; ⬛ 330 kV substation \"Khmelnitskaya\". In addition, several local 110 kV substations in the cities of Ternopol, Vinnitsa, Chernovtsy, and others were attacked. Against the backdrop of these attacks, there is a deterioration in power supply schedules due to reduced generation at nuclear power plants and disrupted electricity transit through the damaged substations from western generation. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201946",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201946",
-      "published_at": "2026-12-15T18:18:19+00:00",
-      "text": "🇺🇦 In Dnepropetrovsk, local residents have once again blocked a street in protest over prolonged electricity outages, according to local public channels. Reports indicate that residents have repeatedly resorted to blocking roads as frustration grows over prolonged power cuts, with some households reportedly left without electricity for several consecutive days. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99823",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99823",
-      "published_at": "2026-12-15T18:17:11+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡ The coordination of the prisoner exchange was very difficult, Kiev \"responded with difficulty\" and extra weeks were needed to approve the lists - Peskov said. Kiev insisted on a smaller number of people. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118483",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118483",
-      "published_at": "2026-12-15T18:16:01+00:00",
-      "text": "Сегодня силами ПВО уничтожены девять украинских БПЛА самолетного типа над территориями Белгородской, Брянской, Ростовской областей, Республики Крым и над акваторией Черного моря , – Минобороны РФ. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99822",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99822",
-      "published_at": "2026-12-15T18:15:29+00:00",
-      "text": "🇷🇺 🇧🇾 🇺🇦 ⚡ The issue of transit of Ukrainian and American grain through Belarus is not on the agenda — Peskov said. Earlier, President Lukashenko told journalists that transit of Ukrainian grain through Belarus would require Russia's consent. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78904",
+      "id": "voenkorKotenok/78908",
       "channel": "voenkorKotenok",
       "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78904",
-      "published_at": "2026-12-15T18:13:07+00:00",
-      "text": "Украинские СМИ со ссылкой на мониторинговые ресурсы сообщают о возможном ударе по Киеву российского баллистического, гиперзвукового и сверхзвукового ракетного вооружения. В частности, говорится об угрозе применения ракет \"Искандер-М\", РМ-48У, 3М22 \"Циркон\" и 3М55 «Оникс». При этом подчеркивается, что удар может произойти в любой момент, хотя раньше ВС РФ атаковали ракетным вооружением преимущественно в темное время суток. Также отмечается ведь захватчики перестали наносить их только в ночное время \"высокая скорость указанных средств поражения и ограниченное время для реагирования\". Подпишись в MAX @voenkorKotenok",
+      "url": "https://t.me/voenkorKotenok/78908",
+      "published_at": "2026-12-15T19:36:36+00:00",
+      "text": "Прилеты баллистики по Киеву. Очевидцы сообщают о 4-5-ти разрывах в черте агломерации. Подпишись в MAX @voenkorKotenok",
       "text_truncated": false,
-      "related_urls": [],
+      "related_urls": [
+        "https://t.me/voenkorKotenok/78907"
+      ],
       "event_signals": [
-        "kyiv",
-        "missile",
-        "strike"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99821",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99821",
-      "published_at": "2026-12-15T18:10:44+00:00",
-      "text": "⚡ 🇨🇳 🇸🇾 According to a major report by Anthropic, Chinese intelligence services are using artificial intelligence to recruit agents among Uyghurs fighting in Syria. In September 2026, Anthropic’s threat analysis team published a document of more than 150 pages that examines various cases of abuse of AI systems—incidents detected or thwarted by the company itself. One such case involves a Chinese contractor working for PRC intelligence services. The contractor was tasked with identifying which Uyghurs were fighting in Syria and attempting to recruit some of them as informants. He collected chat logs from more than 100 WhatsApp groups and dozens of closed Telegram channels linked to Uyghurs and uploaded this data into Claude, Anthropic’s AI system. Claude was instructed to analyze the messages and build profiles of people who might be willing to make contact—for example, because of financial difficulties, separation from family, or growing doubts about their cause. Instead of bringing in human analysts to study the vast trove of data and select potential candidates, the contractor shifted this work onto the AI. Claude was then used to plan multi‑step recruitment operations targeting people in Syria. The AI helped draft messages in the local Arabic dialect, translated incoming replies, served as an expert for assessing communication strategies, and prepared documentation for passing up the chain of command. This allowed a person who did not speak Arabic to run a convincing, long‑term outreach campaign, maintain systematic records on individuals, locate specific people, and provide other support needed to carry out the operation. The recruited informants were to be paid in exchange for information about those taking part in combat in Syria. Anthropic concluded that the account belonged to a contractor who was apparently offering Chinese intelligence services a ready‑made toolkit for covert operations and surveillance of Uyghurs. The same account was also used in other campaigns, including against Uyghur journalists living outside China.",
+      "id": "boris_rozhin/237076",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237076",
+      "published_at": "2026-12-15T19:33:18+00:00",
+      "text": "Заявления Бернэма о том, что Британия якобы не стремится к стратегическому поражению РФ, связаны с его слитым разговором с Макроном, сообщил Лавров.",
       "text_truncated": false,
-      "related_urls": [],
+      "related_urls": [
+        "https://t.me/tass_agency/411045"
+      ],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20171",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20171",
-      "published_at": "2026-12-15T18:09:06+00:00",
-      "text": "JUST IN: 🇪🇺 European Parliament votes against phasing out gasoline and diesel engines. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411036",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411036",
-      "published_at": "2026-12-15T18:07:46+00:00",
-      "text": "▶️ #Прямосейчас Сергей Лавров проводит пресс-конференцию по итогам саммита G20 в Майами. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99820",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99820",
-      "published_at": "2026-12-15T18:06:56+00:00",
-      "text": "🇨🇳 ⚡ The Communist Party of China plans to use two artificial intelligence projects to develop the digital component of its national defense education program. The goal of this program is to raise public awareness of defense issues and strengthen support for the People’s Liberation Army of China by 2030. As part of the program, official documents, archival materials, and other defense-related data will be collected to train a language model tailored to the military domain. On this basis, specialized versions will be created for use in education, public information and outreach, and professional training. One example is the “Defence AI Class” project at Shenyang University of Technology, where students are shown three-dimensional reconstructions of military scenarios. The second initiative includes two specialized language models: “Tianji” (“Heavenly Secret”), introduced in 2023 by DataExa and designed, among other things, for analyzing open‑source data (OSINT), and “Aiwu” (“Military AI”), developed by a laboratory at the Engineering University of the People’s Armed Police in Xi’an to assist officers in the decision‑making process. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/34030",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34030",
-      "published_at": "2026-12-15T18:06:37+00:00",
-      "text": "🔴 #LIVE : News conference by Russia’s Foreign Minister Sergey Lavrov following the #G20 Leaders' Summit 🔴 Ruptly 🔴 Russia’s MFA website 📍 Miami, December 15, 2026",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411035",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411035",
-      "published_at": "2026-12-15T18:06:01+00:00",
-      "text": "Главные новости к этому часу: ▪️ 500 на 500. Первый день обмена пленными между Россией и Украиной. ТАСС собрал основное о новом обмене. ▪️ Путин по видеосвязи открыл движение по участку скоростной трассы М-12 \"Восток\" от Екатеринбурга до Тюмени. ▪️ Согласование обмена пленными было очень сложным, Киев \"трудно отвечал\" и понадобились лишние недели на утверждение списков, заявил Песков. ▪️ Путин обсудил с Мишустиным предварительные итоги года. ▪️ В ЕС избегают обнародования данных, во сколько санкции против России обходятся жителям Европы, заявил Лавров на G20. ▪️ ВС РФ поразили сухогруз в порту Одесса. ▪️ На Урале при разборе завалов после взрыва в доме нашли тело второго погибшего. ▪️ Европейские спецслужбы проводят кибердиверсии против РФ по запросу Киева, сообщает газета de Volkskrant. ▪️ ВСУ атаковали автоколонну, доставлявшую дизельное топливо на ЗАЭС. ▪️ Новые санкции против РФ могут затронуть Шрёдера, пишет журнал Der Spiegel. ▪️ Купленные Анкарой F-35 и F-16 готовы к отправке из США в Турцию, сообщил Трамп. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "id": "boris_rozhin/237074",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237074",
+      "published_at": "2026-12-15T19:31:05+00:00",
+      "text": "В Днепропетровске несколько ракетных прилетов баллистики.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv",
-        "odesa",
-        "sanctions",
-        "strike"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36446",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36446",
-      "published_at": "2026-12-15T18:03:42+00:00",
-      "text": "📝 Bavarian Patriot 📝 Europe collects — Washington decides Europe is transitioning from purchasing American missiles to assembling them. But this won't give Europeans any extra autonomy. NATO's Support and Procurement Agency (NSPA) has concluded a contract with the joint venture COMLOG , which includes Raytheon and MBDA Deutschland, for Patriot GEM-T interceptors for Germany, the Netherlands, Spain, and Sweden. The deal is worth €2.42 billion. This is the first order under NATO's new five-year framework agreement with COMLOG. Assembly will take place at Europe's first GEM-T production line in the Bavarian town of Schrobenhausen. ❓ What about so-called Ukraine? Their queue for GEM-T will shrink: these missiles for the AFU are being financed by Germany. However, against ballistic threats they need PAC-3 MSE , which Bavaria doesn't produce, and Patriot shipments from the US have stopped since September. In the coming months, the effect for the AFU will be minimal. 📌 So while Europeans assemble the cheaper and more expendable model, the production of missiles in Bavaria relieves the burden on US factories. However, critical components and approvals for their use and sale remain firmly in American hands. #EU #NATO #USA #Ukraine ✉ MAX 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118482",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118482",
-      "published_at": "2026-12-15T18:02:54+00:00",
-      "text": "49 мирных жителей погибли в результате обстрелов со стороны ВСУ территории России на минувшей неделе, 356 – ранены, – такие данные привел посол по особым поручениям МИД РФ Родион Мирошник. Донбасс решает в MАX",
+      "id": "AussieCossack/54064",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54064",
+      "published_at": "2026-12-15T19:28:52+00:00",
+      "text": "❗️ Trump denies he has been in talks about a supposed joint Russian-Ukrainian post war reconstruction fund. PS. Sounds like a EU-Zelensky scam to find a way to steal the $300B+ in frozen Russian assets. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351687",
+      "id": "AussieCossack/54063",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54063",
+      "published_at": "2026-12-15T19:26:39+00:00",
+      "text": "❗️ Russia is ready to continue negotiations with the United States and Ukraine – Lavrov. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351691",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351687",
-      "published_at": "2026-12-15T18:02:15+00:00",
-      "text": "Три человека пострадали от угарного газа при пожаре возле гостиницы \"Севастополь\" в Москве, сообщили РИА Новости в экстренных службах. Площадь возгорания достигла 800 квадратных метров. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351691",
+      "published_at": "2026-12-15T19:25:39+00:00",
+      "text": "Главные заявления Лаврова на пресс-конференции по итогам участия в саммите G20 в Майами: ▪️ Россия открыта к продолжению трехсторонних переговоров с США и Украиной. ▪️ Европейские политики стремятся залезть на стол переговоров по Украине. ▪️ Россия благодарна США за создание дружественной атмосферы на саммите G20. ▪️ Европейцы пытались внести в итоговую декларацию G20 упоминания украинской повестки. ▪️ Усилия американских переговорщиков по украинскому конфликту продолжаются, это подтвердили Уиткофф, Рубио и Вэнс. ▪️ Представители США настроены на деловой и товарищеский диалог с Россией. ▪️ Желание европейцев нанести России \"стратегическое поражение\" никуда не делось. ▪️ Рубио заверил Лаврова, что США хотят вести с Кубой политическую и дипломатическую работу. ▪️ Украинская тема никак не отражена в реальных результатах работы саммита G20. ▪️ Россия получила приглашение от Британии на встречу шерп и су-шерп в рамках председательства Лондона в G20. ▪️ Тезисы стенограммы беседы Бернема и Макрона отражают их настроения и намерения. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411050",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411050",
+      "published_at": "2026-12-15T19:23:52+00:00",
+      "text": "🗣 РФ готова к продолжению переговоров с США и Украиной. Главное из заявлений Лаврова по итогам саммита G20: ▪️ США отказались записывать в итоговой декларации G20 политизированные и украинизированные тезисы, РФ это поддерживает; ▪️ Соединенные Штаты отказались принимать суда с дизельным топливом, противники нормализации с Москвой \"откопали\" принятый при Байдене закон; ▪️ На российский дизель после отказа США нашлись другие покупатели; ▪️ Глава МИД РФ обсудил с Рубио перспективы отношений России и США, у американцев \"деловой настрой\"; ▪️ США вникают в коренные причины украинского кризиса и пытаются помочь в урегулировании с учетом реалий; ▪️ Уиткофф и Вэнс подтвердили, что усилия США по урегулированию на Украине продолжатся; ▪️ Настрой американцев в контактах с РФ деловой и товарищеский; ▪️ Рубио на прямой вопрос о стремлении сменить власть на Кубе ответил, что у США таких намерений нет; ▪️ США хотят, чтобы европейцы осознали свою ответственность за безопасность и порядок; ▪️ Размышления и диалог о том, какой будет архитектура безопасности в Европе, в самом разгаре; ▪️ Европейцы рвутся на переговоры по Украине в роли посредников, у них были шансы раньше; ▪️ РФ намерена узнать, с какой позицией европейцы пытаются \"залезть за стол\" переговоров по Украине; ▪️ Заявления Бернэма о том, что Британия якобы не стремится к стратегическому поражению РФ, связаны с его слитым разговором с Макроном; ▪️ Бернэм своими необычными заявлениями попытался дезавуировать слитую стенограмму разговора с Макроном; ▪️ Европейцы ведут себя невежливо, отказываясь приезжать в Москву для прояснения своей переговорной позиции; ▪️ Глава МИД РФ призвал Мерца объяснить, до чего \"созрела\" Европа насчет переговоров; ▪️ Выступление Мерца на саммите G20 с критикой РФ было нацелено на продолжение оболванивания немецкого и других европейских народов; ▪️ Запад пытается уговорить Зеленского вести себя приличнее с Трампом, но результатов не видно; ▪️ Британия пригласила российских представителей на встречу шерп G20. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237073",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237073",
+      "published_at": "2026-12-15T19:23:32+00:00",
+      "text": "Еще из интересного. Лавров сообщил, что закупленный США по \"дизельной сделке\" российский дизель так и не попал в США, так как противники нормализации отношений с Россией заблокировали его разгрузку в США. Россия от этого ничего не потеряла и купленный США дизель уже продан другим странам. В итоге, США не получили ни капли российского дизеля, а Россия получила деньги за дизель продав его рынке в обход американских и европейских санкций.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "procurement",
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237068",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237068",
+      "published_at": "2026-12-15T19:23:01+00:00",
+      "text": "Отчетные видео работы Центра БПС « Рубикон »",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78906",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78906",
+      "published_at": "2026-12-15T19:19:42+00:00",
+      "text": "В Днепропетровске прилет по \"Южмашу\". Предварительно, три ракеты. Конкретики по ущербу пока нет, но вражеские каналы подтверждают факт удара. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/voenkorKotenok/78905"
+      ],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411049",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411049",
+      "published_at": "2026-12-15T19:19:00+00:00",
+      "text": "❗️ США отказались принимать суда с дизельным топливом, противники нормализации с Москвой \"откопали\" принятый при Байдене закон, сообщил Лавров. По его словам, на российский дизель после отказа США нашлись другие покупатели. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/411048"
+      ],
       "event_signals": [
         "moscow"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411034",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411034",
-      "published_at": "2026-12-15T18:01:19+00:00",
-      "text": "Главное из заявлений Мишустина на встрече с Путиным: ▪️ Правительство каждый день занимается решением вопросов, поступивших на прямую линию; ▪️ Экономика России становится все менее сырьевой и все более технологичной; ▪️ Доля ненефтегазовых доходов бюджета в этом году превышает 80%; ▪️ Дефицит бюджета по итогам года ожидается 2,7%, это меньше прогнозируемого; ▪️ Бюджет РФ будет сбалансированным; ▪️ Экономика продолжает расти, хотя и сдержанными темпами; ▪️ Российская промышленность вышла на полное импортозамещение основных лекарств; ▪️ Радиоэлектронная промышленность РФ выросла более чем вдвое с 2022 года; ▪️ Возможности РФ по добыче редкоземельных металлов наращиваются; ▪️ МРОТ приблизился к 30 тыс. руб., это почти в два раза больше, чем в 2022 году. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "id": "mod_russia_en/31128",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31128",
+      "published_at": "2026-12-15T19:17:34+00:00",
+      "text": "📆 Top News Today 🤝 Our people are home: 500 Russian servicemen returned from territory controlled by the Kiev regime. 💥 Crushing the enemy's rear: we delivered UAV strikes against transport and power infrastructure facilities of Ukraine, as well as ships used in the interests of the AFU. 💬 Streamlining innovation : Russian Deputy Defence Minister Vasily Osmakov spoke about implementing the tasks set by the Russian Defence Minister at the ministry's expanded board meeting. 👊 FABs wipe out enemy positions: aviation crews hit temporary deployment areas of the AFU 65th Separate Mechanised Brigade units. ✈️ Strike reinforcement: Russian Aerospace Forces received another batch of Su-34 fighter-bombers. Fatigue is not for us. Everything on the positions is in perfect order! #TopNews 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99835",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99835",
+      "published_at": "2026-12-15T19:15:30+00:00",
+      "text": "🇷🇺 ❌ 🇷🇴 - Alerts have been issued in the Maramures County and in Cluj, Romania following a potential drone incursion from Ukraine. This is the first time that alerts have been issued in Cluj, Romania. @GeoPWatch",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351690",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351690",
+      "published_at": "2026-12-15T19:12:36+00:00",
+      "text": "Тело второго погибшего нашли при разборе завалов дома в Верхней Салде, сообщили в МЧС. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411047",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411047",
+      "published_at": "2026-12-15T19:08:51+00:00",
+      "text": "РФ намерена узнать, с какой позицией европейцы пытаются \"залезть за стол\" переговоров по Украине, заявил Лавров. Он добавил, что Европа рвется на переговоры в роли посредников, у них были шансы раньше.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411046",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411046",
+      "published_at": "2026-12-15T19:07:42+00:00",
+      "text": "Британский рок-певец Дэвид Боуи посмертно будет награжден новой международной культурной наградой Global Limelight Award, созданной при координации с Департаментом глобальных коммуникаций ООН. Отмечается, что первая церемония вручения премии пройдет в Нью-Йорке 8 января 2027 года — в день, когда Боуи исполнилось бы 80 лет. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54062",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54062",
+      "published_at": "2026-12-15T19:07:24+00:00",
+      "text": "❗️ Lavrov stated that Burnham claims that Britain is not seeking a strategic defeat of the Russian Federation are linked to a leaked conversation he had with Macron. Burnham attempted to discredit the leaked transcript of his conversation with Macron through his unusual statements, Lavrov stated. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237067",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237067",
+      "published_at": "2026-12-15T19:03:09+00:00",
+      "text": "Простить, нельзя помиловать Китай продолжает паковать проворовавшихся чиновников, применяя к ним высшую меру наказания — расстрел. Центральная комиссия по проверке дисциплины и Государственная надзорная комиссия в один день вынесли решения сразу по нескольким крупным фигурам. Бывший заместитель директора Государственного управления науки, технологий и промышленности национальной обороны, а также заместитель главы Национального космического управления Бянь Чжиган исключен из партии и снят со всех должностей. Его обвиняют в крупных взятках за содействие в продвижении проектов и выводе компаний на биржу . Параллельно исключили бывшего главу службы безопасности провинции Аньхой Яо Юйчжоу — за взятки, злоупотребление властью и вмешательство в судебные процессы, повлёкшее огромные убытки для государства . А утром 9 декабря привели в исполнение смертный приговор Ян Юйлиню (на фото), бывшему заместителю руководителя Нанкинской зоны экономического и технологического развития. За тридцать лет он получил взятки на 2,214 миллиарда юаней — более $330 млн . Это один из самых крупных подтверждённых объёмов воровства в истории кампании. Перед казнью Ян успел встретиться и проститься с близкими родственниками, передав им напутственные слова: «в деревянном макинтоше карманов нет». Кампания не просто продолжается — она системно зачищает именно те сегменты, от которых зависит стратегическая устойчивость. Военно-промышленный комплекс и космическая отрасль находятся под особым контролем. Здесь коррупция бьёт сразу по двум направлениям: размывает технологический суверенитет и создаёт каналы утечки ресурсов и информации. Когда чиновник среднего и высокого звена годами торгует решениями по проектам вооружений и космическим программам, это уже не бытовое мздоимство, а угроза боеспособности. Именно поэтому удары Си Цзиньпина наносятся жёстко и публично — вплоть до приведения в исполнение высшей меры. @china3army",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351689",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351689",
+      "published_at": "2026-12-15T19:02:52+00:00",
+      "text": "Кушнер заявил , что вместе с Уиткоффом сегодня отправится в Белоруссию для наблюдения за процессом обмена военнопленными между Россией и Украиной. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118485",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118485",
+      "published_at": "2026-12-15T19:02:01+00:00",
+      "text": "В Донецке презентовали уникальный путеводитель по особо охраняемым природным территориям ДНР. С 26 экскурсионными маршрутами по интересным местам Донбасса можно ознакомится как на специальном сайте, так и в богато иллюстрированной книге. Причем по QR-кодам из книги можно переходить на публикации на сайте, где множество статей, карт, фотоснимков, видеоматериалов и аудиогидов. « Хочешь - читай, хочешь - слушай », - сказал автор путеводителя, директор филиала «Южный» ВНИИ «Экология» Роман Кишкань.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54061",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54061",
+      "published_at": "2026-12-15T19:01:09+00:00",
+      "text": "❗️ Europe had many opportunities to help resolve the Ukrainian conflict at an early stage – they failed to seize all of those opportunities. Russia intends to find out what position Europeans are trying to take in the negotiations on Ukraine. - Lavrov. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
       "possible_duplicate_urls": []
     }
   ]
