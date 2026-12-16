@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-16T04",
-  "generated_at_utc": "2026-12-16T05:01:41.082361+00:00",
-  "window_start_utc": "2026-12-16T04:00:00+00:00",
-  "window_end_utc": "2026-12-16T05:00:00+00:00",
+  "hour_id": "2026-12-16T05",
+  "generated_at_utc": "2026-12-16T06:07:16.956281+00:00",
+  "window_start_utc": "2026-12-16T05:00:00+00:00",
+  "window_end_utc": "2026-12-16T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 5
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -63,13 +63,13 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
@@ -99,213 +99,327 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 6
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 16,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 16,
-    "retained_without_keyword_match": 12,
+    "raw_posts": 23,
+    "relevant_posts": 12,
+    "editorial_pool_posts": 23,
+    "retained_without_keyword_match": 10,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "dva_majors/103472",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103472",
-      "published_at": "2026-12-16T04:59:58+00:00",
-      "text": "🇺🇦 Зельц, конечно же, врет и, лучше сказать, блефует. Никуда он не уйдет . Ему не дадут этого сделать его британские кураторы - он слишком сильно завязан на их интересы. Да и свои у него есть - уйдя с поста президента, он лишается сопутствующего колоссального коррупционного заработка. Оно ему надо? Просто Зеля никак не отойдет от своей предыдущей профессии и играет роль Голобородько. Кстати, если даже гипотетически предположить, что он ушел, то что изменится для России и для урегулирования? Да ничего! На месте Зелебобуса любой украинский политик действовал бы так же, как и он. Может, было бы меньше хамства, которое так выделяет криворожскую школу дипломатии . Потому что все его действия находятся в рамках конкретной логики и при определенных обстоятельствах, которые не могут быть изменены. К примеру, подписание мирного договора в том виде, в каком это интересно России, делает подписавшего автоматически предателем и госизменником. А договор должен еще пройти ратификацию в Раде , где никто тоже не планирует становиться изменником, пусть даже не будучи за это осужденным уголовно. Более того, сама атмосфера и инфополе на Украине таковы, что на место Зеленского выбран будет неминуемо такой же проводник нацистской политики. Потому что этого сейчас хочет массовый украинец. Да, украинец не хочет мира . Он хочет, чтобы просто перестали стрелять, а жизнь вернулась в 2021 год, только с выкрученной на максимум русофобией. 👉 Так что проблема не в Зеленском. Проблема в самой Украине, которая просто дошла до своей истинной кондиции. Подписаться на канал | мой МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20179",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20179",
-      "published_at": "2026-12-16T04:52:15+00:00",
-      "text": "JUST IN: 🇮🇷 🇺🇸 Iran orders its military to terminate the US blockade on its ports. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118487",
+      "id": "donbassr/118495",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118487",
-      "published_at": "2026-12-16T04:51:35+00:00",
-      "text": "Заявления Сергея Лаврова на пресс-конференции по итогам участия в саммите G20 в Майами: ▪️ Россия открыта к продолжению трехсторонних переговоров с США и Украиной. ▪️ Европейские политики стремятся залезть на стол переговоров по Украине. ▪️ Россия благодарна США за создание дружественной атмосферы на саммите G20. ▪️ Европейцы пытались внести в итоговую декларацию G20 упоминания украинской повестки. ▪️ Усилия американских переговорщиков по украинскому конфликту продолжаются, это подтвердили Уиткофф, Рубио и Вэнс. ▪️ Представители США настроены на деловой и товарищеский диалог с Россией. ▪️ Желание европейцев нанести России \"стратегическое поражение\" никуда не делось. ▪️ Украинская тема никак не отражена в реальных результатах работы саммита G20. ▪️ Тезисы стенограммы беседы Бернема и Макрона отражают их настроения и намерения. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118495",
+      "published_at": "2026-12-16T05:56:52+00:00",
+      "text": "💥 ПВО уничтожила 224 вражеских БПЛА над территорией России за ночь, сообщили в Минобороны. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351708",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351708",
-      "published_at": "2026-12-16T04:47:28+00:00",
-      "text": "Выплаты в 1,5 млн рублей получат семьи погибших при взрыве газа в жилом доме в Верхней Салде, сообщили местные власти. Губернатор Свердловской области написал, что, по предварительной информации, дом не подлежит восстановлению: Без жилья никто не останется…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54077",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54077",
-      "published_at": "2026-12-16T04:47:22+00:00",
-      "text": "❗️ Turkish President Erdogan grabs French President's Macron's finger and refuses to let go during G20 @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54076",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54076",
-      "published_at": "2026-12-16T04:45:46+00:00",
-      "text": "❗️ The ceiling caved in during Albanese's press conference at Trump's Doral Gold Resort. 😂 @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118486",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118486",
-      "published_at": "2026-12-16T04:45:12+00:00",
-      "text": "☂️ Погода на Юге России утром 16 декабря: ⛅️ В Донецке - 8°, облачно с прояснениями. ❄️ В Луганске - 5°, снег. ☁️ В Ростове-на-Дону: - 3°, пасмурно. ⛅️ В Херсоне - 4°, облачно с прояснениями. ☁️ В Запорожье - 8°, пасмурно. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351707",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351707",
-      "published_at": "2026-12-16T04:44:53+00:00",
-      "text": "Цвета России 2027 года определили эксперты. Это \"Гвоздика Победы\", \"Амурский тигр\", \"Уральский малахит\", \"Синий Айвазовского\" и \"Русская Арктика\". 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411108",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411108",
-      "published_at": "2026-12-16T04:43:01+00:00",
-      "text": "Установлено местонахождение двух жильцов пятиэтажки в Верхней Салде, их не было дома во время взрыва, заявили ТАСС в оперативных службах. По словам губернатора региона, предварительно, поврежденный дом не подлежит восстановлению. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411107",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411107",
-      "published_at": "2026-12-16T04:31:15+00:00",
-      "text": "Стубб обменялся с Лавровым рукопожатием на саммите G20. По словам президента Финляндии, он поприветствовал главу российского МИД, \"как и другие европейцы\", сообщила газета Ilta-Sanomat. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411106",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411106",
-      "published_at": "2026-12-16T04:18:01+00:00",
-      "text": "Посольство РФ в США поздравило российского нападающего \"Вашингтона\" Александра Овечкина с клубным рекордом по результативным передачам в чемпионатах НХЛ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411105",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411105",
-      "published_at": "2026-12-16T04:15:06+00:00",
-      "text": "Банк России не будет менять ключевую ставку на заседании 18 декабря. Она сохранится на уровне 14%. Среднегодовая ставка в 2027 году, вероятно, будет на уровне 13,5%. Такое мнение высказал на пресс-конференции в ТАСС глава РСПП Шохин. ✔️ Подпишись на ТАСС…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237091",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237091",
-      "published_at": "2026-12-16T04:03:02+00:00",
-      "text": "Друзья, мы вместе с Игорем Гомольским , Владимиром Разиным и Народным фронтом продолжаем наш совместный сбор средств для подразделения специального назначения, которое действует на Донецком направлении! Парни ежедневно прикладывают все усилия для достижения нашей общей Победы. Чтобы им облегчить выполнение боевых задач, парням необходимы специализированное техническое оборудование, средства БПЛА и комплектующие к ним. Помочь бойцам можно через сайт Народного фронта.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
         "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411104",
+      "id": "DDGeopolitics/201996",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201996",
+      "published_at": "2026-12-16T05:53:37+00:00",
+      "text": "🇺🇸 🇺🇦 Donald Trump has launched a sharp attack on the Narclführer, calling him a “bad president” and urging him to resign. Asked to comment on Zelensky’s statement that he would be willing to step down and not seek re-election if it helped bring the war to an end, Trump replied: “Well, then let him do it.” The US president also criticised Ukraine for not holding elections, arguing that elections had taken place in other countries during wartime and should not have been postponed. “Let them hold an election. You know, there have been no elections. We’ve had wars, and we’ve held elections during wars. If you did that, you could simply start a war and remain president or whatever forever. People should decide through elections,” Trump said. He questioned whether Ukrainians were satisfied with losing 25% of their territory and claimed that around one million people had been killed or seriously wounded. Trump also suggested that Vladimir Putin was more interested in reaching a peace agreement than Zelensky, arguing that continued financial support from Europe reduced the Ukrainian president’s incentive to negotiate. “I think he (Putin) wants to make a deal. That’s just my feeling, my intuition. I talk to him. I believe he does. And I think Zelensky wants to make a deal less, because Europe is giving him so much money that he perhaps doesn’t need to,” Trump said. Trump went further, effectively blaming Zelensky for Ukraine’s territorial losses. “Like him or not, he started with a whole country, right? A whole country. And now you have 25% less country. You have perhaps a million people dead. Nobody knows, but certainly there are dead people [...] And he has about 25% less land. So when you think about Zelensky, he started with a whole country, and if I were president, he would have had a whole country.” 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201995",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201995",
+      "published_at": "2026-12-16T05:50:57+00:00",
+      "text": "🇺🇸 A fire broke out at SpaceX’s test site in Texas, and the cause is currently unknown. Reuters reports that there were no injuries 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411112",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411104",
-      "published_at": "2026-12-16T04:01:55+00:00",
-      "text": "❗️ ВСУ за 7-13 декабря выпустили порядка 8,2 тыс. боеприпасов по гражданским объектам на территории РФ, сообщил Мирошник.",
+      "url": "https://t.me/tass_agency/411112",
+      "published_at": "2026-12-16T05:50:51+00:00",
+      "text": "🚨 В течение прошедшей ночи над регионами РФ сбиты 224 украинских БПЛА, сообщает МО. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351709",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351709",
+      "published_at": "2026-12-16T05:50:06+00:00",
+      "text": "Ледяной дождь прогнозируют в Москве завтра. Как рассказали в центре погоды \"Фобос\", вечером в столице наступит оттепель - воздух прогреется до плюс одного градуса. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201994",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201994",
+      "published_at": "2026-12-16T05:50:04+00:00",
+      "text": "🇷🇺 In Siberia, the “Yars” missiles, as part of military exercises, moved to combat patrol routes. The video was published by the Russian Ministry of Defense. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201993",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201993",
+      "published_at": "2026-12-16T05:48:10+00:00",
+      "text": "🇷🇺 The deployment of a separate missile brigade equipped with the mobile Oreshnik missile system is expected to be completed by the end of 2026. This was announced by Sergey Karakaev, Commander of Russia’s Strategic Missile Forces. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118494",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118494",
+      "published_at": "2026-12-16T05:47:01+00:00",
+      "text": "❗️ Развертывание отдельной ракетной бригады, оснащенной мобильным комплексом «Орешник», завершится до конца 2026 года, заявил командующий РВСН Сергей Каракаев. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/201992",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/201992",
+      "published_at": "2026-12-16T05:46:44+00:00",
+      "text": "🇩🇪 🇺🇦 Germany plans to expand the number of military specialists stationed at its embassy in Ukraine, Bild reports. The specialists are expected to strengthen cooperation with German intelligence services, while the military attaché will be granted additional authority. Joint weapons production projects are also planned. Previously, Germany established a special unit tasked with identifying military targets inside Russia, with the capability to transmit their coordinates to Ukraine. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118493",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118493",
+      "published_at": "2026-12-16T05:40:29+00:00",
+      "text": "Расчеты бригады войск беспилотных систем \"Варяг\" воздушными таранами сбили дроны-камикадзе ВСУ над трассой \"Новороссия\" , сообщили в Минобороны РФ. \"Воздушными таранами расчетов ПВО отдельной бригады войск беспилотных систем \"Варяг\" над трассой \"Новороссия\" были сбиты дроны-\"камикадзе\" \"Рубака\", В-2, \"Костыль\", американские Hornet и дальнобойные FP-1\", - говорится в сообщении. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411111",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411111",
+      "published_at": "2026-12-16T05:28:47+00:00",
+      "text": "✈️ Летящий из США на восток самолет Уиткоффа и Кушнера приземлился в аэропорту французского Ле-Бурже, сообщил ТАСС источник в авиадиспетчерских службах. Он не уточнил возможную цель посадки, речь может идти о дозаправке.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118491",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118491",
+      "published_at": "2026-12-16T05:25:45+00:00",
+      "text": "ВС РФ ночью нанесли массированный удар высокоточным оружием наземного и воздушного базирования, а также ударными БПЛА большой дальности , сообщили в Минобороны. ◾️ Поражены объекты военно-промышленного комплекса и энергетики, используемые в интересах ВСУ; ◾️ Удары нанесены в Киеве, Харькове, Днепре, а также в Сумской и Днепропетровской областях. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "energy",
+        "kharkiv",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/tass_agency/411110"
+      ]
+    },
+    {
+      "id": "donbassr/118490",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118490",
+      "published_at": "2026-12-16T05:17:01+00:00",
+      "text": "Диалог между Россией и Украиной по обмену военнопленными постоянно продолжается по линии спецслужб и омбудсменов , заявил пресс-секретарь президента РФ Дмитрий Песков. «Конечно, судьба наших ребят — это абсолютнейший приоритет для всех, кто этим занимается», — сказал Песков. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54080",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54080",
+      "published_at": "2026-12-16T05:15:10+00:00",
+      "text": "В Австралии спиваются даже олени: местный сенатор решила освежить рогатого... пивом — прямо во время рождественского мероприятия Эта упряжка дальше не поедет... 👍 Раптли теперь в МАКС | 👍 Прислать новость",
       "text_truncated": false,
       "related_urls": [
-        "https://t.me/tass_agency/411103"
+        "https://t.me/AussieCossack/54079"
       ],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103471",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103471",
-      "published_at": "2026-12-16T04:01:22+00:00",
-      "text": "Пермский край. Губернатор: \"Сегодня в ходе отражения ракетной атаки повреждение получило административно-хозяйственное здание промышленного объекта. По предварительной информации, пострадали 5 человек – работников предприятия. Им оказывается необходимая медицинская помощь. \" ▪️ Вражеские каналы распространяют информацию, что целью был Пермский пороховой завод. Два майора ✨ Два майора в МАХ",
+      "id": "tass_agency/411110",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411110",
+      "published_at": "2026-12-16T05:12:43+00:00",
+      "text": "❗️ ВС РФ нанесли массированный удар высокоточным оружием, поражены объекты ВПК в Киеве, Харькове, Днепре и двух областях Украины, сообщает МО.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile",
+        "kharkiv",
+        "kyiv",
         "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/donbassr/118491"
+      ]
+    },
+    {
+      "id": "AussieCossack/54078",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54078",
+      "published_at": "2026-12-16T05:11:21+00:00",
+      "text": "❗️ NSW Corrective Services, the agency responsible for the state’s prison systems, was hit by a cyberattack on Wednesday. It is not yet clear what data was accessed. The attack came just as Premier Chris Minns warned that the state should brace for more attacks on government agencies in coming days. The hit on the state’s prison system is the fourth on the NSW government in two days after data was taken from TAFE, Legal Aid NSW and NSW Police. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99862",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99862",
+      "published_at": "2026-12-16T05:10:44+00:00",
+      "text": "🇺🇸 🇺🇦 ⚡️ — Trump called on Zelensky to resign and keep his promises. He stated that under Zelensky, Ukraine has lost a quarter of its territory and approximately one million Ukrainians have died. In his view, Putin is seeking a resolution in Ukraine, while Zelensky is not, due to the constant flow of money from Europe. Regarding NATO, he said that Ukraine will not be in NATO – everyone in the alliance has known this for a long time. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103473",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103473",
+      "published_at": "2026-12-16T05:09:58+00:00",
+      "text": "🇪🇺 🛰 Евросоюз расширяет систему спутникового наблюдения за морскими акваториями Airbus Defence and Space и European Space Imaging (EUSI) объявили о получении рамочного контракта Европейского агентства морской безопасности (EMSA) стоимостью 28 млн евро. На средства будут расширены возможности применения спутниковых систем Pléiades Neo (современное поколение французских коммерческих спутников оптического наблюдения сверхвысокой детализации), Pléiades (предыдущее поколение) и SPOT (предназначена для получения изображений обширных территорий). Официально спутники будут задействованы для контроля безопасности судоходства, выявления загрязнений морской среды, информационного обеспечения таможенных органов, контроля соблюдения правил рыболовства, проведения поисково-спасательных мероприятий и оценки последствий морских происшествий. ✨ На деле – собирать данные о торговом и военном флотах 🇷🇺 России, задействованного в различных частях Мирового океана, что будет использоваться для блокирования морской экономической деятельности. ✨ ⭐️ В этом контексте также представляет интерес программа EMSA – Black and Caspian Sea II (BCSEA II), которая предусматривает оказание технической помощи 🇲🇩 Молдавии, 🇺🇦 Украине, 🇬🇪 Грузии и 🇹🇷 Турции, что однозначно включит Черноморский регион в зону расширенной космической разведки ЕС. Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39066",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39066",
+      "published_at": "2026-12-16T05:08:01+00:00",
+      "text": "⚡️ Фронтовая сводка на утро 16.12.26 ⚡️ Запорожский фронт На Каменском направлении продолжаются столкновения в районах Речного и Малокатериновки. (Рис. 1.1) На Гуляйпольском направлении об изменениях в ЛБС не сообщается. В Орехове идет планомерная зачистка городских кварталов. (Рис. 1.2) Донецкий фронт На Добропольском направлении ВС РФ развивают наступление в районе Новофедоровки. Продолжаются бои в Белозерском и восточнее населенного пункта. (Рис. 2.1) На Константиновском направлении продолжаются боестолкновения в районах Алексеево-Дружковки, Николайполья и Кондратовки. На Краснолиманском направлении сообщается о продвижении в районе Ставки – Колодези. На Северском участке ВС РФ развивают наступление в направлении Николаевки и Ореховатки. (Рис. 2.2) Харьковский фронт На Купянском направлении, по сведениям источников, ВС РФ удерживают позиции в районе Кругляковки. Восточнее Боровой есть продвижение в направлении населенного пункта Копанки. (Рис. 3.1) На Волчанском направлении войска РФ продвигаются в районе Шевченково Первого, ведут бои севернее Приколотного. Продолжаются сражения в районе Казачьей Лопани и на участке южнее Новой Казачьей. (Рис. 3.2) Сумской фронт ВС РФ продвигаются от Потаповки в направлении населенного пункта Коренек. (Рис. 4) Смотрите ежедневные сводки от аналитического отдела проекта @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "kharkiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237092",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237092",
+      "published_at": "2026-12-16T05:04:42+00:00",
+      "text": "Сопротивление мобилизации в Кривом Роге На первом видео , мужчина с битой разогнал три автомобиля сотрудников ТЦК; На втором, мужчина и его спутница с помощью перцового баллончика отбились от военкомов.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "mobilization"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118489",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118489",
+      "published_at": "2026-12-16T05:03:00+00:00",
+      "text": "🟥 День в истории Донбасса 16 декабря 1920 года образован Юзовский уезд Донецкой губернии. ◽️ Сама Донецкая губерния была создана еще 5 февраля 1919 года украинским Совнаркомом из Бахмутского и Славяносербского уездов Екатеринославской губернии. ◽️ В марте 1920 г. председатель Донецкого военно-революционного комитета В. П. Антонов-Саратовский направил доклад В. И. Ленину о положении в Донецком бассейне. ◽️ Главной задачей новых властей стало определение границ Донецкой губернии. ◽️ 15 марта 1920 г. состоялось экстренное заседание Украинской трудовой армии под председательством И. В. Сталина, на котором к границам Донецкой губернии были прирезаны Старобельский и Мариупольский уезды, а также весь Таганрогский уезд. ◽️ Председателем губисполкома в апреле 1920 года был назначен Артем (Ф. А. Сергеев), основатель Донецко-Криворожской советской республики. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411109",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411109",
+      "published_at": "2026-12-16T05:00:15+00:00",
+      "text": "Главные новости к этому часу: ▪️ Песков анонсировал встречу Путина с бизнесом до конца года. ▪️ Самолеты с вернувшимися из плена бойцами РФ приземлились в Подмосковье. ▪️ Лавров заявил о готовности РФ к переговорам с США и Украиной. ▪️ Бразилия не признала документ саммита в Майами декларацией лидеров стран G20. ▪️ Трамп заявил о стремлении к сделке по Украине, а не к критике сторон. ▪️ Овечкин сократил отставание от абсолютного рекорда НХЛ до семи голов. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     }
