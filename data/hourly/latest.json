@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-15T23",
-  "generated_at_utc": "2026-12-16T00:04:23.247007+00:00",
-  "window_start_utc": "2026-12-15T23:00:00+00:00",
-  "window_end_utc": "2026-12-16T00:00:00+00:00",
+  "hour_id": "2026-12-16T00",
+  "generated_at_utc": "2026-12-16T01:02:42.783158+00:00",
+  "window_start_utc": "2026-12-16T00:00:00+00:00",
+  "window_end_utc": "2026-12-16T01:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,19 +15,19 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "MFARussia",
@@ -45,19 +45,19 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "voenkorKotenok",
@@ -105,210 +105,161 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 16,
+    "raw_posts": 12,
     "relevant_posts": 4,
-    "editorial_pool_posts": 16,
-    "retained_without_keyword_match": 12,
+    "editorial_pool_posts": 12,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 16,
-    "candidate_posts": 16
+    "deduplicated_posts": 12,
+    "candidate_posts": 12
   },
   "posts": [
     {
-      "id": "tass_agency/411086",
+      "id": "AussieCossack/54069",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54069",
+      "published_at": "2026-12-16T00:56:50+00:00",
+      "text": "❗️ Zelensky accuses the United States of trying to save Putin's face politically. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54068",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54068",
+      "published_at": "2026-12-16T00:56:48+00:00",
+      "text": "❗️ Zelensky: \"After I am gone, after Trump is gone Putin will restart the war.\" @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54067",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54067",
+      "published_at": "2026-12-16T00:53:48+00:00",
+      "text": "❗️ Albanese just got called out for telling lies about renewables on the global stage. 😂 @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411091",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411086",
-      "published_at": "2026-12-15T23:54:01+00:00",
-      "text": "Главное из итоговой декларации лидеров стран G20, опубликованной Белым домом: ▪️ Украина не упоминается в тексте декларации; ▪️ Лидеры стран G20 выразили обеспокоенность продолжающимися сбоями в торговле энергоносителями и сельскохозяйственной продукцией;…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237086",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237086",
-      "published_at": "2026-12-15T23:45:04+00:00",
-      "text": "Зеленскому следует провести выборы. В США голосование проводилось даже во время военных конфликтов Дела у Зеленского идут плохо, при нём погибло около одного миллиона украинцев и было потеряно 25% территории страны (с) Трамп Да нет же, 35 000, кокаиновый фюрер не может врать. 😀",
+      "url": "https://t.me/tass_agency/411091",
+      "published_at": "2026-12-16T00:52:01+00:00",
+      "text": "Германия увеличит численность военных специалистов в своем посольстве на Украине. Об этом заявил в интервью медиагруппе Funke генеральный инспектор Бундесвера Карстен Бройер. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411085",
+      "id": "tass_agency/411090",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411085",
-      "published_at": "2026-12-15T23:40:01+00:00",
-      "text": "Более 1,1 тыс. россиян за последний час пожаловались на сбой в работе видеоигровой платформы Steam. Об этом свидетельствуют данные портала Downdetector.",
+      "url": "https://t.me/tass_agency/411090",
+      "published_at": "2026-12-16T00:42:01+00:00",
+      "text": "Мошенники создают в соцсетях аккаунты сказочных новогодних персонажей, предлагая детям написать \"письмо Деду Морозу\". Подобные схемы используются для сбора личных данных, сообщил ТАСС эксперт платформы \"Мошеловка\" Галактион Кучава.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351699",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351699",
-      "published_at": "2026-12-15T23:37:32+00:00",
-      "text": "Каждый третий россиянин планирует продлить новогодние каникулы за счет отпуска. \"Взять отпуск или дополнительные выходные в новогодний период планируют 31% респондентов. Каждый десятый присоединит свободные дни и до, и после официальных праздников, по 8% возьмут их только до или только после каникул\", - выяснили аналитики. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237085",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237085",
-      "published_at": "2026-12-15T23:33:01+00:00",
-      "text": "Вопрос о невступлении Украины в НАТО был решён давно, а в самом альянсе знали, что её членство невозможно. Результаты политики Зеленского свидетельствуют о том, что он не был хорошим президентом Украины (с) Трамп",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411084",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411084",
-      "published_at": "2026-12-15T23:32:01+00:00",
-      "text": "Большая часть жителей Болгарии поддерживают Россию, заявил ТАСС болгарский журналист Георги Тименов: \"Я скажу вам, что в реальности, многие люди [в Болгарии], вы даже не можете представить сколько людей на самом деле поддерживают Россию. Может, 60,70 или даже 80% населения страны поддерживают Россию. Именно поэтому в Болгарии запрещено проводить референдумы по вопросам выхода из НАТО и ЕС. Нас вообще никто не спрашивает\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20174",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20174",
-      "published_at": "2026-12-15T23:27:45+00:00",
-      "text": "JUST IN: 🇨🇳 🇺🇸 Chinese President Xi Jinping meets with US President Donald Trump to discuss trade deal. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99861",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99861",
-      "published_at": "2026-12-15T23:27:08+00:00",
-      "text": "🇺🇸 🇨🇳 ⚡️ — Nvidia has suspended shipments to China of several AI accelerators that are still permitted under current U.S. export restrictions. The move affects four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, which Chinese companies use to run trained AI models and, due to shortages of more powerful chips, train smaller models. Nvidia has also cancelled planned December trial shipments of the RTX Pro 5500 and development of a server system equipped with 256 of these accelerators, which would have exceeded U.S. computing-power limits. The decision comes amid growing pressure from U.S. lawmakers and investigations into suspected shipments of advanced AI chips to China through intermediaries. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411083",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411083",
-      "published_at": "2026-12-15T23:23:25+00:00",
-      "text": "📸 Кадры с вернувшимися из плена бойцами ВС РФ, прибывшими в Подмосковье после обмена между Россией и Украиной. Фото: Сергей Карпухин/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36448",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36448",
-      "published_at": "2026-12-15T23:15:30+00:00",
-      "text": "📝 Don’t scroll blindly 📝 Know what’s happening BEFORE everyone else Stay ahead with the most important global news — fast, trusted, and all in one place. From breaking headlines to major world events, get real-time updates without delay. ➡️ Fast updates ➡️ Trusted sources ➡️ Global coverage ➡️ Instant alerts Join now and stay informed @Fncmedia_contact #add #globalnews #breaking #news",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411078",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411078",
-      "published_at": "2026-12-15T23:12:02+00:00",
-      "text": "⚡️ Самолеты Ил-76МД с российскими военнослужащими, вернувшимися в рамках обмена между РФ и Украиной, приземлились в Подмосковье, передает корреспондент ТАСС.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99860",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99860",
-      "published_at": "2026-12-15T23:08:03+00:00",
-      "text": "🇮🇶 🇮🇶 ⚡️ — Iraqi Prime Minister Ali al-Zaidi has ordered the disbandment of Kata'ib Hezbollah's 45th, 46th and 47th brigades, with their members to be absorbed into other Popular Mobilization Forces (PMF) formations. The order also requires the handover of all weapons, vehicles, facilities and equipment to the PMF. Members have 72 hours to join an existing PMF formation. Those who refuse to comply or continue operating independently within armed factions will be considered outlaws and face arrest and prosecution. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "mobilization"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411077",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411077",
-      "published_at": "2026-12-15T23:03:22+00:00",
-      "text": "▶️ Сергей Шнуров считает, что не нужно обязывать маркировать музыкальные произведения и клипы, созданные с помощью ИИ. Такое мнение он высказал ТАСС. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411076",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411076",
-      "published_at": "2026-12-15T23:03:01+00:00",
-      "text": "Трамп назвал позитивным фактором свои конструктивные рабочие отношения с Путиным, категорически отверг их критику на Западе.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/201990",
+      "id": "DDGeopolitics/201991",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/201990",
-      "published_at": "2026-12-15T23:01:52+00:00",
-      "text": "🇺🇸 Trump responds to Zelensky saying he's ready to step down: \"Well, then he should do it.\" Trump says the US held elections through numerous wars without delaying them, and that if you didn't, \"you'd just start a war and you could be president or whatever…",
+      "url": "https://t.me/DDGeopolitics/201991",
+      "published_at": "2026-12-16T00:28:28+00:00",
+      "text": "🌍 \"Last Country Standing\": an online game where the internet votes countries off the map, and Israel was out on day one Someone made a website called Last Country Standing. Every day, players vote to eliminate one country from the world map, and it goes on…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237084",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237084",
-      "published_at": "2026-12-15T23:00:18+00:00",
-      "text": "Копия американского перехватчика На авиасалоне в Чжухае китайская корпорация AVIC представила реактивный перехватчик дронов PLFR-1. Аппарат практически один в один повторяет концепцию и внешний вид американского «Роудраннер» от компании «Андурил». PLFR-1 — это небольшой двухдвигательный летательный аппарат с вертикальным взлётом и посадкой. Предназначен для перехвата дронов, может возвращаться на базу, совершать посадку на выпускающиеся опоры, использоваться повторно, если цель не была поражена. Гонконгские СМИ прямо называют его многоразовым средством противодействия БЛА. @china_army",
+      "id": "tass_agency/411089",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411089",
+      "published_at": "2026-12-16T00:28:01+00:00",
+      "text": "Трамп на пресс-конференции по итогам саммита G20 13 раз упомянул Путина и 9 раз Россию. Об этом свидетельствуют подсчеты корреспондента ТАСС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411088",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411088",
+      "published_at": "2026-12-16T00:14:08+00:00",
+      "text": "▶️ После окончания СВО у Киева останется несколько самолетов, заявил в интервью ТАСС военный эксперт Ксавье Моро. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351701",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351701",
+      "published_at": "2026-12-16T00:11:21+00:00",
+      "text": "Трамп призвал Зеленского уйти в отставку. Президент США, комментируя слова Зеленского о готовности уйти в отставку и не добиваться переизбрания, призвал его так и поступить. Так пусть он это сделает. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411087",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411087",
+      "published_at": "2026-12-16T00:06:01+00:00",
+      "text": "❗️ Вариант вступления Украины в НАТО давно является для России неприемлемым, это не какое-то новое требование, заявил Трамп. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351700",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351700",
+      "published_at": "2026-12-16T00:02:51+00:00",
+      "text": "Пользователи Steam в России жалуются на сбои в работе сервиса. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237087",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237087",
+      "published_at": "2026-12-16T00:02:04+00:00",
+      "text": "Расчеты РУК «Ланцет» накрыли САУ противника в ночном лесу Расчеты РУК «Ланцет» отработали по артиллерии противника в темное время суток. Операторы разведывательных БПЛА ZALA Z-16 обнаружили самоходные артиллерийские установки противника в ходе ночной воздушной разведки. Тепловизионная камера позволила выявить технику, двигавшуюся по ночной дороге, а также скрытую в лесном массиве: тепловой контур выдал позиции САУ, несмотря на попытки маскировки. Полученные разведданные были оперативно переданы расчетам барражирующих боеприпасов «Ланцет». Все выявленные установки поражены. Объективный контроль работы ударных расчетов также обеспечил ZALA Z-16. @ZalaAero",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
       ],
       "possible_duplicate_urls": []
     }
