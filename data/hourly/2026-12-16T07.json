@@ -1,0 +1,602 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-16T07",
+  "generated_at_utc": "2026-12-16T08:00:40.490422+00:00",
+  "window_start_utc": "2026-12-16T07:00:00+00:00",
+  "window_end_utc": "2026-12-16T08:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 1,
+      "raw_count": 9
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 4
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 5
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 36,
+    "relevant_posts": 12,
+    "editorial_pool_posts": 36,
+    "retained_without_keyword_match": 24,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 36,
+    "candidate_posts": 36
+  },
+  "posts": [
+    {
+      "id": "AussieCossack/54085",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54085",
+      "published_at": "2026-12-16T07:56:53+00:00",
+      "text": "❗️ Attempts by the EU to \"Ukrainize\" the G20 agenda have failed and looked ridiculous, said Maria Zakharova. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351714",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351714",
+      "published_at": "2026-12-16T07:56:44+00:00",
+      "text": "Пять работников предприятия пострадали при ракетной атаке в Пермском крае, сообщил губернатор. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118503",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118503",
+      "published_at": "2026-12-16T07:56:01+00:00",
+      "text": "Над Брянской областью 66 украинских БПЛА уничтожены за сутки , сообщил губернатор региона Егор Ковальчук. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31132",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31132",
+      "published_at": "2026-12-16T07:55:17+00:00",
+      "text": "Firestorm 🔥 The Zapad Group's TOS-1A Solntsepyok crew delivered strike at manpower concentration of the enemy in Krasny Liman direction. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411134",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411134",
+      "published_at": "2026-12-16T07:54:01+00:00",
+      "text": "ФАС России выявила нарушения в рекламе компании \"Эвалар\" лекарства \"Нефросен\" и биодобавки \"Овесол\". Рекламные ролики содержали утверждение \"Эвалар — марка №1 в России\". Там подчеркнули, что закон признает недобросовестной рекламу, которая содержит некорректные сравнения с другими товарами.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78921",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78921",
+      "published_at": "2026-12-16T07:51:58+00:00",
+      "text": "Причинно-следственная связь. Два мира. В одном представитель этнической ОПГ, захватившей Киев, ухмыляясь, призывает украинцев пить мочу. Во втором бусифицированный ВСУшник рассказывает как люди пьют в окопах мочу и умирают. Будни оккупированной Украины. Но до пробуждения далеко. Как русским до Киева. Сами призвали княжить над собой, превратившись в быдло. Историческая спираль. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54084",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54084",
+      "published_at": "2026-12-16T07:51:06+00:00",
+      "text": "❗️ Nvidia CEO Jensen Huang admitted to sexual relations with additional foreign women during a classified congressional hearing - NYT @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411133",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411133",
+      "published_at": "2026-12-16T07:49:29+00:00",
+      "text": "✈️ Летящий из США на восток самолет Уиткоффа и Кушнера приземлился в аэропорту французского Ле-Бурже, сообщил ТАСС источник в авиадиспетчерских службах. Он не уточнил возможную цель посадки, речь может идти о дозаправке.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411132",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411132",
+      "published_at": "2026-12-16T07:49:01+00:00",
+      "text": "▶️ Личности троих погибших при взрыве газа в доме в Верхней Салде установлены, сообщили ТАСС в МВД. В их числе двое друзей, которые находились в квартире, где, предположительно, произошел взрыв. Отмечается, что арендовавший квартиру в доме Верхней Салде за…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20181",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20181",
+      "published_at": "2026-12-16T07:48:32+00:00",
+      "text": "JUST IN: 🇺🇸 🇨🇳 China says President Trump and President Xi Jinping agreed to cooperate on semiconductor chips. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237099",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237099",
+      "published_at": "2026-12-16T07:47:01+00:00",
+      "text": "Минобороны РФ вывело пусковые установки «Ярс» на маршруты боевого патрулирования в Сибири. Пусковые установки подвижного грунтового ракетного комплекса выведены в рамках планового учения.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411131",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411131",
+      "published_at": "2026-12-16T07:41:01+00:00",
+      "text": "💲 Биткойн с начала декабря подешевел на 26,17%, или на $15,706 тыс. по сравнению с уровнем закрытия торгов 30 ноября, свидетельствуют данные Binance.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118502",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118502",
+      "published_at": "2026-12-16T07:40:51+00:00",
+      "text": "Не менее 200 иностранных наемников были уничтожены летом на купянском направлении, рассказал замглавы российской администрации региона Евгений Лисняк. \"Купянское направление стало участком, где иностранный контингент, в том числе люди с криминальным прошлым, применяется плотнее всего… Только летом 2026 года здесь уничтожено не менее 200 иностранных наемников\", - сказал Лисняк. ✔️ Он добавил, что личность каждого уничтоженного иностранного наемника на купянском направлении Харьковской области была установлена. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea",
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118501",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118501",
+      "published_at": "2026-12-16T07:38:01+00:00",
+      "text": "💥 ВС России ударили по НПЗ в Сумской области – он обеспечивал ВСУ горюче-смазочными материалами , сообщило Минобороны. Что поражено во время массированного ночного удара: ▪️ В Киеве – ТЭЦ. ▪️ В Днепропетровске – предприятие, производившее ракеты. ▪️ В Днепропетровской области – цех по сборке БПЛА, ж/д локомотив. ▪️ В Сумской области – логистический склад, который использовали ВСУ, электроподстанцию. ▪️ В море войска ударили по сухогрузу, который вез военные товары. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411130",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411130",
+      "published_at": "2026-12-16T07:36:01+00:00",
+      "text": "Росздравнадзор по Воронежской и Липецкой области проверяет бригаду скорой помощи, которая не помогла пожилой женщине. Ранее в соцсетях появилось видео с пенсионеркой, ползущей по снегу. На место прибыла скорая, но женщина отказалась от госпитализации. Бригада уехала, не настояв на помощи.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78920",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78920",
+      "published_at": "2026-12-16T07:35:15+00:00",
+      "text": "Обстановка на улице Киева во время ударов вчера вечером. Полиция удирает первой. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411129",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411129",
+      "published_at": "2026-12-16T07:31:01+00:00",
+      "text": "Еще один человек не выходит на связь после взрыва газа в доме в Верхней Салде Свердловской области, сообщает ГУ МВД.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103480",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103480",
+      "published_at": "2026-12-16T07:29:57+00:00",
+      "text": "Видео из Украины начали поступать Чтобы сохранить конфиденциальность отправителей, мы показываем не оригиналы, а 3 видео, сгенерированных ИИ. За настоящие записи люди уже получили реальные деньги. Увидите что-то подобное, присылайте! @Content_bpla_bot",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31131",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31131",
+      "published_at": "2026-12-16T07:25:17+00:00",
+      "text": "Yars is ready: strategic missile systems are deployed in Siberia to perform combat duty ▫️ ✅ As part of the exercise, the units practised the full cycle of tasks: ▫️ organised combat duty in field conditions; ▫️ carried out intensive manoeuvres and changed field positions; ▫️ conducted engineer preparation of positions, camouflaging and combat security group deployment; ▫️ neutralised a mock sabotage and reconnaissance groups. Same vibe, en français ➡️",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351713",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351713",
+      "published_at": "2026-12-16T07:23:34+00:00",
+      "text": "Макрон и Бернем ушли с приема Трампа до того, как он завершился, а по пути обсудили тему Украины, пишет WSJ. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237098",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237098",
+      "published_at": "2026-12-16T07:23:01+00:00",
+      "text": "Пять человек пострадали при отражении ракетной атаки в Пермском крае Как сообщил губернатор региона Дмитрий Махонин, повреждено административно-хозяйственное здание промышленного объекта. По предварительным данным, травмы получили пятеро работников предприятия, им оказывается медицинская помощь. На месте происшествия работают оперативные и экстренные службы.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54083",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54083",
+      "published_at": "2026-12-16T07:21:08+00:00",
+      "text": "❗️ Putin could wipe out Kiev, he has a lot of missiles. - Trump @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411128",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411128",
+      "published_at": "2026-12-16T07:21:01+00:00",
+      "text": "👔 Попытки ЕС украинизировать повестку G20 провалились, они выглядели глупо, заявила Мария Захарова. \"Они мечтали об украинизации опять повестки, у них это не получилось. Они пытались отыграться на заседаниях, и вы, наверное, видели Мерца и остальных представителей…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78919",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78919",
+      "published_at": "2026-12-16T07:20:42+00:00",
+      "text": "Ночью противник продолжал атаковать российские регионы. В общей сложности сбиты 224 украинских БпЛА самолетного типа. Дроны перехвачены над Брянской, Белгородской, Воронежской, Курской, Калужской, Липецкой, Орловской, Смоленской и Тульской областями, а также над Республикой Крым. Все беспилотники, запущенные на Москву, были сбиты на дальних подступах. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea",
+        "drone",
+        "kursk",
+        "moscow",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118500",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118500",
+      "published_at": "2026-12-16T07:20:14+00:00",
+      "text": "Атаки ВСУ в районе Запорожской АЭС и города-спутника атомной станции Энергодара фиксируются ежедневно, сообщила директор по коммуникациям ЗАЭС Евгения Яшина. ◾️ Ранее глава \"Росатома\" Алексей Лихачев сообщил, что ВСУ днем во вторник в одном километре от Запорожской атомной электростанции атаковали автоколонну с дизельным топливом для нее, сгорел бензовоз. ◾️ Водитель остался жив - он успел выпрыгнуть из машины перед тем, как она загорелась. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/78918",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/78918",
+      "published_at": "2026-12-16T07:15:22+00:00",
+      "text": "Спасти животное — лично для меня дело важное. Но я не понимаю, зачем при этом снимать себя на камеру? Как это должно помочь поймать котёнка? Зато это пиар. И огромная пробка. У меня был эпизод, который я не очень люблю вспоминать. Но сейчас уместно. В ноябре прошлого года на моих глазах машина сбила котенка. Я помчалась к нему, благо поток был не очень активный. Увы. Он умер у меня на ладонях. Я до сих пор вспоминаю это с тяжелым сердцем. Не могу отпустить. Но даже если бы спасти удалось, снимать на видео сам процесс — дико как-то… Так что, вопрос к Марии: вы котенка хотели спасти или накинуть себе пиар на вентилятор? @fridrihshow",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103479",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103479",
+      "published_at": "2026-12-16T07:15:13+00:00",
+      "text": "🇺🇸 🇷🇺 🇯🇵 США продлили санкционные исключения для «Сахалина-2». Российские энергоресурсы нужны Японии 14 декабря Минфин США продлил до 18 июня 2027 года исключения из антироссийских санкций для нефтегазового проекта «Сахалин-2». Япония здесь одновременно покупатель российского газа и совладелец проекта. Японские компании Mitsui и Mitsubishi держат соответственно 12,5% и 10% «Сахалина-2». Сам проект поставляет в Японию сжиженный природный газ для её энергетики. По оценке японского Минэкономики от октября 2025 года, на него приходилось около 10% японского импорта СПГ. Токио прямо называл эти поставки крайне важными для энергетической безопасности страны. Секрет в том, что на «Сахалине-2» вместе с газом добывается сопутствующая нефть. Как объясняли сами японские власти, её необходимо стабильно вывозить, чтобы обеспечить устойчивую работу всего проекта. Поэтому исключение для нефтяных перевозок помогает сохранять и газовые поставки. Токио именно этим обосновывал свою позицию перед партнёрами по G7. ✨ Показательная санкционная избирательность и двойные стандарты пиндосов не новость. Заявленная американская задача сокращать российские энергетические доходы прекрасно уживается с исключениями для проекта, нужного японской экономике. Антироссийская «принципиальность» с поправкой на собственные интересы. Два майора Два майора в МАХ - сюда надо подписаться. Чебурнет всё ближе",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/34032",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/34032",
+      "published_at": "2026-12-16T07:14:46+00:00",
+      "text": "🇧🇭 December 16 marks National Day in the Kingdom of #Bahrain . This national holiday commemorates the accession of the late Emir Isa bin Salman Al Khalifa in 1971 . In August of that year, the country declared independence from the British Crown following a referendum held by the United Nations. ☝️ Over more than 50 years, Bahrain has made great strides in its economic and social development, consistently modernising infrastructure, actively attracting investment, and implementing innovations across various economic fields. Today, Bahrain is seen as one of the main financial hubs in the Middle East. The Bahraini leaders place strong emphasis on the implementation of the Bahrain Economic Vision 2030 strategy aimed at diversifying the national economy, further developing infrastructure, science and technology, as well as improving the quality of people’s life. 🇷🇺 🇧🇭 Our countries established diplomatic relations on September 29, 1990 , and maintain regular political dialogue at the highest level. King Hamad bin Isa bin Salman Al Khalifa visited Russia on several occasions: in December 2008, October 2014, February and September 2016, and May 2024. The Kingdom of Bahrain traditionally attends the St Petersburg International Economic Forum. In 2026, the Bahraini delegation at the #SPIEF included Minister of Finance and National Economy Sheikh Salman bin Khalifa Al Khalifa , and Minister of Industry and Commerce and co-chair of the Russian-Bahraini Intergovernmental Commission on Trade, Economic, Scientific and Technological Cooperation Abdullah bin Adel Fakhro. Russia and Bahrain maintain regular contacts between their foreign ministries. On October 18, 2026, Foreign Minister Sergey Lavrov made a working visit to Bahrain , where he was received by King Hamad bin Isa bin Salman Al Khalifa , held talks with Foreign Minister Abdullatif bin Rashid Al Zayani , and took part in the ninth Russia-Gulf Cooperation Council ( #GCC ) Strategic Dialogue meeting. 🎉 We congratulate our Bahraini colleagues and friends on their National Day and wish them well-being and prosperity. #RussiaBahrain",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411127",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411127",
+      "published_at": "2026-12-16T07:12:01+00:00",
+      "text": "▶️ Жители Таиланда отдают дань памяти королевы-матери Сирикит, церемония кремации которой проходит в историческом центре Бангкока. По решению правительства 16 декабря объявлен официальным нерабочим днем. Видео: Игорь Броварник/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99864",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99864",
+      "published_at": "2026-12-16T07:10:16+00:00",
+      "text": "🇷🇸 🇺🇦 ⚡️ — Director of Serbian Defense Plant Says He Refused to Supply Explosives to Ukraine Shortly Before Explosion The head of the \"Prva Iskra\" plant, Stanoje Biočanin, stated that a foreign partner approached him with a contract from Kyiv shortly before the incident. \"Sir, you came at the wrong time. I'm sorry, but we do not sell explosives to Ukraine,\" Biočanin said. According to the plant director, possible causes of the explosion could be sabotage or a lightning strike. The explosion occurred two days before the planned shipment of 16 tons of explosives to the Czech arms group STV. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351712",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351712",
+      "published_at": "2026-12-16T07:05:10+00:00",
+      "text": "Продажи костюмов козы выросли в России - как детских, так и взрослых. Следующий год по восточному календарю пройдет под знаком Красной Огненной Козы (Овцы). Так, продажи карнавальных костюмов козы, по данным маркетплейса, поднялись более чем на 1000% год к году. Тем не менее, в топ они не входят. Самый популярный карнавальный костюм сезона – костюм Человека-паука, также среди лидеров образы Деда Мороза и Снегурочки. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39073",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39073",
+      "published_at": "2026-12-16T07:04:35+00:00",
+      "text": "Пентагон не знает, зачем потратил $2,5 млрд Американская Счётная палата раскритиковала Пентагон за отсутствие критериев оценки эффективности военной миссии на границе с Мексикой. С января 2025 года численность военного контингента там выросла на 220% и превысила 7800 человек. На операцию с октября 2024-го по май 2026 года израсходовали более 2,5 млрд долларов. В охране границы задействованы регулярные армейские подразделения, морская пехота и беспилотная авиация. Военные патрулируют территорию, ведут разведку, возводят заграждения. Кроме того, на отдельных участках федеральной земли созданы так называемые зоны национальной обороны (National Defense Areas). Эти территории переданы под юрисдикцию Пентагона и фактически включены в состав военных объектов. Здесь установлены контролируемые периметры, а военнослужащие получили право задерживать лиц, незаконно проникших на охраняемую территорию, с последующей передачей гражданским правоохранительным органам. Особенно показателен результат создания специальных оборонных зон: на них потратили 531 млн долларов, но задержания в их пределах составляют лишь 0,7% от общего числа. Фактически американские военные обозначили участки границы, куда посторонним лучше не соваться. Правда, цена такого предупреждения оказалась довольно внушительной. При этом сокращение нелегальной миграции через южную границу США началось ещё до запуска военной операции и продолжилось после её развёртывания. Сейчас показатели находятся на минимальном за многие годы уровне. Военные также участвуют в противодействии картелям, обеспечивая разведку, наблюдение и борьбу с беспилотниками. Однако отдельные успехи в этой области ещё не свидетельствуют о разрушении самих преступных сетей. Получается, что американская армия получила масштабную внутреннюю миссию стоимостью в миллиарды долларов, но её конечные результаты (кроме освоения бюджета) остаются неясными даже для самого Пентагона. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237097",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237097",
+      "published_at": "2026-12-16T07:02:39+00:00",
+      "text": "В Гомеле приземлился первый самолет с украинскими военнопленными в рамках второго дня масштабного обмена между Россией и Украиной, сообщает БелТА. Пленных доставят к пункту пропуска «Новая Гута», где пройдет процедура обмена. За процессом будут наблюдать спецпосланники президента США Стив Уиткофф и Джаред Кушнер. Организацию обмена обеспечивает Беларусь при содействии Александра Лукашенко.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118499",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118499",
+      "published_at": "2026-12-16T07:02:22+00:00",
+      "text": "Сводка основных боевых действий утром 16 декабря на Слобожанщине, в Донбассе и Таврии. Слобожанщина ▪️ Сумское направление: наиболее ожесточенные бои разворачиваются в районе Юнаковки и окрестностей. Противник контратакует, но при этом несет существенные потери в личном составе. ▪️ Харьковское направление: штурмовые группы с тяжелыми боями продвигаются в направлении Цуповки. На Волчанском и Великобурлукском участках российские штурмовики продвинулись в направлении Великого Бурлука на 300 м. ▪️ Купянское направление: ВС РФ удерживают позиции в районе Кругляковки. Восточнее Боровой есть продвижение в направлении населенного пункта Копанки. Донбасс ▪️ Краснолиманское направление: здесь идут позиционные бои в районе Ставки – Колодези, в районе Нового и Новомихайловки. ▪️ Славянское направление: ВС РФ развивают наступление в направлении Николаевки и Ореховатки. ▪️ Дружковское направление: продолжаются боестолкновения в районах Алексеево-Дружковки, Николайполья и Кондратовки. ▪️ Добропольское направление: ВС РФ развивают наступление в районе Новофедоровки. Продолжаются бои в Белозерском и восточнее населенного пункта Таврия ▪️ Днепропетровское направление: в районе Комара на восточном фланге ВСУ пытаются прорваться в сторону Отрадного, но большую часть штурмовиков российские операторы дронов выявляют и уничтожают на подходе. ▪️ Ореховское направление: об изменениях в ЛБС не сообщается. В Орехове идет планомерная зачистка городских кварталов. ▪️ Запорожское направление: продолжаются боестолкновения в районах Речного и Малокатериновки. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kharkiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411126",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411126",
+      "published_at": "2026-12-16T07:01:01+00:00",
+      "text": "Украина впервые с 2022 года не упомянута в итоговой декларации саммита G20, убедился корреспондент ТАСС. В единственном абзаце, где содержится какой-либо намек на украинский конфликт, речь идет о необходимости урегулировать текущие конфликты и войны ради…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103478",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103478",
+      "published_at": "2026-12-16T07:00:37+00:00",
+      "text": "✨ Сбор на Краснолиманское направление ✨ 390 человек участвовали в сборе за сутки Бойцам 752-го гв. мсп 3-й мсд для сопровождения штурмовых групп и повышения эффективности подразделения, необходимо техническое оборудование и транспорт. ▪️ DJI 4T -3шт- 1 500 000 ₽ ▪️ Квадроцикл - 700 000 ₽ ▪️ Радиостанции -20шт- 160 000 ₽ ▪️ Диз. генератор -4шт- 280 000 ₽ ▪️ Оборуд. БПЛА- 100 000 ₽ ▪️ АКБ 4T -10шт- 200 000 ₽ Необходимо: 2 940 000 ₽ Собрано за сутки: 196 778 ₽ Собрано всего: 1 996 618 ₽ Осталось собрать: 943 382 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк: https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — БФ Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
