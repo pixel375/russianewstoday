@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-17T21",
-  "generated_at_utc": "2026-12-17T22:05:15.474971+00:00",
-  "window_start_utc": "2026-12-17T21:00:00+00:00",
-  "window_end_utc": "2026-12-17T22:00:00+00:00",
+  "hour_id": "2026-12-17T22",
+  "generated_at_utc": "2026-12-17T23:31:12.282253+00:00",
+  "window_start_utc": "2026-12-17T22:00:00+00:00",
+  "window_end_utc": "2026-12-17T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,231 +105,185 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 16,
-    "relevant_posts": 7,
-    "editorial_pool_posts": 16,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 14,
+    "relevant_posts": 6,
+    "editorial_pool_posts": 14,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 16,
-    "candidate_posts": 16
+    "deduplicated_posts": 13,
+    "candidate_posts": 13
   },
   "posts": [
     {
-      "id": "tass_agency/411498",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411498",
-      "published_at": "2026-12-17T21:59:01+00:00",
-      "text": "▶️ Вакцины от ВПЧ и менингита планируют включить в национальный календарь прививок в 2027 году, сообщил в интервью ТАСС депутат Курбатов (\"Новые люди\"). Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411497",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411497",
-      "published_at": "2026-12-17T21:52:01+00:00",
-      "text": "Военный суд рассмотрит дело банды Христева, состоящей из представителей силовых структур и с 1998 года занимавшейся похищениями и убийствами людей. Об этом сообщил ТАСС один из участников процесса.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99983",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99983",
-      "published_at": "2026-12-17T21:51:29+00:00",
-      "text": "🇺🇸 🇮🇱 ⚡️ - The New York Post reports that the US foiled an Israeli honeypot operation targeting the White House last year, citing unnamed US officials. \"A stunning Israeli woman known to US officials as a foreign intelligence asset sparked a multi-agency espionage scare last year after she was spotted working her charm on a young White House aide during an official trip to Israel,\" said the New York Post. \"A source who was briefed on the initial report said the woman was a '10/10 smokeshow' and that the incident 'became this whole thing,' involving high-level discussions across the administration.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99982",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99982",
-      "published_at": "2026-12-17T21:51:15+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — A Russian Geran-4/5 jet-powered drone struck the Merefa-Kherson railway bridge Dnipropetrovsk Oblast, Ukraine. 📍 48.465624, 35.080321 @IntelSlava",
+      "id": "DDGeopolitics/202247",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202247",
+      "published_at": "2026-12-17T22:59:55+00:00",
+      "text": "🇷🇺 💥 🇺🇦 Direct Geran strike on an air defense system in Zaporozhye 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "strike",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78988",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78988",
-      "published_at": "2026-12-17T21:39:18+00:00",
-      "text": "Четыре ФАБ-500 ударили по ПУ БпЛА ВСУ в н.п. Муравское Харьковской области. Подпишись в MAX @voenkorKotenok",
+      "id": "intelslava/99986",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99986",
+      "published_at": "2026-12-17T22:59:14+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — A Russian Geran-4 Seeker drone struck a Ukrainian mobile fire group in Zaporozhye. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "kharkiv",
-        "strike"
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99979",
+      "id": "intelslava/99985",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99979",
-      "published_at": "2026-12-17T21:35:15+00:00",
-      "text": "⚡ 🇹🇳 Arab Spring slogans rang out once again at a Revolution Day protest in Tunis. Chanting “Jobs, freedom, dignity!” demonstrators demanded better socioeconomic conditions, social justice and respect for civil liberties. @MedmanNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54148",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54148",
-      "published_at": "2026-12-17T21:31:45+00:00",
-      "text": "❗️ These new concept designs for EURO notes have summarised the current EU predicament perfectly 😁 @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78987",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78987",
-      "published_at": "2026-12-17T21:31:42+00:00",
-      "text": "БпЛА противника пытаются прорваться к мосту и со стороны Азовского моря. Т.е. работают с двух направлений. Ночное \"веселье\" продолжается. У наших перехватчиков работы — не покладая рук… Подпишись в MAX @voenkorKotenok",
+      "url": "https://t.me/intelslava/99985",
+      "published_at": "2026-12-17T22:49:14+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — Russia's Lipetsk Air Base reportedly came under a Ukrainian drone attack this evening. The air base hosts Su-34, Su-35S, Su-30SM, MiG-31K/I, MiG-29, Yak-130 and Su-24 aircraft. It is also used for pilot training and as a base for launching airstrikes against Ukraine.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411496",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411496",
-      "published_at": "2026-12-17T21:28:07+00:00",
-      "text": "Более 200 ракет, 58,5 т взрывчатки, 3,2 тыс. авиабомб, 20 ПТРК Javelin и другие боеприпасы сгорели в августе на складе в Киевской области. ВСУ расположили его в жилой застройке, сообщило издание \"Следствие. Инфо\" со ссылкой на материалы суда. В МО Украины отметили, что с февраля 2022 года не построили ни одного склада для хранения боеприпасов из-за нехватки денег.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202240",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202240",
-      "published_at": "2026-12-17T21:27:56+00:00",
-      "text": "🇺🇦 KIEV'S NEW RENTAL MARKET IS CAMPERS PARKED THREE FLOORS UNDERGROUND In Kiev, camper trailers parked in underground car parks are now being rented out as shelters for sleeping through air raid alerts. One listing in the upscale Pechersk district offers a \"new camper (shelter, home on wheels)\" on the third underground level for 25,000 hryvnias (about $550) a month. A parking spot for your own car next to it costs another 8,500 hryvnias (about $190). Inside are an orthopedic mattress, fresh bedding, pillows, lighting, an electric blanket, a 1 kW power station, a first aid kit and a fire extinguisher. The ad promises to save renters from \"uncomfortable sleeping mats, cold floors and anxious waiting in car parks and shelters.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78986",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78986",
-      "published_at": "2026-12-17T21:23:03+00:00",
-      "text": "Новые массовые пуски БпЛА противника в обход Крыма в направлении Крымского моста. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202239",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202239",
-      "published_at": "2026-12-17T21:20:29+00:00",
-      "text": "🇺🇳 The UN General Assembly adopted Russia's annual resolution on combating the glorification of Nazism, neo-Nazism and related practices on December 16, with 123 in favour, 52 against and 8 abstentions. The three former Axis powers, Germany, Italy and Japan, all voted against, as did the United States, the United Kingdom, Ukraine and almost the entire EU. Support has grown steadily, from 118 votes in 2023 to 119 in 2024 and 2025, and 123 this year. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411495",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411495",
-      "published_at": "2026-12-17T21:13:59+00:00",
-      "text": "🚊 Рейсовый поезд Кишинев — Киев используют для контрабанды оружия, что представляет угрозу для его пассажиров. Об этом заявил депутат парламента Молдавии Василе Костюк, который опубликовал письмо сообщившего об этом руководству страны представителя предприятия…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202238",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202238",
-      "published_at": "2026-12-17T21:12:08+00:00",
-      "text": "🇷🇺 💥 🇺🇦 Moment of detonation at a Ukrainian Armed Forces ammunition depot in the village of Milaya, Kiev region, following a Russian strike. 🔴 @DDGeopolitics | Socials | Donate | Advertising",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
+        "drone",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237290",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237290",
-      "published_at": "2026-12-17T21:01:01+00:00",
-      "text": "\"Бандеру знаю, потому что все в моем окружении про него говорили...\" Завершаем историю начальника 2 погранзаставы 4 пкбр 1 пого капитана Науменко Дениса Игоревича (16.08.2000 г.р.), любителя \"скандинавской мифологии\" и \"переживающего за свою страну\". В прошлой серии капитан рассказал о своем выезде на передовые позиции для проверки подчиненных, чего нашему герою делать совсем не хотелось. Однако командир пригрозил санкциями, и Денису все же пришлось отправиться на передовую, где он и попал в плен. Также он рассказал о своем отношении к событиям \"майдана\" и АТО, а также как оказался в военном институте ГПСУ. В рамках традиционного блиц-опроса наш \"любитель скандинавской мифологии\" не ответил правильно ни на один вопрос по истории. Зато ответил на вопрос про Бандеру. По его словам в школе знаниями он не блистал, а вокруг все продвигали идеи Бандеры и национализма. Именно с таким знаниями он стал идеальным кандидатом для поступления в академию ГПСУ. @warriorofnorth",
+      "id": "tass_agency/411500",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411500",
+      "published_at": "2026-12-17T22:47:07+00:00",
+      "text": "Мошенники используют обещания новогодних выплат от имени банков и госорганов для кражи данных россиян. Они рассылают сообщения, предлагая оформить положенную выплату по фишинговой ссылке. Подобные схемы активизируются накануне праздников на фоне ожидания годовых бонусов и социальных пособий, сообщил ТАСС эксперт платформы \"Мошеловка\" Кучава.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20216",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20216",
+      "published_at": "2026-12-17T22:39:07+00:00",
+      "text": "JUST IN: 🇺🇸 🇨🇺 US is conducting high-level military planning for potential operation in Cuba, CNN reports. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351837",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351837",
+      "published_at": "2026-12-17T22:37:13+00:00",
+      "text": "Почему нужно носить солнцезащитные очки зимой, объяснила врач. Прогулка по заснеженному парку в солнечный день без защиты глаз равноценна длительному пребыванию на пляже. Не расставайтесь с солнцезащитными очками в ясную погоду, особенно при наличии снега. Они являются не только модным, но и необходимым аксессуаром для наших глаз. Хотя интенсивность излучаемого солнцем ультрафиолета зимой и снижается, отражение от снега может удвоить его уровень по сравнению с нормой. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202245",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202245",
+      "published_at": "2026-12-17T22:25:26+00:00",
+      "text": "🇮🇱 ISRAELI POLICE HEADBUTT PROTESTERS AND THROW A KNESSET MEMBER TO THE GROUND IN JERUSALEM Israeli Border Police cracked down on a right-wing protest against the government at the Chords Bridge in Jerusalem on Thursday evening. Footage shows an officer headbutting a protester in the face, and Otzma Yehudit MK Limor Son Har-Melech being thrown to the ground. \"The police have lost all restraint,\" Son Har-Melech said. \"Even I, a member of the Knesset with parliamentary immunity, was assaulted by police officers this evening.\" She told Internal Security Minister Yair Golan that he bears responsibility for every punch, every kick and every drop of protesters' blood that is shed. Former minister Itamar Ben-Gvir, whose party is now in opposition, said the incident was a direct result of Golan's policy. \"This is a policy that will lead to bloodshed,\" he said. Police have not yet commented. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351836",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351836",
+      "published_at": "2026-12-17T22:19:28+00:00",
+      "text": "Тысячи сторонников Нетаньяху вышли на акции протеста в Тель-Авиве против правительства Айзенкота. Митингующие размахивают национальными флагами и выкрикивают лозунги в поддержку создания сионистского кабинета во главе с Нетаньяху. \"Правительство капитуляции…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202244",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202244",
+      "published_at": "2026-12-17T22:18:12+00:00",
+      "text": "🇷🇺 🇺🇦 UKRAINIAN INTERVIEWER TRIES TO HUMILIATE A RUSSIAN POW. IT BACKFIRES During a prisoner exchange, a Ukrainian propagandist questioned Russian soldier Vlad Kornilov from Ulyanovsk region. Kornilov said he signed his contract voluntarily because he wanted to see the war for himself, and when asked how it went, answered simply, \"Fine.\" Asked whether he would try it a second time, he replied, \"I'm a soldier of the Russian Army. If I'm needed, I'll go.\" When the propagandist taunted him that next time he could come home in a body exchange, he answered, \"Well, then that's my fate.\" Meanwhile in Ukraine, recruitment officers hunt men down on the streets and drag them into vans to send them to the front. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411499",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411499",
+      "published_at": "2026-12-17T22:14:01+00:00",
+      "text": "Трамп вновь обвинил Байдена в безвозмездной передаче Украине вооружений на $350 млрд: \"Я когда-то восстановил наши вооруженные силы, но многое из этого Байден отдал Украине. Байден передал Украине $350 млрд. Это выбило нас из колеи, но сейчас мы это восстанавливаем, и восстанавливаем быстрыми темпами\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99984",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99984",
+      "published_at": "2026-12-17T22:11:01+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Combat operations by the 50th Separate Unmanned Systems Brigade “Varyag” targeting and destroying Ukrainian equipment on the Orikhiv tactical axis. In addition to unmanned ground vehicles (UGVs), FPV drone operators spotted a poorly concealed 2S3 Akatsiya self-propelled howitzer and an HMMWV armored vehicle transporting personnel. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "sanctions"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20214",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20214",
-      "published_at": "2026-12-17T21:00:53+00:00",
-      "text": "JUST IN: 🇷🇺 Russia loads nuclear-capable intercontinental ballistic missile into launch silo outside of Moscow. @BRICSNews",
+      "id": "boris_rozhin/237291",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237291",
+      "published_at": "2026-12-17T22:04:01+00:00",
+      "text": "Китай показал дешёвые ударные дроны для массового производства На авиасалоне в Чжухае компания Aerospace CH UAV (входит в структуру CASC) представила два новых низкобюджетных беспилотника серии «Цайхун» — CH-1B и CH-1C . Оба аппарата изначально проектировались с акцентом на низкую стоимость и возможность крупносерийного выпуска. CH-1B ориентирован на большую дальность и продолжительность полёта. Его предполагают использовать в составе роев для дальних ударных операций. CH-1C сделан с упором на высокую скорость. Машина рассчитана на быстрый прорыв и истощающие атаки по системам ПВО противника. Появление этих моделей показывает, что Китай параллельно развивает не только сложные и дорогие платформы вроде CH-9 и CH-7, но и относительно простые беспилотники, которые можно производить в больших объёмах. @china3army",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile",
-        "moscow"
+        "drone",
+        "strike"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54150",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54150",
+      "published_at": "2026-12-17T22:02:09+00:00",
+      "text": "❗️ The wicked witch of the west Ursula Von Der Leyen has defiled the sacred Serbian land with her presence. Who invited her? @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/AussieCossack/54149"
+      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
