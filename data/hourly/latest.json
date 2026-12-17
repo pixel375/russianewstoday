@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-17T03",
-  "generated_at_utc": "2026-12-17T04:09:58.870982+00:00",
-  "window_start_utc": "2026-12-17T03:00:00+00:00",
-  "window_end_utc": "2026-12-17T04:00:00+00:00",
+  "hour_id": "2026-12-17T04",
+  "generated_at_utc": "2026-12-17T05:01:22.064827+00:00",
+  "window_start_utc": "2026-12-17T04:00:00+00:00",
+  "window_end_utc": "2026-12-17T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "intelslava",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 9
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
@@ -99,78 +99,199 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 7,
-    "relevant_posts": 0,
-    "editorial_pool_posts": 7,
-    "retained_without_keyword_match": 7,
+    "raw_posts": 17,
+    "relevant_posts": 6,
+    "editorial_pool_posts": 17,
+    "retained_without_keyword_match": 10,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 7,
-    "candidate_posts": 7
+    "deduplicated_posts": 16,
+    "candidate_posts": 16
   },
   "posts": [
     {
-      "id": "tass_agency/411300",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411300",
-      "published_at": "2026-12-17T03:58:09+00:00",
-      "text": "Арбитраж взыскал около 1 млрд руб. с фирмы основателя издания Readovka Алексея Костылева, обвиняемого в мошенничестве при поставках БПЛА. Об этом говорится в имеющихся в распоряжении ТАСС документах. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "id": "donbassr/118548",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118548",
+      "published_at": "2026-12-17T04:55:12+00:00",
+      "text": "❗️ МАГАТЭ уведомили об ударе ВСУ по учебно-тренировочному центру Запорожской АЭС , сообщила директор по коммуникациям станции Евгения Яшина. ▪️ Она также рассказала, что крыша центра при детонации дрона не загорелась. Пострадавших нет. ▪️ По словам Яшиной, ВСУ уже не первый раз наносят удары по зданию центра. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "drone",
+        "strike",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351773",
+      "id": "rian_ru/351775",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351773",
-      "published_at": "2026-12-17T03:48:23+00:00",
-      "text": "Опасны ли для здоровья магнитные бури, объяснили в РАН. Опасность магнитных бурь не доказана на человека. На технические системы, да, она существует, это абсолютно доказанный факт, с человеком сложнее. Возможно, в организме есть какой-то маленький крючок, за который задевают вот эти вот мелкие изменения, и возникает эффект. Влияние магнитных бурь на организм может быть и психосоматическим, добавили ученые. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351775",
+      "published_at": "2026-12-17T04:47:10+00:00",
+      "text": "Покупатели на Ozon жалуются на сбой в работе мобильного приложения маркетплейса. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103531",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103531",
-      "published_at": "2026-12-17T03:40:04+00:00",
-      "text": "гр. «Обертон» - «Наша Музыка» ==== Благодарны нашим товарищам, команде канала «Два Майора» за бескорыстную поддержку творчества из народа. Мы на Яндекс Музыке Мы в VK ______________________",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411299",
+      "id": "tass_agency/411309",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411299",
-      "published_at": "2026-12-17T03:39:08+00:00",
-      "text": "▶️ Захар Прилепин в беседе с ТАСС призвал поддержать СВР и вернуть памятник Дзержинскому на Лубянку. Видео: Юрий Гончар/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/411309",
+      "published_at": "2026-12-17T04:47:02+00:00",
+      "text": "▶️ Новогоднюю елку в Кремле бесплатно посетят несколько десятков тысяч детей, сообщила ТАСС зампредседателя Московской федерации профсоюзов Наталья Свиридова. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411298",
+      "id": "donbassr/118547",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118547",
+      "published_at": "2026-12-17T04:45:11+00:00",
+      "text": "☂️ Погода на Юге России утром 17 декабря: ☁️ В Донецке - 13°, туман. ☁️ В Луганске - 12°, пасмурно. ☁️ В Ростове-на-Дону: - 6°, пасмурно. ☁️ В Херсоне - 1°, пасмурно. ⛅️ В Запорожье - 6°, облачно с прояснениями. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118546",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118546",
+      "published_at": "2026-12-17T04:38:12+00:00",
+      "text": "Киев накануне объявил о принудительной эвакуации еще четырех населенных пунктов в Запорожской области. «Это, наверное, от \"больших успехов\" ВСУ на фронте», - иронизируют в сети. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411308",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411298",
-      "published_at": "2026-12-17T03:33:00+00:00",
-      "text": "В Красноярске разработали бортовой модуль \"Орлиный глаз\", который позволяет БПЛА самостоятельно находить световой маркер на другом дроне и следовать за ним без внешней навигации. Об этом ТАСС рассказал автор проекта Олег Чегенев.",
+      "url": "https://t.me/tass_agency/411308",
+      "published_at": "2026-12-17T04:35:03+00:00",
+      "text": "🚨 В Рязани из-за атаки ВСУ произошел пожар на территории промышленного объекта, последствия устраняются, сообщил губернатор.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237213",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237213",
+      "published_at": "2026-12-17T04:33:01+00:00",
+      "text": "В Подмосковье силовики задержали подростков 14, 15 и 16 лет по подозрению в поджогах АЗС. В Московской области полицейские пресекли серию поджогов на заправках. Подростков втянули мошенники через мессенджеры и телефонные звонки. Все возгорания потушили, никто не пострадал. Злоумышленники специально выбирали несовершеннолетних. Они запугивали их, обманывали и внушали, что за это ничего не будет или что подростки якобы «помогают силовикам». - В Мытищах 16-летний студент облил горючей жидкостью колонку на Осташковском шоссе. Его быстро установили и задержали. - В Солнечногорске 14-летняя москвичка подожгла бензоколонку в деревне Голубое. - В Домодедово 15-летнюю местную жительницу остановили прямо на месте работники АЗС и передали её полиции. Возбуждены уголовные дела по статьям 167 УК РФ (умышленное повреждение имущества) и 205 УК РФ (теракт). Не выполняйте указания незнакомцев в мессенджерах и по телефону. Если вас или вашего ребёнка пытаются втянуть в преступление, сразу обращайтесь в полицию. По статье 31 УК РФ человек, который добровольно отказался доводить преступление до конца, освобождается от уголовной ответственности. @opersvodki",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202121",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202121",
+      "published_at": "2026-12-17T04:30:55+00:00",
+      "text": "🇺🇦 💰 In 2025, Ukraine signed contracts with the Fire Point company (linked to Mindich and Zelensky) worth over 1 trillion UAH (approximately $22 billion). The expected profit is 250 billion UAH (approximately $5.5 billion). This information was reported by the \"Anti-Corruption Center,\" citing responses from the NABU (National Anti-Corruption Bureau of Ukraine), SAP (Specialized Anti-Corruption Prosecutor's Office), State Enterprise \"Artem,\" the Ministry of Defense, and members of parliament. Last year, \"Artem\" (then headed by Arsen Zhumadilov, appointed by Rustem Umerov) signed six state contracts with LLC \"Fire Point\" with a total value of 1.02 trillion UAH, with terms exceeding two years. This year (as of early September), \"Artem\" has only signed one contract with FP for approximately 137 million UAH. The Anti-Corruption Center notes that Fire Point is not the only company that has received trillions of UAH from the state, and promises to reveal information about other companies later. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411307",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411307",
+      "published_at": "2026-12-17T04:28:50+00:00",
+      "text": "Экипаж подводной лодки \"Якутск\" Тихоокеанского флота выполнил погружение на максимальную глубину в акватории Японского моря в Приморском крае. Об этом сообщили в пресс-службе ТОФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411306",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411306",
+      "published_at": "2026-12-17T04:24:51+00:00",
+      "text": "🚨 В Рязани пострадали 5 человек, в том числе 2 ребенка, из-за ночной атаки БПЛА, сообщил губернатор.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/411305"
+      ],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351774",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351774",
+      "published_at": "2026-12-17T04:23:46+00:00",
+      "text": "Пять человек, в том числе два ребенка, пострадали при массированной атаке БПЛА в Рязанской области, сообщил губернатор. На территории промышленного объекта начался пожар. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411304",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411304",
+      "published_at": "2026-12-17T04:21:25+00:00",
+      "text": "Евросоюз назвал условия для переговоров с Россией. Лидеры ЕС на мини-саммите в Брюсселе приняли заявление, в котором во второй раз с начала конфликта на Украине предложили России заключить черноморскую сделку, а также энергетическое перемирие . Об этом говорится в итоговом документе саммита. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411303",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411303",
+      "published_at": "2026-12-17T04:17:00+00:00",
+      "text": "❕ Силы ПВО уничтожили за ночь 42 украинских БПЛА над Воронежской областью. В многоквартирном доме повреждено остекление, сообщил губернатор Гусев.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -179,30 +300,43 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411297",
+      "id": "tass_agency/411302",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411297",
-      "published_at": "2026-12-17T03:13:34+00:00",
-      "text": "📃 В Крыму с 1 марта прекратят розничную продажу вейпов, сообщил председатель Госсовета региона Владимир Константинов. Ограничения продлятся пять лет — до 1 марта 2032 года. Нарушение предполагает административную ответственность. ✔️ Подпишись на ТАСС в…",
+      "url": "https://t.me/tass_agency/411302",
+      "published_at": "2026-12-17T04:08:58+00:00",
+      "text": "🚨 Более 40 БПЛА уничтожены за ночь в Ростовской области, сообщил губернатор региона.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237209",
+      "id": "tass_agency/411301",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411301",
+      "published_at": "2026-12-17T04:06:07+00:00",
+      "text": "Разговор Макрона и Бернэма четко выявил военные приготовления против России, заявил в интервью ТАСС замглавы МИД РФ Галузин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237212",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237209",
-      "published_at": "2026-12-17T03:03:01+00:00",
-      "text": "Иногда мы можем увидеть результаты нашей работы не сразу, а через несколько лет. Например, как в случае с бывшим начальником Львовского ЦИПсО полковником Александром Сергиенко. Две недели назад в СМИ появилась информация о том, что в Житомире при взрыве машины погиб офицер ВСУ. Но его данные не разглашались потому, что по закону о государственной тайне Украины фамилия этого офицера ССО была засекречена. Но для нас секретов нет. Ещё в 2022 году мы с нашими друзьями « злыми русскими хакерами » не только нашли все его данные, но и внесли его на сайт «Немезида ». Информацию о его актуальных номерах телефонов и фактическом месте жительства мы поделились со специально обученным людям. Несмотря на то, что его фамилия была вычищена из всех СМИ, мы получили подтверждение о том, что ликвидирован именно полковник Сергиенко. Об этом написали на сайте Львовского городского совета , потому что закопали этого упыря именно там, а не на военном кладбище в Киеве. Не так его ценит Зеленский и его дружки, как основателей ОУН УПА. Мы знаем, что ребята с « Немезиды » провели колоссальнейшую работу и на данные с их сайта мы ещё не раз сошлёмся. Мы Берегини ! Мы знаем Всё!",
+      "url": "https://t.me/boris_rozhin/237212",
+      "published_at": "2026-12-17T04:03:01+00:00",
+      "text": "Эшелонированная система противовоздушной обороны и борьбы с беспилотниками от китайской корпорации «Норинко» в Чжухае Система предлагается на экспорт и построена из четырёх рубежей: - Sky Dragon («Небесный дракон») — дальний эшелон. Радиус обнаружения целей до 380 км, дальность поражения до 100 км. Предназначена для борьбы с самолётами, крылатыми ракетами и крупными БЛА. - Sky Net («Небесная сеть») — объектовая ПВО ближнего действия . - Sky Sword («Небесный меч») — мобильная система сопровождения войск. Состоит из ЗРК «Итянь-2/-L» , ЗРПК PLB625E и LD35A, лазерной установки OW5-A10 и многофункциональных РЛС. - Sky Dome («Небесный купол») — модульная система уровня отделения. Включает переносные РЛС, средства РЭБ, лазерное оружие, ручные подавители и перехватчики малых дронов. @china3army",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "drone",
+        "missile"
       ],
       "possible_duplicate_urls": []
     }
