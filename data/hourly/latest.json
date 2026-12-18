@@ -1,57 +1,57 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-18T10",
-  "generated_at_utc": "2026-12-18T11:09:04.626182+00:00",
-  "window_start_utc": "2026-12-18T10:00:00+00:00",
-  "window_end_utc": "2026-12-18T11:00:00+00:00",
+  "hour_id": "2026-12-18T11",
+  "generated_at_utc": "2026-12-18T12:02:46.229399+00:00",
+  "window_start_utc": "2026-12-18T11:00:00+00:00",
+  "window_end_utc": "2026-12-18T12:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 16
+      "raw_count": 9
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -63,25 +63,25 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 4
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -99,233 +99,356 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 44,
+    "raw_posts": 31,
     "relevant_posts": 14,
-    "editorial_pool_posts": 44,
-    "retained_without_keyword_match": 26,
+    "editorial_pool_posts": 31,
+    "retained_without_keyword_match": 16,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 40,
-    "candidate_posts": 40
+    "deduplicated_posts": 30,
+    "candidate_posts": 30
   },
   "posts": [
     {
-      "id": "dva_majors/103612",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103612",
-      "published_at": "2026-12-18T10:54:17+00:00",
-      "text": "✨ Крымская оборонительная операция: Налет на Крымский мост длился более 6 часов Противник атаковал волнами, их было не менее пяти каждого из двух направлений: через Чёрное море в обход полуострова и через Азовское море. Задействовал вначале поршневые БПЛА…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/voenkorKotenok/78998",
-        "https://t.me/donbassr/118633",
-        "https://t.me/tass_agency/411580"
-      ]
-    },
-    {
-      "id": "tass_agency/411587",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411587",
-      "published_at": "2026-12-18T10:53:18+00:00",
-      "text": "❗️ Банк России сохранил ключевую ставку на уровне 14% на последнем заседании в текущем году.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/411586",
-        "https://t.me/tass_agency/411577"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202279",
+      "id": "DDGeopolitics/202280",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202279",
-      "published_at": "2026-12-18T10:49:30+00:00",
-      "text": "🇷🇺 Crimean Bridge Will Be Back Fast, Kremlin Vows Everything on the Crimean Bridge will be restored as quickly as possible, Kremlin spokesman Dmitry Peskov told journalists. Other statements from Peskov: 🔸️ The Crimean Bridge has long been used for purely civilian purposes 🔸️ Specialists are inspecting the bridge after the AFU strike, and the Transport Ministry will release information 🔸️ Alternative fuel and food supply routes to Crimea are still running 🔸️ Witkoff and Kushner did not coordinate with Russia on the settlement proposals they handed to Kiev 🔸️ If Israeli technology is being used in Ukraine, it will leave traces, and the Russian military will see them 🔸️ The G20 summit declaration is a good document that reflects Russia's view on key issues 🔸️ The Kremlin doesn't know of any plans to deploy French and British troops to Narva in Estonia, but such a move would be another round of confrontation 🔸️ Russia has practically no relations with Japan 🔸️ Japan's militarization is visible to the naked eye 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36491",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36491",
-      "published_at": "2026-12-18T10:48:06+00:00",
-      "text": "Fwd from @ 📝 Help with strings attached 📝 Europe is nearby, if you wish Yesterday, European Commission President Ursula von der Leyen and EU Commissioner for Enlargement Marta Kos traveled to Belgrade and promised €60 million for clearing areas affected by explosions in Baric, infrastructure restoration, and assistance to families of the deceased beyond the usual EU support. Serbian authorities turned to Brussels for assistance, even though the Russian Foreign Ministry offered support on the day of the tragedy. On December 14, the caretaker government of the Serbian Progressive Party (SNS) activated the EU Civil Protection Mechanism at an extraordinary session, and around 80 experts from Italy, Slovenia, and Romania with mobile laboratories have already arrived in Baric. However, the visitors conducted negotiations not with the government that requested assistance, but in parliament with the speaker and acting president Aleksandar Čupić , with whom they then visited evacuated residents of Baric. 🖍 Von der Leyen made no secret of her political message, stating that Serbs voted for change, and on this basis their accession negotiations, stalled since 2021, could gain new momentum. 📌 The EU is betting that the new authorities in Belgrade will prove more compliant than Vučić, although the \"Student List\" only promises to continue accession negotiations and similarly rejects sanctions against Russia. After the formation of a new government, Brussels' generosity threatens to become more of a pressure lever, and then it will become clear whether the new authorities are ready to pay for European support with what the EU has been seeking from Belgrade for so long. #EU #Serbia 💣 @balkanar — chronicle of Europe's powder keg 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation",
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118634",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118634",
-      "published_at": "2026-12-18T10:47:01+00:00",
-      "text": "Почти тысячу объектов инфраструктуры восстановят и построят в ЛНР в 2027 году, рассказал RT Леонид Пасечник. ✔️ Сейчас у местных застройщиков в работе 670 тысяч квадратных метров жилья. Задача не просто сдать квартиры, а сразу обустроить кварталы. ✔️ Несмотря на рост количества атак ВСУ на ЛНР, регион продолжает развивать экономику и восстанавливать соцобъекты, отметил глава республики. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78998",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78998",
-      "published_at": "2026-12-18T10:47:00+00:00",
-      "text": "⚡️ Движение поездов по железнодорожной части Крымского моста, приостановленное из-за ночной атаки украинских БпЛА, вновь запущено. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/dva_majors/103612",
-        "https://t.me/donbassr/118633",
-        "https://t.me/tass_agency/411580"
-      ]
-    },
-    {
-      "id": "boris_rozhin/237324",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237324",
-      "published_at": "2026-12-18T10:45:40+00:00",
-      "text": "Все повреждения на Крымском мосту устранят в максимально короткие сроки, заявил пресс-секретарь президента России Дмитрий Песков. - Крымский мост уже давно использовался исключительно в мирных целях. Песков также сообщил, что альтернативные маршруты поставок топлива и продовольствия в Крым продолжают работать.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103611",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103611",
-      "published_at": "2026-12-18T10:45:13+00:00",
-      "text": "🇵🇱 🔻 Польша продолжает подготовку медицинской системы к войне Минобороны Польши опубликовало проект постановления Совета министров о создании многолетней государственной программы «Медицинский щит» (Tarcza Medyczna). Проект предполагает создание механизма перевода гражданской медицинской инфраструктуры для обеспечения военных потребностей на случай войны. Программа будет реализовываться с 2027 по 2030 год. На её финансирование направят 179 млн евро. ✨ С июля 2026 года воссоздана Военно-медицинская академии в Лодзи , которая прекратила существование более чем 20 лет назад. Это соотносится с тенденцией подготовки к работе в условиях военных действий системы здравоохранения в ряде стран Европы, где, например, Германия видит свою роль в качестве «тылового госпиталя НАТО» . Два майора Два майора в МАХ",
+      "url": "https://t.me/DDGeopolitics/202280",
+      "published_at": "2026-12-18T11:56:35+00:00",
+      "text": "🇷🇺 Crimean Bridge Will Be Back Fast, Kremlin Vows Everything on the Crimean Bridge will be restored as quickly as possible, Kremlin spokesman Dmitry Peskov told journalists. Other statements from Peskov: 🔸️ The Crimean Bridge has long been used for purely…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411585",
+      "id": "tass_agency/411596",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411585",
-      "published_at": "2026-12-18T10:43:38+00:00",
-      "text": "🗣 Главное из заявлений Дмитрия Пескова: ▪️ Крымский мост после удара ВСУ осматривают специалисты, будет информация от Минтранса; ▪️ Если израильские технологии используются на Украине, то будут следы этого, которые увидят военные РФ; ▪️ Декларация саммита G20 — хороший документ, который отражает видение России по ключевым вопросам; ▪️ Кремлю неизвестно о планах по размещению военных Франции и Великобритании в эстонской Нарве; ▪️ Песков назвал возможное размещение военных Франции и Британии в Нарве очередным витком конфронтации; ▪️ У России особо нет отношений с Японией; ▪️ Милитаризация Японии видна невооруженным взглядом. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/411596",
+      "published_at": "2026-12-18T11:56:04+00:00",
+      "text": "▶️ Надо сделать все, чтобы вытащить людей из трущоб. Так Путин прокомментировал переселение из аварийного жилья. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411595",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411595",
+      "published_at": "2026-12-18T11:53:05+00:00",
+      "text": "Российскую экономику надо адаптировать к современной технологической революции, включающей развитие ИИ, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100000",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100000",
+      "published_at": "2026-12-18T11:52:30+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — Ukraine again attacked the Crimean Bridge overnight, according to Ukrainian and Russian opposition sources. According to their reports, the attack lasted for more than four hours. It is reported that drones and \"Neptune\" missiles were used. Several…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
+        "drone",
+        "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411584",
+      "id": "tass_agency/411594",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411584",
-      "published_at": "2026-12-18T10:43:04+00:00",
-      "text": "❗️ Альтернативные маршруты поставки топлива и продуктов в Крым продолжают работать, заявил Песков.",
+      "url": "https://t.me/tass_agency/411594",
+      "published_at": "2026-12-18T11:51:50+00:00",
+      "text": "Прежде всего необходимо сохранить устойчивость экономики и обеспечить ее поступательное развитие, заявил Путин.",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411583",
+      "id": "tass_agency/411593",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411583",
-      "published_at": "2026-12-18T10:42:28+00:00",
-      "text": "❗️ Крымский мост давно использовался исключительно в мирных целях, заявил Песков.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411582",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411582",
-      "published_at": "2026-12-18T10:42:03+00:00",
-      "text": "❗️ На Крымском мосту все будет восстановлено в максимально возможные быстрые сроки, заявил Песков.",
+      "url": "https://t.me/tass_agency/411593",
+      "published_at": "2026-12-18T11:51:28+00:00",
+      "text": "Нужно постоянно отслеживать продвижение к национальным целям развития и то, как граждане оценивают результаты, заявил Путин. Президент РФ также отметил, что если исполнение нацпроектов идет с опережением плана, то планку надо повышать.",
       "text_truncated": false,
       "related_urls": [
-        "https://t.me/tass_agency/411581"
+        "https://t.me/tass_agency/411592"
       ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36492",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36492",
+      "published_at": "2026-12-18T11:48:46+00:00",
+      "text": "📝 TCC raids continue 📝 Amid mass cancellation of deferments, many enterprises decided to use the chance and round up another batch of \"volunteers\" for the army through the TCC. In Kyiv and western regions of so-called Ukraine, mass sweeps for draft dodgers and roadside raids have continued for a second day. Due to dozens of new checkpoints being set up, residents of the capital have been stuck in endless traffic jams for two days straight. ➡️ Today this also affected Lviv , Zhytomyr and Ternopil . In some places, traffic jams stretch for dozens of kilometers, for example near Odesa . Yesterday we already reported that TCC activation occurred after the arrest of one of the heads of the recruitment service. Due to multi-kilometer traffic jams, people cannot get to work. ➡️ The Ukrainian economy suffers first from such actions, as the working-age population is being actively extracted from it. Given the scale of the demographic crisis, the leadership of so-called Ukraine is driving the country deeper into the abyss of socio-economic problems. Not to mention that the footage now being widely distributed online does not help secure another EU loan. 📌 We should not forget about the motivation of people who are taken into the army literally from behind the wheel of their own car. They are more willing than others to abandon positions, throw down their weapons and surrender . And those lucky enough to return home alive may demand answers from the current authorities. But already with weapons in their hands. #Kyiv #Lviv #Ternopil #Ukraine ✉ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237330",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237330",
+      "published_at": "2026-12-18T11:47:01+00:00",
+      "text": "Противник публикует спутниковые снимки Крымского моста. Была попытка атаковать арку, но она устояла. На данный момент мост работает. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351866",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351866",
+      "published_at": "2026-12-18T11:45:50+00:00",
+      "text": "Сделать все необходимое, чтобы \"вытащить россиян из трущоб\" и расселить аварийное жилье, поручил Путин. Президент собрал заседание Совета по стратегическому развитию и нацпроектам. Что он сказал: 🔹 Поручил бороться со всеми причинами загрязнения Байкала. 🔹 Поручил регионам и правительству сверить перечни школ и детсадов, которые нуждаются в ремонте. 🔹 Если результаты реализации нацпроектов устойчиво опережают план, нужно поднимать планку и ставить более амбициозные цели. 🔹 Поручил в 2027-м приступить к практической реализации стратегии кадрового обеспечения экономики России и социальной сферы. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411591",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411591",
+      "published_at": "2026-12-18T11:42:11+00:00",
+      "text": "▶️ #Прямосейчас Владимир Путин проводит заседание Совета по стратегическому развитию и национальным проектам. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411590",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411590",
+      "published_at": "2026-12-18T11:41:24+00:00",
+      "text": "Экс-замглавы Минобороны Тимуру Иванову в качестве взятки оказали имущественные услуги на сумму около 1,2 млрд рублей, заявил Александр Бастрыкин в интервью ТАСС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118637",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118637",
+      "published_at": "2026-12-18T11:40:30+00:00",
+      "text": "ЛНР завершает год с охватом мобильной связью на 90% территории Всего в республике уже построено около 6,3 тысяч объектов связи, которые обеспечивают зону охвата мобильной связи более 90% территории ЛНР, сообщил и. о. министра цифрового развития, связи и массовых коммуникаций Владимир Харитонов. ▪️ Он подчеркнул, что развитие инфраструктуры осложняется целенаправленными ударами ВСУ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99999",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99999",
+      "published_at": "2026-12-18T11:40:11+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Operators from Russia’s 77th Separate Motor Rifle Regiment eliminated four Ukrainian soldiers. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31235",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31235",
+      "published_at": "2026-12-18T11:33:41+00:00",
+      "text": "Fresh off the line: another batch of super-manoeuvrable Su-30SM2 fighters joins the ranks ✈️ ✅ Under the state defence order, the Russian Ministry of Defence has received a batch of Su-30SM2 multirole fighters. 'The super-manoeuvrable Su-30SM2 multirole fighters are among the most modern combat aircraft of the Russian Armed Forces,' a Su-30SM2 pilot noted. ⬆️ Major modernisation has significantly expanded the aircraft's capabilities. A powerful radar allows the fighter to 'see' much further and accurately strike a wide range of ground, air and sea targets without entering the enemy's air defence zone. Also en français ➡️",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/99996",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/99996",
+      "published_at": "2026-12-18T11:33:06+00:00",
+      "text": "🇷🇺 ⚡️ — Uralvagonzavod has delivered the final batch of BMPT Terminator tank support combat vehicles for this year to the Russian Armed Forces. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237329",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237329",
+      "published_at": "2026-12-18T11:33:01+00:00",
+      "text": "Спутниковая фотография американской РЛС в Даммаме в Саудовской Аравии. Была уничтожена иранскими беспилотниками. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411589",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411589",
+      "published_at": "2026-12-18T11:30:52+00:00",
+      "text": "❗️ Сегодня ВСУ атаковали автоколонну, доставлявшую дизельное топливо на ЗАЭС, уничтожен гражданский бензовоз, заявил Лихачев. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351865",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351865",
+      "published_at": "2026-12-18T11:28:50+00:00",
+      "text": "Самойлова просит ограничить Джигана в родительских правах на полгода. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54174",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54174",
+      "published_at": "2026-12-18T11:20:37+00:00",
+      "text": "❗️ All damage to the Crimean Bridge will be repaired in the shortest possible time, said Dmitry Peskov. According to him, the Crimean Bridge has long been used exclusively for peaceful purposes. Peskov also stated that alternative routes for supplying fuel and food to Crimea continue to operate and Railway traffic across the Crimean Bridge has now also resumed. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
       "event_signals": [
         "crimea"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118633",
+      "id": "donbassr/118636",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118633",
-      "published_at": "2026-12-18T10:41:46+00:00",
-      "text": "❗️ Запущено движение поездов по железнодорожной части Крымского моста, приостановленное из-за атаки вражеских БПЛА — Минтранс РФ Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118636",
+      "published_at": "2026-12-18T11:20:32+00:00",
+      "text": "Сотрудники полиции изъяли крупный арсенал оружия у жителя Горловки , сообщила официальный представитель МВД России Ирина Волк. \"В ходе проверки оперативной информации полицейские обнаружили схрон боеприпасов. Они изъяли более 3 тысяч патронов разного калибра и 200 гранат различного типа, 103 осколочно-фугасных боеприпаса, 75 тротиловых шашек, 219 боеприпасов для зенитной установки, реактивные двигатели от противотанкового гранатомета, пороховые и артиллерийские заряды, порох и взрывчатые вещества, 194 запала, ствол винтовки Мосина, 2 переделанных пистолета и другие самодельные устройства\", - написала она. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237326",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237326",
+      "published_at": "2026-12-18T11:17:01+00:00",
+      "text": "Нанесен удар по стоянке грузовиков в районе Усатов Одесской области. На месте прилёта пожар.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
-        "drone",
+        "odesa",
         "strike"
       ],
-      "possible_duplicate_urls": [
-        "https://t.me/dva_majors/103612",
-        "https://t.me/voenkorKotenok/78998",
-        "https://t.me/tass_agency/411580"
-      ]
+      "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351863",
+      "id": "rian_ru/351864",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351863",
-      "published_at": "2026-12-18T10:40:37+00:00",
-      "text": "Крымский мост используется исключительно в мирных целях , заявил Песков. Что еще он сказал: 🔹 Власти задействуют альтернативные маршруты для доставки в Крым топлива и всех необходимых продуктов. 🔹 Работа по восстановлению Крымского моста идет в максимально возможные быстрые сроки. 🔹 Москве неизвестно о предложениях США, которые Киеву передали Уиткофф и Кушнер. 🔹 Возможное размещение войск Великобритании и Франции в эстонской Нарве будет очередным витком конфронтации. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351864",
+      "published_at": "2026-12-18T11:14:47+00:00",
+      "text": "Франция начала разрабатывать новую версию ракеты Scalp. Scalp MK II будет обладать увеличенной дальностью. Ракеты планируют поставить ВМС Франции и оснастить ими истребители Rafale к 2029-му. Разработкой займется концерн MBDA – его ракеты ВСУ неоднократно использовали для ударов вглубь России. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411588",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411588",
+      "published_at": "2026-12-18T11:11:58+00:00",
+      "text": "Информация о включении россиян в реестр контролируемых лиц недостоверна, сообщила Ирина Волк. Она отметила, что в реестр попадают только иностранные граждане, находящиеся в РФ без законных оснований.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54173",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54173",
+      "published_at": "2026-12-18T11:09:52+00:00",
+      "text": "❗️ Dmitriev: European counterparts are still processing what they heard from Putin at the G20. And a new in-person meeting between the country's leadership and Witcoff and Kushner has not yet been scheduled. - We are already in constant contact. It is very important that President Putin's speech at the G20 was so impactful. Everyone paid close attention to it. European colleagues are still trying to understand what they heard,\" Dmitriev said. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237325",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237325",
+      "published_at": "2026-12-18T11:03:01+00:00",
+      "text": "В Кабардино-Балкарии сотрудниками ФСБ задержан подозреваемый в госизмене . В Кабардино-Балкарии задержан 42-летний местный житель. Его подозревают в сборе сведений об объектах органов безопасности и Минобороны России, которые он передавал украинским спецслужбам по их заданию. При обыске у мужчины изъяли блокнот с записанными координатами воинских частей и средства связи с перепиской с кураторами с украинской стороны. Возбуждено уголовное дело о государственной измене, это статья 275 УК РФ, по ней грозит до пожизненного лишения свободы. Задержанный признал вину, суд отправил его под стражу. @opersvodki",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118635",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118635",
+      "published_at": "2026-12-18T11:03:01+00:00",
+      "text": "Крымский мост используется исключительно в мирных целях, заявил Дмитрий Песков. Что еще сказал пресс-секретарь президента России: ▪️ Власти задействуют альтернативные маршруты для доставки в Крым топлива и всех необходимых продуктов. ▪️ Работа по восстановлению Крымского моста идет в максимально возможные быстрые сроки. ▪️ Москве неизвестно о предложениях США, которые Киеву передали Уиткофф и Кушнер. ▪️ Возможное размещение войск Великобритании и Франции в эстонской Нарве будет очередным витком конфронтации. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -336,347 +459,62 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/78997",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78997",
-      "published_at": "2026-12-18T10:40:12+00:00",
-      "text": "Кадры с места удара украинского беспилотника по луганской маршрутке. Трое погибших, восемь раненых. Все — гражданские. Еще одна террористическая атака ВСУ, не имеющая никакой иной цели, кроме убийства мирных жителей. Подпишись в MAX @voenkorKotenok",
+      "id": "wargonzo/39124",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39124",
+      "published_at": "2026-12-18T11:01:01+00:00",
+      "text": "ТЦК устроили облавы на въездах в города Украины На въездах в ряд украинских городов были развернуты усиленные блокпосты с участием военнослужащих. Таким образом, сотрудники ТЦК активно выискивают «новобранцев» для отправки на фронт, пишут местные СМИ. Украинские власти объясняют эти меры необходимостью укрепления безопасности. В результате таких действий в Одессе, Киеве, Львове и Житомире уже второй день подряд наблюдаются огромные пробки. Одна из жительниц Одессы поделилась в социальных сетях, что ей потребовалось три часа, чтобы проехать с правого берега Днепра на левый. В сети активно обсуждается сложившаяся ситуация. Жители возмущаются происходящим и задаются вопросом, будут ли мужчины без брони часами стоять в пробках в ожидании задержания? Украинская полиция, в свою очередь, заявляет, что целью проверок является розыск граждан, уклоняющихся от правоохранительных органов, а также военнослужащих, самовольно покинувших свои воинские части. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237323",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237323",
-      "published_at": "2026-12-18T10:39:51+00:00",
-      "text": "Движение поездов открыли по Крымскому мосту , сообщил Минтранс. Сегодня его приостанавливали после атаки ВСУ. Также восстанавливается движение рейсовых автобусов из Севастополя в сторону Крымского моста. Пассажиры, которые купили билеты в направлении Крымского моста, но не воспользовались ими из-за отмены рейсов — могут уехать на ближайшем удобном рейсе.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411580",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411580",
-      "published_at": "2026-12-18T10:39:06+00:00",
-      "text": "Движение поездов по Крымскому мосту приостановлено из-за ночной атаки БПЛА, пострадавших нет, сообщает Минтранс. Специалисты обследуют конструкции моста, восстановить движение планируется в ближайшие несколько часов.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/dva_majors/103612",
-        "https://t.me/voenkorKotenok/78998",
-        "https://t.me/donbassr/118633"
-      ]
-    },
-    {
-      "id": "rian_ru/351862",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351862",
-      "published_at": "2026-12-18T10:37:04+00:00",
-      "text": "Восстановить движение поездов по Крымскому мосту планируется в ближайшие несколько часов, сообщил Минтранс. Пострадавших из-за атаки ВСУ на мост нет. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411579",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411579",
-      "published_at": "2026-12-18T10:35:39+00:00",
-      "text": "Годовая инфляция в РФ вернется к 4,0% в 2027 году и будет находиться на цели в дальнейшем, сообщили в ЦБ.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/411578"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103601",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103601",
-      "published_at": "2026-12-18T10:33:21+00:00",
-      "text": "Рубрика «Будни солдата». Разбавим ленту фронтовыми котиками! — Фронтовики, можете присылать нам фотографии/видео вашего быта: @media_front_bot , и мы их опубликуем (и отредактируем). Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237322",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237322",
-      "published_at": "2026-12-18T10:33:01+00:00",
-      "text": "Владимир Путин установил штатную численность ВС РФ в количестве 2 443 830 человек, в том числе 1 552 700 военнослужащих. Таким образом, по сравнению с концом сентября штат вооруженных сил увеличен на 2200 военнослужащих. В четверг, выступая на коллегии Минобороны, президент заявил, что увеличение численности российской армии связано с расширением НАТО.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/34074",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34074",
-      "published_at": "2026-12-18T10:32:37+00:00",
-      "text": "🇷🇺 🇰🇬 Embassy of Russia in Kyrgyzstan : On December 18, Bishkek hosted a ceremony marking the delivery of another shipment of humanitarian aid from the Russian Federation to the Kyrgyz Republic. The Kyrgyz Side received 925 tonnes of food , including 743 tonnes of fortified flour and 1 82 tonnes of fortified vegetable oil . With an additional shipment expected before the end of the year, total deliveries in 2026 will amount to 6,345 tonnes of flour and 607 tonnes of vegetable oil – nearly twice as much as last year. Russia is the largest donor to the UN World Food Programme ( #WFP ) in Kyrgyzstan. Russia’s contribution funds 48% of operations under the WFP Country Strategic Plan for 2023-2027 . Over the past 18 years, Russia has provided over $122 million to support the WFP’s humanitarian efforts in the country. Thanks to this funding, the World Food Programme, in cooperation with the Cabinet of Ministers of the Kyrgyz Republic, assists around 100,000 people facing food insecurity every year. 🤝 This large-scale assistance is a clear testament to the special nature of the alliance and strategic partnership between Russia and Kyrgyzstan , as well as our shared commitment to the well-being of the people of Kyrgyzstan. #RussiaHelps #RussiaKyrgyzstan",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351861",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351861",
-      "published_at": "2026-12-18T10:30:36+00:00",
-      "text": "❗️ ЦБ сохранил ключевую ставку на уровне 14% годовых. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118632",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118632",
-      "published_at": "2026-12-18T10:30:14+00:00",
-      "text": "Президент России увеличил штат ВС РФ до 2,45 млн человек Указ президента от 18 декабря поднимает предельную численность Вооруженных сил почти до 2,44 млн человек – из них больше 1,55 млн военнослужащих. По сравнению с сентябрем добавили всего 2,2 тысячи штатных единиц, но за полгода (с июня) штат военных вырос почти на 43 тысячи. Речь идет о лимите должностей – государство закрепляет крупную структуру на долгий срок под контрактников, новые части и западные направления. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202277",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202277",
-      "published_at": "2026-12-18T10:26:44+00:00",
-      "text": "🇺🇦 Checkpoints appear to have gone up at the entrance to Odessa as well. Local channels report heavy traffic jams stretching from the Kotovsky district to the Peresyp bridge. Drivers are also stuck on the way into Ternopol because of the TCC checkpoints. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
+        "kyiv",
         "odesa"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411576",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411576",
-      "published_at": "2026-12-18T10:25:58+00:00",
-      "text": "📹 Лишение права собственности РФ в отношении хотя бы части замороженных в Европе активов будет рассматриваться как кража всех средств, заявила Мария Захарова. Она также предупредила, что подстрекающие к краже российских активов в пользу Киева не смогут отсидеться в стороне. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411575",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411575",
-      "published_at": "2026-12-18T10:18:58+00:00",
-      "text": "ЕК недовольна медленным темпом реформ на Украине, необходимых для вступления в ЕС, сообщает Politico со ссылкой на источники. По данным издания, Еврокомиссия разочарована, несмотря на то, что лидеры ЕС подтвердили на мини-саммите в Брюсселе свою поддержку…",
+      "id": "bricsnews/20219",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20219",
+      "published_at": "2026-12-18T11:00:27+00:00",
+      "text": "JUST IN: 🇮🇱 🇦🇪 Israel approves work on a UAE-funded zone for displaced Gazans. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237321",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237321",
-      "published_at": "2026-12-18T10:18:07+00:00",
-      "text": "Вооружённые силы России не будут останавливать удары по вражеским объектам в акватории Чёрного моря на время праздничных перемирий (с) Песков Вот и хорошо. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118631",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118631",
-      "published_at": "2026-12-18T10:17:18+00:00",
-      "text": "❗️ В Луганской республиканской клинической больнице оказывают помощь восьми раненым после удара по маршрутке в Луганске По словам заместителя главврача по хирургии Дмитрия Котухи, ситуация сложная: один пациент — в крайне тяжёлом состоянии, трое — в тяжёлом, ещё четверо получили травмы средней тяжести. Трое из последних прямо сейчас находятся в операционной. ✔️ Если потребуется, больных перевезут в федеральные лечебные центры. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54172",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54172",
-      "published_at": "2026-12-18T10:16:54+00:00",
-      "text": "❗️ Ukraine's border with the EU. This is not to keep the Russian army out. This is to keep Ukrainian men in - so they can't escape forced mobilisation. Sick. 👍 Penny Wong, Ursula and Killary Clinton like this. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411574",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411574",
-      "published_at": "2026-12-18T10:15:28+00:00",
-      "text": "⚖️ Суд отменил домашний арест экс-участнице ток-шоу Диане Шурыгиной и отправил ее в СИЗО из-за нарушений меры пресечения, сообщили ТАСС в Мосгорсуде. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351860",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351860",
-      "published_at": "2026-12-18T10:15:07+00:00",
-      "text": "Путин увеличил штатную численность российских вооруженных сил до 2 441 630 человек, в том числе 1 550 500 военнослужащих. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351859",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351859",
-      "published_at": "2026-12-18T10:12:21+00:00",
-      "text": "Лыжник пришел с ножом в медучреждение в Подмосковье, чтобы врачи его приняли вне очереди. Мужчина не реагировал на требования охранника и угрожал персоналу. Нарушителя задержали и передали полиции, сообщила Росгвардия. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411573",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411573",
-      "published_at": "2026-12-18T10:10:22+00:00",
-      "text": "Путин установил штатную численность ВС РФ в количестве 2 млн 443 тыс. 830 человек, в том числе 1 млн 552 тыс. 700 военнослужащих.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411572",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411572",
-      "published_at": "2026-12-18T10:07:20+00:00",
-      "text": "❕ Губернатору Мурманской области Чибису предъявлено обвинение в двух эпизодах растраты и в получении взятки, сообщили в суде. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31232",
+      "id": "mod_russia_en/31233",
       "channel": "mod_russia_en",
       "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31232",
-      "published_at": "2026-12-18T10:04:18+00:00",
-      "text": "▫️ How Dnepr Group's fighters liberated Orekhov : first-hand details Servicemen of the 42nd Guards Motorised Rifle Division shared the details of the assault. Behind the success lay thorough preparation: maps, verified points and coordinated work with reconnaissance. ✅ What the fighters remember most: ▫️ Rescued church. The AFU set up a depot in a church on the western outskirts, knowing our lads wouldn't hit holy places. A battalion CO with the call sign 'Zaliv' said they waited out the enemy outside: 'We don't touch what's sacred.' ▫️ Red torch in the basement. A drone spotted two AFU soldiers in a building – betrayed by the red torch they carried down into the basement. The assault troops closed in, understood each other without a word and mopped up the shelter, shared an assault section leader with the call sign 'Kirs'. ▫️ Unbreakable defence. The servicemen immediately updapted the basements they took: they made 'foxholes' and blocked the entrance with sandbags so enemy FPV drones couldn't reach them. 'These are servicemen who showed true heroism. They went through a very hard path,' summed up the deputy assault company CO with the call sign 'Strannik'. We're proud of our lads! Drop ❤️ in support of the fighters! 🔹 Our French channel",
+      "url": "https://t.me/mod_russia_en/31233",
+      "published_at": "2026-12-18T11:00:01+00:00",
+      "text": "❗️ From 12 to 18 December, the Armed Forces of the Russian Federation delivered 14 group strikes , as a result of which Ukrainian defence industry enterprises, cruise missile and UAV production and storage sites, logistics centres, energy and transport infrastructure facilities used in the interests of the AFU, ammunition depots, as well as temporary deployment areas of Ukrainian armed formations and foreign mercenaries were hit. 💥 Over the week, 15 dry cargo ships delivering weapons, military hardware, and dual-use products to Ukraine for the needs of the AFU were hit. ↗️ During the week, units of the Sever Group of Forces improved the situation along the front line. Damage was inflicted on formations of four mechanised brigades, one motorised infantry brigade, one airmobile brigade, and two assault regiments of the AFU, two territorial defence brigades, and one national guard brigade. ▪️ Over the week, in the Sever Group's area of responsibility, the enemy lost more than 880 troops, five combat armoured vehicles, 79 motor vehicles, a field artillery gun, and six electronic warfare stations. 📍 During the week, the Zapad Group of Forces have taken advantageous lines and positions. Russian troops have launched strikes on manpower and hardware of three mechanised brigades, one airmobile brigade, and one artillery brigade of the AFU, one marine brigade, two territorial defence brigades, and one national guard brigade. ▪️ The AFU losses in this direction amounted to over 1,420 troops, 19 combat armoured vehicles, 81 motor vehicles, seven field artillery guns, a multiple launch rocket system combat vehicle, and 9 electronic warfare stations. ⏩ Last week, the Yuzhnaya Group's units improved the situation along the front line. Strikes have been delivered at formations of three mechanised brigades, two motorised infantry brigades, one airmobile brigade, one mountain assault brigade, and two assault regiments of the AFU, as well as one marine brigade. ▪️ In total, the enemy lost more than 1,110 servicemen, 14 combat armoured vehicles, 139 motor vehicles, five field artillery guns, one MLRS, and three electronic warfare stations in the Yuzhnaya Group's area of responsibility. 📍 During the week, the Tsentr Group's units improved the tactical situation. Russian troops engaged manpower and hardware of two mechanised brigades, one air assault brigade, one assault brigade, and three assault regiments of the AFU, two marine brigades, the Azov Special Operations Brigade, and four national guard brigades. ▪️ The AFU losses in this direction amounted to more than 2,390 troops, 39 combat armoured vehicles, 50 motor vehicles, six field artillery guns, two MLRS combat vehicles, and 19 electronic warfare stations. 👉 See Part 2 🔹 Russian Defence Ministry",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "drone",
+        "energy",
+        "missile",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118630",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118630",
-      "published_at": "2026-12-18T10:03:01+00:00",
-      "text": "Границы некоторых муниципальных округов ЛНР будут скорректированы новыми законами, однако существенных преобразований не произойдет. Об этом сообщил председатель комитета Народного Совета ЛНР по госстроительству и местному самоуправлению Александр Криеренко. ◾️ Он напомнил, что ранее уже были преобразованы границы нескольких территорий, в частности, в состав Луганского округа были включены поселок Фабричное и село Роскошное Лутугинского округа. ◾️ По его словам, в новом законопроекте основном речь идет об уточнении границ отдельных участков между соседствующими муниципалитетами. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237320",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237320",
-      "published_at": "2026-12-18T10:03:01+00:00",
-      "text": "В Львовской области поражена подстанция, отмечаются отключения света. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103595",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103595",
-      "published_at": "2026-12-18T10:01:32+00:00",
-      "text": "🫡 Вас ждут дома. Не забывайте об этом! Беспилотник можно не увидеть и не услышать. Именно поэтому так важно своевременное предупреждение об угрозе. ⠀ ◾️ «Набат V.3 C.2» — три устройства в одном компактном корпусе: — Детектор радиосигналов БПЛА 📡 — Приёмник аналогового FPV-видео ⚙️ — Анализатор спектра 📡 ⠀ 🩵 Мы постоянно совершенствуем «Набат», обновляем программное обеспечение и дорабатываем электронику. За каждой новой ревизией стоят работа инженеров, испытания и обратная связь владельцев. ЗАКАЗЫВАЙТЕ «НАБАТ V.3 C.2»! 🤩 Не хотите верить рекламе? Посмотрите отзывы пользователей и реальные демонстрации работы устройства. Мы открыто показываем возможности нашего оборудования. 🤙 +7(495)151-51-93 *️⃣ Заказать НАБАТ V.3 на сайте 💬 Заказать НАБАТ V.3 в Telegram Детектор прошел официальную апробацию на СВО . Лично проверен «Двумя Майорами».",
+      "id": "mod_russia_en/31234",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31234",
+      "published_at": "2026-12-18T11:00:01+00:00",
+      "text": "🎖 🎖 by Russian Defence Ministry on progress of special military operation (from 12 to 18 December 2026) Part 2 ( 👉 see Part 1 ) ↗️ During the past week, units of the Vostok Group of Forces continued advancing deep into the enemy's defences. Manpower and hardware of four air assault brigades, one airmobile brigade, one mountain assault brigade, two assault brigades, one assault regiment of the AFU, and one marine brigade were hit. ▪️ In total, more than 1,120 troops, nine armoured fighting vehicles, 29 motor vehicles, one field artillery gun, and one electronic warfare station were neutralised in the area of responsibility of the Vostok Group of Forces. 📍 Over the past week, units of the Dnepr Group of Forces improved the situation along the front line. Strikes were delivered at formations of two mechanised brigades, one mountain assault brigade, two assault regiments of the AFU, one marine brigade, and one territorial defence brigade. ▪️ Up to 220 AFU servicemen, seven combat armoured vehicles, 81 motor vehicles, a field artillery gun, an anti-aircraft missile system, and five electronic warfare stations were destroyed. ▫️ Air defence systems shot down two guided aerial bombs, three U.S.-made HIMARS MLRS projectiles, three Flamingo long-range cruise missiles, and 4,625 fixed-wing unmanned aerial vehicles. 📊 In total, since the beginning of the special military operation, the enemy has lost: ▫️ 674 aircraft, ▫️ 284 helicopters, ▫️ 316,778 unmanned aerial vehicles, ▫️ 673 anti-aircraft missile systems, ▫️ 32,068 tanks and other armoured fighting vehicles, ▫️ 1,806 MLRS fighting vehicles, ▫️ 37,111 field artillery guns and mortars, ▫️ 79,676 special military vehicles. 🔹 Russian Defence Ministry",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "missile",
+        "strike"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/78996",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/78996",
-      "published_at": "2026-12-18T10:00:49+00:00",
-      "text": "❗️ Приют умоляет о помощи: \"МЫ ТАК И НЕ СОБРАЛИ СРЕДСТВА НА КОРМ… 💔 К сожалению, сбор так и остался незакрытым. А потребность в корме никуда не исчезла. Мы понимаем, что сейчас у каждого свои заботы, расходы и трудности. Но как объяснить собакам, что сегодня их мисочки могут остаться пустыми? Как объяснить им, что нужно ещё немного подождать? Корм - это ежедневная необходимость. Мы не можем отложить кормление собак на завтра, на следующую неделю или до момента, когда закроется сбор. Нам очень тяжело постоянно просить, но ещё тяжелее смотреть в глаза тем, за чьи жизни мы несём ответственность. 🙏 Пожалуйста, помогите закрыть этот сбор! Не думайте, что ваша небольшая помощь ничего не изменит. Именно из маленьких пожертвований складываются большие чудеса. Без вашей поддержки нам не справиться. 🐾 👉 Помочь одним нажатием: Официальный счёт фонда через СБП: 100tails.ru/tg - В приложениях Сбербанк, Т-Банк, Альфа-банк можно найти фонд, введя в поиске «100 хвостов» - Сбер 💸 : 2202208039344479 (Ярослав Александрович) - ВТБ, Газпромбанк +79105960940 (СБП 💸 ) Руководитель фонда Николай Андреевич Цепилов — Для переводов из-за границы https://boosty.to/100xvostov/donate — PayPal sto.xvostov@yandex.ru — USDT trc20 TVVZi28RjfFX84kuP8VtAaor5Vph8evycu Сайт: https://100tails.ru/howtohelp/ 🐾 Спасибо за любую помощь. Перейти на канал — @stoxvostov \"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
