@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-18T00",
-  "generated_at_utc": "2026-12-18T01:09:45.462042+00:00",
-  "window_start_utc": "2026-12-18T00:00:00+00:00",
-  "window_end_utc": "2026-12-18T01:00:00+00:00",
+  "hour_id": "2026-12-18T01",
+  "generated_at_utc": "2026-12-18T02:20:58.188803+00:00",
+  "window_start_utc": "2026-12-18T01:00:00+00:00",
+  "window_end_utc": "2026-12-18T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "intelslava",
@@ -21,13 +21,13 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "MFARussia",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
@@ -105,191 +105,102 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 14,
-    "relevant_posts": 2,
-    "editorial_pool_posts": 14,
-    "retained_without_keyword_match": 12,
+    "raw_posts": 7,
+    "relevant_posts": 0,
+    "editorial_pool_posts": 7,
+    "retained_without_keyword_match": 7,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 14,
-    "candidate_posts": 14
+    "deduplicated_posts": 7,
+    "candidate_posts": 7
   },
   "posts": [
     {
-      "id": "tass_agency/411509",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411509",
-      "published_at": "2026-12-18T00:58:35+00:00",
-      "text": "\"Мы только начали\". Биньямин Нетаньяху после акции протеста и беспорядков в Тель-Авиве с участием его сторонников заявил, что это \"только начало\" его борьбы за возвращение к власти.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54154",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54154",
-      "published_at": "2026-12-18T00:58:18+00:00",
-      "text": "❗️ Burnham begs for public support for his 10 year plan. But will he remain the Prime minister for 10 years? @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20217",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20217",
-      "published_at": "2026-12-18T00:52:53+00:00",
-      "text": "JUST IN: 🇷🇺 President Putin says Russia will expand use of AI on the battlefield. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411508",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411508",
-      "published_at": "2026-12-18T00:49:01+00:00",
-      "text": "В РФ с 1 января 2027 года изменится форма заграничного паспорта , сообщила ТАСС советник Федеральной палаты адвокатов РФ Шевцова. Из загранпаспортов будет исключена графа \"Личный код\", а из из дипломатических и служебных паспортов — графа \"Учетная запись. Ранее выданные паспорта сохранят силу до окончания срока действия, менять их досрочно не потребуется, отметила она.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54153",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54153",
-      "published_at": "2026-12-18T00:48:42+00:00",
-      "text": "❗️ High-level military planning for an operation against Cuba was the topic of a meeting chaired this week by Secretary of Defense Pete Hegseth’s chief of staff, Ricky Buria, which also included the heads of U.S SOUTHCOM and Joint Special Operations Command, Gen. Frank Donovan and Lt. Gen. Jonathan Braga. The report by CNN, citing four sources, also mentioned that planning for an operation \"has so far leaned heavily on the use of special operations forces\", but this \"could change\" with the objectives of an attack. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351838",
+      "id": "rian_ru/351839",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351838",
-      "published_at": "2026-12-18T00:31:58+00:00",
-      "text": "Более 200 ракет и почти 60 тонн взрывчатки сгорели при взрыве на складе в поселке Милая под Киевом в августе, пишут украинские СМИ. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202252",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202252",
-      "published_at": "2026-12-18T00:31:24+00:00",
-      "text": "🇺🇸 💬 🇨🇺 High-level planning for a US military operation against Cuba is underway, CNN reports, citing three current and one former US official. This week, Defense Secretary Pete Hegseth's chief of staff Ricky Buria chaired a meeting on the operation with Southern…",
+      "url": "https://t.me/rian_ru/351839",
+      "published_at": "2026-12-18T01:44:13+00:00",
+      "text": "Россияне рассказали, какие самозапреты они хотели бы установить. \"Каждый третий установил бы добровольный запрет на покупки на маркетплейсах, почти каждый пятый выбрал запрет на покупку алкоголя или сигарет, а 18% - на оформление рассрочек\", - говорится в исследовании. Еще 14% хотели бы ограничить спонтанные покупки на сумму выше выбранного лимита, 9% — взять под контроль время в социальных сетях, а 7% — подключение новых платных подписок. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411507",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411507",
-      "published_at": "2026-12-18T00:24:32+00:00",
-      "text": "▶️ Семейную налоговую выплату следует распространить и на семьи с одним ребенком, заявил в интервью ТАСС Миронов. Сейчас ее могут получить семьи с двумя и более детьми. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "AussieCossack/54156",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54156",
+      "published_at": "2026-12-18T01:39:16+00:00",
+      "text": "❗️ Hilary Clinton accidently admits that Putin is a strong leader @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411506",
+      "id": "tass_agency/411511",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411506",
-      "published_at": "2026-12-18T00:17:01+00:00",
-      "text": "Киевский режим прибегает к террористическим методам в том числе для преследования граждан Украины, бежавших в европейские страны. Об этом в интервью ТАСС сообщил глава ДНР Пушилин. \"В Монако взрывают людей, по Европе что происходит. Это еще не все публикуется. И разве это законные методы? Нет, конечно же\", — сказал он.",
+      "url": "https://t.me/tass_agency/411511",
+      "published_at": "2026-12-18T01:30:29+00:00",
+      "text": "▶️ Отсутствие Зеленского на G20 показало настоящее место Украины. Такое мнение ТАСС высказал глава комитета ГД по международным делам Петр Толстой (\"Единая Россия\"). Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411510",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411510",
+      "published_at": "2026-12-18T01:17:25+00:00",
+      "text": "Класс или школу могут закрыть на карантин, если болеют более 20% учеников , сказал ТАСС вице-президент Общества врачей России Эрик Праздников. Так, например, если в классе 30 учеников и шестеро из них заболели и имеют одинаковые симптомы, это уже основание для временного приостановления очных занятий.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54155",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54155",
+      "published_at": "2026-12-18T01:02:02+00:00",
+      "text": "❗️ US Geopolitics Writer William Schryver offers this map of Ukraine to settle the conflict. Hungary gets a piece. Poland gets nothing. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237296",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237296",
+      "published_at": "2026-12-18T01:01:29+00:00",
+      "text": "⠀ 🔴 Свидетельства вернувшихся из плена о зверствах украинских неонацистов. Смотреть на Rutube Смотреть предыдущие свидетельства Наш Международный общественный трибунал по преступлениям украинских неонацистов (председатель — М. С. Григорьев) из представителей гражданского общества 35 стран мира продолжает сбор свидетельств преступлений киевского режима. Часть 1 Часть 2. Российский военнослужащий с позывным \"Цветок\": 00:00 \"В шесть утра было построение. Заставляли мести асфальт, таскать воду. Потом ещё одно построение. В девять нас выводили работать в поле. 00:25 Сидеть было нельзя. Если останавливаешься, нужно было стоять на одном колене. Шапку надевать не разрешали, хотя жара доходила примерно до 37 градусов. Работать нужно было в кофте. Всё нужно было делать на ходу, без остановок. 00:52 Кормили один раз в день. Лишали еды, если остановился. 01:02 Работать заставляли раненых — трёхсотых, людей без руки, без ноги. В каком бы состоянии человек ни находился, он всё равно должен был работать. 01:13 Работали без остановки с девяти утра до пяти вечера. После возвращения избивали. Если по Харькову или где-то ещё происходил прилёт, это тоже становилось поводом для избиений. 01:25 Однажды всех наших ребят били около часа за то, что одному из них приснилось, что русские победили. 01:36 Когда им становилось скучно они открывали подвал, забрасывали дымовую шашку и закрывали. Говорили: \"Крысы, кто выживет — тот выживет\". Могли кинуть гранату или кирпич. В подвале было человек шестнадцать, было темно, не увернешься\". Проект реализуется при поддержке Леонида Слуцкого, Бориса Рожина, Армена Гаспаряна, Олега Матвейчева, Дмитрия Пучкова, Игоря Коротченко, Сергея Котькало, Егора Холмогорова, Игоря Скурлатова, Александра Малькевича, Михаила Онуфриенко . Прошу сделать репост и распространять данную информацию — важно, чтобы и у нас, и за рубежом знали правду. #МеждународныйОбщественныйТрибунал #Донбасс #СВО #ОПРФ #ПреступленияКиевскогоРежима #ПреступленияВСУ #ЦентрИсторииСВО #Безсрокадавности #ХранитьВечно Подписаться на канал в МАХ Подписаться на канал в ТГ Подписаться на канал в Rutube",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "kharkiv",
         "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411505",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411505",
-      "published_at": "2026-12-18T00:09:01+00:00",
-      "text": "Молдавия форсированно переоснащает армию и заключает \"вызывающие вопросы\" военные контракты с Киевом. Это не может не настораживать Москву, заявил в интервью ТАСС замглавы МИД РФ Галузин. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "DDGeopolitics/202254",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202254",
+      "published_at": "2026-12-18T01:00:50+00:00",
+      "text": "🇺🇦 💥 Explosions in Kiev 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv",
-        "moscow"
+        "kyiv"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411504",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411504",
-      "published_at": "2026-12-18T00:04:59+00:00",
-      "text": "▶️ Разведчики \"Севера\" у Сум комбинированно воздействуют на ВСУ с помощью листовок, рассказал ТАСС разведчик группировки с позывным Ворон. Видео: Виктор Антонюк/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237293",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237293",
-      "published_at": "2026-12-18T00:03:01+00:00",
-      "text": "Очень редкий бронеавтомобиль ГАЗ-39371 «Водник», оснащённый антидроновыми решётками, из состава российской мобильной огневой группы.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202251",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202251",
-      "published_at": "2026-12-18T00:01:15+00:00",
-      "text": "❗️ How Ursula's visit to Serbia should end. 😁 Courtesy of aleksthgrt",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54152",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54152",
-      "published_at": "2026-12-18T00:00:10+00:00",
-      "text": "❗️ The evil globalist witch Hilary Clinton accuses the Trump administration of having \"no independent American diplomatic effort\" when it comes to Ukraine-Russia. According to Hilary Clinton it is \"so shameful\" that the USA is on \"the wrong side\" in this conflict. PS. If Hilary is upset - it means that Trump is doing the right thing when it comes to Ukraine. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
