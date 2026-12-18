@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-17T22",
-  "generated_at_utc": "2026-12-17T23:31:12.282253+00:00",
-  "window_start_utc": "2026-12-17T22:00:00+00:00",
-  "window_end_utc": "2026-12-17T23:00:00+00:00",
+  "hour_id": "2026-12-17T23",
+  "generated_at_utc": "2026-12-18T00:04:53.210443+00:00",
+  "window_start_utc": "2026-12-17T23:00:00+00:00",
+  "window_end_utc": "2026-12-18T00:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,19 +15,19 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -105,185 +105,119 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 14,
-    "relevant_posts": 6,
-    "editorial_pool_posts": 14,
-    "retained_without_keyword_match": 7,
+    "raw_posts": 8,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 8,
+    "retained_without_keyword_match": 4,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 13,
-    "candidate_posts": 13
+    "deduplicated_posts": 8,
+    "candidate_posts": 8
   },
   "posts": [
     {
-      "id": "DDGeopolitics/202247",
+      "id": "DDGeopolitics/202250",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202247",
-      "published_at": "2026-12-17T22:59:55+00:00",
-      "text": "🇷🇺 💥 🇺🇦 Direct Geran strike on an air defense system in Zaporozhye 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/202250",
+      "published_at": "2026-12-17T23:47:18+00:00",
+      "text": "🇺🇦 Ukraine's roads turned into one big draft net Ukrainian military recruitment officers set up checkpoints on major roads across Ukraine today, stopping drivers to check their military papers and causing traffic jams in several regions. Since this morning, kilometer-long queues have built up on the roads into and out of Uzhgorod. Traffic toward Kiev came to a standstill on the Odessa–Kiev highway as officers checked drivers. More checkpoints went up in Lvov, Ternopol and Uman. Even western Ukraine, far from the front, now has checkpoints on its roads as Kiev looks for more men to send to the front. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike",
-        "zaporizhzhia"
+        "kyiv",
+        "odesa"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/99986",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99986",
-      "published_at": "2026-12-17T22:59:14+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — A Russian Geran-4 Seeker drone struck a Ukrainian mobile fire group in Zaporozhye. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99985",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99985",
-      "published_at": "2026-12-17T22:49:14+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Russia's Lipetsk Air Base reportedly came under a Ukrainian drone attack this evening. The air base hosts Su-34, Su-35S, Su-30SM, MiG-31K/I, MiG-29, Yak-130 and Su-24 aircraft. It is also used for pilot training and as a base for launching airstrikes against Ukraine.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411500",
+      "id": "tass_agency/411503",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411500",
-      "published_at": "2026-12-17T22:47:07+00:00",
-      "text": "Мошенники используют обещания новогодних выплат от имени банков и госорганов для кражи данных россиян. Они рассылают сообщения, предлагая оформить положенную выплату по фишинговой ссылке. Подобные схемы активизируются накануне праздников на фоне ожидания годовых бонусов и социальных пособий, сообщил ТАСС эксперт платформы \"Мошеловка\" Кучава.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20216",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20216",
-      "published_at": "2026-12-17T22:39:07+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇺 US is conducting high-level military planning for potential operation in Cuba, CNN reports. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351837",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351837",
-      "published_at": "2026-12-17T22:37:13+00:00",
-      "text": "Почему нужно носить солнцезащитные очки зимой, объяснила врач. Прогулка по заснеженному парку в солнечный день без защиты глаз равноценна длительному пребыванию на пляже. Не расставайтесь с солнцезащитными очками в ясную погоду, особенно при наличии снега. Они являются не только модным, но и необходимым аксессуаром для наших глаз. Хотя интенсивность излучаемого солнцем ультрафиолета зимой и снижается, отражение от снега может удвоить его уровень по сравнению с нормой. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202245",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202245",
-      "published_at": "2026-12-17T22:25:26+00:00",
-      "text": "🇮🇱 ISRAELI POLICE HEADBUTT PROTESTERS AND THROW A KNESSET MEMBER TO THE GROUND IN JERUSALEM Israeli Border Police cracked down on a right-wing protest against the government at the Chords Bridge in Jerusalem on Thursday evening. Footage shows an officer headbutting a protester in the face, and Otzma Yehudit MK Limor Son Har-Melech being thrown to the ground. \"The police have lost all restraint,\" Son Har-Melech said. \"Even I, a member of the Knesset with parliamentary immunity, was assaulted by police officers this evening.\" She told Internal Security Minister Yair Golan that he bears responsibility for every punch, every kick and every drop of protesters' blood that is shed. Former minister Itamar Ben-Gvir, whose party is now in opposition, said the incident was a direct result of Golan's policy. \"This is a policy that will lead to bloodshed,\" he said. Police have not yet commented. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351836",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351836",
-      "published_at": "2026-12-17T22:19:28+00:00",
-      "text": "Тысячи сторонников Нетаньяху вышли на акции протеста в Тель-Авиве против правительства Айзенкота. Митингующие размахивают национальными флагами и выкрикивают лозунги в поддержку создания сионистского кабинета во главе с Нетаньяху. \"Правительство капитуляции…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202244",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202244",
-      "published_at": "2026-12-17T22:18:12+00:00",
-      "text": "🇷🇺 🇺🇦 UKRAINIAN INTERVIEWER TRIES TO HUMILIATE A RUSSIAN POW. IT BACKFIRES During a prisoner exchange, a Ukrainian propagandist questioned Russian soldier Vlad Kornilov from Ulyanovsk region. Kornilov said he signed his contract voluntarily because he wanted to see the war for himself, and when asked how it went, answered simply, \"Fine.\" Asked whether he would try it a second time, he replied, \"I'm a soldier of the Russian Army. If I'm needed, I'll go.\" When the propagandist taunted him that next time he could come home in a body exchange, he answered, \"Well, then that's my fate.\" Meanwhile in Ukraine, recruitment officers hunt men down on the streets and drag them into vans to send them to the front. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411499",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411499",
-      "published_at": "2026-12-17T22:14:01+00:00",
-      "text": "Трамп вновь обвинил Байдена в безвозмездной передаче Украине вооружений на $350 млрд: \"Я когда-то восстановил наши вооруженные силы, но многое из этого Байден отдал Украине. Байден передал Украине $350 млрд. Это выбило нас из колеи, но сейчас мы это восстанавливаем, и восстанавливаем быстрыми темпами\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/99984",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/99984",
-      "published_at": "2026-12-17T22:11:01+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Combat operations by the 50th Separate Unmanned Systems Brigade “Varyag” targeting and destroying Ukrainian equipment on the Orikhiv tactical axis. In addition to unmanned ground vehicles (UGVs), FPV drone operators spotted a poorly concealed 2S3 Akatsiya self-propelled howitzer and an HMMWV armored vehicle transporting personnel. @IntelSlava",
+      "url": "https://t.me/tass_agency/411503",
+      "published_at": "2026-12-17T23:42:56+00:00",
+      "text": "Мерцу не удастся сказать, что он \"не увидел\" материалы РФ о нацизме на Украине. Они будут представлены на суд широкой, в том числе немецкой, общественности, заверила Мария Захарова. На полях саммита G20 в Майами Мерц заявил о том, что нацизма на Украине нет. Лавров пообещал ему предоставить подробный ответ со всеми свидетельствами поддержки \"метастаз нацизма\" киевского режима. Российская сторона уже завершает подготовку материалов со всеми доказательствами, отметила дипломат.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
+        "kyiv"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237291",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237291",
-      "published_at": "2026-12-17T22:04:01+00:00",
-      "text": "Китай показал дешёвые ударные дроны для массового производства На авиасалоне в Чжухае компания Aerospace CH UAV (входит в структуру CASC) представила два новых низкобюджетных беспилотника серии «Цайхун» — CH-1B и CH-1C . Оба аппарата изначально проектировались с акцентом на низкую стоимость и возможность крупносерийного выпуска. CH-1B ориентирован на большую дальность и продолжительность полёта. Его предполагают использовать в составе роев для дальних ударных операций. CH-1C сделан с упором на высокую скорость. Машина рассчитана на быстрый прорыв и истощающие атаки по системам ПВО противника. Появление этих моделей показывает, что Китай параллельно развивает не только сложные и дорогие платформы вроде CH-9 и CH-7, но и относительно простые беспилотники, которые можно производить в больших объёмах. @china3army",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54150",
+      "id": "AussieCossack/54151",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54150",
-      "published_at": "2026-12-17T22:02:09+00:00",
-      "text": "❗️ The wicked witch of the west Ursula Von Der Leyen has defiled the sacred Serbian land with her presence. Who invited her? @AussieCossack",
+      "url": "https://t.me/AussieCossack/54151",
+      "published_at": "2026-12-17T23:27:46+00:00",
+      "text": "❗️ Putin: \"We remember how, during the Cold War, some unstable individuals in the military and political spheres would constantly agitate themselves, and then, shouting 'the Russians are coming!', they would jump out the window. I would like to say to some of today's figures in the West: calm down, don't repeat this negative experience, don't provoke Russia. Russia has no intention of attacking anyone,\" - Putin. @AussieCossack",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/AussieCossack/54149"
+      "related_urls": [],
+      "event_signals": [
+        "strike"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411502",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411502",
+      "published_at": "2026-12-17T23:25:19+00:00",
+      "text": "Сумма премии отдельным сотрудникам украинских ТЦК за мобилизованных может достигать $5 тыс., сообщил ТАСС руководитель волонтерской организации \"Щит матерей\". Местами такую сумму могут неофициально выплачивать за группу принудительно мобилизованных украинцев, а местами — за одного, отметил он.",
+      "text_truncated": false,
+      "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202249",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202249",
+      "published_at": "2026-12-17T23:25:08+00:00",
+      "text": "🇺🇸 💬 🇨🇺 High-level planning for a US military operation against Cuba is underway, CNN reports, citing three current and one former US official. This week, Defense Secretary Pete Hegseth's chief of staff Ricky Buria chaired a meeting on the operation with Southern Command chief Gen. Frank Donovan and Joint Special Operations Command chief Lt. Gen. Jonathan Braga. The planning relies heavily on special forces. Earlier talks reportedly floated moving Cuba's leadership to a third country such as Turkey, which Havana rejected. Former officials told CNN that, unlike Venezuela, no massive naval buildup would be needed, since forces could be drawn from Florida, the Gulf of Mexico, Puerto Rico and Guantanamo Bay. NBC reports that hundreds of troops, including special forces, will train at Guantanamo in the coming weeks. A US official claimed members of the Cuban government have approached Washington asking for safe passage. Cuba's National Assembly vowed to respond with all its strength to any US military operation. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202248",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202248",
+      "published_at": "2026-12-17T23:21:48+00:00",
+      "text": "🇺🇸 🇺🇦 Satan's Spawn comments on the Zelensky-Trump relationship. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411501",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411501",
+      "published_at": "2026-12-17T23:19:01+00:00",
+      "text": "📹 Зеленский может выбирать только из двух вариантов своего будущего — побег из страны или виселица. Такое мнение высказал ТАСС депутат Петр Толстой (\"Единая Россия\"). Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237292",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237292",
+      "published_at": "2026-12-17T23:01:38+00:00",
+      "text": "ИИ-турели на Вантовом мосту в Запорожье. Таким образом украинская сторона пытается бороться с применением дронов «Герань-5», но отверстия в полотне намекают на то, что борьба не особенно успешная. @warhronika",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
       "possible_duplicate_urls": []
     }
   ]
