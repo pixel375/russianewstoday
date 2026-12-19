@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-19T11",
-  "generated_at_utc": "2026-12-19T12:30:24.430965+00:00",
-  "window_start_utc": "2026-12-19T11:00:00+00:00",
-  "window_end_utc": "2026-12-19T12:00:00+00:00",
+  "hour_id": "2026-12-19T15",
+  "generated_at_utc": "2026-12-19T16:55:28.465526+00:00",
+  "window_start_utc": "2026-12-19T15:00:00+00:00",
+  "window_end_utc": "2026-12-19T16:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
-      "pages": 1,
-      "raw_count": 11
+      "pages": 2,
+      "raw_count": 10
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "AussieCossack",
@@ -44,38 +44,38 @@
     {
       "handle": "tass_agency",
       "name": "TASS",
-      "pages": 2,
-      "raw_count": 13
+      "pages": 1,
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 3
     },
     {
       "handle": "voenkorKotenok",
@@ -93,7 +93,7 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "donbassr",
@@ -105,67 +105,87 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 40,
-    "relevant_posts": 12,
-    "editorial_pool_posts": 40,
-    "retained_without_keyword_match": 26,
+    "raw_posts": 28,
+    "relevant_posts": 8,
+    "editorial_pool_posts": 28,
+    "retained_without_keyword_match": 19,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 38,
-    "candidate_posts": 38
+    "deduplicated_posts": 27,
+    "candidate_posts": 27
   },
   "posts": [
     {
-      "id": "DDGeopolitics/202427",
+      "id": "DDGeopolitics/202471",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202427",
-      "published_at": "2026-12-19T11:58:59+00:00",
-      "text": "🇺🇦 💥 Strikes are once again being reported in Zaporozhye , with explosions also heard near Kharkov and in Belaya Tserkov , Kiev Region 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/202471",
+      "published_at": "2026-12-19T15:50:53+00:00",
+      "text": "🇸🇦 Footage shows repair work on Riyadh's Kingdom Tower, ten days after a missile from Yemen's Ansar Allah hit it. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv",
-        "kyiv",
-        "strike",
-        "zaporizhzhia"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/202426",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202426",
-      "published_at": "2026-12-19T11:57:54+00:00",
-      "text": "🇷🇺 🇺🇦 Yasnogorka, Donbass 🔴 @DDGeopolitics",
+      "id": "dva_majors/103681",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103681",
+      "published_at": "2026-12-19T15:50:19+00:00",
+      "text": "✨ В связи с новыми элементами обстановки на дорогах не исключаем введение новых знаков. #юмор Два майора ✨ Два майора в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/351927",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351927",
-      "published_at": "2026-12-19T11:56:51+00:00",
-      "text": "В ресторане \"Батлер\" в центре Москвы разгорелся пожар третьего уровня сложности. В здании, примыкающем к усадьбе Шехтеля, могут находиться дети, сообщил РИА Новости представитель экстренных служб столицы. UPD : семь человек, в том числе двое детей, обратились за медпомощью при пожаре. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "tass_agency/411803",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411803",
+      "published_at": "2026-12-19T15:49:01+00:00",
+      "text": "🗓 Астрономическая весна наступит в России в 23:25 20 марта , сообщили ТАСС в Московском планетарии. Лето по астрономическому календарю придет в Россию 21 июня, осень — 23 сентября, а следующая зима — 22 декабря 2027 года. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/rian_ru/351925"
-      ],
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118694",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118694",
+      "published_at": "2026-12-19T15:46:19+00:00",
+      "text": "Беспилотники ВСУ продолжают атаки на Белгородскую область: ранена мирная жительница в результате атаки вражеского БПЛА на легковой автомобиль, – сообщили в оперативном штабе региона. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
       "event_signals": [
-        "moscow"
+        "drone",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/202425",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202425",
-      "published_at": "2026-12-19T11:55:49+00:00",
-      "text": "🇺🇦 Kharkov 🔴 @DDGeopolitics",
+      "id": "bricsnews/20240",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20240",
+      "published_at": "2026-12-19T15:44:57+00:00",
+      "text": "JUST IN: 🇺🇸 🇮🇱 US says $7,000,000,000 arms deal is necessary to replenish Israel's weapons stockpiles after years of war. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237474",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237474",
+      "published_at": "2026-12-19T15:43:01+00:00",
+      "text": "Один из ночных прилетов в Харькове 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -174,187 +194,154 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411768",
+      "id": "tass_agency/411802",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411768",
-      "published_at": "2026-12-19T11:53:14+00:00",
-      "text": "📹 Обстановка на месте пожара во флигеле особняка Шехтеля в центре Москвы. У особняка произошло частичное обрушение кровли, площадь пожара составляет 620 кв. метров, сообщили ТАСС в оперативных службах. Видео и фото: Евгений Мессман/ТАСС ✔ Подпишись на ТАСС…",
+      "url": "https://t.me/tass_agency/411802",
+      "published_at": "2026-12-19T15:43:01+00:00",
+      "text": "Звукорежиссер группы \"Марсель\" Юрий Кротов и его жена Лидия погибли в ДТП в Костромской области. В машине была их четырехлетняя дочь, она госпитализирована. Предварительно, травм девочка не получила, сообщил солист музыкального коллектива Степан Ледков. Фото: Страница группы \"Марсель\" во \"ВКонтакте\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411765",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411765",
-      "published_at": "2026-12-19T11:52:36+00:00",
-      "text": "❗️ В момент пожара в ресторане Butler в центре Москвы находились 138 человек, включая 66 детей, сообщили ТАСС оперативные службы.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/39147",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39147",
-      "published_at": "2026-12-19T11:51:07+00:00",
-      "text": "Один человек погиб при возгорании в ресторане на Патриарших прудах В ресторане в центре Москвы произошёл пожар. По предварительным данным, в заведении проходил детский праздник. СМИ сообщают, что внутри могут оставаться люди: очевидцы рассказали, что посетители второго этажа выбивали окна, пытаясь выбраться наружу. По информации оперативного штаба, один человек погиб. Семь человек, в том числе двое детей, обратились за медицинской помощью; пятерых госпитализировали. Сообщается, что на момент возгорания в ресторане находились 138 человек, включая 66 детей в возрасте от полутора до трёх лет. Прокуратура Москвы взяла на контроль установление обстоятельств пожара. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202423",
+      "id": "DDGeopolitics/202470",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202423",
-      "published_at": "2026-12-19T11:49:43+00:00",
-      "text": "🇫🇷 A fire has broken out at an aircraft manufacturing facility in France, leaving at least three people injured. The blaze occurred at a plant operated by Safran, which specialises in manufacturing components for aircraft landing gear and braking systems.…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351926",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351926",
-      "published_at": "2026-12-19T11:49:15+00:00",
-      "text": "Семь военнослужащих-контрактников погибли при пожаре на территории госпиталя в Волгограде. Огонь вспыхнул в изоляторе для больных туберкулезом, предположительно, из-за неисправности проводки, сообщили в пресс-службе Южного военного округа. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118684",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118684",
-      "published_at": "2026-12-19T11:48:01+00:00",
-      "text": "На Славянском направлении ВС РФ продвинулись южнее и севернее Николаевки. ▪️ Еще находящиеся в городе украинские боевики остались практически без снабжения, отмечают военные паблики. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237456",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237456",
-      "published_at": "2026-12-19T11:47:01+00:00",
-      "text": "«Спиридон» ушёл в войска 85 лет тагильскому танкостроению #КонцернУВЗ отметил отправкой в Российскую армию финальной в этом году партии боевых машин поддержки танков «Спиридон» . Очередной эшелон ознаменовал исполнение обязательств по БМПТ перед Минобороны России в 2026 году. Машины отправились в войска с подарками. Каждую укомплектовали памятным набором. В него вошли уникальные исторические фотоальбомы, выпущенные к 90-летию Уралвагонзавода, и футболки для экипажа с изображением знака БМПТ «Спиридон». Также в машины были вложены индивидуальные тактические аптечки от Народного фронта, скомпонованные по всем современным стандартам полевой медицины. – На протяжении 85 лет Уралвагонзавод и Уральское конструкторское бюро транспортного машиностроения с честью выполняют задачи Министерства обороны по созданию гусеничных машин различного назначения. Безусловно, за последние десятилетия, и особенно в последние годы, в развитии тагильского танкостроения сделан значительный рывок. Символично, что знаменательную дату в истории танкостроения мы отметили отправкой БМПТ – уникальной боевой техникой, получившей в год 90-летия УВЗ новое имя «Спиридон». Этот шедевр уральских танкостроителей сегодня невероятно востребован на передовой, а по совокупности боевых и технических характеристик не имеет аналогов во всем мире. «Уникальный», «первый в мире», «единственный» – эти слова применимы ко многим образцам бронетехники, выпущенным в Нижнем Тагиле за 85 лет. Заложенные здесь идеи и конструктивные решения во многом определили направления развития мирового танкостроения. Без сомнения, такая тенденция сохранится и в дальнейшем, – отметили в Концерне УВЗ . БМПТ отлично зарекомендовала себя в ходе СВО и сегодня крайне востребована в российских войсках. Эти машины могут использоваться как в связке с танками, так и в качестве самостоятельной боевой единицы. Военнослужащие отмечают их феноменальную живучесть. Конструкторы стремятся обеспечить максимальную защищенность, поэтому БМПТ, как и танки, проходят непрерывную модернизацию на основе фронтового опыта. @uvznews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411764",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411764",
-      "published_at": "2026-12-19T11:43:14+00:00",
-      "text": "❗️ Пять пострадавших в результате пожара в ресторане в центре Москвы госпитализированы, сообщили ТАСС оперативные службы.",
+      "url": "https://t.me/DDGeopolitics/202470",
+      "published_at": "2026-12-19T15:42:34+00:00",
+      "text": "🇺🇸 🇺🇦 Instagram, Reddit , Ukrainian mythology … Russian drone ✅ 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237455",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237455",
-      "published_at": "2026-12-19T11:40:35+00:00",
-      "text": "В результате пожара в ресторане \"Бутлер\" в Москве погиб 1 человек, 5 человек госпитализировано. Пожару присвоена третья категория сложности.",
+      "id": "DDGeopolitics/202469",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202469",
+      "published_at": "2026-12-19T15:40:45+00:00",
+      "text": "Fwd from @ 📝 One Missile Per Country 📝 Why British authorities withdrew from the joint SCALP Mk II order European defense cooperation has failed again. Through the OCCAR agency, French authorities ordered an upgraded cruise missile SCALP Mk II from MBDA with a range exceeding 500 km and electronic warfare protection. First deliveries are scheduled for 2029 , but the contract will have to be paid for alone — the former partner refused to participate . 🖍 Back in summer 2025, both countries promised to jointly resume production of these missiles, also known as Storm Shadow . But just a year later, Britain reconsidered its plans. Modernizing a 2003-era product proved unprofitable: the new version costs too much for mass use and will become obsolete before it pays for itself. Instead of such an interim model, British officials divided the tasks. For routine strikes, they decided to purchase cheaper missiles, while directing major funds — £1.4 billion — straight into the STRATUS project. This is a new generation of long-range systems to replace Storm Shadow in the early 2030s, and there's no point in paying twice for a \"transitional\" version. 🚩 French authorities have a different calculation. First, stocks for Rafale fighters have been seriously depleted , and the military is not prepared to wait until the early 2030s. Second, the order is needed for local MBDA plants to keep the assembly line running until STRATUS arrives. In December, they accelerated sharply, also ordering the naval missile MdCN Mk2 . ❗️ On one hand, the situation clearly demonstrates that disagreements in the defense sector have become so deep that such contradictions are visible in both strike weapons and air defense. The history with the Freya air defense missile is telling, where each participant tries to pull the blanket toward themselves and become the lead developer. ❓ But the trend toward cheaper production will dominate in the coming years. They won't abandon high-tech missiles, but the question \"why invest in 500 km missiles when you can spend on drones with 2000+ km range?\" will be heard more often in European offices. Regardless of how relevant it actually is. #Britain #France 👁 @evropar — on the brink of Europe's death 💸 Support us Original msg",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411763",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411763",
-      "published_at": "2026-12-19T11:36:17+00:00",
-      "text": "❗️ Семь человек, в том числе двое детей, обратились за медицинской помощью в результате пожара в центре Москвы, сообщает ГУ МЧС.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411762",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411762",
-      "published_at": "2026-12-19T11:33:14+00:00",
-      "text": "❗️ Один человек погиб при пожаре в ресторане в центре Москвы, сообщили ТАСС оперативные службы.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411761",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411761",
-      "published_at": "2026-12-19T11:32:31+00:00",
-      "text": "📹 Все этажи и кровля ресторана в центре Москвы горят открытым огнем, передает корреспондент ТАСС. Видео: Telegram-канал \"Новости Москвы\" ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100073",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100073",
-      "published_at": "2026-12-19T11:32:30+00:00",
-      "text": "🇷🇺 🤜 🇺🇦 The aftermath of a Geran-4 (\"Герань-4\") strike on a truck park in Nerubayskoye, Odessa region. #info #Geran",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "odesa",
+        "drone",
+        "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/202422",
+      "id": "bricsnews/20239",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20239",
+      "published_at": "2026-12-19T15:31:29+00:00",
+      "text": "JUST IN: 🇺🇸 🇮🇱 US State Department says its commitment to Israel's security is \"ironclad and unwavering.\" @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202468",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202422",
-      "published_at": "2026-12-19T11:31:14+00:00",
-      "text": "🇺🇦 🇪🇺 Ukraine Has Become a Hotspot for Child Abuse Material, CNN Reports Experts told CNN that predators are increasingly targeting war-torn Ukraine, going after vulnerable children and poor families. According to the World Bank, more than 41% of Ukrainian households now live in poverty, about double the level before 2022. Last month police in Khmelnitsky arrested a 39-year-old woman for allegedly selling more than 1,000 images and videos of child sexual abuse online, some in batches for as little as $4. Police say the victims were her own two young daughters. Her 19-year-old daughter has also been charged. Police say the two set up more than a dozen private Telegram channels and offered to make new material \"on request.\" Speaking from detention, the mother told CNN she was unemployed with seven other children to feed after her husband left her. She said strangers on Instagram and Telegram offered money and gave instructions on what to film, and that the money went on food and rent. Her 19-year-old daughter's baby was born in February. The baby's father is an AFU soldier who has been missing in action for more than six months. Police say they have uncovered several other cases of parents selling abuse images of their own children. Tatyana Bilobrov, who heads the cyber police unit fighting online child sexual exploitation, said people who have lost their jobs and are short of money because of the war are turning to this to make money. Foreign predators are coming too: 🔸 Prosecutors accuse two German men, aged 33 and 55, of travelling to Uzhgorod to find children from poor families. They allegedly paid the children €10–20 at a time to abuse them on camera and sold the footage online. Both have left Ukraine, and Kiev is trying to bring them back. 🔸 Last month police in Khmelnitsky arrested a 56-year-old foreigner who had rented a flat across from a school. Police say he had a \"studio\" there with professional video equipment and coerced five boys into making abuse videos in exchange for money and gifts. 🔸 In March, a Kiev court sentenced a woman to 11 years for forcing her two daughters into explicit photos that she sold online. A month later, another mother was arrested in Cherkassy. According to the US National Center for Missing and Exploited Children, reports of abuse material traced to Ukraine went from just over 50,000 in 2022 to more than 270,000 in 2025, over five times the pre-war level. Over the same period, the total number of reports it received worldwide fell. A survey of about 2,500 children in 12 Ukrainian schools this year found that 1.5% had direct sexual contact with adults online. Researchers also found a sharp rise since 2022 in discussions about Ukrainian refugee children on dark web abuse forums. This has been going on in Ukraine for a long time. In the early 2000s, police broke up an international pedophile ring that was operating as a modelling agency. In 2020, Ukraine's then children's ombudsman Nikolai Kuleba said the country was among the world's top three suppliers of child sexual abuse material. A bill now before parliament would sharply raise penalties. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/202468",
+      "published_at": "2026-12-19T15:30:10+00:00",
+      "text": "🚨 NEW LIVESTREAM: Danny Haiphong is LIVE TODAY, Dec 19th at 1:00 PM EST 7pm CET with Mark Sleboda They discuss the massive Iranian escalation in the Strait of Hormuz that has the entire Western elite in panic, why Ukraine keeps striking the Kerch Bridge, and the new war that Trump is rushing into as the new year approaches plysmuch more! Watch here: https://www.youtube.com/live/nyCRssYpNWE",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411801",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411801",
+      "published_at": "2026-12-19T15:30:05+00:00",
+      "text": "❗️ Возгорание в ресторане Butler в центре Москвы началось во время выступление аниматора, сообщили ТАСС очевидцы. \"Он что-то зажег, поднял вверх руку и после этого загорелся потолок\", — сказал собеседник агентства.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351936",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351936",
+      "published_at": "2026-12-19T15:26:33+00:00",
+      "text": "Пять человек пострадали во время сильного пожара на авиапредприятии Safran во Франции. Основной очаг возгорания, где хранились опасные вещества, уже потушен, сообщают местные власти. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202465",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202465",
+      "published_at": "2026-12-19T15:24:53+00:00",
+      "text": "🇷🇺 Ukrainian channels have published satellite images that appear to show a temporary road detour being built on the Crimean Bridge, using part of the railway. In the images, two concrete slabs have been laid between the railway and the road section, and one railway track along the arch has been taken up. That will cut how many trains the bridge can handle, but it should allow at least alternating one-lane car traffic again. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237473",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237473",
+      "published_at": "2026-12-19T15:23:01+00:00",
+      "text": "Ночью в Ормузском проливе были поражены еще 2 танкера. Раньше каждый танкер был событием, а ныне уже скучная рутина. От 1 до 4 в сутки стабильно подрывается на минах или получает дроном в надстройку. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202464",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202464",
+      "published_at": "2026-12-19T15:20:01+00:00",
+      "text": "🇷🇺 🇺🇸 A bit of a difference 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202463",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202463",
+      "published_at": "2026-12-19T15:18:39+00:00",
+      "text": "🇷🇺 Russian authorities plan to reallocate one million retail and delivery workers to other sectors of the economy. First Deputy Prime Minister Denis Manturov has called for reducing what the government considers excessive services in the retail and delivery industries and redirecting employees towards other sectors. Under a Ministry of Industry and Trade programme, labour productivity in retail and delivery is expected to increase by 27% by 2030. According to government estimates, approximately one million workers, including couriers, parcel pickup-point employees and warehouse staff, could be transferred to jobs in other industries. However, achieving this target will require new regulatory measures. The government has not yet specified what restrictions or changes will be introduced. In effect, Russia is planning a large-scale restructuring of its labour market, potentially affecting around one million workers as it attempts to address labour shortages in other sectors of the economy. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39150",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39150",
+      "published_at": "2026-12-19T15:12:47+00:00",
+      "text": "На заводе Safran на востоке Франции загорелось здание с химическими веществами На востоке Франции произошел пожар на заводе компании Safran, где производят компоненты для авиационных систем посадки и торможения. Предприятие имеет европейскую классификацию Seveso, что означает наличие опасных для человека веществ. «На промышленном объекте компании Safran в Мольсайме произошел пожар. Установлен периметр безопасности; избегайте приближения к этому району. <...> Если вы находитесь рядом с объектом, оставайтесь в помещении до особого распоряжения», – говорится в сообщении префектуры в социальной сети X. По предварительным данным, пожар начался в расположенном между цехом по производству деталей из углеродного волокна и новым складским зданием сооружении, где хранятся «чувствительные химические вещества», включая углерод и растворители. Пострадали пять человек. Спасатели ликвидировали возгорание, эксперты не обнаружили в дыму никаких токсичных веществ, поэтому угрозы для населения нет, сообщили власти. Материнская компания Safran участвует в европейско-украинском проекте FREYJA по разработке системы противоракетной обороны. Ранее Зеленский заявил, что Киев и Париж обсуждают систему противоракетной обороны, которая будет дешевле американской Patriot и станет общеевропейской. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -363,275 +350,128 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/202421",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202421",
-      "published_at": "2026-12-19T11:29:14+00:00",
-      "text": "🇷🇺 🇳🇴 🇬🇧 Britain fears the consequences of confrontation with Russia and is trying to soften its rhetoric say Norwegian outlet Steigan. The Norwegian publication Steigan reports that after years of calls to defeat Russia, London has unexpectedly begun speaking about de-escalation and direct dialogue with the Russian General Staff. However, Moscow remains reluctant to trust London, citing years of British anti-Russian policies and alleged hybrid warfare, the publication notes. In response to NATO’s statements and actions, Russia is strengthening the defence of the Kaliningrad region. Kremlin spokesperson Dmitry Peskov has also reaffirmed Moscow’s readiness to respond to European hybrid warfare. Meanwhile, Russian forces continue their offensive in Ukraine, while Ukrainian air defences face shortages of NASAMS interceptors and ongoing problems with Patriot systems. 🔴 @DDGeopolitics",
+      "id": "intelslava/100107",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100107",
+      "published_at": "2026-12-19T15:12:35+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡ : \"I would punch Putin in the face, but he sends his people everywhere and doesn't come to negotiations himself,\" — Zelensky. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/100072",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100072",
-      "published_at": "2026-12-19T11:26:45+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Footage shows Russian Geran-4 Seeker drones striking three Ukrainian railway locomotives. • 00:01 – Verkhovtsevo (Dnipropetrovsk Oblast) • 00:07 and 00:16 – Zaporozhye (two locomotives) @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "id": "donbassr/118693",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118693",
+      "published_at": "2026-12-19T15:11:01+00:00",
+      "text": "ВС России сегодня поразили эстакаду Днепровской ГЭС в Запорожье, Вантовый и Арочный мосты: ВСУ использовали их для транзитных перевозок военной техники, доставки грузов и грузов двойного назначения , – сообщили в Минобороны РФ. 💥 Кроме того, поражены две электроподстанции в Днепропетровской и Волынской областях, а также сухогруз в Черном море. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411760",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411760",
-      "published_at": "2026-12-19T11:25:46+00:00",
-      "text": "❗️ Шесть человек обратились за медицинской помощью в результате пожара в ресторане в центре Москвы, сообщили ТАСС оперативные службы.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202420",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202420",
-      "published_at": "2026-12-19T11:24:31+00:00",
-      "text": "🇺🇦 Morning Geran drone strike on trucks in Dnepropetrovsk. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202419",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202419",
-      "published_at": "2026-12-19T11:24:05+00:00",
-      "text": "🇬🇧 Nobody voted for him by the way….. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411759",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411759",
-      "published_at": "2026-12-19T11:23:07+00:00",
-      "text": "📹 Пожар во флигеле угрожает особняку Шехтеля в центре Москвы, сообщили ТАСС в оперативных службах. Очаг возгорания находится на втором этаже и кровле. Видео: Telegram-канал \"MSK1. RU\" ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237454",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237454",
-      "published_at": "2026-12-19T11:23:01+00:00",
-      "text": "США хотят продать Израилю оружия на 7 млрд. долларов. Администрация Трампа стремится протолкнуть данное решение через Конгресс, пока там еще работает старый состав. Со второй половины января такое решение продавливать станет сложнее, поэтому Трамп и лоббисты Израиля торопятся. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411758",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411758",
-      "published_at": "2026-12-19T11:22:44+00:00",
-      "text": "❗️ До 3-го повышен ранг пожара во флигеле особняка Шехтеля в центре Москвы, где находится ресторан, сообщили ТАСС оперативные службы.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411757",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411757",
-      "published_at": "2026-12-19T11:18:26+00:00",
-      "text": "Свыше 100 тыс. абонентов в ЛНР оказались без электричества из-за повреждения оборудования одной из подстанций при атаке ВСУ, сообщил глава ЛНР Леонид Пасечник.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118683",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118683",
-      "published_at": "2026-12-19T11:18:01+00:00",
-      "text": "В День святого Николая враг нанес удар по Петровке Генического округа, сообщил Владимир Сальдо. \"Повреждены восемь жилых домов, в которых жили мирные люди, в том числе дети и старики. К счастью, обошлось без жертв и пострадавших\", – уточнил губернатор Херсонской области. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100071",
+      "id": "intelslava/100106",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100071",
-      "published_at": "2026-12-19T11:16:06+00:00",
-      "text": "🇷🇺 ⚡️ — Russia's upgraded Courier 2.0 unmanned ground vehicle (UGV), now equipped with a dual-machine-gun module mounting NSVT and PKT machine guns. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202418",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202418",
-      "published_at": "2026-12-19T11:13:21+00:00",
-      "text": "🇺🇦 Ukrainians are primarily trafficked into forced labor in Poland, Lithuania, Finland, and sometimes in the Czech Republic. This was stated by Yuriy Hanushchak, head of one of the departments of the National Police. According to him, people are exploited in the agricultural sector, construction, and also at large industrial facilities. Both men and women can become victims. At the same time, he claims that such cases involving Ukrainians are \"episodic and do not have a mass character.\" 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/351924",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/351924",
-      "published_at": "2026-12-19T11:13:19+00:00",
-      "text": "Более 100 тысяч абонентов остались без света в ЛНР после атаки ВСУ , идут восстановительные работы, сообщил глава республики Пасечник. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202417",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202417",
-      "published_at": "2026-12-19T11:10:40+00:00",
-      "text": "🇷🇺 ☀️ The first geomagnetic storm of December could begin at midnight on December 20, according to the Solar Astronomy Laboratory of the Space Research Institute of the Russian Academy of Sciences and the Institute of Solar-Terrestrial Physics of the Siberian Branch of the Russian Academy of Sciences. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411756",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411756",
-      "published_at": "2026-12-19T11:07:33+00:00",
-      "text": "❕ В ресторане в центре Москвы, где произошел пожар, проводился детский праздник, на 2-м этаже могут оставаться люди, сообщили ТАСС оперативные службы.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202416",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202416",
-      "published_at": "2026-12-19T11:06:21+00:00",
-      "text": "#NOTFOREIGNER 🇷🇺 A student from China: 'I want to meet a bear on the street!' 🇨🇳 Wei is a third-year student at the Financial University in Moscow and has also been studying Russian for three years. He came to Russia to find a job, which is much more difficult to do in China, he says. 🔗 Source: Gateway to Russia 🇷🇺 Subscribe | Feedback | X | TikTok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36512",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36512",
-      "published_at": "2026-12-19T11:05:33+00:00",
-      "text": "📝 SPUTNIK AFRICA 📝 Ever wonder what you’re not being told? Sputnik Africa brings you unfiltered stories from the continent — and the world — that mainstream media won’t show. Subscribe to be aware of the latest insights: https://t.me/+k2iQAblS5no1MzUy @sputnik_africa — Africa’s story, untold. #add #Africa #Sputnik #Geopolitics #News #CounterInformation #Algorithms",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411755",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411755",
-      "published_at": "2026-12-19T11:04:33+00:00",
-      "text": "🚨 Пожар произошел во флигеле особняка Шехтеля в центре Москвы, пожару присвоен повышенный ранг, сообщили ТАСС оперативные службы.",
+      "url": "https://t.me/intelslava/100106",
+      "published_at": "2026-12-19T15:10:33+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡ Russia has struck cable-stayed and arch bridges, as well as the overpass of the Dnepr Hydroelectric Power Station in Zaporozhye, the Defense Ministry said. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [
-        "https://t.me/tass_agency/411754"
+        "https://t.me/intelslava/100105"
       ],
       "event_signals": [
-        "moscow"
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237453",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237453",
-      "published_at": "2026-12-19T11:03:01+00:00",
-      "text": "Очередные кадры со стоянки с фурами используемыми ВСУ которую атаковали Герани под Днепропетровском 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "id": "DDGeopolitics/202462",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202462",
+      "published_at": "2026-12-19T15:08:36+00:00",
+      "text": "🇷🇺 🏄‍♂️ After watching this video, you’ll have no excuses for skipping the gym. A Saint Petersburg resident shows how he goes surfing in the mornings, sometimes even in freezing temperatures and snowstorms. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202457",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202457",
+      "published_at": "2026-12-19T15:06:25+00:00",
+      "text": "#AboutDonetsk 👸 Winter fairytale in the city of Donetsk 🇷🇺 Subscribe | Feedback | X | TikTok",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "donetsk"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/39146",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39146",
-      "published_at": "2026-12-19T11:01:01+00:00",
-      "text": "Киев просит у НАТО новую партию F-16 Киевские власти обратились к США с просьбой о срочной закупке новой партии F-16, пишет журнал Foreign Policy. Аргументация от Украины звучит следующим образом: имеющиеся в распоряжении истребители находятся в постоянном ремонте и остро не хватает боеспособных машин. Временный поверенный в делах Украины в США Денис Сеник прямо заявил, что сейчас у Украины «больше пилотов, чем самолётов, которые могут летать». Он также сообщил, что переданные Украине F-16 относятся к старым моделям, производство многих комплектующих к которым уже прекращено, и украинским механикам приходится разбирать одни самолёты на запчасти для ремонта других. Как отмечают западные журналисты, реакции Вашингтона на просьбу Киева пока не поступало. ВСУ используют F-16 для перехвата беспилотников. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "id": "DDGeopolitics/202456",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202456",
+      "published_at": "2026-12-19T15:04:48+00:00",
+      "text": "DD Geopolitics pinned Deleted message",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237472",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237472",
+      "published_at": "2026-12-19T15:03:01+00:00",
+      "text": "Сегодня днем Вооруженными Силами Российской Федерации продолжено нанесение ударов беспилотными летательными аппаратами и высокоточным оружием воздушного базирования по объектам энергетики, транспортной и портовой инфраструктуры, а также морским судам, задействованным в интересах ВСУ. В результате удара поражены : - электроподстанция ПС-150 в городе Кривой Рог Днепропетровской области , обеспечивающая работу предприятий военной промышленности; - электроподстанция ПС-150 в н.п. Будятичи Волынской области , обеспечивающая работу предприятий, осуществляющих производство беспилотных летательных аппаратов; - автодорожные мосты «Вантовый» и «Арочный», а также эстакада Днепровской ГЭС в городе Запорожье , используемые для транзитных перевозок военной техники, доставки военных грузов и грузов двойного назначения, предназначенных для обеспечения ВСУ. Кроме того, на переходе морем поражено морское судно типа «сухогруз» , доставлявшее грузы военного назначения в порт Одесса.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "odesa",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "sap_gov_ua/4670",
+      "channel": "sap_gov_ua",
+      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "url": "https://t.me/sap_gov_ua/4670",
+      "published_at": "2026-12-19T15:02:00+00:00",
+      "text": "​​ День 19 адвент-календаря 💫 226 підозрюваних у 2026 році З 1 січня по 30 листопада 2026 року НАБУ та САП повідомили про підозру 226 особам. Серед них — чинні та колишні народні депутати, топпосадовці Офісу Президента, правоохоронних органів та державних підприємств. Про частину цих викриттів ми вже розповідали на попередніх сторінках нашого адвент-календаря. Цей перелік вчергове демонструє, що недоторканних немає, а будь-яке топкорупційне правопорушення рано чи пізно може бути викрито. #адвенткалендар #результати",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100104",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100104",
+      "published_at": "2026-12-19T15:00:35+00:00",
+      "text": "🇩🇪 🇺🇦 🇪🇺 ⚡ Ukraine does not belong in the European Union, Markus Frohnmaier, deputy head and foreign policy expert of the Alternative for Germany (AfD) faction in the Bundestag, said amid the opening of the last two clusters in negotiations on Kiev’s admission…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "kyiv",
-        "procurement"
+        "negotiation"
       ],
       "possible_duplicate_urls": []
     }
