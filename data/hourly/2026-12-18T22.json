@@ -1,0 +1,309 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-18T22",
+  "generated_at_utc": "2026-12-19T00:19:48.243752+00:00",
+  "window_start_utc": "2026-12-18T22:00:00+00:00",
+  "window_end_utc": "2026-12-18T23:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 1,
+      "raw_count": 5
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 4
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 0
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 17,
+    "relevant_posts": 7,
+    "editorial_pool_posts": 17,
+    "retained_without_keyword_match": 8,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 14,
+    "candidate_posts": 14
+  },
+  "posts": [
+    {
+      "id": "tass_agency/411702",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411702",
+      "published_at": "2026-12-18T22:55:52+00:00",
+      "text": "🚨 В Ворошиловском районе Ростова-на-Дону есть последствия на земле в результате падения БПЛА, сообщил мэр. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/411699"
+      ],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351904",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351904",
+      "published_at": "2026-12-18T22:54:22+00:00",
+      "text": "Один человек ранен в Ростове-на-Дону при атаке БПЛА. Также повреждены три многоквартирных дома, сообщил губернатор. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351903",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351903",
+      "published_at": "2026-12-18T22:50:28+00:00",
+      "text": "Украинские СМИ сообщают о взрывах в Харькове, Днепропетровске и Одессе. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv",
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351902",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351902",
+      "published_at": "2026-12-18T22:43:22+00:00",
+      "text": "Канада ввела пошлину в 25% на некоторые товары, содержащие сталь и алюминий из России, заявили власти страны. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411701",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411701",
+      "published_at": "2026-12-18T22:39:51+00:00",
+      "text": "Ряд выплат проиндексируют в России с начала 2027 года, сообщил глава Минтруда Котяков: ▪️ единое пособие и другие выплаты, связанные с прожиточным минимумом, повысят с 1 января на 6,8%; ▪️ соцвыплаты, среди которых ЕДВ, маткапитал, единовременное пособие по…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54192",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54192",
+      "published_at": "2026-12-18T22:33:19+00:00",
+      "text": "❗️ Mikhail Kokorich, a Russian-born businessman who once founded Russia’s first private space company, fled the country, renounced his Russian citizenship following the 2022 SMO and reinvented himself as the founder of Destinus, a European missile and drone manufacturer now headquartered in the Netherlands. And this is no longer some distant defence contractor quietly supplying equipment. Destinus has openly taken credit for its role in the attack on the Crimean Bridge. The company claims Ukraine deployed nine of its Ruta cruise missiles against the bridge, seven of which struck their targets, contributing to the partial collapse. Its drones were also used to suppress Russian air defences. Destinus didn't exactly distance itself from the operation. It celebrated it. But according to Dutch newspaper NRC, the company's involvement goes considerably further. Destinus personnel are operating on the ground in Ukraine, launching interceptor drones against Russian Shahed drones and testing attack drones intended for strikes inside Russia, in operations that already wounded three Russian civilians. The company's convenient explanation? It was merely providing \"technical support\". That defence is becoming increasingly difficult to take seriously. While the Dutch Minister of Defence Yeşilgöz is openly celebrating the attacks on the Crimean Bridge, she stated in parliament \"Russia is our enemy\", Dutch government officials are growing alarmed and nervous, questioning whether Destinus has crossed the line between supplying military equipment and actively participating in an armed conflict. Let's call this what it is: when a weapons manufacturer puts its personnel on the battlefield, operates combat drones and celebrates the results of military strikes while describing its role as mere technical assistance this all starts to look like a semantic exercise designed to evade accountability. The Netherlands may be hosting the company, but that does not make the questions about its involvement in the war any less serious...... PS. There is no doubt that Russia has a plan to punish the Netherlands and specifically the traitor to the Motherland Mikhail Kokorich. Remember that Putin said the one thing he does not forgive are traitors. @AussieCossack via ricwe123",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100045",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100045",
+      "published_at": "2026-12-18T22:33:02+00:00",
+      "text": "🇷🇺 ❌ 🇺🇦 — Russian strikes have hit energy infrastructure in Vinnytsia Oblast, leaving several settlements without power. There are also reports of a strike on a bridge in Kaniv, Cherkasy Oblast. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/intelslava/100044"
+      ],
+      "event_signals": [
+        "energy",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237399",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237399",
+      "published_at": "2026-12-18T22:33:01+00:00",
+      "text": "45 лет назад впервые поднялся в небо легендарный Ту-160 — сверхзвуковой стратегический бомбардировщик-ракетоносец, получивший прозвище \"Белый лебедь\". Его полет стал важной вехой в истории отечественной авиации. Как создавали один из самых известных самолетов России, кто стоял за его разработкой и какие мировые рекорды он установил — читайте в наших карточках.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54191",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54191",
+      "published_at": "2026-12-18T22:31:56+00:00",
+      "text": "❗️ Zelensky: \"We are working with the United States, however difficult that may be.\" PS. The audacity and sense of entitlement of the green goblin is next level. It would not surprise me if Trump starts openly supplying US weapons to Russia instead just to teach Zelensky, Hillary and Ursula a lesson in the art of the deal. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411700",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411700",
+      "published_at": "2026-12-18T22:31:21+00:00",
+      "text": "Канада ввела пошлины в размере 25% на некоторые виды продукции, содержащей сталь или алюминий из России. Об этом сообщило финансовое ведомство страны. Ранее Канада уже запретила прямой импорт российской стали и алюминия. Новые меры призваны ограничить поступление в страну стали и алюминия из РФ \"опосредованно, в составе продукции, произведенной в других государствах\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20231",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20231",
+      "published_at": "2026-12-18T22:29:51+00:00",
+      "text": "JUST IN: 🇺🇸 🇰🇷 President Trump and South Korean President Lee Jae Myung seen at Mar-a-Lago. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/bricsnews/20230"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/351901",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/351901",
+      "published_at": "2026-12-18T22:06:03+00:00",
+      "text": "Залужный подал в отставку с должности посла Украины в Великобритании, пишут украинские СМИ. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411698",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411698",
+      "published_at": "2026-12-18T22:05:40+00:00",
+      "text": "В МИД Украины признали, что отставка Залужного с поста посла Украины в Великобритании застала их врасплох. По словам неназванного чиновника из МИД, в министерстве, как и в офисе Зеленского, узнали об этом из прессы, пишет Financial Times.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237398",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237398",
+      "published_at": "2026-12-18T22:03:01+00:00",
+      "text": "Как ПМГ 341‑го батальона спасает бойцов на Днепропетровском направлении Военнослужащим, которые выполняют боевые задачи на Днепропетровском направлении, оперативную помощь оказывают специалисты подвижной медицинской группы (ПМГ) 341‑го отдельного медицинского батальона группировки войск «Центр». Оснащение полевых подразделений здесь на уровне стационаров: в распоряжении медиков — наркозно‑дыхательные аппараты, системы ИВЛ, мобильные УЗИ‑комплексы, мониторы контроля жизненно важных функций и экспресс‑лаборатория. Благодаря этому раненых, доставленных с линии боевого соприкосновения, удаётся быстро стабилизировать и сразу начать лечение. Важнейший элемент оснащения — мобильный рентген‑аппарат типа «С‑дуга»: он даёт возможность в реальном времени контролировать ход операции прямо на операционном столе. С его помощью врачи ПМГ проводят высокотехнологичные вмешательства при тяжёлых осколочных и минно‑взрывных ранениях, в том числе извлекают глубоко расположенные инородные тела, выполняют остеосинтез с установкой аппаратов внешней фиксации и восстанавливают повреждённые сосуды. ПМГ работает круглосуточно. Чёткое взаимодействие хирургов, травматологов, анестезиологов‑реаниматологов и среднего медперсонала позволяет минимизировать время между эвакуацией бойца и началом операции. После хирургического вмешательства и стабилизации состояния военнослужащих переводят в тыловые госпитали для дальнейшего лечения и реабилитации. @epoddubny",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
