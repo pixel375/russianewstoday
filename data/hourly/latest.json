@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-21T01",
-  "generated_at_utc": "2026-12-21T02:07:04.267594+00:00",
-  "window_start_utc": "2026-12-21T01:00:00+00:00",
-  "window_end_utc": "2026-12-21T02:00:00+00:00",
+  "hour_id": "2026-12-21T04",
+  "generated_at_utc": "2026-12-21T05:17:29.703296+00:00",
+  "window_start_utc": "2026-12-21T04:00:00+00:00",
+  "window_end_utc": "2026-12-21T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -99,135 +99,145 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 9,
-    "relevant_posts": 4,
-    "editorial_pool_posts": 9,
-    "retained_without_keyword_match": 5,
+    "raw_posts": 10,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 10,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 9,
-    "candidate_posts": 9
+    "deduplicated_posts": 10,
+    "candidate_posts": 10
   },
   "posts": [
     {
-      "id": "tass_agency/411937",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411937",
-      "published_at": "2026-12-21T01:50:08+00:00",
-      "text": "Польша заблокировала переговоры по вступлению Украины в ЕС из-за рисков для сельского хозяйства страны. Об этом сообщила радиостанция RMF24 со ссылкой на источники. Наряду с Польшей, перед переговорами к Европейской комиссии также обратились Болгария, Венгрия…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100245",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100245",
-      "published_at": "2026-12-21T01:48:41+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Footage shows Russian operators of Mangas heavy hexacopters from the Vostok Group of Forces delivering ammunition, food and medical supplies to Russian assault troops on the front lines. @IntelSlava",
+      "id": "bricsnews/20251",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20251",
+      "published_at": "2026-12-21T04:59:31+00:00",
+      "text": "JUST IN: 🇨🇳 Chinese scientists develop electric comb that restores hair growth nearly 100% In a 28-day study on mice, the experimental comb achieved nearly 100% hair coverage, compared to 70% with minoxidil, the active ingredient in Rogaine. Human trials are still needed. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/411936",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/411936",
-      "published_at": "2026-12-21T01:40:10+00:00",
-      "text": "Мошенники стали угрожать ответственностью за покупки в крупных магазинах. Это следует из материалов МВД, с которыми ознакомился ТАСС. Сначала человеку звонят якобы из правоохранительных органов. Потенциальной жертве заявляют, что покупки, ранее совершенные в некоторых магазинах, стали основанием для подозрений в финансировании ВСУ. Затем аферист говорит, что можно подтвердить \"непричастность\" или \"обезопасить деньги\". Для этого он предлагает перевести средства на \"безопасный\" или \"специальный\" счет либо снять наличные и передать их \"курьеру\".",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202634",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202634",
-      "published_at": "2026-12-21T01:24:47+00:00",
-      "text": "🇮🇱 ⚡️ 🇵🇸 Israeli settlers set Palestinian property on fire in the village of Burin, south of Nablus, in the occupied West Bank.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202633",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202633",
-      "published_at": "2026-12-21T01:24:27+00:00",
-      "text": "🇸🇦 An explosion was heard in Riyadh tonight, shortly after air raid sirens went off over the city. Saudi authorities have not yet said what caused it. But we know... 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352016",
+      "id": "rian_ru/352019",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352016",
-      "published_at": "2026-12-21T01:12:00+00:00",
-      "text": "Приставы начали взыскивать штраф в 194 миллиона рублей с экс-супруга Лерчек Артема Чекалина, осужденного на семь лет колонии за вывод денег за границу, следует из материалов в распоряжении РИА Новости. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352019",
+      "published_at": "2026-12-21T04:56:02+00:00",
+      "text": "Россиянка погибла, упав с балкона 27-го этажа своего кондоминимума в таиландской Паттайе. На полу в ее квартире была разбросана буддийская религиозная литература и одежда, передает местное ТВ. Сотрудники кондоминимума заявили, что последнее время женщина вела себя странно и разговаривала сама с собой. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/54238",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54238",
-      "published_at": "2026-12-21T01:07:14+00:00",
-      "text": "❗️ Serbia's acting President Cupic was seen attending prayers at a mosque in Novi Pazar @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/411935",
+      "id": "tass_agency/411945",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/411935",
-      "published_at": "2026-12-21T01:02:00+00:00",
-      "text": "▶️ Запад помог киевскому режиму в организации атаки на Крымский мост для затягивания конфликта. Об этом в интервью ТАСС рассказал глава ДНР Денис Пушилин. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/411945",
+      "published_at": "2026-12-21T04:54:01+00:00",
+      "text": "🚨 Россиянка погибла после падения с 27-го этажа кондоминиума в таиландском городе Паттайя, сообщил телеканал Channel 7. Как рассказал стражам порядка охранник жилого комплекса, погибшая ранее вела себя странно и разговаривала сама с собой. Полицейские осмотрели ее квартиру и не обнаружили следов борьбы. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118746",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118746",
+      "published_at": "2026-12-21T04:49:01+00:00",
+      "text": "Над Воронежской областью ночью уничтожили 27 беспилотников, сообщил губернатор региона Гусев. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118745",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118745",
+      "published_at": "2026-12-21T04:36:01+00:00",
+      "text": "☂️ Погода на Юге России утром 21 декабря: ☁️ В Донецке + 2°, пасмурно. ☁️ В Луганске + 3°, пасмурно. ☁️ В Ростове-на-Дону: + 2°, пасмурно. ☁️ В Херсоне + 8°, пасмурно. ☁️ В Запорожье + 5°, пасмурно. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
-        "kyiv",
-        "strike"
+        "donetsk",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237613",
+      "id": "rian_ru/352018",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352018",
+      "published_at": "2026-12-21T04:31:44+00:00",
+      "text": "Трамп назвал результаты промежуточных выборов в конгресс США сфальсифицированным. «Это большое дело. Наши выборы сфальсифицированы. Голосование по почте и многое другое вышло из-под контроля» – написал Трамп на своей странице в социальной сети Truth Social. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411944",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411944",
+      "published_at": "2026-12-21T04:22:56+00:00",
+      "text": "✈️ НАТО отправила к польско-украинской границе самолет-разведчик с системой дальнего радиолокационного обнаружения AWACS. Об этом сообщил ТАСС источник в авиадиспетчерских службах.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411943",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411943",
+      "published_at": "2026-12-21T04:07:01+00:00",
+      "text": "🚨 В Северной Осетии сбито 18 БПЛА, пострадавших и разрушений нет, сообщил глава республики.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/411942",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/411942",
+      "published_at": "2026-12-21T04:05:01+00:00",
+      "text": "▶️ С нового года в регионах России откроются дополнительные отделы \"Защитников Отечества\", сообщила в интервью гендиректору ТАСС Андрею Кондрашову председатель фонда Анна Цивилева. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237617",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237613",
-      "published_at": "2026-12-21T01:01:54+00:00",
-      "text": "«ЖНЕЦ» антидроновый комплекс «Ростеха» с модульной архитектурой Холдинг «Росэл» (входит в «Ростех») разработал антидроновый комплекс «ЖНЕЦ» для защиты критической инфраструктуры в первую очередь объектов топливно‑энергетического комплекса от одиночных и роевых атак беспилотников. Главная особенность комплекса открытая модульная архитектура он объединяет уже установленные на объекте системы обнаружения и средства радиоэлектронной борьбы, а для адаптации к новым угрозам достаточно обновить ПО полностью менять оборудование не нужно. Так разработчики обеспечивают «неустаревание» системы и снижают затраты заказчика. В базовую комплектацию входят: • система РЭБ «СЕРП‑ВС13Д»; • радиочастотные и радиолокационные датчики; • программная платформа «Вектор‑ХАБ». Комплекс автоматически строит карту воздушной обстановки, идентифицирует дроны, перехватывает их видеоканалы, подавляет каналы управления (в том числе у FPV‑дронов) и глушит навигационные сигналы, а также ведёт журнал событий. По данным «Ростеха», гибкая настройка секторов и частот и полностью автоматизированный режим позволяют адаптировать «ЖНЕЦ» под широкий спектр угроз и эффективно противостоять как отдельным дронам, так и целым роям. @battle_technic",
+      "url": "https://t.me/boris_rozhin/237617",
+      "published_at": "2026-12-21T04:03:01+00:00",
+      "text": "Кадры 18+: ВСУшники атаковали своего сослуживца при попытке сдаться в плен Безоружный военнослужащий ВСУ, который просто хотел жить, шел с поднятыми руками в направлении позиций Северян. Однако у командования ВСУ были на него другие планы. Не знаем, как назвать расчет БпЛА, атаковавший своего, но цели он достиг. Людоеды довольны... @warriorofnorth",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
-        "energy",
         "strike"
       ],
       "possible_duplicate_urls": []
