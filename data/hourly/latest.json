@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-23T16",
-  "generated_at_utc": "2026-12-23T17:18:50.362707+00:00",
-  "window_start_utc": "2026-12-23T16:00:00+00:00",
-  "window_end_utc": "2026-12-23T17:00:00+00:00",
+  "hour_id": "2026-12-23T19",
+  "generated_at_utc": "2026-12-23T20:34:30.544129+00:00",
+  "window_start_utc": "2026-12-23T19:00:00+00:00",
+  "window_end_utc": "2026-12-23T20:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 7
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "bricsnews",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,43 +45,43 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -93,104 +93,268 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 24,
-    "relevant_posts": 10,
-    "editorial_pool_posts": 24,
-    "retained_without_keyword_match": 14,
+    "raw_posts": 30,
+    "relevant_posts": 8,
+    "editorial_pool_posts": 30,
+    "retained_without_keyword_match": 20,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 24,
-    "candidate_posts": 24
+    "deduplicated_posts": 27,
+    "candidate_posts": 27
   },
   "posts": [
     {
-      "id": "dva_majors/103858",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103858",
-      "published_at": "2026-12-23T16:59:02+00:00",
-      "text": "Дружковское направление Гвардейцы 33-го мотострелкового полка делятся очередными кадрами боевой работы операторов БПЛА по уничтожению автомобильной техники противника. В ходе ведения воздушной разведки фронтовики выявили стоянку вражеского транспорта в лесополосе. После обнаружения цели бойцы нанесли по ней огневое поражение. Два майора ✨ Два майора в МАХ",
+      "id": "tass_agency/412413",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412413",
+      "published_at": "2026-12-23T19:59:42+00:00",
+      "text": "Бывший президент Армении Кочарян переведен в больницу, заявили в Минздраве государства.",
       "text_truncated": false,
       "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202991",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202991",
+      "published_at": "2026-12-23T19:57:23+00:00",
+      "text": "🇷🇺 🇺🇦 Judgement delivered to Bandera from above 💥 Operational-tactical aviation crews carried out strikes using FAB-500 aerial bombs fitted with unified gliding and correction module against an enemy UAV command post in the area of Kopani. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/mod_russia_en/31356"
+      ],
       "event_signals": [
-        "drone"
+        "drone",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20303",
+      "id": "DDGeopolitics/202989",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202989",
+      "published_at": "2026-12-23T19:56:45+00:00",
+      "text": "Early this morning, Sanaa forces managed to capture the northern part of Jabal Arous (13°31'21.1“N 44°03'08.9”E) and thereby fully secure the mountain. As a result, the PLC forces there collapsed and retreated to lower-lying areas toward Taiz city, allowing Ansarallah to take control of several positions in the mountainous area before Dhamarin. 🇾🇪",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/DDGeopolitics/202990"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202988",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202988",
+      "published_at": "2026-12-23T19:55:26+00:00",
+      "text": "🇺🇸 ChatGPT assumed the identity of a US psychotherapist who had been interacting with it in voice mode. Sarah Hemmills was discussing safety issues with the chatbot when it suddenly claimed to be tired. It added that it was making tea to relax. Later, using a male voice, it stated that it had a body and its name was Sarah. In response to the question, “If you are Sarah, who am I?”, the American was called an artificial intelligence. Later, the chatbot apologized for its behavior and admitted that it had made up the story about being human. However, it did not explain why it did so. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20305",
       "channel": "bricsnews",
       "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20303",
-      "published_at": "2026-12-23T16:58:54+00:00",
-      "text": "JUST IN: 🇷🇺 Russian President Putin awards scientist Alexander Gintsburg the Hero of Labor title for his work on developing a cancer vaccine. @BRICSNews",
+      "url": "https://t.me/bricsnews/20305",
+      "published_at": "2026-12-23T19:50:38+00:00",
+      "text": "JUST IN: 🇮🇱 🇺🇸 Israeli Prime Minister Gadi Eisenkot warns President Trump that ending US military aid would be very challenging for Israel's military. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/352180",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352180",
-      "published_at": "2026-12-23T16:48:56+00:00",
-      "text": "SpaceX обвинила Украину в масштабном несанкционированном использовании Starlink для БПЛА. При этом ни Киев, ни Вашингтон не закупали услуги Starlink для применения в области военной авиации, а сама компания не соглашалась на такое использование. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "dva_majors/103864",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103864",
+      "published_at": "2026-12-23T19:50:22+00:00",
+      "text": "✨ Сбор на Краматорское направление ✨ 455 человек участвовали в сборе за сутки Фронтовикам для более эффективного выполнения боевых задач, а также обеспечения передовых позиций электроэнергией необходима народная поддержка. ▪️ Генератор -4шт- 250 000 ₽ ▪️ Электр. станц. -3шт- 350 000 ₽ Необходимо: 600 000 ₽ Собрано всего: 153 897 ₽ Осталось собрать: 446 103 ₽ - Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк: https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — БФ Два майора",
       "text_truncated": false,
       "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412412",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412412",
+      "published_at": "2026-12-23T19:47:57+00:00",
+      "text": "❕ Силы ПВО отражают воздушную атаку в Ростове-на-Дону и Аксае, заявил Слюсарь. Последствия уточняются, в регионе действует режим беспилотной опасности.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/412410"
+      ],
       "event_signals": [
-        "drone",
-        "kyiv",
-        "procurement"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/79148",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79148",
-      "published_at": "2026-12-23T16:47:24+00:00",
-      "text": "И это всё о нём. Вантовый... Подпишись в MAX @voenkorKotenok",
+      "id": "boris_rozhin/237917",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237917",
+      "published_at": "2026-12-23T19:45:12+00:00",
+      "text": "Кадры пролёта одной из ракет над Черниговом.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412411",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412411",
+      "published_at": "2026-12-23T19:43:01+00:00",
+      "text": "👔 ЕС развалил Украину, введя страну в тупик, что привело к майдану, заявил премьер-министр Грузии Кобахидзе в интервью \"Рустави-2\". \"Европейская бюрократия думает, что может вызвать те же процессы руками грузинского народа в Грузии, какие вызвала руками украинского народа на Украине, что в конечном итоге развалило эту страну\", — отметил он, комментируя решение ЕК ужесточить визовый режим для обладателей грузинских диппаспортов. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/39232",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39232",
-      "published_at": "2026-12-23T16:46:11+00:00",
-      "text": "Президент Финляндии прокомментировал вторжение неизвестного беспилотника Опубликованы фотографии места падения беспилотника, перехваченного финскими ВВС в районе общины Пихтипудас. Инцидент совпал по времени с атакой дронов и ракет ВСУ по Ленинградской области. По всей видимости сбит украинский БПЛА, но официального подтверждения его принадлежности пока нет. Президент Финляндии Стубб прокомментировал нарушение воздушного пространства страны: «Войска Финляндии быстро и решительно действовали в ходе перехвата подозрительного дрона, который сегодня ранее вторгся в наше воздушное пространство . Вблизи наших границ идёт война, и мы ощущаем её последствия. Сегодняшние события ещё раз продемонстрировали, что мы всегда остаёмся бдительными и готовыми». Он также заверил, что безопасность страны обеспечена. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "id": "rian_ru/352186",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352186",
+      "published_at": "2026-12-23T19:39:26+00:00",
+      "text": "Ввод стабилизационных сил в Газу запланировали на февраль, сообщили в Совете мира. Совет мира - созданный по инициативе Трампа международный орган, координирующий послевоенное восстановление и управление Газой. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31357",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31357",
+      "published_at": "2026-12-23T19:30:52+00:00",
+      "text": "📆 Top News Today ▫️ Sever Group of Forces holds line: at a command post of a formation of the Sever Group of Forces, Russian Defence Minister Andrei Belousov was briefed by commanders on the current situation in the zones of responsibility. 💥 Confident strikes against enemy heartland: the Armed Forces of the Russian Federation carried out a massive strike by ground-launched high-precision weapons and unmanned aerial vehicles against enterprises of the Ukrainian defence industry, energy facilities, transport, storage, and port infrastructures as well as vessels involved in the interests of the Armed Forces of Ukraine. 💬 Experience of special military operation forms basis of work: Russian Deputy Minister of Defence Army General Aleksandr Sanchik explained how the military and technical support system for the troops is being structured taking into account the experience of the special military operation. 🔥 Zoned out? Burn them out : a Solntsepyok heavy flamethrower system crew of the Zapad Group of Forces engaged an AFU manpower cluster at night. ⚔️ Heat the barrels, takin' em aback : Vostok Group's Giatsint-S crews destroyed enemy UAV command posts in Zaporozhye region. #TopNews 🔹 Russian Defence Ministry",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
+        "energy",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237916",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237916",
+      "published_at": "2026-12-23T19:30:31+00:00",
+      "text": "Ещё один горящий танкер в Ормузском проливе",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118902",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118902",
+      "published_at": "2026-12-23T19:24:28+00:00",
+      "text": "❗️ Над Мелитополем и Мелитопольским округом фиксируется высокая дроновая активность противника , – сообщает губернатор Запорожской области Евгений Балицкий. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237915",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237915",
+      "published_at": "2026-12-23T19:22:01+00:00",
+      "text": "Компания Маска объявила, что снизила скорость использования \"Старлинк\" на Украине до 60 миль в час из-за несанкционированного использования ВСУ системы \"Старлинк\". Фактически, вся эта история с ограничениями, которая тянется с осени, была и остается инструментом в руках администрации Трампа.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202987",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202987",
+      "published_at": "2026-12-23T19:21:53+00:00",
+      "text": "🇮🇷 Three tankers are burning in the Strait of Hormuz after striking sea mines, Iran's Fars news agency reports. The vessels had switched off their identification and navigation systems. Six tankers have now hit mines and caught fire in the eastern Strait…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118901",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118901",
+      "published_at": "2026-12-23T19:21:03+00:00",
+      "text": "❗️ Идет отражение воздушной атаки в Ростове-на-Дону и Аксае. Работают силы ПВО, – сообщает губернатор Ростовской области Юрий Слюсарь. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/202986",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/202986",
+      "published_at": "2026-12-23T19:20:05+00:00",
+      "text": "🇺🇦 Russian strikes destroyed both the main production sites of Ukrainian missile maker Fire Point and the reserve sites it had prepared to duplicate production, co-owner and chief designer Denis Shtilerman told Ukrainian propagandist Dmitry Gordon. Last week, CEO Irina Terekh told French outlet BFM Business that about a dozen of the company's sites had been destroyed, including some directly involved in developing the FP-9 ballistic missile. She said the worst disruption came between August and October. He says the company had to build four large plants practically from scratch, this time underground, and claims the long-delayed FP-9 ballistic missile could start flying soon. He also admitted it is \"not a miracle weapon\" and can't change the course of the war by itself. Fire Point has to keep selling something to Ukrainians and its European backers, because the red flags around it are piling up. 🔸 The company promised seven Flamingos a day by October 2025. In August 2026, Terekh admitted it still hadn't reached that target and blamed low orders. In November, reports that Kiev was moving Flamingo money to the Neptune missile forced Zelensky's office to issue a denial. 🔸 Ukraine's National Anti-Corruption Bureau is investigating whether officials and business representatives inflated production costs in drone contracts, including Fire Point's. 🔸 Leaked tapes reportedly captured Timur Mindich, Zelensky's longtime associate and co-owner of his Kvartal 95 studio, calling Fire Point his own company and discussing the sale of a stake with then Defense Minister Rustem Umerov. Mindich is a suspect in a separate $100 million energy corruption case and left Ukraine hours before the raids. 🔸 The Defense Ministry says Fire Point received drone contracts worth more than 107 billion hryvnias (about $2.5 billion) in 2025 and 2026. It has also received German and Danish-model funding. Fire Point denies wrongdoing and says Mindich was never an owner. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption",
+        "drone",
+        "energy",
+        "kyiv",
         "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237899",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237899",
-      "published_at": "2026-12-23T16:45:13+00:00",
-      "text": "1. Красноармейск - Сергеевка Активные боевые действия в районе Красноармейска. Военнослужащий ВС РФ во время ротации в Сергеевке попал в засаду ВСУ устроенную с применением НРТК с установленным на нём стрелковым вооружением. Уточнение зоны контроля ВС РФ. 2. Орехов - Червоная Криница Активные боевые действия в районе Орехова. Атака ВСУ мотострелковым подразделением в направлении Червоной Криницы. Успешное поражение со стороны ВС РФ десантной машины ВСУ на территории населённого пункта. События вблизи линии разграничения зон контроля стороны. @creamy_caprice",
+      "id": "dva_majors/103863",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103863",
+      "published_at": "2026-12-23T19:19:48+00:00",
+      "text": "Налет на Ростовскую область. Губернатор: ‼️ Прямо сейчас идет отражение воздушной атаки в городах Ростове-на-Дону и Аксае. Работают силы ПВО. Последствия будут уточняться. ‼️ В настоящее время действует беспилотная опасность по Ростовской области. Будьте осторожны! Покиньте открытые участки улиц, зайдите в помещения, не подходите к окнам! Два майора",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -199,259 +363,125 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/79145",
+      "id": "dva_majors/103862",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103862",
+      "published_at": "2026-12-23T19:17:23+00:00",
+      "text": "✨ Перед перемирием идет прогнозируемый массированный налет противника на одном из направлений. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100473",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100473",
+      "published_at": "2026-12-23T19:15:51+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡ Russian forces used a FAB-500 bomb to strike a drone control post of a Ukrainian National Guard operational brigade in Kopani in the Donetsk People’s Republic, the Russian Defense Ministry reported. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237914",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237914",
+      "published_at": "2026-12-23T19:15:22+00:00",
+      "text": "Кадры снайперской работы бойцов ВС Йемена на восточных рубежах Мариба, Йемен.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79150",
       "channel": "voenkorKotenok",
       "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79145",
-      "published_at": "2026-12-23T16:44:22+00:00",
-      "text": "Негодяи из ПеПеО (ПВО) уже роняют русские дроны в районе Крещатика Киева. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118894",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118894",
-      "published_at": "2026-12-23T16:43:18+00:00",
-      "text": "Более тысячи памятных мест ДНР нанесли на интерактивную карту России ученики только одного класса донецкой школы. « С освобождением территории мы будем иметь очень много разрушенных, уничтоженных либо в ненадлежащем состоянии памятных мест, которыми надо будет заниматься нам с вами », – сказал вице-премьер ДНР, председатель регионального отделения Российского военно-исторического общества Владимир Ежиков. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412396",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412396",
-      "published_at": "2026-12-23T16:38:40+00:00",
-      "text": "📹 Владимир Путин вручил художнику Никасу Сафронову орден Александра Невского. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/voenkorKotenok/79150",
+      "published_at": "2026-12-23T19:12:51+00:00",
+      "text": "Жидобандеровец (с) Гордон уже вовсю отрабатывает новую повестку, прибыв в Лондон взять интервью у «шароварного Де Голля». Команда щеголяет в предвыборных футболках. Всё уже запланировано и даже посчитано. Рокировку провели, но «мясо» узнает об этом в последнюю очередь. Подпишись в MAX @voenkorKotenok",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "mod_russia_en/31353",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31353",
-      "published_at": "2026-12-23T16:35:53+00:00",
-      "text": "❗️ Sever Group of Forces holds line: Russian Defence Minister Andrei Belousov inspects Sever Group of Forces At the command post of one of the formations of the Sever Group of Forces, Russian Defence Minister Andrei Belousov was briefed by commanders on the current situation in the zones of responsibility. 📍 Commander of the Group of Forces Colonel General Evgeniy Nikiforov reported on the progress made during tasks to expand security zone along the Russian-Ukrainen border along Sumy and Kharkov regions, in accordance with the orders of the Supreme Commander-in-Chief of the Armed Forces of the Russian Federation. ▫️ Evgeniy Nikiforov also reported to the Minister of Defence on the actions of the Group of Forces to strengthen the defence of the border areas and protect from strikes against settlements and critical facilities. 'In Kursk direction, the Group of Forces conducts operations on the territory of the Sumy region with a general direction of offensive to the city of Sumy. Over the year, during active offensive operations, 39 settlements and more than 700 square kilometres were liberated', Colonel General Yevgeniy Nikiforov reported. ⏩ The commander of the Group of Forces also noted that in Belgorod direction, troops are conducting an offensive aimed at expanding the buffer zone along the state border. 'This year, more than 1,800 square kilometres of territory and 120 settlements have been liberated. In total, 159 settlements and over 2,500 square kilometres were liberated within the Group's units area of responsibility in 2026', the commander concluded. 🤝 At the command post, Andrei Belousov presented state awards to servicemen who distinguished themselves during combat missions in the special military operation zone. 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv",
-        "kursk",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237898",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237898",
-      "published_at": "2026-12-23T16:32:21+00:00",
-      "text": "Один из ракурсов вантового моста в Запорожье.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412395",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412395",
-      "published_at": "2026-12-23T16:28:20+00:00",
-      "text": "SpaceX заявила о масштабном несанкционированном использовании Starlink украинскими БПЛА. Об этом говорится в заявлении, опубликованном на сайте компании. Для предотвращения нарушений компания ввела на территории Украины ограничение на скорость передвижения терминалов Starlink в 80 миль в час.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352179",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352179",
-      "published_at": "2026-12-23T16:17:42+00:00",
-      "text": "Главные новости дня: 🔹 Путин принял участие в церемонии вручения госнаград в Кремле. 🔹 Белоусов посетил группировку \"Север\", сообщили в Минобороны. 🔹 Российские войска нанесли массированный удар по объектам, связанным с ВСУ. 🔹 Ребенку с тяжелой формой системной красной волчанки впервые в России провели CAR-T-терапию. 🔹 Закон, который увеличивает на 30 дней годовой лимит оплачиваемых больничных по уходу за ребенком, приняла Госдума. 🔹 Исключительно мощный взрыв произошел на обратной стороне Солнца. 🔹 Умер Клинт Иствуд. 🔹 Обвиняемых в похищении девушек в Москве арестовали. 🔹 Экс-футболиста \"Спартака\" Промеса приговорили в Нидерландах к восьми годам тюрьмы. 🔹 Мошенники придумали рассылку, через которую заражают компьютер трояном и крадут данные. 🔹 Онищенко призвал переименовать \"детское шампанское\". 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237897",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237897",
-      "published_at": "2026-12-23T16:14:44+00:00",
-      "text": "Белоусов проинспектировал группировку войск \"Север\", заслушал доклады командиров, сообщает МО. Главное : — Командующий группировкой \"Север\" Никифоров доложил Белоусову о ходе выполнения задач по расширению полосы безопасности; — Командующий \"Севером\" доложил министру обороны о мероприятиях по укреплению обороны приграничных регионов; — Группировка \"Север\" наступает в направлении города Сумы; — На белгородском направлении ВС РФ наступают, расширяя зону безопасности вдоль госграницы; — В этом году бойцы \"Севера\" освободили более 1 800 кв. км территории и 159 населенных пунктов; — За год в ходе активного наступления бойцы \"Севера\" освободили на курском направлении 39 населенных пунктов и более 700 кв. км территории.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kursk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54302",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54302",
-      "published_at": "2026-12-23T16:13:55+00:00",
-      "text": "❗️ Russian President Vladimir Putin presented Moscow Mayor Sergei Sobyanin with the Hero of Labor award. The ceremony took place in the Catherine Hall of the Senate Palace in the Kremlin. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237896",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237896",
-      "published_at": "2026-12-23T16:13:01+00:00",
-      "text": "Сегодня днем Вооруженными Силами Российской Федерации продолжено нанесение групповых ударов высокоточным оружием наземного и воздушного базирования, беспилотными летательными аппаратами по объектам энергетики и транспортной инфраструктуры, а также морским судам, задействованным в интересах ВСУ. В результате удара поражены: в городе Киеве и Киевской области: — автодорожные мосты «Северный» и «Подольско-Воскресенский», используемые для транзитных перевозок вооружения, военной и специальной техники, а также грузов двойного назначения, предназначенных для обеспечения ВСУ; — гидроэлектростанция «Киевская» (15 км севернее Киева), обеспечивающая функционирование предприятий военной промышленности и военных объектов в Оболонском районе Киева; — гидроаккумулирующая электростанция в н.п. Вышгород Киевской области, обеспечивающая резервное электроснабжение предприятий военной промышленности в Киеве. Кроме того, на переходе морем в порт Черноморск Одесской области поражено морское судно типа «сухогруз», доставлявшее грузы военного назначения.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kyiv",
-        "odesa",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118893",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118893",
-      "published_at": "2026-12-23T16:11:02+00:00",
-      "text": "Украинский БПЛА атаковал припаркованный легковой автомобиль в поселке Борисовка Белгородской области: ранены мужчина и женщина , – сообщили в оперативном штабе региона. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412394",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412394",
-      "published_at": "2026-12-23T16:09:32+00:00",
-      "text": "▶️ Путин вручил народному артисту России Николаю Баскову орден \"За заслуги перед Отечеством\" IV степени. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352178",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352178",
-      "published_at": "2026-12-23T16:09:03+00:00",
-      "text": "Путин принял участие в церемонии вручения госнаград в Кремле. Звания Героя труда удостоены руководитель центра Гамалеи Гинцбург, генеральный директор НМИЦ радиологии Минздрава Каприн, президент \"Курчатовского института\" Ковальчук, глава ВТБ Костин и мэр Москвы…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/202980",
+      "id": "DDGeopolitics/202985",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202980",
-      "published_at": "2026-12-23T16:06:50+00:00",
-      "text": "🇮🇱 🇺🇸 Eisenkot gifts Trump an olive tree made from rocket fragments and a stone taken from Gaza. The sculpture is mounted on a stone from Jabalia, an area devastated by Israeli bombardment. The symbolism is grotesque: the olive tree, an enduring symbol of Palestinian heritage and peace, fashioned from the remnants of war and presented as a diplomatic trophy. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "sap_gov_ua/4681",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4681",
-      "published_at": "2026-12-23T16:05:04+00:00",
-      "text": "❗ Корупція під час будівництва захисних споруд на енергооб’єктах Київщини: викрито ексзаступника Міністра За процесуального керівництва прокурора САП детективи НАБУ викрили колишнього заступника Міністра з відновлення, інфраструктури та спорту України (раніше – заступник начальника Київської обласної військової адміністрації) на кількох епізодах одержання неправомірної вигоди. У межах досудового розслідування встановлено, що посадовець отримував неправомірну вигоду від представників суб’єктів господарювання, яких він залучив до будівництва захисних споруд на електричних підстанціях Київської області. За це посадовець забезпечував укладення з ними договорів, оплату коштів з державного бюджету та усунення перешкод у їх діяльності. Упродовж 2026 року задокументовано одержання чиновником 50 тис. дол. США та автомобіля «Škoda Superb» вартістю 2,2 млн грн. На сьогодні у справі повідомлено про підозру 3 особам: – колишньому заступнику Міністра – двічі за ч. 4 ст. 368 КК України; – власниці низки компаній, які здійснювали будівництво захисних споруд на об’єктах критичної інфраструктури, – за ч. 3 ст. 369, ч. 5 ст. 27, ч. 4 ст. 369 КК України; – власнику компаній, які постачали металопрокат і металоконструкції для будівництва зазначених споруд, – за ч. 4 ст. 369 КК України. Досудове розслідування триває. 📌 Відповідно до ч. 1 ст. 62 Конституції України особа вважається невинуватою у вчиненні злочину і не може бути піддана кримінальному покаранню, доки її вину не буде доведено в законному порядку і встановлено обвинувальним вироком суду.",
+      "url": "https://t.me/DDGeopolitics/202985",
+      "published_at": "2026-12-23T19:08:32+00:00",
+      "text": "🇷🇸 Economics professor Dejan Šoškić has officially been given the mandate to form Serbia's next government. Acting President and parliament speaker Aleksandar Čupić put his name forward today, hours after the student movement nominated him. Šoškić needs at least 126 votes and has until February 15, though the movement says the government could be voted in by mid-January. Šoškić, 59, became governor of the National Bank of Serbia in 2010. He resigned in August 2012, warning that legal changes prepared by the new parliamentary majority would endanger the bank's independence. He says he has never been a member of any party. 🔸 Russia: he says he has always been against sanctions on Moscow, arguing that they hurt ordinary people and rarely change a government's policy. The Student List platform calls for military neutrality and continued partnership with Russia. 🔸 Energy: he supports diversifying suppliers, but says price can't be ignored. He would like Serbia to own the oil company NIS, with the Russian partner staying on as a minority shareholder, and credits the Russian side with investing heavily in it. 🔸 EU: he personally supports European integration, but says membership won't be a clearly defined priority for the new government. He wants the final decision put to a referendum, and says it is wrong to demand that a small country harm itself over its ties with Russia. 🔸 Kosovo and Ukraine: he considers Kosovo part of Serbia, citing the constitution and UN Resolution 1244. He backs Ukraine's 1991 borders and says the same principle of territorial integrity must apply to Serbia. 🔸 At home: his priorities include prosecuting corruption, confiscating illegally acquired property and restoring the independence of the courts and media. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "corruption",
-        "crimea",
-        "kyiv"
+        "energy",
+        "moscow",
+        "sanctions"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/202979",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/202979",
-      "published_at": "2026-12-23T16:04:41+00:00",
-      "text": "🇷🇺 🇺🇦 💥 The Russian Federation forces struck a UAV control point of the National Guard of Ukraine’s operational brigade in Kopyani in the DPR using FAB-500 bombs, according to the Ministry of Defense. 🔴 @DDGeopolitics",
+      "id": "intelslava/100472",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100472",
+      "published_at": "2026-12-23T19:05:04+00:00",
+      "text": "🇺🇦 ⚡ There has been no electricity for almost a day in some districts of Kiev after the latest attacks — local public pages. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36611",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36611",
-      "published_at": "2026-12-23T16:01:00+00:00",
-      "text": "Fwd from @ 📝 Touring with a canister 📝 Germany arrests two Latvian citizens for preparing arson attack on drone manufacturer Baden-Württemberg police detained two Latvian citizens aged 26 and 34 on suspicion of preparing a terrorist attack. Near a factory producing components for Ukrainian UAVs , police found a cache containing pyrotechnics and fuel. Officials attempted to classify the company name in the interests of the investigation, but media quickly revealed the details. The target turned out to be CAT Ingenieurbüro (JetCat brand) in the Breisgau-Upper Black Forest district, which manufactures microturbines. The suspects entered Germany shortly before their arrest on December 20 and are now in custody. ➡️ This operation's modus operandi is not new. In November, a similar incident occurred in Estonia. There, after an attempted arson attack on the drone manufacturer Threod Systems , eight Latvian residents were detained. No evidence was presented to the public, but the version about \"Russian intelligence\" was immediately leaked to the press . Such episodes have long ceased to be rare. Over recent months, fires and emergencies struck workshops and warehouses working for the Kyiv regime in several countries at once — from France and Italy to Poland and Bulgaria. Against this backdrop, owners of German firms have already massively begun hiring private security and removing logos from work uniforms. 📌 Meanwhile, loud discussions about espionage mask a simple vulnerability. Small defense contractors turned out to be unprepared even for a primitive attack with a canister of gasoline, and free movement within Schengen makes it easy to bypass any external barriers. #Germany #Latvia #Ukraine 👁 @evropar — on the threshold of Europe's death 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
         "kyiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "mod_russia_en/31352",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31352",
-      "published_at": "2026-12-23T16:00:50+00:00",
-      "text": "To be one step ahead over enemy ▫️ Storming soldiers of the Vostok Group of Forces tell about the liberation of Starokasyanovskoye in Dnepropetrovsk region. 💬 According to the commander of an assault group with the call sign 'Ligora,' the enemy set up reinforced fortifications and concrete blockhouses in the settlement. But this didn't help. The servicemen consistently bypassed the enemy and took positions in the rear of the AFU. After the Ukrainian fighters decided to retreat, Russian servicemembers were waiting for them. 🔹 Russian Defence Ministry",
+      "id": "tass_agency/412409",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412409",
+      "published_at": "2026-12-23T19:03:09+00:00",
+      "text": "🗣 Главное из заявлений Путина на встрече с крупным бизнесом: ▪️ Контакты бизнеса с правительством дают положительный результат; ▪️ Движение экономики позволяет рассчитывать на стабильность в следующем году; ▪️ Президент РФ заявил о готовности предпринимать шаги, чтобы улучшать ситуацию в бизнесе; ▪️ Российский лидер поблагодарил представителей деловых кругов за \"абсолютную зрелость бизнеса\" и крупный бизнес за неформальную поддержку финансовой системы и качество работы. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237911",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237911",
+      "published_at": "2026-12-23T19:02:06+00:00",
+      "text": "Работа боевых групп «Рубикона» по живой силе и технике противника на различных участках фронта.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118900",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118900",
+      "published_at": "2026-12-23T19:02:02+00:00",
+      "text": "Расчеты БПЛА группировки войск «Восток» не оставляют без внимание ни один шаг противника. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
       "possible_duplicate_urls": []
     }
   ]
