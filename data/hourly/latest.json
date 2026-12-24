@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-24T11",
-  "generated_at_utc": "2026-12-24T12:10:08.099544+00:00",
-  "window_start_utc": "2026-12-24T11:00:00+00:00",
-  "window_end_utc": "2026-12-24T12:00:00+00:00",
+  "hour_id": "2026-12-24T12",
+  "generated_at_utc": "2026-12-24T13:08:41.672580+00:00",
+  "window_start_utc": "2026-12-24T12:00:00+00:00",
+  "window_end_utc": "2026-12-24T13:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 9
     },
     {
       "handle": "bricsnews",
@@ -33,7 +33,7 @@
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
@@ -45,25 +45,25 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 9
+      "raw_count": 10
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -99,100 +99,145 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 4
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 34,
-    "relevant_posts": 11,
-    "editorial_pool_posts": 34,
-    "retained_without_keyword_match": 23,
+    "raw_posts": 32,
+    "relevant_posts": 13,
+    "editorial_pool_posts": 32,
+    "retained_without_keyword_match": 19,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 34,
-    "candidate_posts": 34
+    "deduplicated_posts": 32,
+    "candidate_posts": 32
   },
   "posts": [
     {
-      "id": "intelslava/100526",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100526",
-      "published_at": "2026-12-24T11:59:29+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — One person was killed and six others injured in a Ukrainian drone attack overnight in Russia's Rostov Region, the regional governor said. More than 20 drones were destroyed or suppressed over the region. Rostov-on-Don and Bataysk were targeted, along with the Aksaysky, Millerovsky, Chertkovsky and Sholokhovsky districts. In Rostov-on-Don, apartment buildings, private houses and a shopping mall were damaged. A fire broke out in one residential building, causing partial destruction to several apartments and the roof. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118933",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118933",
-      "published_at": "2026-12-24T11:59:02+00:00",
-      "text": "В ЛНР за сутки в результате атак ВСУ ранены два мирных жителя , – сообщил глава региона Леонид Пасечник. Под огнем вражеских БПЛА оказались объекты энергетической, коммунальной и гражданской инфраструктуры в Северодонецке, Новоайдарском, Старобельском, Троицком и Кременском округах. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "energy",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412516",
+      "id": "tass_agency/412526",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412516",
-      "published_at": "2026-12-24T11:58:02+00:00",
-      "text": "Киев оказался в режиме блэкаута , в городе проблемы с электро- и водоснабжением, в большинстве районов нет отопления. Об этом сообщил эксперт в сфере энергетики Игнатьев в эфире \"Новости Live\". Также в Киеве продолжают действовать экстренные отключения электричества.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412515",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412515",
-      "published_at": "2026-12-24T11:49:54+00:00",
-      "text": "Турция находится в тесном контакте с Россией по вопросу возможного реэкспорта российских зенитных ракетных систем С-400 и также обсуждала его с Индонезией, сообщил Эрдоган. Он также положительно оценил заявления Трампа по вопросу истребителей F-35. ✔ Подпишись…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352226",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352226",
-      "published_at": "2026-12-24T11:43:57+00:00",
-      "text": "Задержан мужчина, который удерживал детей в доме в Самарской области. \"Никто не пострадал. С детьми работают психологи. Ситуация полностью под контролем оперативного штаба\", - сообщил губернатор. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/tass_agency/412526",
+      "published_at": "2026-12-24T12:58:02+00:00",
+      "text": "Компаниям шоумена Александра Реввы ограничили деятельность в РФ, сообщают \"Известия\" со ссылкой на ФНС. Согласно данным ведомства, он является учредителем ООО \"Билеткафе\" и ООО \"Войс медиа продакшн\". ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118932",
+      "id": "donbassr/118937",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118932",
-      "published_at": "2026-12-24T11:41:03+00:00",
-      "text": "Крымчан в новогодние праздники просят воздержаться от запуска фейерверков и использования другой пиротехники. « В первую очередь это связано с обеспечением безопасности граждан. Звуки, похожие на разрывы и стрельбу, только вызовут у людей тревогу. Также считаю, что стоит воздержаться от шумных массовых мероприятий », – объяснил главы Республики Крым Сергей Аксенов. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118937",
+      "published_at": "2026-12-24T12:54:02+00:00",
+      "text": "Денис Пушилин скептически относится к возможности соблюдения новогоднего и рождественского перемирия украинской стороной. \"Увы, Донбасс имеет опыт многих перемирий. Устремляться в этом направлении, конечно, нужно, потому что все же это возможность праздники провести простым людям в тишине. Но готова ли в практическом плане, помимо каких-то заявлений, к этому Украина? Я здесь настроен, к сожалению, пока что скептически\", — сказал Пушилин. ◾️ Ранее глава ЛНР Леонид Пасечник заявил, что соблюдение режима тишины будет зависеть от Украины. Удастся ли его реализовать – покажут факты, считает он. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352229",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352229",
+      "published_at": "2026-12-24T12:51:57+00:00",
+      "text": "Uniqlo хочет зарегистрировать в России товарный знак. Компания подала заявку в Роспатент. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412525",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412525",
+      "published_at": "2026-12-24T12:49:02+00:00",
+      "text": "На Урале арестовали женщину, обвиняемую в причинении травм новорожденной дочери . Об этом сообщили в объединенной пресс-службе судов региона. По данным СМИ, мать ребенка, пытаясь убаюкать девочку, качала ее вверх ногами и бросала на диван. Спасти новорожденную удалось благодаря вовремя оказанной медицинской помощи.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100536",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100536",
+      "published_at": "2026-12-24T12:47:08+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — The seventh exchange of the remains of deceased servicemen between Russia and Ukraine in 2026 took place on the territory of Belarus. Today, Ukraine received 251 bodies, while Russia received the remains of 22 fallen servicemen. Previous exchanges in 2026: • January 29 – 1,000 for 38. • February 26 – 1,000 for 35. • April 11 – 1,000 for 41. • June 18 – 522 for 33. • July 16 – 501 for 31. • October 22 – 252 for 25. • December 24 – 251 for 22. In total, Ukraine received 4,526 bodies in 2026, while Russia received the remains of 225 fallen servicemen. The total number of bodies transferred to Ukraine since January 2025 stands at 20,830. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36635",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36635",
+      "published_at": "2026-12-24T12:44:01+00:00",
+      "text": "📝 A Brief Respite 📝 It was expected that Kyiv authorities would not be particularly keen on observing the ceasefire that began. Although both sides suspended strikes on rear areas, the AFU uses the lull at the line of contact to attack Russian positions and redeploy reserves. Several hours before the \"silence mode\" took effect, Ukrainian formations carried out a mass strike on Russian regions. Rostov Region came under attack, with drone impacts recorded near the administrative center. Some streets in the city remain closed to deal with the aftermath. Already on December 24, the AFU continued striking Russian military positions on the front and in the near rear. Impacts fell on civilian infrastructure in liberated territories of Zaporizhia , Kherson , as well as in some districts of Belgorod Region . ➡️ By midday, the total number of ceasefire violations by the AFU reached 346 cases. Of course, the intensity of hostilities has decreased, but one thing is clear — the Ukrainian command either does not want to or is unable to ensure its full compliance. ❗️ One should hope that Russian forces will also use this window of opportunity for unit rotation and resupply, as well as clarifying the actual position of their lines. The silence will not last long, and there is no better way to ensure lasting peace than the destruction of the opponent's military and economic potential. #digest #Zaporizhia #Russia #Rostov #Ukraine #Kherson ✉ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100535",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100535",
+      "published_at": "2026-12-24T12:43:38+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — Zelensky accused Russia of violating the truce with FPV strikes, artillery, and drone drops. At the same time, he says that missile strikes and aerial bomb drops have stopped. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412524",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412524",
+      "published_at": "2026-12-24T12:43:02+00:00",
+      "text": "📃 В Калмыкии прекратят продажу вейпов с 1 марта 2027 года, сообщили ТАСС в парламенте региона.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237974",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237974",
+      "published_at": "2026-12-24T12:41:01+00:00",
+      "text": "C 1 марта 2027 года российские банки получат возможность блокировать подозрительные переводы на 6 часов. Мера в первую очередь направлена на предупреждение мошенничества с разводом граждан на перевод денег мошенникам, чтобы дать гражданам время задуматься, а надо ли переводить деньги \"службе безопасности Сбербанка\". Всех это конечно вряд ли спасет, дураков у нас \"на тыщу лет\" припасено. Но кому-то это вероятно поможет. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412523",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412523",
+      "published_at": "2026-12-24T12:36:02+00:00",
+      "text": "Жители Крыма, которые оставались без света из-за вынужденных отключений более 48 часов, получат компенсации до Нового года. Об этом сообщил в программе \"Серьезный разговор\" на телеканале \"Крым-24\" глава республики Аксенов. Всего выплаты в связи с отключением электроэнергии получат около 180 тысяч человек. ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -201,23 +246,189 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237971",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237971",
-      "published_at": "2026-12-24T11:41:01+00:00",
-      "text": "Песков сообщил, что предметного обсуждения общего большого перемирия вместо 3 коротких не велось. Россия рассчитывает, что соглашения о 3 коротких перемириях будут выполнены. Предшествующую истерику Лондона и Парижа про большое перемирие с 24 декабря по 8 января Кремль демонстративно проигнорировал. Также Песков сообщил, что Кремль ничего не знает про некий американских механизм контроля перемирия. Видимо это из цикла горячечных фантазий Трампа про контроль Ормузского пролива. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "id": "AussieCossack/54313",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54313",
+      "published_at": "2026-12-24T12:35:37+00:00",
+      "text": "❗️ Peskov: There have been no discussions about extending the ceasefire between Russia and Ukraine that began today until January 8. Moscow proceeds from the understanding that three ceasefires have been agreed upon. No other decisions have been made. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118936",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118936",
+      "published_at": "2026-12-24T12:35:32+00:00",
+      "text": "Бизнесу ДНР нужен баланс между условиями интеграции и ситуацией на земле. заявил сенатор Александр Волошин. «Считаю, что снижение налоговой и административной нагрузки на предприятия Донбасса не только реализуемо, но и необходимо. Бизнес у нас работает в особых условиях, но к нему постепенно предъявляют те же требования, что и в регионах без таких обстоятельств», — отметил он. ✔️ Волошин предлагает изменить Налоговый кодекс в части требований к участникам СЭЗ. Сегодня для сохранения льготного тарифа страховых взносов нужно пять лет выполнять показатели среднеквартальной численности работников и уровня зарплаты, а около 60 % участников СЭЗ в Донбассе и Новороссии это требование выполнить не могут. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412514",
+      "id": "donbassr/118935",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118935",
+      "published_at": "2026-12-24T12:35:06+00:00",
+      "text": "❗️ Количество погибших в результате атаки ВСУ в Ростовской области увеличилось до двух , сообщил губернатор Юрий Слюсарь. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352228",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352228",
+      "published_at": "2026-12-24T12:32:19+00:00",
+      "text": "Из-за атаки БПЛА на Ростовскую область погиб один человек, шесть получили ранения. Поисково-спасательные работы продолжаются, информация о пострадавших будет уточняться, сообщил губернатор Слюсарь. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/34233",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/34233",
+      "published_at": "2026-12-24T12:32:11+00:00",
+      "text": "❗️ The Embassy of Russia in Pakistan strongly condemns the terrorist attack perpetrated during a funeral prayer on December 24 in Khyber District of Khyber Pakhtunkhwa. Targeting people gathered to observe a religious rite and pay their final respects to the deceased is yet another demonstration of the inhumane nature of terrorism. We stress the need to combat terrorism in all its forms and manifestations. We hope that those responsible for this crime will be identified and brought to justice. We extend our condolences to the families and loved ones of the victims and wish the injured a speedy recovery.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412522",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412514",
-      "published_at": "2026-12-24T11:40:18+00:00",
+      "url": "https://t.me/tass_agency/412522",
+      "published_at": "2026-12-24T12:29:48+00:00",
+      "text": "🚨 В Ростовской области один человек погиб, шестеро ранены из-за ночной атаки ВСУ, сообщил губернатор.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100534",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100534",
+      "published_at": "2026-12-24T12:29:09+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Footage from December 15–19 shows operators of the 14th Guards Special Purpose Brigade striking Ukrainian personnel with FPV drones. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412521",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412521",
+      "published_at": "2026-12-24T12:28:02+00:00",
+      "text": "В Самарской области задержали мужчину, который забаррикадировался в доме с детьми, рассказал глава региона Федорищев. Ранее СМИ сообщали, что мужчина ранил двух бойцов СОБРа и забаррикадировался в доме.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100533",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100533",
+      "published_at": "2026-12-24T12:23:58+00:00",
+      "text": "Lol based https://t.me/The_Europe_Update/16756",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412520",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412520",
+      "published_at": "2026-12-24T12:22:02+00:00",
+      "text": "Россия в ответ на антироссийские санкции существенно расширила список чиновников ЕС, которым запрещен въезд в РФ. Об этом заявила Мария Захарова. В список включены 146 человек, которые, по словам дипломата, принимают решения об оказании военной помощи Украине, ведут деятельность, направленную на подрыв территориальной целостности России.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237973",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237973",
+      "published_at": "2026-12-24T12:21:01+00:00",
+      "text": "Кадры с обмена погибшими, который прошел в Белоруссии. Поменяли 22 наших на 251 их. С начала войны в рамках таких обменов поменяли 3630 наших на 27244 их. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100532",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100532",
+      "published_at": "2026-12-24T12:21:00+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Dashcam footage captures a Russian 9M723 Iskander-M ballistic missile moments before striking the Podilskyi Bridge in Kyiv. I suspect the 9M723-1F3 variant was used in the attack. It is designed to engage hardened targets and equipped with a penetrating high-explosive warhead housed in a reinforced casing. This design is intended to allow the warhead to penetrate a bridge's asphalt and reinforced concrete deck before detonating, rather than breaking apart or detonating on the surface. Not sure if it is effective though..",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118934",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118934",
+      "published_at": "2026-12-24T12:15:17+00:00",
+      "text": "В Донбассе и Новороссии с 2022 года завершены работы на более чем 26 000 объектах, отремонтировано около 9 000 километров дорог. Развивается свободная экономическая зона , – сообщил зампредседателя правительства РФ Марат Хуснуллин. « Хочу выразить огромную благодарность регионам-шефам, которые помогают в развитии Донецкой и Луганской народных республик, Херсонской и Запорожской областей », – подчеркнул он, и заверил в том, что будущий год будет не менее амбициозным. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412519",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412519",
+      "published_at": "2026-12-24T12:14:03+00:00",
       "text": "Путин анонсировал введение почетного звания Заслуженный реставратор РФ. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
@@ -225,190 +436,65 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/54312",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54312",
-      "published_at": "2026-12-24T11:38:43+00:00",
-      "text": "❗️ \"Patriotism is the foundation of Russian statehood.\" - Putin \"We have much to be proud of and to defend. Our ancestors have been building and defending our homeland for over a thousand years.\" @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352225",
+      "id": "rian_ru/352227",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352225",
-      "published_at": "2026-12-24T11:38:01+00:00",
-      "text": "Почетное звание заслуженного реставратора учредят в России – инициативу поддержал Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352227",
+      "published_at": "2026-12-24T12:11:51+00:00",
+      "text": "Инициатива Латвии отменить бесплатный проезд в общественном транспорте Риги для пенсионеров-россиян – это нацизм, заявила Захарова. Новая человеконенавистническая инициатива латвийских властей насквозь пропитана вот этим самым нацизмом, она бьет по самой уязвимой социальной группе, по пожилым людям. Из-за одних только неправильных, как они там говорят, паспортов 8 тысяч жителей Риги лишатся возможности экономить на необходимых для них поездках на общественном транспорте 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118931",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118931",
-      "published_at": "2026-12-24T11:36:46+00:00",
-      "text": "Патриотизм – это фундамент российской государственности и устойчивости общества, заявил Владимир Путин. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412513",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412513",
-      "published_at": "2026-12-24T11:36:28+00:00",
-      "text": "❗️ Прошел очередной обмен телами, Украине передали 251 тело военных ВСУ, России — тела 22 павших бойцов, сообщил военкор Коц.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352224",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352224",
-      "published_at": "2026-12-24T11:32:51+00:00",
-      "text": "Многие объекты культурного наследия все еще находятся в неудовлетворительном состоянии, отметил Путин. Работу по их сохранению надо активизировать, подчеркнул глава государства. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203032",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203032",
-      "published_at": "2026-12-24T11:32:27+00:00",
-      "text": "🇺🇸 🇨🇺 Donald Trump is still considering military strikes on Cuba, but told The Wall Street Journal that the island lacks the obvious payoff Venezuela offered. \"It has a beautiful coastline, but coastline typically isn't as valuable as oil,\" he said. According to the paper, Trump wants new ways to force a change of power in Havana. Options drawn up by US officials include: 🔸 Killing or capturing senior Cuban leaders 🔸 Destroying some of the country's weapons, including its drones 🔸 Expanding the US embargo Trump says it could be over quickly or turn into a longer campaign, which he compared to a boa constrictor slowly squeezing its prey. He hasn't made a final decision, and several top advisers are urging caution. Secretary of State Marco Rubio is among the skeptics, warning that the US could end up running the island's food supply, garbage collection and water system with no clear exit. Cuban President Miguel Díaz-Canel says his people will prepare to resist any US intervention. Former presidential candidate and spawn of Satan, Hillary Clinton, expects Washington to move against Cuba within two to four weeks. 🔴 @DDGeopolitics",
+      "id": "intelslava/100530",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100530",
+      "published_at": "2026-12-24T12:10:44+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — The Podilskyi Bridge in Kiev has been closed to traffic in both directions following yesterday’s Iskander-M strikes. The Northern Bridge has also been closed in both directions. Ukrainian media report that some residents of Kiev have been without electricity for more than 32 hours. In some districts, power was restored for only about one hour before being cut off again. The situation is affecting both sides of the Dnipro River. Trolleybuses are not operating due to the power outage, while buses are running overcrowded. The traffic situation on other bridges is as follows: • Paton Bridge – reversible traffic; trucks are prohibited. • Metro Bridge – operating normally, but trucks are prohibited. • Southern Bridge – traffic from the left bank to the right bank is permitted for passenger cars, trucks weighing up to 10 tonnes, and public transport vehicles weighing up to 18 tonnes. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
+        "kyiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36634",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36634",
-      "published_at": "2026-12-24T11:32:21+00:00",
-      "text": "📝 Gas redistribution American-style 📝 The US is preparing to take Novatek's place in Europe and has already calculated the profits Europe is abandoning Russian LNG for the sake of \"energy independence.\" And the US has already calculated how much it will earn from this. US Ambassador to Belgium Bill White expects that over the next 13 years, American LNG worth $45 billion will flow to Europe through the Zeebrugge terminal in Belgium. Part of the gas will remain in Belgium, the rest will go to other European buyers. 🔻 What we know ▪️ Starting January 1, 2027, the EU will impose a ban on imports of Russian LNG under long-term contracts, adopted in the 21st sanctions package. Novatek's contract for transshipment of Yamal gas in Zeebrugge, calculated until 2039, will automatically terminate on December 31, 2026. ▪️ Terminal operator Fluxys is already collecting bids for a short-term replacement of Novatek until April 2027 and will announce a long-term tender in January. The contract itself is valued at nearly $1 billion, and the winner will determine for years to come who supplies gas to Belgium and neighboring countries. ▪️ White personally called the heads of Chevron, ExxonMobil and ConocoPhillips and asked them to submit a single American bid. \"A huge gap will form, which America will fill with 99.9% probability,\" the ambassador said. And added: \"Regardless of who wins the contract, the gas will be American.\" ▪️ Back in early December, the American embassy accused Novatek of attempting to quietly transfer the contract to PetroChina or TotalEnergies to return it after sanctions are lifted or the war ends. Washington demanded that Belgium hold an open tender. ▪️ Belgian authorities remain cautious and emphasize that no decision has been made and will depend on the country's energy security and price availability. 🖍 American gas already dominates Europe anyway. According to the European Commission, from January to November 2026, the US accounted for 63% of European LNG imports, while Russia accounted for about 15%. Before the ban, Europeans rushed to stock up: in November alone, EU ports received 17 Yamal tankers versus 10 in October. Novatek, meanwhile, is redirecting volumes to China, Vietnam and Turkey, although by volume these contracts have not yet replaced the European market. 🚩 It is telling that the tender is conducted by a Belgian operator, but the conditions are publicly dictated by the American ambassador: he calls oil companies, accuses Novatek and announces the outcome in advance. For Washington, sanctions against Russia are primarily a business project, and European consumers bear the costs. 📌 Europe continues to swap Russian gas supplies for dependence on American LNG, more expensive and on American terms. For the sake of \"punishing Moscow,\" the EU is giving the US a 13-year market.",
+      "id": "tass_agency/412518",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412518",
+      "published_at": "2026-12-24T12:08:02+00:00",
+      "text": "Каллас все больше становится обузой для Евросоюза. Череда промахов не только привела ее к изоляции на международной арене, но и сделала мишенью для насмешек и критики в Брюсселе, пишет Berliner Zeitung. Отмечается, что Каллас, которая по идее должна предпринимать…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100529",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100529",
+      "published_at": "2026-12-24T12:05:31+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — A Ukrainian drone struck a house in the village of Voronok, Russia's Bryansk Region, killing its 77-year-old owner, Governor Yegor Kovalchuk said. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "moscow",
-        "sanctions"
+        "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412512",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412512",
-      "published_at": "2026-12-24T11:30:26+00:00",
-      "text": "▶️ Патриотизм — фундамент российской государственности, мощный ресурс сплоченности общества, заявил Владимир Путин. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352223",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352223",
-      "published_at": "2026-12-24T11:28:58+00:00",
-      "text": "Патриотизм – это фундамент российской государственности и устойчивости общества, заявил Путин. Президент собрал заседание Госсовета в Кремле. Главные заявления к этой минуте: 🔹 Историко-культурное наследие России определяет идентичность народа страны. 🔹 Путин призвал депутатов Госдумы обратить внимание на законопроект о воспитании и гражданском просвещении в России. 🔹 Интерес к историческим знаниям в России растет. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412511",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412511",
-      "published_at": "2026-12-24T11:26:05+00:00",
-      "text": "▶ #Прямосейчас Путин в Кремле проводит Госсовет по сохранению историко-культурного наследия. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352222",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352222",
-      "published_at": "2026-12-24T11:24:17+00:00",
-      "text": "К 11 годам колонии особого режима приговорили директора красноярского рехаба, где истязали пациентов. Учреждение под названием \"Вектор\" работало в поселке Солонцы в 2018-2020 гг. Там за деньги предлагали избавить людей от алкогольной или наркотической зависимостей. По факту же директор и другие сотрудники центра морили пациентов голодом, приковывали их наручниками к батарее, обливали ледяной водой, запирали в холодном подвале, заставляли приседать и переписывать одни и те же фразы или тексты. Тех, кто пытался сбежать, отлавливали. Некоторых пациентов удерживали в центре годами. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237965",
+      "id": "boris_rozhin/237972",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237965",
-      "published_at": "2026-12-24T11:21:02+00:00",
-      "text": "Отчетные видео работы Центра БПС « Рубикон »",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203031",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203031",
-      "published_at": "2026-12-24T11:20:58+00:00",
-      "text": "🇨🇳 🇺🇦 Chinese export restrictions on miniature jet engines are hitting Ukraine's war effort, British tabloid Financial Times reports. The engines were originally built for model aircraft and now power jet strike drones and the interceptors used against them. Since November 18, Chinese companies have needed a government license to export drone turbojets with 400 newtons of thrust or more. China's Commerce Ministry says the technology has clear dual-use characteristics, that Beijing firmly opposes the use of drones for non-peaceful purposes, and that applications which meet the rules will be approved. Ukrainian officials and arms manufacturers claim the restrictions hurt them more than Russia. Alexander Yakovenko, founder of Ukrainian drone maker TAF Industries, says Russia buys in bulk while his side gets \"three, five, ten or twenty\" engines at a time. If they try to order 1,000, he says, Chinese customs tells them to wait. According to Yakovenko, manufacturers in Europe and Taiwan don't have the capacity to replace them. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118930",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118930",
-      "published_at": "2026-12-24T11:20:30+00:00",
-      "text": "Жителя села Красная Поляна в ДНР приговорили к 18 годам колонии за шпионаж и незаконный оборот боеприпасов, сообщили в пресс-службе Верховного суда республики. ◾️ Осужденный - житель села Красная Поляна, расположенного на западе региона. С 2022 года он собирал и передавал через мессенджер противнику сведения, которые могут быть использованы против безопасности России и ВС РФ. ◾️ Кроме того, не позднее 5 декабря 2025 года он незаконно приобрел и хранил боеприпасы к огнестрельному оружию, взрывчатые вещества и взрывные устройства. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203030",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203030",
-      "published_at": "2026-12-24T11:17:57+00:00",
-      "text": "🇫🇮 A Finnish F/A-18 Hornet shot down an unmanned object over Pyhäjärvi in central Finland on Wednesday. It had crossed the eastern border and spent about 35 minutes in Finnish airspace. Authorities haven't said whether it was a drone or a missile, or who it belonged to. A source told Helsingin Sanomat that investigators are working on the assumption that it was Ukrainian, though there are no preliminary findings yet. Defense Minister Antti Häkkänen, who authorized the shootdown, says no side can be ruled out, including the possibility that it was deliberately launched toward Finland from Russia. Police found the wreckage overnight. 🔴 @DDGeopolitics",
+      "url": "https://t.me/boris_rozhin/237972",
+      "published_at": "2026-12-24T12:04:11+00:00",
+      "text": "Ночью вступили в силу праздничные перемирия. МО РФ зафиксировало 346 нарушений перемирия. Несмотря на перемирие в честь католического Рождества, ВСУ продолжают вести артиллерийский огонь; За время перемирия ВСУ применили 337 БПЛА, совершено 80 сбросов, зафиксировано 9 обстрелов из минометов; Средства ПВО до начала действия перемирия за сутки уничтожили 411 украинских БПЛА; Средства ПВО до начала действия перемирия за сутки перехватили и уничтожили ракету большой дальности \"Фламинго\"; ВС РФ до начала действия перемирия поразили военные аэродромы, места производства и хранения беспилотников ВСУ; ВСУ до начала действия перемирия потеряли за сутки порядка 1 040 военнослужащих в результате действий ВС РФ. (с) МО РФ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -418,148 +504,41 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/100525",
+      "id": "intelslava/100528",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100525",
-      "published_at": "2026-12-24T11:17:02+00:00",
-      "text": "⚡ 🇮🇱 🇵🇸 🇺🇸 Josh Greenbaum, senior adviser to the Peace Council, said in an interview with Al Jazeera that Prime Minister Eisenkot is committed to the peace plan and intends to allow the creation of a National Commission to govern the Gaza Strip. According to him, the reconstruction of Gaza will begin with the start of the disarmament of Hamas, and commitments worth more than $10 billion have already been received from partners and investors.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412510",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412510",
-      "published_at": "2026-12-24T11:16:02+00:00",
-      "text": "▶️ Киев перед перемирием атаковал мирные населенные пункты РФ, заявила Мария Захарова. Видео: Раптли/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/intelslava/100528",
+      "published_at": "2026-12-24T12:02:56+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — A strike hit critical infrastructure in Kramatorsk, leaving the city without electricity, water, or gas, according to city military administration head Oleksandr Honcharenko. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103895",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103895",
-      "published_at": "2026-12-24T11:15:28+00:00",
-      "text": "Ограничения Китая на экспорт миниатюрных реактивных двигателей, введенные в ноябре, наносят удар по военным усилиям Украины, пишет Financial Times. Пекин заявил, что эти технологии «имеют явные признаки двойного назначения». Изначально они были разработаны для модельных самолетов, но теперь используются для ударных реактивных БПЛА и перехватчиков против них. Киевские чиновники и производители оборонной продукции заявляют, что китайский торговый режим более жестко сказывается на Украине, чем на РФ. Александр Яковенко, основатель украинского производителя дронов TAF Industries, заявил, что из-за китайских экспортных ограничений украинские компании могут приобретать двигатели лишь в небольших количествах, в то время как Россия закупает их в больших объемах. ✨ Еще и производим. Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv",
-        "procurement",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203029",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203029",
-      "published_at": "2026-12-24T11:13:36+00:00",
-      "text": "🇷🇺 🇺🇦 251 FOR 22: Russia and Ukraine Exchange Bodies of Fallen Soldiers Russia and Ukraine have carried out another exchange of the bodies of fallen servicemen on the Belarusian border, Belarusian media report. Russia handed over 251 bodies and received 22 in return. 🔴 @DDGeopolitics",
+      "id": "intelslava/100527",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100527",
+      "published_at": "2026-12-24T12:01:52+00:00",
+      "text": "🇺🇸 🇺🇦 🇷🇺 ⚡️ — The United States has launched a monitoring mechanism to ensure compliance with the Christmas truce, which began last night at 11 PM. This was stated by the Ukrainian side. @Intelslava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203028",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203028",
-      "published_at": "2026-12-24T11:09:35+00:00",
-      "text": "🇫🇷 Full Metal Baguette. Crusty outside, soft in the middle, stale by May. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412509",
+      "id": "tass_agency/412517",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412509",
-      "published_at": "2026-12-24T11:09:02+00:00",
-      "text": "🗣 Главное из заявлений Путина на встрече с крупным бизнесом: ▪️ Контакты бизнеса с правительством дают положительный результат; ▪️ Движение экономики позволяет рассчитывать на стабильность в следующем году; ▪️ Президент РФ заявил о готовности предпринимать…",
+      "url": "https://t.me/tass_agency/412517",
+      "published_at": "2026-12-24T12:00:37+00:00",
+      "text": "▶️ Гендиректор агентства Андрей Кондрашов рассказал о значении премии ТАСС \"За верность\" имени Федора Черенкова. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36633",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36633",
-      "published_at": "2026-12-24T11:05:54+00:00",
-      "text": "Fwd from @ 📝 \"Where is my France heading?\" 📝 — into the ban In France, it turned out that open tables from its own Interior Ministry and the INSEE statistical institute work perfectly well for inciting hatred — you just need to plot them on an understandable map. According to a published 18-page court ruling, the Paris court, at the request of the prosecutor's office, ordered Orange, SFR, Free and Bouygues Telecom to block the portal throughout the country MaFrance.app (\"Where is my France heading?\") within 15 days . The project was doing a terrible thing — it showed for each French municipality official figures on migration, crime and demographics . The republic, of course, could not tolerate such disrespect for its own reports. At the same time, there is no criminal conviction. The website creator was not even called to court — why waste time on extra people — and the block was introduced immediately and indefinitely, until the prosecutor deems the \"harm\" eliminated. The ruling states that the site \"may constitute\" incitement to hatred because it uses official data, presenting foreigners as a threat. 📌 The authors of MaFrance called this censorship and promised to continue fighting in court. And the prosecutors in Paris have only to finish the job — and with the next lawsuit block the Interior Ministry's own website before it incites anything else. #France 👁 @evropar — on the threshold of Europe's death 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203027",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203027",
-      "published_at": "2026-12-24T11:04:42+00:00",
-      "text": "❗️ SYDNEY: Ukrainian activists in Australia have turned on Trump publicly calling him a \"corrupt piece of shit\" in Sydney's CBD. The Ukrainians also demand that \"Albo grow some balls and confront Trump\". How many billions did the ungrateful Ukrainains receive from USA and Australia? An old Russian proverb comes to mind: “No matter how much you feed the wolf, he still stares into the forest.” We tried to warn you that these Ukrainian nazis are notoriously ungrateful and treacherous. Russia knows this all to well. Now the USA has found out. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237964",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237964",
-      "published_at": "2026-12-24T11:03:59+00:00",
-      "text": "Сегодня произошел очередной ежемесячный обмен тел погибших военных. Украине было передано 251 тело, России вернули 22. За всё время обменов суммарно было передано Украине 27244 тел, а России - 3630 Соотношение количества переданных тел по всем обменам составляет 7,51 к 1, а с начала 2026 года - 17,36 к 1 Сводка по обмену телами погибших между Россией и Украиной за 24.12.2026: https://lostarmour.info/be/2026-12-24 @lost_armour",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412508",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412508",
-      "published_at": "2026-12-24T11:03:02+00:00",
-      "text": "Путин в преддверии заседания Госсовета уточнил состав его президиума, включив в него Беспрозванных и исключив Кожемяко и Чибиса.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118929",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118929",
-      "published_at": "2026-12-24T11:02:12+00:00",
-      "text": "Удары по мостам через Днепр в Запорожье - это часть «изоляции района боевых действий», что говорит о планах освободить город в обозримой перспективе, заявил военный эксперт Михаил Ходаренок. «У нас нет такого официального термина «изоляция района боевых действий», но вот у американцев он есть... Он предполагает: чтобы успешно овладеть тем или иным укрепленным городом, в первую очередь надо прекратить туда доставку со стороны противника всех материальных средств, плюс пополнение личного состава и эвакуацию раненых. И положение сразу станет катастрофическим, буквально в течение нескольких суток», - пояснил эксперт. ◾️ вывод из строя мостов в Запорожье – это одна из очень важных задач, которая позволит овладеть этим городом в достаточно короткие сроки. Я думаю, такая задача перед ВС РФ стоит - подчеркнул Ходаренок. ◾️ Он отметил, что взятие Запорожья будет иметь не только большое оперативно-стратегическое значение, но станет сильным ударом по морально-психологическому состоянию ВСУ Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike",
-        "zaporizhzhia"
-      ],
       "possible_duplicate_urls": []
     }
   ]
