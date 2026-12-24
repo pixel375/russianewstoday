@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-24T15",
-  "generated_at_utc": "2026-12-24T16:07:26.961015+00:00",
-  "window_start_utc": "2026-12-24T15:00:00+00:00",
-  "window_end_utc": "2026-12-24T16:00:00+00:00",
+  "hour_id": "2026-12-24T16",
+  "generated_at_utc": "2026-12-24T17:04:03.856647+00:00",
+  "window_start_utc": "2026-12-24T16:00:00+00:00",
+  "window_end_utc": "2026-12-24T17:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 4
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 7
     },
     {
       "handle": "MFARussia",
@@ -39,19 +39,19 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 13
+      "raw_count": 19
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
@@ -105,136 +105,70 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 32,
-    "relevant_posts": 9,
-    "editorial_pool_posts": 32,
-    "retained_without_keyword_match": 22,
+    "raw_posts": 46,
+    "relevant_posts": 12,
+    "editorial_pool_posts": 46,
+    "retained_without_keyword_match": 33,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 31,
-    "candidate_posts": 31
+    "deduplicated_posts": 44,
+    "candidate_posts": 44
   },
   "posts": [
     {
-      "id": "AussieCossack/54316",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54316",
-      "published_at": "2026-12-24T15:59:17+00:00",
-      "text": "❗️ \"Russia wants a lasting peace with Ukraine\" - Putin. ⚡️ \"There is no Ukrainian territory in the Russian Donbass and Novorossiya.\" - Putin ⚡️ \"When resolving territorial issues in Ukraine, a referendum will need to be held\" - Putin. ⚡️ \"If we are talking about the need to conclude a peace agreement, then the issue of the legitimacy of the Ukrainian authorities is important to us\" — Putin. ⚡️ \"The territories of the LNR and DNR ceased to be Ukrainian even before these regions were integrated with Russia.\" - Putin ⚡️ Russia had no other choice when it launched the special military operation – Putin. ⚡️ Russia will continue to liberate territories of the Donbass and Novorossiya that are controlled by Kiev, - Putin. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412559",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412559",
-      "published_at": "2026-12-24T15:59:04+00:00",
-      "text": "⚡️ Россия хочет вечного мира на Украине и будет к этому стремиться, заявил Владимир Путин. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412558",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412558",
-      "published_at": "2026-12-24T15:58:11+00:00",
-      "text": "❗️ Никакой украинской территории в российских Донбассе и Новороссии нет, заявил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412557",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412557",
-      "published_at": "2026-12-24T15:57:49+00:00",
-      "text": "При решении территориальных вопросов на Украине нужно будет провести референдум, сообщил Путин в интервью журналисту \"Вестей\" Зарубину.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412556",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412556",
-      "published_at": "2026-12-24T15:56:45+00:00",
-      "text": "❗️ Никаких условий продления полномочий президента Украины в конституции этой страны нет, указал Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118944",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118944",
-      "published_at": "2026-12-24T15:55:31+00:00",
-      "text": "Росгвардейцы в ДНР провели для школьников мастер-класс по оказанию первой помощи и инженерной подготовке. Школьникам рассказали, что входит в состав аптечки бойца Росгвардии. Им на практике показали основные приемы оказания помощи. Кроме того, ребята увидели, какими средствами индивидуальной бронезащиты пользуются военнослужащие. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412555",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412555",
-      "published_at": "2026-12-24T15:55:14+00:00",
-      "text": "В вопросе заключения мирного соглашения для РФ важна легитимность властей в Киеве, заявил Путин в интервью журналисту \"Вестей\" Зарубину. При отсутствии легитимности властей на Украине будущие руководители этой страны могут отвергнуть подписанные соглашения.",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/412554"
-      ],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54315",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54315",
-      "published_at": "2026-12-24T15:53:20+00:00",
-      "text": "❗️ The German President, Frank-Walter Steinmeier, did not mention Ukraine in his Christmas address for the first time since 2022, Ukrainian media reports with regret. This time, Steinmeier limited himself to general statements about wars and suffering in the world, and focused on expressing gratitude and highlighting the resilience of German democracy as the main themes of his speech. For the past four years, the German President has consistently mentioned Ukraine, calling for a just peace and expressing solidarity with Ukrainians. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412553",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412553",
-      "published_at": "2026-12-24T15:52:53+00:00",
-      "text": "▶ Путин отвечает на вопросы журналиста. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352238",
+      "id": "rian_ru/352242",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352238",
-      "published_at": "2026-12-24T15:52:35+00:00",
-      "text": "❗️ Россия хочет вечного мира с Украиной, заявил Путин. Что еще сказал президент в интервью автору ИС \"Вести\" Павлу Зарубину: 🔹 Вопрос легитимности властей в Киеве важен для России с точки зрения возможного заключения мирного соглашения. 🔹 Россия не может допустить, чтобы мирные договоренности с Киевом были отменены в случае смены украинской власти. 🔹 Конституция Украины не предусматривает продления полномочий президента, даже в условиях военного положения. 🔹 Документы по украинскому урегулированию со стороны Киева должны подписывать те, кто имеет на это право. 🔹 Никакой территории Украины в ДНР, ЛНР, запорожской и херсонской областях нет, жители сделали выбор по уставу ООН о праве на самоопределение. 🔹 Россия продолжит освобождать остающиеся под контролем Украины территории исторических регионов. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352242",
+      "published_at": "2026-12-24T16:48:19+00:00",
+      "text": "Избавиться от оголтелых ведьм во власти пожелал Медведев Европе на Рождество. На Рождество в западных странах я желаю народам страдающей Европы избавиться от коварных адских приспешников, таких как Макрон, Мерц... и оголтелых ведьм, как Урсула и Кайя (Каллас). Зампред Совбеза добавил, что костры Святой инквизиции должны вновь запылать. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54323",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54323",
+      "published_at": "2026-12-24T16:45:41+00:00",
+      "text": "Леонид Слуцкий: ЛДПР готова активно работать над укреплением Русского мира Об этом Лидер ЛДПР Леонид Слуцкий заявил на заседании Государственного Совета РФ. Он настаивает: нужно укреплять вещание, все задачи и программы, которые связаны с Русским миром. Партия…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54322",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54322",
+      "published_at": "2026-12-24T16:45:14+00:00",
+      "text": "Леонид Слуцкий: ЛДПР готова активно работать над укреплением Русского мира Об этом Лидер ЛДПР Леонид Слуцкий заявил на заседании Государственного Совета РФ. Он настаивает: нужно укреплять вещание, все задачи и программы, которые связаны с Русским миром. Партия будет принимать в этом самое серьёзное участие и содействовать укреплению связей с соотечественниками за рубежом. Леонид Слуцкий считает, что 2027 год станет началом нового этапа развития Русского мира, в том числе среди молодёжи. Для этого нужно действовать уже сейчас — например, запустить на базе Университета мировых цивилизаций им. В. В. Жириновского бесплатную платформу для обучения русскому языку детей за рубежом. В девяностом году прошлого столетия на русском говорили 350 млн человек. Сегодня — всего 255 млн. Нельзя допустить вымирания русского языка! Согласны? #лдпр #Слуцкий",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412578",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412578",
+      "published_at": "2026-12-24T16:44:01+00:00",
+      "text": "👔 Медведев пожелал Европе сжечь нечисть своих элит, вроде руководителей ЕС и стран союза, на костре инквизиции: \"В день западного Рождества мое пожелание народам страждущей Европы — избавиться от своры мелкой нечисти вроде Макрона, Мерца, а также одержимых ведьм вроде Урсулы [фон дер Ляйен] и Кайи [Каллас] как можно скорее\". ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118946",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118946",
+      "published_at": "2026-12-24T16:42:54+00:00",
+      "text": "ВС России подходят к Краматорску в ДНР и продвигаются к окраинам Запорожья , – сказал Владимир Путин журналисту ИС «Вести» Павлу Зарубину. Президент РФ также сделал ряд заявлений: ▪️ Второстепенных направлений в спецоперации нет, все группировки войск одинаково активны. ▪️ Владимир Путин назвал непростой задачу по освобождению оставшейся части ДНР. Почти 8% территории республики еще под контролем киевских силовиков. ▪️ ВСУ сконцентрировались на удержании оставшейся у них части Донбасса, ослабив другие направления, ВС России этим пользуются. ▪️ ВСУ пытаются вернуть контроль над Добропольем, но это невозможно. ▪️ 2,5 тысячи зданий в Дружковке контролируют российские силы, остальное – дело времени. Наши войска зашли с юга, обходят противника с востока и запада. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -244,241 +178,55 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412552",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412552",
-      "published_at": "2026-12-24T15:51:01+00:00",
-      "text": "Создавать отечественные видеоигры, а также регулировать их разработку и распространение призывает общественный совет при ФСБ. Это необходимо для защиты молодежи от деструктивного влияния, считают в совете. Там отметили важность поддержки национальных программ развития и создания проектов патриотической направленности.",
+      "id": "DDGeopolitics/203041",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203041",
+      "published_at": "2026-12-24T16:42:48+00:00",
+      "text": "Europe's Russia Fear Is Creating GHOST TOWNS Politicians and the media kept warning of an incoming invasion, and that fear has had a price. 🔸 In the Estonian border city of Narva, shops have lost a quarter of their trade since restrictions on Russian visitors 🔸 Estonian rail freight is at a historic low 🔸 Latvian rail cargo with Russia has fallen by more than 90% 🔸 In one eastern Finnish border region, Russian visitors used to spend more than 300 million euros a year, and the region now loses an estimated 1 million euros every day Railway workers and dockers have lost their jobs, and promising regions are turning into places people leave. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118943",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118943",
-      "published_at": "2026-12-24T15:49:02+00:00",
-      "text": "Для главных театров и других учреждений культуры ДНР купили генераторы – чтобы решить проблемы со светом и теплом. « Сейчас покупаем еще генераторы для музеев и библиотек », – рассказал министр культуры республики Михаил Желтяков. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352237",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352237",
-      "published_at": "2026-12-24T15:45:04+00:00",
-      "text": "Главные события уходящего года, которые произошли в странах ближнего зарубежья, собрали эксперты. Подробный топ – в канале наших коллег Sputnik Ближнее зарубежье . 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54314",
+      "id": "AussieCossack/54321",
       "channel": "AussieCossack",
       "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54314",
-      "published_at": "2026-12-24T15:42:02+00:00",
-      "text": "❗️ Merry Christmas to everyone who is on the wrong calendar! The rest of us will wait till the 7th of January. PS. In 2023 the Zelensky regime enforced globalist initiative to move Ukraine's Christmas from the 7th to the 25th of December. Despite this most Ukrainians still celebrate on the 7th in defiance of Zelensky's attempts to convert to the \"new calander\". @AussieCossack",
+      "url": "https://t.me/AussieCossack/54321",
+      "published_at": "2026-12-24T16:42:21+00:00",
+      "text": "❗️ Turning off Starlink to the Ukrainian army completely due to breach of TOS would be a very cheeky move by Elon Musk. @AussieCossack",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/237991",
+      "id": "boris_rozhin/237996",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237991",
-      "published_at": "2026-12-24T15:40:46+00:00",
-      "text": "Турки сообщили, что начали процесс вывода из пользования С-400. Ранее сообщалось, что по согласованию с Россией комплексы будут перепроданы Индонезии. Турки после продажи С-400 хотят вернуться в программу закупки F-35 и F-16. Почти 10 лет проданные туркам С-400 сдерживали эти закупки, так что продажа С-400 себя в любом случае оправдала. Были конечно риски связанные с тем, что Эрдоган может перепродать российские системы Украине, но турки на это не пошли, так как это было чревато серьезными последствиями для российско-турецких отношений (хотя оружие на Украину \"друг Редлжеп\" поставлял, попутно помогая России обходить западные санкции - на всех стульях как обычно). 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "url": "https://t.me/boris_rozhin/237996",
+      "published_at": "2026-12-24T16:40:43+00:00",
+      "text": "❗️ Никакой украинской территории в российских Донбассе и Новороссии нет, заявил Путин журналисту \"Вестей\" Зарубину. Главное: ▪️ Перемирие в СВО в целом соблюдается. Президент сказал, что только что получил доклад Генштаба, есть мелкие нарушения перемирия, но удары вглубь не наносятся; ▪️ \"Двадцатка\" — прежде всего экономическое объединение, обсуждение Украины было там неуместным, но пришлось отвечать; ▪️ Президент Украины избирается только на пять лет, возможности продления срока нет; ▪️ При отсутствии легитимности властей на Украине будущие руководители этой страны могут отвергнуть подписанные соглашения; ▪️ Никаких условий продления полномочий президента Украины в конституции этой страны нет; ▪️ Мирные договоренности по Украине должны быть состоятельными со всей точек зрения, в том числе юридической; ▪️ При решении территориальных вопросов на Украине нужно будет провести референдум; ▪️ Люди в Донбассе, Запорожской и Херсонской областях имели право сослаться на Устав ООН при решении о воссоединении с Россией; ▪️ Россия готова была соблюдать Стамбульские соглашения весны 2022 года и на тот момент не претендовала \"ни на какие территории\"; ▪️ Украина с подачи Бориса Джонсона решила продолжить войну вместо подписания Стамбульских соглашений; ▪️ Россия создает зону безопасности на границе с Украиной из-за вторжения в Курскую область; ▪️ Проявления нацизма на Украине — реальная политика Киева, отмена культуры, запрет языка, сжигание книг; ▪️ Президент назвал смешным и необычным, что председателя Конституционного суда на Украине в свое время перестали пускать на работу; ▪️ Украина фактически принимала участие в президентской предвыборной кампании США на стороне кандидата от Демпартии; ▪️ Россия никогда не вмешивалась в выборы в США, а со стороны Европы и Украины такое вмешательство было, они его и не скрывают; ▪️ Путин назвал ошибочными и некорректными оценки Киева по отношению к администрации США. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "procurement",
-        "sanctions"
+      "related_urls": [
+        "https://t.me/tass_agency/412576"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36640",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36640",
-      "published_at": "2026-12-24T15:39:27+00:00",
-      "text": "Fwd from @ 📝 Leak on schedule 📝 Washington knows how to pull out trump cards at just the right moment. The New York Times published an insider report that in the wreckage of Iranian drones that struck American bases in the Middle East, they found Nvidia chips. We're talking about Jetson Orin modules and the latest Jetson Thor on the Blackwell architecture. Bypassing the 1995 embargo, they smuggled them in through intermediaries in China and Southeast Asia. 🖍 The publication date raises certain thoughts. They found the chips back in August, but leaked the story on December 22 — the very day when Donald Trump had doubts about whether to sign the export control law passed by Congress, which would negatively impact tech giant stocks. After such news, a veto becomes politically toxic. 📌 For Nvidia this is already the second hit on the Iranian front in a month — in early December, a story surfaced about a Chinese IRGC satellite whose AI was trained on the company's chips. There is no proof of the corporation's guilt, but Congress gets a convenient pretext to push further. 🚩 Especially since the new law has a loophole: geolocation tracking and strict licenses only apply to data center chips, while Jetson sells for robotics. Starting January 3, the Democratic Congress will be able to close this loophole and at the same time slow down the $13 billion Hugging Face acquisition, which the Senate is already nitpicking . ❗️ You could say this story can influence two processes at once. Complicate Trump's attempt to ease export controls and give lawmakers a weighty argument for another round of pressure on Nvidia. #Iran #USA 🇺🇸 @rybar_america — making America understandable again 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
       "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412551",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412551",
-      "published_at": "2026-12-24T15:37:02+00:00",
-      "text": "▶️ Новогодняя сказка на улице Закарпатской в Новосибирске. Каждый год соседи украшают не только свои дома, но и всю улицу, даря праздничное настроение жителям и гостям города. Видео: Екатерина Сидорина/ТАСС",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/103899",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103899",
-      "published_at": "2026-12-24T15:30:35+00:00",
-      "text": "Рубрика «Будни солдата». Разбавим ленту фронтовыми котиками! — Фронтовики, можете присылать нам фотографии/видео вашего быта: @media_front_bot , и мы их опубликуем (и отредактируем). Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "sap_gov_ua/4686",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4686",
-      "published_at": "2026-12-24T15:30:30+00:00",
-      "text": "​​ ⚖️ Верховний Суд підтвердив законність стягнення 1,64 млн грн необґрунтованого активу експрокурора Офісу Генерального прокурора Касаційний цивільний суд у складі Верховного Суду підтримав позицію прокурора САП та залишив без змін рішення судів першої й апеляційної інстанцій про визнання необґрунтованим активу колишнього прокурора Офісу Генерального прокурора О. Янішевської та стягнення в дохід держави 1 640 000 гривень . Як уже повідомляли, на підставі матеріалів НАЗК встановлено, що прокурор одержав від своєї матері як подарунок 1 946 000 гривень, які призначались для придбання квартири. Проте, проаналізувавши доходи й видатки матері прокурора, встановлено неможливість набути частину подарованих коштів, а саме 1 640 000 грн, за рахунок законних джерел. Рішення Верховного Суду є остаточним та оскарженню не підлягає.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412550",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412550",
-      "published_at": "2026-12-24T15:28:02+00:00",
-      "text": "Президент ФРГ впервые с 2022 года не упомянул Украину в рождественской речи. На это обратила внимание медиакомпания DW*. При этом Штайнмайер признал, что уровень тревожности среди населения Германии остается на высоком уровне, в том числе из-за новостной повестки о войнах и бедствиях в мире. * Признана в РФ СМИ-иноагентом и нежелательной организацией ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100550",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100550",
-      "published_at": "2026-12-24T15:22:53+00:00",
-      "text": "🇷🇺 🇪🇺 ⚡️ — Moscow has significantly expanded the list of EU officials banned from entering the country in retaliation to new anti Russian sanctions, Foreign Ministry Spokeswoman Maria Zakharova said. The list includes 146 people who, according to the diplomat…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412549",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412549",
-      "published_at": "2026-12-24T15:22:02+00:00",
-      "text": "☀️ На Солнце завершился самый длительный с 2021 года период без вспышек , сообщили в Лаборатории солнечной астрономии ИКИ РАН и ИСЗФ СО РАН. Продолжительность перерыва во вспышечной активности составила около 252 часов. Фото: Официальный Telegram-канал лаборатории солнечной астрономии ИКИ РАН ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237990",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237990",
-      "published_at": "2026-12-24T15:21:01+00:00",
-      "text": "Последствия ударов по Преображенскому мосту в Запорожье. Видны множественные, но пока еще не фатальные повреждения. После окончания перемирия вернемся этому вопросу.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
+        "kursk",
+        "kyiv",
         "strike",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/79167",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79167",
-      "published_at": "2026-12-24T15:18:29+00:00",
-      "text": "От себя добавлю, что кроме бунта пьяных матросов, который архитекторы сего звездеца помнят ещё по юным годам, есть ещё бунт тихий, крипто-кибернетический. То, что комсомольцы не вдупля как устроен интернет и ими просто пользуются, мы уже поняли по заявлениям прошлой недели. А ведь на тайных киберкухнях всерьёз идут разговоры о возвращении в локальные сети, мештастик, меш модемы, с луком и SHA256, если вы понимаете о чём я. И ежели цифровой бунт случится, эпоху впн вы будете вспоминать с умилением, мои дорогие чебурашки. Стоя на броневике и требуя платить налоги в рупор, а население будет сбредаться смотреть на шоу дурачков, оплачивая кофе собачками. Ну или что там будет в моде. И сделают это так, что вы не притянете Р2Р никак. Кстати, вот вам лица уважаемых людей, ответственных за наше цифровое счастье и наиболее яркий раскол общества, так удачно случившийся когда мы решили побеждать. Прям со дня блокировки нам старлинка и далее - идеально попадая в такт западным действиям и максимально их усиливая. Конечно, это только совпадение...",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352236",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352236",
-      "published_at": "2026-12-24T15:17:56+00:00",
-      "text": "Регулировать оборот видеоигр в России призвал общественный совет при ФСБ. Креативная индустрия перестала быть исключительно развлекательной сферой и превратилась в системный фактор, влияющий на состояние национальной безопасности. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412548",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412548",
-      "published_at": "2026-12-24T15:15:35+00:00",
-      "text": "❗️ РФ в качестве ответа на санкционную политику Токио объявила персонами нон грата 15 граждан Японии и гражданина Британии, заявили в МИД.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412547",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412547",
-      "published_at": "2026-12-24T15:06:02+00:00",
-      "text": "⚖️ Командир подразделения банды Басаева Ибрагим Магомедов осужден на 17 лет по делу о нападении на сотрудников ОМОН в 1999 году в Дагестане, когда погибли два человека. Об этом сообщил представитель Южного окружного военного суда.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/237989",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/237989",
-      "published_at": "2026-12-24T15:05:29+00:00",
-      "text": "Надеюсь Иран будет вести себя хорошо. В противном случае, мы просто завершим начатое Они находятся в тупике. (с) Трамп Ретроспектива. 1. Иран разгромлен в первый день. 2. Мы выиграли войну за 3 дня. 3. Все война займет не более недели. 4. Возможно нам потребуется 3-4 недели, чтобы все закончить. 5. Возможно нам потребуется 4-5 недель для полной победы. 6. Война займет не более 2-3 месяцев. 7. Иран будет уничтожен к середине лета. 8. Возможно война продлится до осени. 9. Мы уничтожили Иран. 10. Мы скоро уничтожим Иран. 11. Возможно война продлится до 2027 года. 12. Иран уже уничтожен, он просто еще не знает об этом. 13. Мы могли бы легко уничтожить Иран, просто не хотим этого делать. 14. Мы проиграли промежуточные выборы из-за войны с Ираном. 15. США не допустят, чтобы война продолжалась 10-15 лет или даже 2 года. 16. США не нужны никакие мирные соглашения с Ираном. 17. США не примут возмутительные требования Ирана. 18. США перешли к оборонительной фазе войны против Ирана. 19. Надеюсь Иран будет вести себя хорошо. В противном случае, мы просто завершим начатое. Они находятся в тупике. Вы здесь. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31364",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31364",
-      "published_at": "2026-12-24T15:04:49+00:00",
-      "text": "Rescue under fire: engineers create evacuation UGVs ▫️ The Vostok Group's repair specialists of the 36th Combined Arms Army build unmanned ground vehicles to evacuate damaged equipment straight from the front line. 🎮 The platforms are fitted with smart remote-control systems, saving fighters' lives where enemy drones constantly circle overhead. Switch to français ➡️",
+      "id": "bricsnews/20315",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20315",
+      "published_at": "2026-12-24T16:40:42+00:00",
+      "text": "JUST IN: 🇮🇷 Iran releases first-ever footage inside its army's underground FPV drone factories. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -487,29 +235,454 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103898",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103898",
-      "published_at": "2026-12-24T15:02:49+00:00",
-      "text": "Захар Прилепин рассказал, как привозит на передовую целую библиотеку. Первые две-три недели книги стоят нетронутыми. А потом бойцы одну за другой разбирают их по кроватям. Как в экстремальных обстоятельствах рождается настоящая фронтовая поэзия и почему стихи на передовой воспринимаются совсем не так, как в тылу? На этот вопрос отвечают гости Захара Прилепина и сам писатель в своей авторской передаче «Захар+» в VK Видео. Два майора ✨ Два майора в МАХ",
+      "id": "rian_ru/352241",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352241",
+      "published_at": "2026-12-24T16:40:02+00:00",
+      "text": "Главные новости дня: 🔹 Россия хочет вечного мира с Украиной, заявил Путин в интервью автору ИС \"Вести\" Павлу Зарубину, президент также рассказал о ходе спецоперации, главное собрали тут. 🔹 Путин собрал заседание Госсовета. 🔹 Путин поговорил с 11-летним Семеном, мечтавшим побывать на экскурсии на детском радио. 🔹 Регулировать оборот видеоигр в России призвал общественный совет при ФСБ. 🔹 ФАС оштрафовала ПИК и оператора связи \"Ловител\" на 58 миллионов рублей. 🔹 Иностранцы с ВНЖ и разрешением на временную работу с января будут обязаны подтверждать сумму и источники своего дохода. 🔹 Переименование Ногинска в Богородск поддержала Мособлдума. 🔹 Новогоднюю игрушку, которая тушит елку, если та загорится, изобрели во Франции. 🔹 Магнитная буря накрыла Землю. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/39250",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39250",
-      "published_at": "2026-12-24T15:01:01+00:00",
-      "text": "Starlink оказался заложником политического противостояния в США Ограничения работы Starlink на Украине, введённые SpaceX осенью, вызвали недовольство не только в Киеве, но и в Вашингтоне. Американские сенаторы и конгрессмены, выступающие за безусловную поддержку Украины, развернули кампанию политического давления на Илона Маска. От главы SpaceX требуют объяснений в Конгрессе и пытаются законодательно ограничить свободу действий его компании. 23 декабря SpaceX изложила свою версию событий. По словам компании, американские ВВС оплатили для Украины 3500 подключений Starshield Roaming. Они предназначались для работы на суше и на море, но не в авиации. После того как SpaceX обнаружила массовое использование обычных терминалов Starlink для управления беспилотниками, компания ввела ограничения. Украинская сторона заявляет, что перебои затронули также системы противовоздушной обороны. Само военное применение Starlink на Украине никогда не было секретом. Ещё в феврале 2023 года президент SpaceX Гвинн Шотвелл публично говорила об использовании системы украинскими военными для управления беспилотниками. Но об этом знали и без её заявлений. Трудно такое не замечать. Однако в Америке предпочитали закрывать на это глаза – как до сих пор закрывают их на проявления нацизма на Украине. Очевидно, что за ограничениями стоят не гуманитарные, а политические причины. Администрация Трампа использует зависимость Киева от спутниковой связи как ещё один инструмент давления на Зеленского, пытаясь подтолкнуть его к скорейшему заключению мирного соглашения. Теперь американские сенаторы требуют от SpaceX сохранить переписку и документы, связанные с этими ограничениями. А 16 декабря конгрессмен Сэм Ликкардо представил законопроект, предусматривающий приостановку нового федерального финансирования, поддержки NASA и выдачи новых лицензий спутниковым операторам, ограничивающим обслуживание украинских властей и военных. Иными словами, речь идёт уже не просто о политических заявлениях, а о попытке заставить частную компанию действовать в интересах украинского лобби в Конгрессе. С января 2027 года демократы получат большинство в обеих палатах Конгресса. Это даст им дополнительные возможности для расследований, слушаний и продвижения подобных инициатив. Законопроект ещё должен пройти законодательную процедуру, но направление давления уже понятно. Starlink оказался заложником политического противостояния в США. Для сторонников Киева Маск превратился в проблему, которую они намерены решить через Конгресс. Но за спором о спутниковой связи стоит гораздо более серьёзный вопрос: кто в действительности определяет американскую политику в отношении Украины – Белый дом или конгрессмены, заинтересованные в продолжении войны? 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "id": "voenkorKotenok/79170",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79170",
+      "published_at": "2026-12-24T16:35:04+00:00",
+      "text": "❗️ Владимир Путин (главное): — В вопросе заключения мирного соглашения для РФ важна легитимность властей в Киеве; — При отсутствии легитимности властей на Украине ее будущие руководители могут отвергнуть подписанные соглашения; — Президент Украины избирается только на пять лет, никаких условий продления полномочий президента Украины в конституции этой страны нет; — При решении территориальных вопросов на Украине нужно будет провести референдум; — Россия хочет вечного мира на Украине и будет к этому стремиться; — Никакой украинской территории в российских Донбассе и Новороссии нет; — Мы не претендовали на территории, мы вынуждены были согласиться с референдумами; — У России нет второстепенных направлений. Подпишись в MAX @voenkorKotenok",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "kyiv"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412577",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412577",
+      "published_at": "2026-12-24T16:35:02+00:00",
+      "text": "Министр экономического развития России Максим Решетников избран председателем набсовета ВТБ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237995",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237995",
+      "published_at": "2026-12-24T16:34:03+00:00",
+      "text": "Путин поддержал сохранение запрета на демонстрацию употребления алкоголя в кино. Михалков выступил за снятие этого запрета. Вот за такими спорами и вылетели из топ-10 самых пьющих стран, что за страна... 😀 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36641",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36641",
+      "published_at": "2026-12-24T16:30:54+00:00",
+      "text": "📝 Cracking down on the gray market 📝 on new requirements for confirming income of foreign arrivals Russian migration policy gradually covers more and more areas where previously there remained opportunities to circumvent established rules. Now the authorities' attention focuses not only on the legality of foreign nationals' stay and employment, but also on the origin of their income. Starting January 1, foreigners with RVP and VNZh will have to confirm annually the sources and amount of income, taking into account their own maintenance and that of dependent family members. Income can be confirmed, in particular, with an income certificate and bank statements. The tax service will transmit information about monetary transactions to the Interior Ministry . Lack of employment, unconfirmed income, or earnings below the subsistence minimum may become grounds for annulling a temporary residence permit or residence permit. Exceptions are provided for certain categories of foreigners, including full-time students, pensioners, and citizens of Belarus . 🖍 Illegal employment created advantages for unscrupulous entrepreneurs and allowed some migrants to remain for years outside full state control. Data exchange between the FTS and the Interior Ministry should reduce opportunities for such schemes, while simultaneously increasing labor market transparency. At the same time, responsibility for compliance with the rules should extend to employers as well, who use unofficial hiring. ❗️ Not long ago, such decisions were called practically unrealizable, citing the complexity of inter-agency exchange and control of cash flows. Now the state consistently builds a system in which the legality of a foreigner's stay will be directly linked to confirmed employment and income. For those who counted on continuing to live in Russia through gray-market earnings, opportunities to circumvent requirements are becoming noticeably fewer. #migrants #Russia ✉ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118945",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118945",
+      "published_at": "2026-12-24T16:28:40+00:00",
+      "text": "❗️ Никакой «украинской территории» в Донбассе и Новороссии нет – Владимир Путин. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412575",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412575",
+      "published_at": "2026-12-24T16:25:02+00:00",
+      "text": "▶️ Путин назвал смешным и необычным, что председателя Конституционного суда на Украине в свое время перестали пускать на работу. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54320",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54320",
+      "published_at": "2026-12-24T16:22:44+00:00",
+      "text": "❗️ The President of Ukraine is elected for a term of only five years, and there are no provisions in the constitution of that country that allow for the extension of the President's term – Putin. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54319",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54319",
+      "published_at": "2026-12-24T16:21:30+00:00",
+      "text": "❗️ Russia was forced to accept the results of the referendums. It's not that we wanted to claim that land. We were forced into defending the right to self determination of citizens of Kherson region, Zaporozhya region, Lugansk and Donetsk Republics. \" Putin stated. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412574",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412574",
+      "published_at": "2026-12-24T16:21:12+00:00",
+      "text": "❕ ВС РФ подходят к Краматорску, сказал Путин, отвечая на вопросы журналиста \"Вестей\" Зарубина. Остальные заявления президента: ▪️ Второстепенных направлений в СВО нет, все группировки действуют активно; ▪️ Путин назвал непростой задачу по освобождению оставшейся части ДНР, около 8% территории республики остается под контролем ВСУ; ▪️ ВСУ сосредоточились на удержании оставшейся у них части Донбасса и ослабили другие направления, ВС РФ этим пользуются; ▪️ 2,5 тыс. зданий в Дружковке ДНР уже под контролем ВС РФ, остальное — дело времени; ▪️ ВСУ пытаются вернуть контроль за Добропольем, но это невозможно; ▪️ Войска РФ постепенно подходят к окраинам города Запорожья. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54318",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54318",
+      "published_at": "2026-12-24T16:19:18+00:00",
+      "text": "❗️ There was no other way out. We had to start the SMO – Putin @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412573",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412573",
+      "published_at": "2026-12-24T16:18:55+00:00",
+      "text": "❗️ Никакой украинской территории в российских Донбассе и Новороссии нет, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39251",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39251",
+      "published_at": "2026-12-24T16:17:01+00:00",
+      "text": "«Утка-3» может уничтожить здание или танк противника На Краснолиманском направлении наши бойцы активно используют тяжелые ударные дроны. В их числе и «Утка-3», способный доставлять до 20кг взрывчатки. С его помощью можно без проблем разобрать здание или уничтожить крупный танк. По сути, это инструмент для ликвидации серьезных целей противника. Какие «птички» применяют парни из 25 бригады БпС – смотрите через пару часов на @wargonzo .",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412572",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412572",
+      "published_at": "2026-12-24T16:16:11+00:00",
+      "text": "⚡️ Войска РФ постепенно подходят к окраинам города Запорожья, отметил Путин. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412571",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412571",
+      "published_at": "2026-12-24T16:15:42+00:00",
+      "text": "❗️ ВСУ пытаются вернуть контроль за Добропольем, но это невозможно, заявил Путин в интервью журналисту \"Вестей\" Зарубину.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237994",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237994",
+      "published_at": "2026-12-24T16:15:01+00:00",
+      "text": "Никакой украинской территории в российских Донбассе и Новороссии нет (с) Путин Вопросы о территориях, которые еще контролируются Украиной необходимо решать через референдум после появления на Украине легитимной власти. Срок полномочий кокаинового фюрера истек. PS. Кстати, Новороссия это весьма растяжимое понятие. В том числе и территориально. -) 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412570",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412570",
+      "published_at": "2026-12-24T16:14:43+00:00",
+      "text": "Путин назвал непростой задачу по освобождению оставшейся части ДНР, около 8% территории республики остается под контролем ВСУ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352240",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352240",
+      "published_at": "2026-12-24T16:14:16+00:00",
+      "text": "Начавшееся рождественское перемирие в целом соблюдается с обеих сторон, заявил Путин. Что еще президент рассказал автору ИС \"Вести\" Павлу Зарубину о ходе спецоперации: 🔹 На линии боевого соприкосновения есть мелкие нарушения режима перемирия, но они не имеют существенного значения. 🔹 Вопрос о сроках перемирия обсуждался с Трампом, была достигнута договоренность, никаких иных обращений по этому вопросу к России не поступало. 🔹 Президент отметил высокие темпы продвижения группировки \"Север\", бойцы создают зону безопасности вдоль границы России и Украины. 🔹 Сейчас стоят непростые задачи по освобождению оставшейся под контролем Киева территории ДНР, это около 8%. 🔹 Освобождение Дружковки - дело времени, российские войска обходят населенный пункт с разных сторон. 🔹 Бойцы группировки \"Днепр\" постепенно подходят к окраинам Запорожья. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412569",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412569",
+      "published_at": "2026-12-24T16:14:09+00:00",
+      "text": "⚡️ ВС РФ подходят к Краматорску, заявил Путин. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54317",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54317",
+      "published_at": "2026-12-24T16:13:43+00:00",
+      "text": "❗️ Russia wants lasting peace in Ukraine and will strive for it, Putin says. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412568",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412568",
+      "published_at": "2026-12-24T16:13:08+00:00",
+      "text": "❗️ Перемирие в СВО в целом соблюдается, отметил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412567",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412567",
+      "published_at": "2026-12-24T16:11:34+00:00",
+      "text": "❗️ Путин заявил, что только что получил доклад Генштаба, есть мелкие нарушения перемирия, но удары вглубь не наносятся. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/412566"
+      ],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352239",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352239",
+      "published_at": "2026-12-24T16:10:35+00:00",
+      "text": "Россия продолжит работу с Трампом, заявил Путин. Как президент рассказал автору ИС \"Вести\" Павлу Зарубину, киевский режим некорректно ведет себя в отношении Трампа. По его словам, позиция Зеленского по оценкам президента США стала \"более выпуклой\" после победы демократов на выборах в конгресс. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237993",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237993",
+      "published_at": "2026-12-24T16:09:37+00:00",
+      "text": "Если мы говорим о необходимости заключения мирного соглашения, то для нас важен вопрос легитимности тех представителей украинской власти, которые будут подписывать документ. (с) Путин Вполне понятно, что без выборов на Украине с Украиной ничего подписывать не будут. Ну а кокаиновый фюрер выборы проводить не хочет. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412565",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412565",
+      "published_at": "2026-12-24T16:09:23+00:00",
+      "text": "Путин заявил, что не отключал связь сразу после своего выступления на G20.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412564",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412564",
+      "published_at": "2026-12-24T16:08:32+00:00",
+      "text": "Россия никогда не вмешивалась в выборы в США, а со стороны Европы и Украины такое вмешательство было, они его и не скрывают, отметил Путин в интервью журналисту \"Вестей\" Зарубину. Украина фактически принимала участие в президентской предвыборной кампании США на стороне кандидата от Демпартии, отметил он.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412563",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412563",
+      "published_at": "2026-12-24T16:07:00+00:00",
+      "text": "В вопросе заключения мирного соглашения для РФ важна легитимность властей в Киеве, заявил Путин в интервью журналисту \"Вестей\" Зарубину. При отсутствии легитимности властей на Украине будущие руководители этой страны могут отвергнуть подписанные соглашения.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203040",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203040",
+      "published_at": "2026-12-24T16:05:49+00:00",
+      "text": "👨‍🦲 💬 🇺🇦 Putin on the legitimacy of a potential agreement with Ukraine, given the illegitimacy of the Ukrainian government: We must proceed from the assumption that all signed documents will be viable. Otherwise, someone in Ukraine might want to resume hostilities.…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237992",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237992",
+      "published_at": "2026-12-24T16:05:40+00:00",
+      "text": "Как вычислить украинцев на примере очередного вброса Информационные провокации против российской военной базы в Гюмри стали обыденностью, однако их авторами становятся не только прозападные активисты на грантах, но и представители т.н. Украины. Украинский сайт InformNapalm опубликовал «эксклюзив», согласно которому пятерых контрактников из волгоградской части отправили на полигон 102-й базы в феврале 2026 года, где они якобы проходили подготовку для отправки на СВО . Последнее «следует» из приведенной таблицы, которая, как утверждается, является учётом личного состава. Тем самым украинцы пытаются доказать, что деятельность базы ВС РФ в Гюмри не соответствует «декларируемому назначению», а полигоны используются для тактической подготовки к СВО. Но что в современных реалиях выдает украинских провокаторов ? Конечно же, скудное знание русского языка , которым на т.н. Украине все больше пренебрегают — и зря. В «эксклюзивном» документе пять раз использовано слово «батальйон» — батальон на украинский лад. Да и одну фамилию забыли просклонять. Почти два месяца назад армянские активисты также распространили постановочное видео с якобы избиением украинца российскими военнослужащими в Гюмри. Тогда они утверждали, что уже заведено уголовное дело, о котором так ничего и не слышно. Российский контингент в Гюмри стал постоянной целью для провокаций — пока только информационных. Хотя уже есть поползновения в сторону оспаривания прав собственности на полигоны. Не исключено, что нынешний случай как раз на это и направлен, чтобы подпитать юридический конфликт. В последнее время власти Армении на фоне прозападного курса стали рассуждать о судьбе базы. Но в Ереване не решаются на более предметные переговоры о её выводе, ведь альтернативных гарантий безопасности у армян по-прежнему нет. Да и общественное мнение поддерживает военное присутствие России, и украинские пакости на это повлиять не могут. @caucasar",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412562",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412562",
+      "published_at": "2026-12-24T16:04:53+00:00",
+      "text": "❕ РФ создает зону безопасности на границе с Украиной из-за вторжения в Курскую область, подчеркнул Путин. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kursk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412561",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412561",
+      "published_at": "2026-12-24T16:03:26+00:00",
+      "text": "⚡️ Россия продолжит освобождать подконтрольные Киеву территории Донбасса и Новороссии, заявил Путин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203039",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203039",
+      "published_at": "2026-12-24T16:03:07+00:00",
+      "text": "👨‍🦲 💬 🇺🇦 Putin on the legitimacy of a potential agreement with Ukraine, given the illegitimacy of the Ukrainian government: We must proceed from the assumption that all signed documents will be viable. Otherwise, someone in Ukraine might want to resume hostilities. Do we need that? We need lasting peace. Other statements: ➡️ When resolving territorial issues within the territory of Ukraine, it will be necessary to hold a referendum. ➡️ After Russia recognized the independence of the LPR and DPR, their territories ceased to be territories of Ukraine. Therefore, there is no Ukrainian land there. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "sap_gov_ua/4687",
+      "channel": "sap_gov_ua",
+      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "url": "https://t.me/sap_gov_ua/4687",
+      "published_at": "2026-12-24T16:02:30+00:00",
+      "text": "​​ День 24 адвент-календаря 💫 Дякуємо, що тримали стрій разом із нами Останній день адвент-календаря — це не про крапку, а про кому перед новим роком. Ми показали результати 2026-го: від перших гучних викриттів у січні до рекордної кількості вироків восени. Але жодна антикорупційна інституція не працює у вакуумі. Ваша увага, підтримка, довіра та нетерпимість до корупції — це те, що не дає цій системі зупинитися. Нехай у 2027 році приводів для хороших новин буде ще більше — і на фронті, і в судових залах. Спокійних та світлих свят! #адвенткалендар #результати",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203038",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203038",
+      "published_at": "2026-12-24T16:02:09+00:00",
+      "text": "Danny Haiphong is LIVE WITH ALASTAIR CROOKE TODAY DEC 24TH 1PM EASTERN 7PM CET! Former intelligence analyst and British diplomat Alastair Crooke (Founder of Conflicts Forum) joins to break down Tucker’s leak of secret war plans raised during Trump’s first meeting with Israel’s new PM, and what Iran’s latest escalations mean for the war and the global order. 👇 Join the livestream and jump in the chat here: https://www.youtube.com/live/yeTjpu-k3wo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412560",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412560",
+      "published_at": "2026-12-24T16:01:41+00:00",
+      "text": "У России не было другого выхода, когда она начала СВО, но к тому моменту Донбасс уже перестал быть территорией Украины, сообщил Путин журналисту \"Вестей\" Зарубину.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
