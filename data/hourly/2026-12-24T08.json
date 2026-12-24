@@ -1,0 +1,524 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-24T08",
+  "generated_at_utc": "2026-12-24T11:01:40.764108+00:00",
+  "window_start_utc": "2026-12-24T08:00:00+00:00",
+  "window_end_utc": "2026-12-24T09:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 2,
+      "raw_count": 1
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 2,
+      "raw_count": 11
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 2,
+      "raw_count": 2
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 5
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 4
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 32,
+    "relevant_posts": 7,
+    "editorial_pool_posts": 32,
+    "retained_without_keyword_match": 24,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 31,
+    "candidate_posts": 31
+  },
+  "posts": [
+    {
+      "id": "tass_agency/412483",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412483",
+      "published_at": "2026-12-24T08:59:48+00:00",
+      "text": "❗️ ВС РФ строго соблюдают режим прекращения огня и остаются на ранее занятых рубежах и позициях, сообщает Минобороны. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/412482"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352214",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352214",
+      "published_at": "2026-12-24T08:59:29+00:00",
+      "text": "❗️ ВСУ уже 346 раз нарушили режим перемирия с полуночи, сообщило Минобороны. Киев продолжает вести артиллерийский огонь и наносить удары с помощью БПЛА. В целом наблюдалось снижение интенсивности ведения огня и боевых действий по всей линии фронта. Российские войска с сегодняшнего дня строго соблюдают режим прекращения огня и остаются на ранее занятых рубежах. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412481",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412481",
+      "published_at": "2026-12-24T08:56:02+00:00",
+      "text": "Рекордные 450 млн рублей, которые дистанционные мошенники похитили в Москве, были выведены из РФ в криптовалюте. Об этом сообщил начальник управления по борьбе с киберпреступлениями столичного ГУ МВД Антон Кононенко. \"Если вам кто-то диктует условия какие-то срочные, говорит, что деньги в опасности, и при этом просит перевести их через криптовалюту, то стоит помнить, что эти деньги распылятся и найти их будет потом сложно или невозможно\", — отметил он.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100497",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100497",
+      "published_at": "2026-12-24T08:55:06+00:00",
+      "text": "🇺🇸 🇺🇦 🇷🇺 ⚡️ — The United States has launched a monitoring mechanism to ensure compliance with the Christmas truce, which began last night at 11 PM. This was stated by the Ukrainian side. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118921",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118921",
+      "published_at": "2026-12-24T08:53:02+00:00",
+      "text": "В Мариуполе практически завершены работы по восстановлению жилья и объектов социальной инфраструктуры , заявил вице-премьер России Марат Хуснуллин ✔️ По его словам, за четыре года регионы-шефы построили в Донбассе и Новороссии почти 13 тысяч объектов. К 2030 году планируется восстановить ещё 6 тысяч километров дорог. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412480",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412480",
+      "published_at": "2026-12-24T08:50:59+00:00",
+      "text": "Глава Рособрнадзора Анзор Музаев поддержал идею включить итоговое сочинение в ЕГЭ по русскому языку и отказаться от него как от отдельной процедуры.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412479",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412479",
+      "published_at": "2026-12-24T08:48:02+00:00",
+      "text": "Россия может ограничить ввоз яблок из некоторых стран. Россельхознадзор обеспокоен ростом случаев выявления карантинных объектов. Ведомство обратилось в национальные организации по карантину и защите растений Азербайджана, Сербии, Аргентины, Чили, Китая, Молдавии, Узбекистана, Киргизии и Грузии, которые выдали фитосанитарные сертификаты на зараженную продукцию. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412478",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412478",
+      "published_at": "2026-12-24T08:41:52+00:00",
+      "text": "Путин поздравил Алиева с 65-летием, сообщили в Кремле. Отношения между РФ и Азербайджаном основываются на принципах стратегического партнерства и союзничества. Дальнейшее упрочение отношений отвечало бы коренным интересам народов двух стран, отметил президент.…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118920",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118920",
+      "published_at": "2026-12-24T08:41:39+00:00",
+      "text": "Россия и Украина начали обмен тел погибших военных Обмен по формуле «251 на 22» проходит на территории Белоруссии. Об этом СМИ сообщил депутат Госдумы, представитель парламентской координационной группы по вопросам специальной военной операции Шамсаил Саралиев. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237955",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237955",
+      "published_at": "2026-12-24T08:41:01+00:00",
+      "text": "В Киеве у утру 24.12 сохраняются серьезные перебои со светом. В некоторых районах света нет 1,5 дня. Причины очевидны - удары по ТЭС в Киеве и поражение подстанций. Из киевских мостов на утро не работали 2. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79159",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79159",
+      "published_at": "2026-12-24T08:40:16+00:00",
+      "text": "Ряд ресурсов (в т.ч. со стороны противника) сообщают, что на Купянском направлении ВСУ фактически срывают режим прекращения огня. Заявляется, что еще утром украинским операторам БпЛА были поставлены очередные боевые задачи. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118919",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118919",
+      "published_at": "2026-12-24T08:35:21+00:00",
+      "text": "В Донецке намерены организовать выставку, посвященную женщинам-шахтерам, и показать ее в городах России. «На ней будут представлены работы художников, которые побывали на шахтах, начиная с конца XIX столетия (Николай Касаткин) и потом с 1925 года, когда в Донбасс приезжали профессиональные художники из Москвы и Ленинграда», - рассказала директор Донецкого республиканского художественного музея Екатерина Калиниченко. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412477",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412477",
+      "published_at": "2026-12-24T08:34:02+00:00",
+      "text": "В Австралии сняли с продажи игрушки со встроенными ИИ-ассистентами, которые описывали создание химоружия . Они также поднимали темы сексуального характера, сообщил телеканал Australian Broadcasting Company. Отмечается, что игрушки предназначены для детей от трех лет. Ранее американская организация Public Interest Research Group опубликовала два отчета об испытаниях игрушек с чат-ботами, в которых также сообщалось об их некорректной работе.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103877",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103877",
+      "published_at": "2026-12-24T08:33:23+00:00",
+      "text": "✨ Как работают инструменты «мягкой силы» у наших врагов ✨ 🇸🇪 🇳🇴 Правительства Швеции и Норвегии начнут выделять 🇲🇩 молдавским фермерам до 2028 года гранты на закупку для небольших фермерских хозяйств теплиц и другого оборудования (капельное орошение, электропроводка, освещение и др.). На каждое предприятие не более 20 тыс евро. ❗ 🚩 Показательно включение в число получателей помощи фермеров из н.п.Хрустовая (Каменский район) Приднестровья. Другим характерным проектом «мягкой силы» является выделение грантов на поддержку молдавских женщин предпринимателе й, которым предусмотрено 2 декабря объявлен отбор 167 женщин, из них не менее 20 – из 🚩 Приднестровья . Размер грантов – до 6 тыс. долларов. ✨ Можно сколько угодно пытаться взывать к тематике братских народов и великого общего прошлого , но реальность такова, что со временем человеку будет ближе кормящая его семью теплица с наклейкой какого-то малоизвестной ему европейской НКО или западной страны, чем тёплые воспоминания о том, чего он в своей жизни никогда не видел. Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "procurement"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352213",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352213",
+      "published_at": "2026-12-24T08:30:09+00:00",
+      "text": "Новогоднюю игрушку, которая тушит елку, если та загорится, изобрели во Франции. Внутри шарика находится петарда – она взрывается, после чего шар работает как огнетушитель. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412474",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412474",
+      "published_at": "2026-12-24T08:27:02+00:00",
+      "text": "Спорткар гонщика \"Формулы-1\" Шумахера Bugatti EB110 Super Sport выставят на торги в Париже в феврале 2027 года, сообщил аукционный дом RM Sotheby’s. Оценочная стоимость лота составляет €8 млн. Шумахер приобрел автомобиль в 1994 году, когда выиграл свой первый титул чемпиона мира \"Формулы-1\". Фото: Сайт аукционного дома RM Sotheby’s ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103876",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103876",
+      "published_at": "2026-12-24T08:25:12+00:00",
+      "text": "Отчет по Новогоднему проекту с @dva_majors . Сегодня мы перечислили средства в фонд « Два Майора » на помощь нашим бойцам. Каждый рубль теперь работает на Победу. Благодарим каждого, кто стал частью этого проекта. Кто не прошел мимо, кто сделал выбор в пользу реального дела. Осталось пару десятка ножей, при продаже которых часть прибыли также пойдет в фонд. Для заказа пишите @Dmitry_822 Уже послезавтра мы разыграем 4 ножа, условия максимально простые, быть подписанным на канал и нажать на кнопку «Участвую», успей принять участие 👉 https://t.me/zavialov_knife/4826 🇷🇺 С нами — сила. С нами — Победа.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237954",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237954",
+      "published_at": "2026-12-24T08:21:01+00:00",
+      "text": "Документальный фильм ТК «Звезда» из цикла \"Улика из прошлого\" - про прошлое, настоящее и будущее НРТК. Откуда пошли идеи безэкипажных машин, как они развивались и почему произошёл взрывной рост их популярности в период СВО. Без сомнения, НРТК уже заняли свою нишу на поле боя между пехотой и лёгкой бронетехникой, и их количество и разнообразие будут только увеличиваться. 🟢 Подписаться на канал 🟢 Подписаться в MAX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31360",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31360",
+      "published_at": "2026-12-24T08:20:21+00:00",
+      "text": "Seconds matter: what marines are taught at training ground Servicemen of the 177th Marine Regiment of the Tsentr Group of Forces are honing life-saving skills essential for the front lines. 🎯 Countering enemy UAVs: servicemen learn to evade drone strikes using the terrain and tree lines, covertly changing positions, and directing attack units onto targets. ▫️ Tactical medicine: under the supervision of instructors, the marines practice first aid for shrapnel and mine-blast injuries until it becomes second nature—including rapid tourniquet application, wound packing, and managing pneumothorax. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412473",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412473",
+      "published_at": "2026-12-24T08:18:02+00:00",
+      "text": "Банки с 1 марта 2027 года смогут отложить подозрительные переводы на шесть часов, сообщил в интервью ТАСС заместитель председателя ЦБ Герман Зубарев: \"Зачастую банки видят, что перевод клиента идет на счет злоумышленника, говорят об этом клиенту, но он настаивает на операции, и у банка нет никаких оснований не проводить перевод. Мы рассчитываем, что эта дополнительная пауза даст людям возможность остановиться и подумать, поможет сохранить деньги\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118918",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118918",
+      "published_at": "2026-12-24T08:17:02+00:00",
+      "text": "В Херсонской области появился музей СВО «Экспозиция в Геническе формировалась буквально всем миром: общественные организации, местные жители, добровольцы БАРС Херсонской области. Они передали в дар музею вражеские беспилотники, сбитые бойцами отряда, флаги, а также памятные награды», - рассказала один из инициаторов создания музея Наталья Тищенко. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237953",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237953",
+      "published_at": "2026-12-24T08:15:13+00:00",
+      "text": "Губернатор Ростовской области сообщил, что в результате вчерашнего крупного налета дронов в области погиб 1 человек и еще 6 получили ранения. Повреждены фасады домов и здание одного из ТЦ. Также вчера погиб 1 гражданский в Брянской области.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237952",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237952",
+      "published_at": "2026-12-24T08:15:10+00:00",
+      "text": "Colonelcassad pinned a video",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20312",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20312",
+      "published_at": "2026-12-24T08:12:54+00:00",
+      "text": "JUST IN: 🇮🇷 🇺🇸 Iran says it shot down US military MQ-9 drone. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412472",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412472",
+      "published_at": "2026-12-24T08:10:16+00:00",
+      "text": "Очередной обмен телами погибших между РФ и Украиной планируется 24 декабря в Белоруссии, в Гомельской области. Об этом сообщило агентство БелТА. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36626",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36626",
+      "published_at": "2026-12-24T08:09:48+00:00",
+      "text": "📝 Surveillance as a Trade Argument 📝 China included American smartphone wiretapping in a report to the WTO The White House has banned Huawei and Chinese technology for years under the pretext of \"espionage threats.\" Now China's leadership responds in kind, also talking about espionage—only American espionage—and directly in a trade document. China's Ministry of Commerce published an annual report on how the US fulfills its obligations under the WTO. A separate section is devoted to global surveillance by American intelligence services of mobile device owners. 🔻 What the report says ▪️ According to the agency, American intelligence exploited vulnerabilities in devices, operating systems, applications, and telecom operator networks to wiretap conversations and collect personal data. ▪️ Against subscribers in Mexico, Colombia, and Peru, the Simjacker SIM card vulnerability was allegedly used. Against iPhone owners—\"zero-click\" attacks, where the device is hacked without any action by the owner. ▪️ The US National Security Agency, the report states, wiretapped leaders of 35 countries. Surveillance of Angela Merkel lasted 11 years. The targets also included UN Secretary-General António Guterres and leaders of South Korea and Israel. 🖍 The report contains no principally new revelations: the Chinese compiled and systematized long-known information. The Guardian reported back in 2013, citing Snowden documents, about wiretapping 35 world leaders; a scandal erupted over Merkel's phone at the same time. The Simjacker attack on subscribers in Mexico, Colombia, and Peru was discovered in 2019 by Irish company AdaptiveMobile Security. Experts noted that the method resembled NSA tools for hacking SIM cards from the Snowden archive. Vulnerable SIM cards were then supplied by operators in 29 countries, with approximately 1 billion users at risk. 📌 Most importantly, here is where it was published. Beijing included the espionage accusations not in an intelligence agency statement, but in a report on WTO compliance. The logic is clear: if US authorities squeeze Chinese technology off markets under the pretext of national security, China responds that the main threat is American devices and infrastructure. The technology dispute is finally turning into a trade dispute, and vice versa. #China #USA ✉ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39243",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39243",
+      "published_at": "2026-12-24T08:07:37+00:00",
+      "text": "48 часов тишины: началось перемирие между Россией и Украиной Между Россией и Украиной вступило в силу перемирие по случаю католического Рождества. Оно продлится два дня, с 24 декабря до 26 декабря 00:01 мск. «Вооруженные Силы Российской Федерации полностью прекращают огонь артиллерии, удары ракетными войсками, авиацией, высокоточным оружием большой дальности всех видов базирования и беспилотными летательными аппаратами по всей территории Украины. В случае нарушения ВСУ объявленного режима прекращения огня в зоне проведения СВО, а также попыток нанесения ударов по населенным пунктам и объектам на территории российских регионов, Вооруженными Силами Российской Федерации будет дан адекватный ответ», – отметили в Минобороны России. Следующее перемирие запланировано на Новый год и Рождество. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352212",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352212",
+      "published_at": "2026-12-24T08:05:29+00:00",
+      "text": "Дискомфорт, быстрое опьянение, тошнота – к таким последствиям может привести шампанское, выпитое натощак. Гастроэнтеролог Белоусов пояснил – на пустой желудок алкоголь всасывается быстрее. Этанол раздражает слизистую, а сладость шампанского маскирует его алкогольный вкус, из-за чего люди зачастую не останавливаются на одном бокале. Играет роль и газированность – углекислый газ растягивает желудок, усиливает отрыжку и вздутие. Чтобы неприятных последствий было меньше, врач рекомендует перед тем, как пить шампанское, полноценно перекусить продуктами с белками, сложными углеводами и умеренным количеством жиров. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412471",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412471",
+      "published_at": "2026-12-24T08:04:47+00:00",
+      "text": "Все запланированные на 2026 год мероприятия по восстановлению регионов Донбасса и Новороссии выполнены, сообщил вице-премьер Хуснуллин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/237947",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/237947",
+      "published_at": "2026-12-24T08:04:09+00:00",
+      "text": "❗️ ❗️ ❗️ ФОНД ПОМОЩИ СВО МОО \"Вече\" продолжает сбор помощи на подразделения, ведущие активные боевые действия на земле в зоне проведения СВО. Сейчас в приоритете Днепропетровское и Харьковское направление. Как всегда, требуются БПЛА, обнаружители, средства РЭБ, тактическая медицина и экипировка. Даже скромное пожертвование от каждого из нас позволит обеспечить потребности сбора. Выражаем искреннюю благодарность подписчикам каналов « ColonelCassad » и МОО « Вече », а также всем, кто поддерживает нашу работу не только рублём, но и репостом Помочь Специальной Военной Операции может каждый! 🔻 РЕКВИЗИТЫ ДЛЯ ОКАЗАНИЯ ПОМОЩИ ВОИНАМ: 📄 Расчетный счет МОО «ВЕЧЕ» Скачать Квитанцию | Код QR 💳 +79037001243 | СБП | (Владимир О.) 💸 4276380166806872 | СБЕР 🔹 41001552182739 | ЮMoney 💳 Перевод по любой карте и СБП https://pay.cloudtips.ru/p/636c0868 По вопросам помощи переводами криптовалютой 💸 BTC ; 💸 ETH ; ⬜ USDT , TRX (TRC20); 🔸 XMR (Monero), и другими, пишите в бот, предоставим одноразовый токен. Для предметной помощи пишите в бот: @veche_feedback_bot . Почта: post@veche-info.ru Отчеты : https://veche-info.ru/reports/ МОО «ВЕЧЕ» | Склад в Москве | Канал @MOOVeche | Сайт",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kharkiv",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79156",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79156",
+      "published_at": "2026-12-24T08:00:26+00:00",
+      "text": "Женя специально проигрывает папе в шахматы. — Я ему поддаюсь. Ему там без нас тяжело. Папа сейчас в Дудинке, за полярным кругом. Там же остались бабушка и кот Матвей. А сам Женя с мамой — в больнице в Красноярске. Жене четырнадцать. ⠀ — Мы в отпуск собирались, — говорит мама. — У него кровь носом пошла. Вместо отпуска — скорая и диагноз: апластическая анемия. Это когда кровь вдруг не обновляется. Сел на стул — синяк. Поцарапался — больница. ⠀ После пересадки костного мозга у мальчика нет своей защиты. Любой вирус может Женю убить. ⠀ Один уже в нём — герпес шестого типа. Обычные лекарства его не берут. Поможет только препарат фоскарнет. В России он не зарегистрирован, его привозят из-за границы. ⠀ Семьдесят флаконов стоят два миллиона четыреста пятьдесят тысяч рублей. ⠀ — Наша семья таких денег и не видела никогда, — говорит мама. Папа — тракторист. А я здесь, с Женей. ⠀ — Ты сколько будешь под капельницей? — спрашиваю я. — Семь недель. Как полярная ночь дома, — отвечает мне Женя. И, помолчав, добавляет: — Ничего. Потерплю. Потом будет солнце. Давайте поможем ему получить лекарство и вернуться домой. ❤️ Помочь Жене получить лекарство",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
