@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-24T21",
-  "generated_at_utc": "2026-12-24T22:07:18.031914+00:00",
-  "window_start_utc": "2026-12-24T21:00:00+00:00",
-  "window_end_utc": "2026-12-24T22:00:00+00:00",
+  "hour_id": "2026-12-24T22",
+  "generated_at_utc": "2026-12-24T23:09:16.954666+00:00",
+  "window_start_utc": "2026-12-24T22:00:00+00:00",
+  "window_end_utc": "2026-12-24T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
@@ -15,13 +15,13 @@
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -33,7 +33,7 @@
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 3
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,72 +105,22 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 15,
-    "relevant_posts": 4,
-    "editorial_pool_posts": 15,
-    "retained_without_keyword_match": 11,
+    "raw_posts": 9,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 9,
+    "retained_without_keyword_match": 6,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 9,
+    "candidate_posts": 9
   },
   "posts": [
     {
-      "id": "tass_agency/412593",
+      "id": "tass_agency/412596",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412593",
-      "published_at": "2026-12-24T21:56:01+00:00",
-      "text": "SpaceX заявила о масштабном несанкционированном использовании Starlink украинскими БПЛА. Об этом говорится в заявлении, опубликованном на сайте компании. Для предотвращения нарушений компания ввела на территории Украины ограничение на скорость передвижения…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238014",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238014",
-      "published_at": "2026-12-24T21:47:02+00:00",
-      "text": "Аэростаты для защиты площадных объектов. https://t.me/tacticalgrandpachannel/45",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412592",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412592",
-      "published_at": "2026-12-24T21:45:27+00:00",
-      "text": "Средний размер пенсии за пять лет увеличился практически на 10 тыс. рублей, выяснил ТАСС, изучив данные Соцфонда. В ноябре 2026 года средняя пенсия составила 25 487 рублей, а в ноябре 2021 года — 15 846 рублей.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238013",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238013",
-      "published_at": "2026-12-24T21:45:21+00:00",
-      "text": "КПО-А: гетерогенные сети и бесшовная передача тактических данных От отдельных каналов связи — к единой сетевой среде взаимодействия Современные системы обмена данными всё реже могут опираться на один универсальный канал связи. В реальных условиях одновременно используются радиосети различных диапазонов, Wi-Fi, Wi-Fi Direct, MANET, сотовые сети, спутниковые каналы, LoRa и другие технологии передачи информации. Каждая из этих технологий имеет собственные особенности, протоколы, стандарты, ограничения по дальности, пропускной способности и доступности. Они могут существовать независимо друг от друга, образуя отдельные сетевые сегменты, между которыми далеко не всегда предусмотрена возможность непосредственного обмена данными. Именно здесь возникает задача построения гетерогенной сети . Что такое гетерогенная сеть? Гетерогенная сеть — это единая информационно-коммуникационная среда, объединяющая различные по своей технологической природе сети, каналы связи и сетевые узлы. Её принципиальное отличие от обычной сети заключается в том, что взаимодействие не ограничивается устройствами, работающими по одному стандарту или использующими одну технологию передачи данных. Например, мобильное устройство может находиться в одном сегменте Wi-Fi Direct, другой узел — в радиосети, а удалённая группа — использовать совершенно иной канал связи. При наличии соответствующих сетевых узлов и механизмов маршрутизации информация может проходить через несколько промежуточных сегментов, независимо от того, какие технологии лежат в основе каждого из них. Таким образом, различные каналы связи перестают быть изолированными транспортными системами и становятся элементами единой сетевой инфраструктуры. Почему важен бесшовный переход данных? Само по себе наличие нескольких каналов связи ещё не решает задачу взаимодействия. Можно иметь несколько радиостанций, беспроводных сетей и других средств передачи данных, но если переход между ними требует ручного переключения, перенастройки оборудования или изменения программных параметров, такая инфраструктура остаётся совокупностью отдельных сетей. Бесшовность означает, что для прикладной системы различия между транспортными сегментами не должны становиться препятствием для обмена информацией. Данные должны иметь возможность проходить через доступные сетевые узлы и каналы, используя соответствующие механизмы маршрутизации. При изменении сетевой топологии, появлении новых узлов или недоступности отдельных сегментов система должна иметь возможность перестраивать маршруты передачи. При этом пользователь продолжает работать с привычными объектами, сообщениями и информационными потоками, не занимаясь ручным управлением каждым промежуточным каналом связи. Иными словами, задача заключается не просто в переключении между сетями, а в обеспечении непрерывности информационного взаимодействия поверх разнородной транспортной инфраструктуры. Что реализовано в КПО-А / КПО Сервер? В мобильном клиенте КПО-А реализована возможность самостоятельного формирования сетевой связности, управления сетевым взаимодействием и маршрутизации данных через гетерогенную инфраструктуру. Это означает, что мобильный клиент выступает не только конечным потребителем тактической информации, но и активным элементом сетевой инфраструктуры. Он участвует в создании связности между узлами, обеспечивает передачу информации через доступные сетевые сегменты и позволяет объединять каналы, работающие на основе различных технологий, протоколов, стандартов и частотных диапазонов. В сочетании с КПО Сервер это формирует основу для построения распределённой информационно-коммуникационной среды, в которой тактические данные могут передаваться между различными участниками и сетевыми сегментами без привязки к единой технологии связи. Принципиально важно, что речь идёт не о простой поддержке нескольких интерфейсов связи. Речь идёт о формировании единой логики сетевого взаимодействия поверх неоднородной инфраструктуры. 🔽 🔽 🔽",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352249",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352249",
-      "published_at": "2026-12-24T21:23:55+00:00",
-      "text": "Во время рождественского перемирия в ДНР были зафиксированы две атаки со стороны ВСУ, сообщили в управлении администрации главы и правительства республики по вопросам документирования военных преступлений Украины. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/tass_agency/412596",
+      "published_at": "2026-12-24T22:48:01+00:00",
+      "text": "❗️ В ходе рождественского перемирия в ДНР зафиксированы две атаки со стороны ВСУ. Это следует из сводки управления по документированию военных преступлений Украины администрации главы и правительства ДНР.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -179,139 +129,101 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412591",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412591",
-      "published_at": "2026-12-24T21:21:33+00:00",
-      "text": "Дело об оказании небезопасных услуг завели после обрушения части школы в Новомосковске. Об этом сообщил руководитель регионального СУ СК Владимир Усов.",
+      "id": "rian_ru/352253",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352253",
+      "published_at": "2026-12-24T22:43:31+00:00",
+      "text": "Новогодняя ночь в России будет аномально теплой. На европейской территории страны ожидается околонулевая температура, в Поволжье — от минус одного до минус шести градусов, на Урале и в Западной Сибири — около минус десяти до минус 15 градусов, рассказал в интервью РИА Новости синоптик Евгений Тишковец. «Для жителей европейской территории России прогноз такой себе, мне он не очень нравится как русскому человеку. Столбики термометров будут плясать около нулевой отметки. Ночью это около нуля, слабые заморозки, соответственно, на дорогах скользко», — сказал он. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412590",
+      "id": "tass_agency/412595",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412590",
-      "published_at": "2026-12-24T21:21:05+00:00",
-      "text": "Оперативный штаб создан в Новомосковске после обрушения части стены в школе №18, в город прибыл замгубернатора Тульской области Ярослав Раков. Об этом сообщил глава администрации города Владимир Токарев.",
+      "url": "https://t.me/tass_agency/412595",
+      "published_at": "2026-12-24T22:40:01+00:00",
+      "text": "▶️ Эпидемиологический порог порядка 15 регионов России превышен, возможно, где-то придется отменить проведение новогодних елок. Такое предположение в интервью ТАСС высказал академик РАН Геннадий Онищенко. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203048",
+      "id": "bricsnews/20321",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20321",
+      "published_at": "2026-12-24T22:35:14+00:00",
+      "text": "JUST IN: 🇺🇸 🇮🇷 President Trump says \"we control everything in Iran.\" @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203050",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203048",
-      "published_at": "2026-12-24T21:20:05+00:00",
-      "text": "🇺🇦 🌲 A New Year tree illuminated in blackout-stricken Kiev. In the Ukrainian capital, Christmas celebrations are taking place against the backdrop of widespread power cuts. The festive tree shines brightly with its colourful lights, while much of the surrounding city centre remains plunged into darkness. 🔴 @DDGeopolitics",
+      "url": "https://t.me/DDGeopolitics/203050",
+      "published_at": "2026-12-24T22:34:00+00:00",
+      "text": "🇺🇦 \"THIS IS THE LAST MOMENT\": JEWISH COMMUNITY DECLARES EMERGENCY, PREPARES TO FLEE ZAPOROZHYE The Jewish community of Zaporozhye has declared a state of emergency and is organizing an evacuation to Dnepropetrovsk, The Jerusalem Post reports. Around 1,000 Jews remain in the city, after many others left earlier in the conflict. The operation is run by the Chabad network's relief organization in Ukraine together with the local community, led by Rabbi Nachum Ehrentreu. Organizers say requests to leave are climbing by the minute, including from families with small children, the elderly and Holocaust survivors. Most of the community lives on the left bank, the side closer to the front. With the city's bridges heavily bombed, organizers say a single bypass road to Dnepropetrovsk is the only way out, and they are struggling to find buses, fuel and drivers willing to make the trip. Rabbi Simcha Levenhartz, who heads the relief group's field operations, warns that it may soon be impossible to leave the city at all. The first convoy was scheduled for Thursday morning. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412589",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412589",
-      "published_at": "2026-12-24T21:13:26+00:00",
-      "text": "❗️ Перемирие в СВО в целом соблюдается, отметил Путин.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412588",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412588",
-      "published_at": "2026-12-24T21:10:01+00:00",
-      "text": "Военный суд отправил жалобы адвокатов на приговор по делу о теракте в \"Крокусе\" в Апелляционный военный суд. Об этом сообщил ТАСС один из участников процесса.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100574",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100574",
-      "published_at": "2026-12-24T21:09:37+00:00",
-      "text": "🎄 Believers celebrating Catholic Christmas across Russia.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79175",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79175",
-      "published_at": "2026-12-24T21:08:05+00:00",
-      "text": "По данным мониторинговых СМИ, позиции ВС РФ в н.п. Тихоновка на Славянском направлении за минувшие сутки подверглись обстрелу со стороны формирований Киева. Украина снова нарушила перемирие на линии боевого соприкосновения. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79174",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79174",
-      "published_at": "2026-12-24T21:05:19+00:00",
-      "text": "Многие в Киеве во тьме встречают католическое Рождество. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "MFARussia/34235",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34235",
-      "published_at": "2026-12-24T21:02:40+00:00",
-      "text": "🎙 President of Russia Vladimir Putin’s answers to questions from journalist Pavel Zarubin (Moscow, December 24, 2026) Key points : • When we speak of the need to conclude a peace agreement with Ukraine, the question of the legitimacy of the authorities and government officials who will sign it is, of course, of great importance to us, should we ever get that far. • If we are to reach an agreement, it must be acceptable to both Ukraine and Russia , and the documents must be sound in every respect, including from a legal standpoint. We want these documents to be signed by people who have the authority to do so . • We must ensure that all these documents stand the test of time. Otherwise, those who wish to rekindle the conflict will have ample grounds to do so. They will then have legal grounds to resume hostilities. Do we need that? No . We want lasting peace with Ukraine. That is what we will strive for. • As the UN International Court of Justice ruled in connection with the events in Yugoslavia , a territory seeking to secede from a State and become an independent subject of international law, an independent State, requires no approval from the central authorities of that State. There is no need even to approach them. Why, then, should these rulings not apply to the people living in Donbass, for instance, or in the Zaporozhye or Kherson regions? • As for Nazism in Ukraine , one need only look at those disgraceful scenes of the reburial on Ukrainian soil of Nazi collaborators and Hitler’s accomplices who had the blood of hundreds of thousands of innocent civilians , primarily Jews and Poles, on their hands. Thank God, the Poles have not forgotten this, and people in Israel remember it too. • We will never forget the victims among the Russian population either , whom Hitler’s accomplices slaughtered by the thousands. And now the remains of these accomplices have been reburied on Ukrainian soil as heroes of Ukraine. What is this? Is this not a manifestation of neo-Nazism and Nazi ideology? What else is it, then? • I hope that the ceasefire [between Russia and Ukraine] will continue to be observed by both sides, as it is now. Neither side is launching artillery, missile or air strikes deep into Russian or Ukrainian territory. There have been some minor violations, but they are of little significance. We will see what happens next. • We work with all branches of government in all countries, including the US. As you know, our representatives are in touch with members of Congress. These contacts are less frequent than we believe they should be, but we are ready to work with all branches of government . Read in full",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "moscow",
-        "strike",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238012",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238012",
-      "published_at": "2026-12-24T21:01:01+00:00",
-      "text": "НАБУ и САП опубликовали расследование о коррупции в сфере защиты украинской энергетики Ключевые участники: Комендант — тогдашний заместитель главы Киевской областной государственной администрации, а впоследствии — бывший заместитель министра по восстановлению; Кайман — доверенное лицо чиновника, которое привлекало к схеме бизнес и вело переговоры; Пантера — владелица ряда коммерческих структур, через которые заключались договоры на проектирование и строительство защитных сооружений. Суть схемы вполне обычная и сводилась к искусственному завышению цен на работы, наценкам на металлоконструкции и прочим банальным лазейкам. В рамках этой схемы в апреле–июле 2026 года было заключено 24 договора на сумму более 1,5 млрд гривен без фактического проведения торгов. На картинке — честное признание одного из участников коррупционной схемы @ukr_2025_ru",
+      "id": "rian_ru/352251",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352251",
+      "published_at": "2026-12-24T22:32:10+00:00",
+      "text": "В России создали первый отечественный медицинский биопринтер. Устройство уже готовят к регистрации, чтобы использовать для создания конструкций, направленных на восстановление тканей при стоматологическом вмешательстве, сообщили в пресс-службе Сеченовского университета. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "corruption",
-        "energy",
-        "kyiv",
-        "negotiation"
-      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352250",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352250",
+      "published_at": "2026-12-24T22:15:30+00:00",
+      "text": "Германия переплатила свыше 134 миллиарда евро за отказ от поставок газа из России. Сумма не учитывает свыше 50 миллиардов евро, выделенных из бюджета страны на спасение крупнейших газовых импортеров, заявили в посольстве. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412594",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412594",
+      "published_at": "2026-12-24T22:08:01+00:00",
+      "text": "\"Яндекс\" решил не регистрировать в Роспатенте фиолетовый цвет Pantone 2097C как товарный знак и отозвал свою заявку, выяснил ТАСС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238015",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238015",
+      "published_at": "2026-12-24T22:02:01+00:00",
+      "text": "Охота на пехоту ВСУ в зоне ответственности Северян Командование ВСУ продолжает очищать Украину от мужского населения, отловленного на улице. В этом серьезную роль играют расчеты FPV группировки \"Север\". Северный Ветер",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
