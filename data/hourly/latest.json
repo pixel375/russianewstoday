@@ -1,51 +1,51 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-24T18",
-  "generated_at_utc": "2026-12-24T19:00:40.452010+00:00",
-  "window_start_utc": "2026-12-24T18:00:00+00:00",
-  "window_end_utc": "2026-12-24T19:00:00+00:00",
+  "hour_id": "2026-12-24T19",
+  "generated_at_utc": "2026-12-24T20:10:15.848458+00:00",
+  "window_start_utc": "2026-12-24T19:00:00+00:00",
+  "window_end_utc": "2026-12-24T20:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,199 +105,240 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 14,
-    "relevant_posts": 5,
-    "editorial_pool_posts": 14,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 19,
+    "relevant_posts": 7,
+    "editorial_pool_posts": 19,
+    "retained_without_keyword_match": 10,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 14,
-    "candidate_posts": 14
+    "deduplicated_posts": 17,
+    "candidate_posts": 17
   },
   "posts": [
     {
-      "id": "intelslava/100555",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100555",
-      "published_at": "2026-12-24T18:55:22+00:00",
-      "text": "🇷🇺 ⚡️ — Two prototype Yak-130M trainer and combat aircraft developed by Russia’s United Aircraft Corporation (UAC) have flown more than 4,000 km from Irkutsk to Zhukovsky, near Moscow, making intermediate stops in Novosibirsk and Yekaterinburg. They will continue preliminary flight testing there. The modernization transforms the Yak-130 from an advanced trainer into a light fighter and attack aircraft. Key upgrades include a radar, an electro-optical laser system, and the President-S130 defensive suite, enabling it to engage heavy UAVs in all weather conditions and employ precision-guided missiles. A new communications system will also allow the aircraft to operate within a unified information network alongside other aircraft and ground command posts. A third prototype will join the testing programme at a later stage, said Yak-130M chief designer Dmitry Popov.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "moscow",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238005",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238005",
-      "published_at": "2026-12-24T18:41:01+00:00",
-      "text": "Турки предложили России отменить визы для граждан Турции, которые приезжают отдохнуть в Россию на срок до двух недель. В качестве выгод для нас указывают на рост турпотока из Турции в России. Вполне возможно. Но наверняка у ФСБ и других органов будут возражения, так как отмена коротких виз может открыть новые возможности для проникновения в Россию агентуры противника + исламисты через Турцию таким образом могут получить более удобную возможность попадать в Россию. В общем, тут есть и плюсы и минусы. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79172",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79172",
-      "published_at": "2026-12-24T18:40:59+00:00",
-      "text": "❗️ Владимир Путин (главное): — В вопросе заключения мирного соглашения для РФ важна легитимность властей в Киеве; — При отсутствии легитимности властей на Украине ее будущие руководители могут отвергнуть подписанные соглашения; — Президент Украины избирается…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20318",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20318",
-      "published_at": "2026-12-24T18:40:49+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇺 President Trump says decision on US military action against Cuba will come within the next few weeks. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352245",
+      "id": "rian_ru/352247",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352245",
-      "published_at": "2026-12-24T18:37:17+00:00",
-      "text": "Открыт лишь один из шести автомобильных мостов через Днепр в Киеве, сообщили в администрации города. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20317",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20317",
-      "published_at": "2026-12-24T18:32:31+00:00",
-      "text": "JUST IN: 🇷🇺 🇺🇦 President Putin says Russia wants \"lasting peace with Ukraine.\" @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412581",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412581",
-      "published_at": "2026-12-24T18:32:01+00:00",
-      "text": "Власти Рио-де-Жанейро с конца марта 2027 года введут туристический налог в размере 20 бразильских реалов (около $3,54) с человека в сутки. Об этом заявили ТАСС в городской администрации. Как уточнил портал G1, оплачивать налог придется максимум за семь дней пребывания, даже если поездка продлится дольше. Таким образом, предельная сумма составит 140 реалов (около $25) с человека.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118951",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118951",
-      "published_at": "2026-12-24T18:28:57+00:00",
-      "text": "В ДНР без центрального отопления остаются 206 из 12 809 многоквартирных домов, – сообщает Ситуационный штаб региона. Там заверили: продолжаются работы по устранению неисправностей и восстановлению теплоснабжения. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238004",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238004",
-      "published_at": "2026-12-24T18:20:39+00:00",
-      "text": "Бельгия заявила, что передала Украине еще 10 F-16. Ранее Бельгию обвиняли в том, что часть из ранее переданных самолетов не летает и на них нет комплектующих. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352244",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352244",
-      "published_at": "2026-12-24T18:20:07+00:00",
-      "text": "В Рио-де-Жанейро с конца марта введут туристический налог в $3,5 в сутки. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/39256",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39256",
-      "published_at": "2026-12-24T18:14:55+00:00",
-      "text": "«Альтернатива для Германии» отказывается помогать Украине. За это её хотят запретить Макс Литвинов специально для подписчиков @wargonzo в МАХ В немецких верхах крепнет намерение запретить «Альтернативу для Германии». Бундесрат (верхняя палата парламента) проголосовал за создание рабочей группы, которая займётся сбором доказательств и оценкой правовых последствий запрета. Свои рекомендации группа должна представить не позднее 1 ноября 2027 года. Запретить политическую партию вправе только Федеральный конституционный суд. С ходатайством в суд может обратиться правительство или одна из палат парламента. Мерц сказал, что правительство этим заниматься не будет. Ставка сделана на бундесрат: там у сторонников запрета устойчивое большинство. Параллельно идёт атака на партию со стороны спецслужб. В пяти землях местные отделения «Альтернативы» признаны «правоэкстремистскими». Была попытка приклеить такой ярлык и всей партии. АдГ решение оспорила, в марте состоится судебное разбирательство. Страхи правящей элиты понятны. При сохранении нынешней динамики «Альтернатива» гарантированно побеждает на будущих парламентских выборах. Это воспринимается как катастрофа. Задача-максимум – полностью вывести партию из игры, а если не удастся, то хотя бы лишить финансирования. Что конкретно предъявляют «Альтернативе»?… 👉🏻 Читать дальше в МАХ @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238001",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238001",
-      "published_at": "2026-12-24T18:04:41+00:00",
-      "text": "Ждали с востока, а прилетело из Киева ВВС Финляндии впервые со времён Второй мировой войны сбили воздушную цель в собственном небе — и, по основной версии финских властей, прилетела она вовсе не из России, а с т.н. Украины. 23 декабря неопознанный беспилотный объект (дрон или ракета) пересёк восточную границу страны. Истребители F/A-18 Hornet вели его больше получаса и в 11:55 уничтожили ракетой AIM-120 AMRAAM над малонаселённым районом Хавуккамяки в центральной Финляндии. Хотя пограничная служба и военные официально подчёркивают, что обломки ещё ищут и окончательных выводов нет, правительственный источник газеты Helsingin Sanomat прямо назвал украинское происхождение объекта базовой версией следствия. Ту же гипотезу в эфире MTV News озвучил экс-министр обороны Антти Кайкконен . Причём сценарий давно не секрет. Ещё в начале года глава финской военной разведки предупреждал, что при ударах украинских дронов по целям у Финского залива и работе российских систем РЭБ заблудившиеся аппараты будут всё чаще залетать в Финляндию. Примечательно, что финские пограничники оперативно связались с российскими коллегами, а министр обороны Антти Хяккянен поспешил успокоить граждан, заявив об отсутствии «прямой военной угрозы». Вышло неловко — буквально накануне министр объявлял о подключении к постоянной системе ПВО НАТО ради защиты от Москвы, а первым же боевым трофеем с 1945 года рискует оказаться беспилотник союзника . @evropar",
+      "url": "https://t.me/rian_ru/352247",
+      "published_at": "2026-12-24T19:52:33+00:00",
+      "text": "SpaceX обвинила Украину в масштабном несанкционированном использовании Starlink для БПЛА. При этом ни Киев, ни Вашингтон не закупали услуги Starlink для применения в области военной авиации, а сама компания не соглашалась на такое использование. 🔹 Подписаться…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
         "kyiv",
-        "missile",
-        "moscow",
-        "strike"
+        "procurement"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412580",
+      "id": "dva_majors/103912",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103912",
+      "published_at": "2026-12-24T19:50:22+00:00",
+      "text": "✨ Сбор на Краматорское направление ✨ 417 человек участвовали в сборе за сутки Фронтовикам для более эффективного выполнения боевых задач, а также обеспечения передовых позиций электроэнергией необходима народная поддержка. ▪️ Генератор -4шт- 250 000 ₽ ▪️ Электр. станц. -3шт- 350 000 ₽ Необходимо: 600 000 ₽ Собрано за сутки: 140 750 ₽ Собрано всего: 294 647 ₽ Осталось собрать: 305 353 ₽ - Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк: https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — БФ Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238008",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238008",
+      "published_at": "2026-12-24T19:43:01+00:00",
+      "text": "🫡 Тактическая выучка отделения прикрытия Тренировка военнослужащих отделения прикрытия МОГ ГВ «Запад» Военнослужащие отделения прикрытия МОГ ГВ «Запад» отрабатывают тактические нормативы на полигоне. Бойцы занимают оборонительные рубежи, организуют систему огня и тщательно маскируют позиции. Личный состав тренирует слаженное взаимодействие, быстрое развертывание средств поражения и ведение прицельного огня на упреждение. ✌️ Надежное прикрытие – залог успешного выполнения боевой задачи Оперативный простор 👻 Мы в MAX!",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412585",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412580",
-      "published_at": "2026-12-24T18:01:02+00:00",
-      "text": "Главные новости к этому часу: ▪️ Никакой украинской территории в российских Донбассе и Новороссии нет, заявил Путин журналисту \"Вестей\" Зарубину. ▪️ Киевский режим перед перемирием атаковал российские мирные населенные пункты, сообщила Мария Захарова. ТАСС собрал ключевые заявления официального представителя МИД. ▪️ РФ в ответ на санкции Японии бессрочно запретила въезд 16 физлицам. ▪️ Путин установил почетное звание \"Заслуженный реставратор\". ▪️ Решетникова избрали председателем набсовета ВТБ. ▪️ Росатом назвал сроки заливки бетона на энергоблоке №2 АЭС \"Пакш-2\". ▪️ Аниматора по делу о пожаре в Butler отправили под домашний арест. ▪️ Члена банды Басаева осудили за нападение на ОМОН в 1999 году. ▪️ Из-за сооружения бального зала в восточном крыле Белого дома стало известно местоположение бункера лидера США, пишет The New York Times. ▪️ В Общественном совете при ФСБ призвали создавать отечественные видеоигры. ▪️ ФК \"Зенит\" подал иск на 19 млн рублей к организаторам концерта Канье Уэста. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/412585",
+      "published_at": "2026-12-24T19:42:02+00:00",
+      "text": "▶ Несущая стена обрушилась в школе №18 в Новомосковске Тульской области, сообщает прокуратура региона. Детей не было в школе во время обрушения стены, пострадавших нет, рассказали в МЧС. Видео: Канал прокуратуры Тульской области в \"Максе\" ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/412583",
+        "https://t.me/tass_agency/412582"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412584",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412584",
+      "published_at": "2026-12-24T19:36:03+00:00",
+      "text": "В Киеве полноценно работает лишь 1 мост из 6, сообщили в городской государственной администрации. С конца октября из-за повреждения мостов через Днепр в Киеве регулярно возникает транспортный коллапс. Машины часами стоят в пробках, с перебоями ходит общественный транспорт. Некоторые переходят мосты пешком.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "kyiv",
-        "sanctions",
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/34234",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/34234",
+      "published_at": "2026-12-24T19:33:40+00:00",
+      "text": "🗓 On December 24, Foreign Minister Sergey Lavrov chaired a meeting of the Foreign Ministry Collegium, which focused on Donald Trump Administration’s foreign policy course and prospects for Russian-American relations following the US midterm congressional elections. The Collegium conducted a comprehensive assessment of the current state of bilateral engagement with the United States and outlined further steps to promote cooperation in the political, economic, cultural and humanitarian spheres, as well as in international affairs. In this context, and taking into account the outcomes of the trilateral meeting of the heads of state of Russia, China and the US in Shenzhen on November 19, the three nations’ shared responsibility for maintaining international peace and security was highlighted. ❗️ Despite the current political situation and substantial differences on certain issues, Russia remains interested in establishing stable and mutually beneficial mechanisms for cooperation with the United States. Particular emphasis was placed on the importance of ensuring that efforts to restore Russian-American relations continue to be guided by the fundamental principles of equality, non-interference in internal affairs and mutual respect for each other’s interests. The Collegium set specific tasks for the Foreign Ministry with regard to the further development of dialogue with the US, in close coordination with other government agencies.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31369",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31369",
+      "published_at": "2026-12-24T19:33:11+00:00",
+      "text": "📆 Top News Today ❗️ In accordance with the order of the Supreme Commander-in-Chief of the Russian Armed Forces, all the Groups of Forces deployed in the special military operation zone strictly observe the state of ceasefire from 00:01 of 24 December remaining in previously taken lines and positions. ⏱️ Seconds matter : the Tsentr Group's servicemen of the 177th Marine Regiment hone skills at the training ground. ▫️ Their front line is the operating table : medics of the 5th Guards Motorised Rifle Brigade named after A.V. Zakharchenko (Tsentr Group of Forces) save fighters on the front line. ▫️ Rescue under fire : the Vostok Group's engineers create UGVs to evacuate damaged equipment. Stronger with every passing day! #TopNews 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238007",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238007",
+      "published_at": "2026-12-24T19:23:01+00:00",
+      "text": "\"Ждуны\" не дождутся: сапёры танкового полка чистят дороги от вражеских дронов-засад. Бойцы инженерно-сапёрной роты 89-го танкового полка, где служат военнослужащие из Иркутской области, продолжают работу в зоне СВО. Подразделение действует на Константиновском, Дружковском и Краматорско-Дружковском направлениях. Одна из их задач – не дать \"ждунам\" противника безнаказанно караулить наши маршруты и охотиться на бойцов. А чтобы засечь и уничтожить таких дронов, по маршрутам движения патрулируют наши беспилотники \"Мавики\". С их помощью также ведут дистанционное разминирование и следят за дорогами – чтобы не пропустить технику противника. В среднем за сутки бойцы уничтожают от 2 до 4 \"ждунов\". На видео – кадры такой работы. Народный фронт передал бойцам подразделения еще один \"Мавик\" и АКБ к нему. Пока что дрон готовят к работе: его нужно укомплектовать сбросниками и перепрошить. После подготовки он присоединится к строю таких же БПЛА и встанет в один ряд с теми, кто уже чистит дороги от \"ждунов\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203045",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203045",
+      "published_at": "2026-12-24T19:11:53+00:00",
+      "text": "❗️ The Embassy of Russia in Pakistan strongly condemns the terrorist attack perpetrated during a funeral prayer on December 24 in Khyber District of Khyber Pakhtunkhwa. Targeting people gathered to observe a religious rite and pay their final respects to the deceased is yet another demonstration of the inhumane nature of terrorism. We stress the need to combat terrorism in all its forms and manifestations. We hope that those responsible for this crime will be identified and brought to justice. We extend our condolences to the families and loved ones of the victims and wish the injured a speedy recovery.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/54326",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54326",
-      "published_at": "2026-12-24T18:00:50+00:00",
-      "text": "❗️ Medvedev just released this banger of a Christmas greeting to Macron, Merz, Burns and rabid witches like Ursula and Kaja. 😁 He went on to suggest they should be burnt at the stake Holy inquisition style. @AussieCossack",
+      "id": "intelslava/100562",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100562",
+      "published_at": "2026-12-24T19:08:45+00:00",
+      "text": "🇺🇸 ❌ 🇮🇷 🇮🇶 - Preliminary reports of a U.S. Airstrike on a vehicle in Jurf al-Nasr, Babil Governate, Iraq. Locals report that a U.S. Hellfire AGM launched from a MQ-9 drone hit a car, killing 6 members of the Iranian Proxy PMF. @GeoPWatch",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100561",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100561",
+      "published_at": "2026-12-24T19:08:04+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — Zelensky accused Russia of violating the ceasefire with attacks using FPV drones, artillery, and drone-dropped munitions. At the same time, he stated that missile strikes and air-dropped bombs have ceased. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203043",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203043",
+      "published_at": "2026-12-24T19:06:45+00:00",
+      "text": "🇺🇸 🇮🇶 | Possible assassination attempt, again, in Iraq, by the US A US drone reportedly struck 2 cars in Jurf al-Nasr, north of Babylon, hinting at another assassination attempt. This follows the drone strike on a vehicle 2 days ago in Iraq which killed an Iraqi resistance commander & 3 Iranians. @FotrosResistancee",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100560",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100560",
+      "published_at": "2026-12-24T19:06:30+00:00",
+      "text": "🇩🇪 🇺🇦 🇷🇺 ⚡️ — Germany is offering negotiations to extend the ceasefire in Ukraine, Chancellor Merkel stated. The goal is to establish a continuous ceasefire and, during that time, to agree on a complete cessation of hostilities. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352246",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352246",
+      "published_at": "2026-12-24T19:06:29+00:00",
+      "text": "Школа частично обрушилась в Новомосковске Тульской области, пострадавших нет. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39257",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39257",
+      "published_at": "2026-12-24T19:03:25+00:00",
+      "text": "⚡️ СпецрепортажWG ⚡️ Глаза Краснолиманского направления: как происходит боевая работа расчётов БпС ⚡ ️ Развитие технологий всегда меняет способы ведения боевых действий. Сейчас эпицентр противостояния сместился в небо, поэтому у парней из 25 бригады БпС работы на Краснолиманском направлении хватает всегда. Сам процесс здесь устроен по принципу единого конвейера, где тыл и передовая слились в одно целое. В одном из цехов кипит работа: инженеры собирают самые разные виды беспилотников, каждый из которых заточен под свои боевые задачи: «Молния-2», «Утка-2», «Оса». В другом цеху находятся разведчики и операторы. Они анализируют поступающие данные, планируют вылеты и тут же поднимают «птиц» в воздух. Лёгкой работы на Краснолиманском направлении не бывает. Враг научился хорошо маскироваться. Позиции и укрытия противника приходится выискивать буквально по крупицам. Чтобы вскрыть оборону и расчистить безопасный путь для продвижения нашей пехоты, операторам БпС и разведчикам приходится прикладывать колоссальные усилия, проявляя ювелирную точность и железную выдержку. Какие беспилотники используют наши бойцы для работы на Краснолиманском направлении и как работает 25 бригада БпС – смотрите в репортаже Александра Максименко , специально для «Первого канала»: 👉🏻 Смотреть на RUTUBE 👉🏻 Смотреть в ВК 👉🏻 Смотреть на ДЗЕН 👉🏻 Смотреть в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118952",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118952",
+      "published_at": "2026-12-24T19:02:03+00:00",
+      "text": "На занятиях штурмовые группы ВС России учатся быстро пробегать открытые участки, отстреливаясь от FPV-дронов, и доводят до автоматизма работу в боевых двойках и тройках. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238006",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238006",
+      "published_at": "2026-12-24T19:00:59+00:00",
+      "text": "Представляем вашему вниманию служебный сборник «материалов конференции по изучению и внедрению опыта Сил поддержки» Командования Сил поддержки ВСУ, подготовленный в декабре 2025 года. За официальными формулировками об обобщении боевого опыта, внедрении стандартов НАТО и технологической модернизации скрывается далеко не благополучная картина. Украинские офицеры сами признают недостаточную подготовку военнослужащих, технические проблемы новых образцов вооружения, неэффективное расходование государственных ресурсов и откровенный «хаос» в учетной документации. Особого внимания заслуживают сведения о подрывах гражданской техники, гибели мирного населения на минных полях и подготовке объектов критической инфраструктуры к разрушению. На фоне масштабной западной помощи и заявлений об успешной модернизации ВСУ документ демонстрирует серьезные проблемы управления, финансового контроля и организации деятельности военных подразделений тылового обеспечения. Как сами можете убедиться, это не наши выдумки, а свидетельства самих украинских военных, изложенные в документе с грифом «Для служебного пользования». Мы знаем, что эти материалы будут интересны для изучения специалистами, поэтому публикуем эту книжечку ограниченного доступа. источник",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
