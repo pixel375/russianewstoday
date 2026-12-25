@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-24T22",
-  "generated_at_utc": "2026-12-24T23:09:16.954666+00:00",
-  "window_start_utc": "2026-12-24T22:00:00+00:00",
-  "window_end_utc": "2026-12-24T23:00:00+00:00",
+  "hour_id": "2026-12-24T23",
+  "generated_at_utc": "2026-12-25T00:01:40.777848+00:00",
+  "window_start_utc": "2026-12-24T23:00:00+00:00",
+  "window_end_utc": "2026-12-25T00:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
@@ -21,7 +21,7 @@
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -33,7 +33,7 @@
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -105,122 +105,134 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 9,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 9,
-    "retained_without_keyword_match": 6,
+    "raw_posts": 11,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 9,
-    "candidate_posts": 9
+    "deduplicated_posts": 10,
+    "candidate_posts": 10
   },
   "posts": [
     {
-      "id": "tass_agency/412596",
+      "id": "rian_ru/352255",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352255",
+      "published_at": "2026-12-24T23:53:12+00:00",
+      "text": "ФНС заблокировала счета компаний Влада А4. Налоговая служба приостановила операции по счетам пяти компаний из-за их долгов, учредителем которых в том числе является блогер, следует из материалов в распоряжении РИА Новости. Согласно им, Бумага владеет долями в нескольких компаниях — «А4 Кидс Кузьминки» (доля — 25%), «Дпицца Северо-восток» (5%), «Кидссити» (25%), «А4 Магазин» (39%) и «А4 Трейд» (100%). 🔹 Подписаться / Мы в \"Максе \"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412601",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412596",
-      "published_at": "2026-12-24T22:48:01+00:00",
-      "text": "❗️ В ходе рождественского перемирия в ДНР зафиксированы две атаки со стороны ВСУ. Это следует из сводки управления по документированию военных преступлений Украины администрации главы и правительства ДНР.",
+      "url": "https://t.me/tass_agency/412601",
+      "published_at": "2026-12-24T23:50:01+00:00",
+      "text": "МВД объявило в розыск по уголовной статье бывшего первого заместителя командующего силами специальных операций ВСУ Олега Нечаева*. Это следует из базы розыска ведомства. Ранее суд Москвы арестовал заочно Нечаева по обвинению в применении запрещенных средств и методов ведения войны. * внесен в РФ в перечень террористов и экстремистов ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "moscow"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/352253",
+      "id": "rian_ru/352254",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352253",
-      "published_at": "2026-12-24T22:43:31+00:00",
-      "text": "Новогодняя ночь в России будет аномально теплой. На европейской территории страны ожидается околонулевая температура, в Поволжье — от минус одного до минус шести градусов, на Урале и в Западной Сибири — около минус десяти до минус 15 градусов, рассказал в интервью РИА Новости синоптик Евгений Тишковец. «Для жителей европейской территории России прогноз такой себе, мне он не очень нравится как русскому человеку. Столбики термометров будут плясать около нулевой отметки. Ночью это около нуля, слабые заморозки, соответственно, на дорогах скользко», — сказал он. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352254",
+      "published_at": "2026-12-24T23:48:30+00:00",
+      "text": "Россиян предупредили о новой предновогодней схеме мошенников. Аферисты предлагают в локальных чатах и соцсетях якобы редкий товар со скидкой для постоянных клиентов, а после внесения предоплаты за него «продавец» исчезает, рассказали в МВД. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412595",
+      "id": "tass_agency/412600",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412595",
-      "published_at": "2026-12-24T22:40:01+00:00",
-      "text": "▶️ Эпидемиологический порог порядка 15 регионов России превышен, возможно, где-то придется отменить проведение новогодних елок. Такое предположение в интервью ТАСС высказал академик РАН Геннадий Онищенко. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/412600",
+      "published_at": "2026-12-24T23:44:01+00:00",
+      "text": "Мошенники размещают на сервисах по поиску работы объявления о наборе сборщиков новогодних подарков и курьеров, предлагая выгодные условия, но при оформлении требуют оплатить доставку первых материалов или внести залог за специальную форму. Об этом ТАСС сообщил эксперт платформы \"Мошеловка\" Галактион Кучава.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20321",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20321",
-      "published_at": "2026-12-24T22:35:14+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 President Trump says \"we control everything in Iran.\" @BRICSNews",
+      "id": "tass_agency/412599",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412599",
+      "published_at": "2026-12-24T23:28:01+00:00",
+      "text": "Кандидат в президенты Франции Николя Дюпон-Эньян предложил журналисту телеканала LCI Тома Мизраши поехать в Донбасс. Также он уточнил у ведущего, есть ли у того дети и отправил бы он их воевать. Политик добавил, что устал от \"людей на телеэкранах, которые отправляют Францию на войну\", сидя в безопасности.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203050",
+      "id": "tass_agency/412598",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412598",
+      "published_at": "2026-12-24T23:15:17+00:00",
+      "text": "Трамп выразил надежду на соблюдение режима прекращения огня между Россией и Украиной. Так президент США ответил на вопрос о том, какими будут последствия в случае нарушения режима прекращения огня. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203052",
       "channel": "DDGeopolitics",
       "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203050",
-      "published_at": "2026-12-24T22:34:00+00:00",
-      "text": "🇺🇦 \"THIS IS THE LAST MOMENT\": JEWISH COMMUNITY DECLARES EMERGENCY, PREPARES TO FLEE ZAPOROZHYE The Jewish community of Zaporozhye has declared a state of emergency and is organizing an evacuation to Dnepropetrovsk, The Jerusalem Post reports. Around 1,000 Jews remain in the city, after many others left earlier in the conflict. The operation is run by the Chabad network's relief organization in Ukraine together with the local community, led by Rabbi Nachum Ehrentreu. Organizers say requests to leave are climbing by the minute, including from families with small children, the elderly and Holocaust survivors. Most of the community lives on the left bank, the side closer to the front. With the city's bridges heavily bombed, organizers say a single bypass road to Dnepropetrovsk is the only way out, and they are struggling to find buses, fuel and drivers willing to make the trip. Rabbi Simcha Levenhartz, who heads the relief group's field operations, warns that it may soon be impossible to leave the city at all. The first convoy was scheduled for Thursday morning. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352251",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352251",
-      "published_at": "2026-12-24T22:32:10+00:00",
-      "text": "В России создали первый отечественный медицинский биопринтер. Устройство уже готовят к регистрации, чтобы использовать для создания конструкций, направленных на восстановление тканей при стоматологическом вмешательстве, сообщили в пресс-службе Сеченовского университета. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/DDGeopolitics/203052",
+      "published_at": "2026-12-24T23:06:03+00:00",
+      "text": "🇵🇸 \"SHUT UP, Stop Asking About WATER\" Gaza Whistleblower Lt. Col. Anthony Aguilar, a retired US Green Beret who worked at the Gaza Humanitarian Foundation aid sites, says he kept reporting that no water was going in. He was told it was not part of the contract, and that the contract was with Israel. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/352250",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352250",
-      "published_at": "2026-12-24T22:15:30+00:00",
-      "text": "Германия переплатила свыше 134 миллиарда евро за отказ от поставок газа из России. Сумма не учитывает свыше 50 миллиардов евро, выделенных из бюджета страны на спасение крупнейших газовых импортеров, заявили в посольстве. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412594",
+      "id": "tass_agency/412597",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412594",
-      "published_at": "2026-12-24T22:08:01+00:00",
-      "text": "\"Яндекс\" решил не регистрировать в Роспатенте фиолетовый цвет Pantone 2097C как товарный знак и отозвал свою заявку, выяснил ТАСС.",
+      "url": "https://t.me/tass_agency/412597",
+      "published_at": "2026-12-24T23:05:13+00:00",
+      "text": "Мошенники начали применять схему обмана, связанную с подарками для постоянных клиентов — под предлогом их раздачи выманивают у граждан персональные данные. Об этом сообщил ТАСС член Общественной палаты РФ Евгений Машаров. Он также рассказал, что аферисты рассылают сообщения с ссылкой для покупки якобы подарочного сертификата. При переходе по ссылке нужно ввести данные банковской карты. Мошенник таким образом получает и денежные средства, и персональные данные гражданина.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238015",
+      "id": "DDGeopolitics/203051",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203051",
+      "published_at": "2026-12-24T23:04:56+00:00",
+      "text": "🎄 #MerryChristmas to all celebrating today!",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/MFARussia/34236"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238016",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238015",
-      "published_at": "2026-12-24T22:02:01+00:00",
-      "text": "Охота на пехоту ВСУ в зоне ответственности Северян Командование ВСУ продолжает очищать Украину от мужского населения, отловленного на улице. В этом серьезную роль играют расчеты FPV группировки \"Север\". Северный Ветер",
+      "url": "https://t.me/boris_rozhin/238016",
+      "published_at": "2026-12-24T23:04:33+00:00",
+      "text": "Операторы батальона «Волхов» 37 ОБр БпС поражают \"Бабу-Ягу\" противника.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
