@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-25T05",
-  "generated_at_utc": "2026-12-25T06:01:40.051729+00:00",
-  "window_start_utc": "2026-12-25T05:00:00+00:00",
-  "window_end_utc": "2026-12-25T06:00:00+00:00",
+  "hour_id": "2026-12-25T06",
+  "generated_at_utc": "2026-12-25T07:00:42.475130+00:00",
+  "window_start_utc": "2026-12-25T06:00:00+00:00",
+  "window_end_utc": "2026-12-25T07:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
@@ -27,7 +27,7 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -45,43 +45,43 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 10
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 5
     },
     {
       "handle": "rybar_in_english",
       "name": "Rybar in English",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 4
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -99,71 +99,177 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 22,
-    "relevant_posts": 8,
-    "editorial_pool_posts": 22,
-    "retained_without_keyword_match": 12,
+    "raw_posts": 23,
+    "relevant_posts": 5,
+    "editorial_pool_posts": 23,
+    "retained_without_keyword_match": 17,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 20,
-    "candidate_posts": 20
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "AussieCossack/54333",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54333",
-      "published_at": "2026-12-25T05:59:05+00:00",
-      "text": "❗️ FSB has foiled a Ukrainian-planned car bombing targeting a high-ranking Russian military officer in Moscow. Two Ukrainian agents and three other Russian citizens involved in the preparations have been detained. The FSB says the bomb, concealed inside a portable charging station, contained 6 kg of explosives and was to be remotely detonated from Ukraine. @AussieCossack",
+      "id": "rian_ru/352273",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352273",
+      "published_at": "2026-12-25T06:59:45+00:00",
+      "text": "Серийное производство российских базовых станций для сетей 5G планируют запустить уже в следующем году. Это следует из презентации Шадаева. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118958",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118958",
+      "published_at": "2026-12-25T06:51:18+00:00",
+      "text": "Сотрудники Минприроды ДНР усиливают защиту лесов от самовольных вырубок в преддверии новогодних праздников Сообщили в в Филиале \"Южный\" ВНИИ экологии Минприроды России. Сотрудники Министерства природных ресурсов и экологии Донецкой Народной Республики провели рейды по охране хвойных насаждений в предновогодний период на территориях ГБУ ДНР «Старобешевский лесхоз», ГБУ ДНР «Тельмановский лесхоз» ГБУ ДНР «Приазовский лесхоз» и ГБУ ЛРП «Донецкий кряж». Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "donetsk"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103915",
+      "id": "rian_ru/352272",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352272",
+      "published_at": "2026-12-25T06:49:54+00:00",
+      "text": "Трое детей погибли при пожаре в самарской многоэтажке – по данным СК, взрослые оставили их без присмотра. Возбуждено уголовное дело, следователи устанавливают все обстоятельства произошедшего. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238026",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238026",
+      "published_at": "2026-12-25T06:47:01+00:00",
+      "text": "Запущено автомобильное движение по Крымскому мосту по временной схеме, сообщил Хуснуллин.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352267",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352267",
+      "published_at": "2026-12-25T06:46:50+00:00",
+      "text": "❗️ Автомобильное движение по Крымскому мосту запустили по временной схеме, сообщил Хуснуллин. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/rian_ru/352266"
+      ],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103920",
       "channel": "dva_majors",
       "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103915",
-      "published_at": "2026-12-25T05:58:26+00:00",
-      "text": "⚡️ ❗️ ФСБ предотвратила теракт против высокопоставленного российского военнослужащего в Москве Покушение готовили по заданию украинских спецслужб. Возле дома офицера планировали взорвать заминированный автомобиль, который перегнали из Перми. Подрыв должны были провести дистанционно, с территории Украины. В машине нашли мощное самодельное взрывное устройство, замаскированное под портативную зарядную станцию. Сотрудники ФСБ задержали двух граждан России: жителя Перми 1994 года рождения и жителя Санкт-Петербурга 1997 года рождения. Один следил за распорядком дня и передвижениями офицера и передавал сведения куратору. Второй оформлял сим-карты, которые собирались использовать для управления взрывным устройством. Также задержаны трое россиян 2008 и 2009 годов рождения из Астраханской, Томской и Тульской областей. Они передали посторонним личные данные, в том числе от «Госуслуг», для регистрации сим-карт. Возбуждено уголовное дело о приготовлении к теракту и незаконном обороте взрывных устройств. 🎯 @opersvodki 💬 ОС в MAX",
+      "url": "https://t.me/dva_majors/103920",
+      "published_at": "2026-12-25T06:43:15+00:00",
+      "text": "❗️ Крымский мост открыт для движения автотранспорта по временной схеме - Минтранс При этом на подъездах к переходу через Керченский пролив по-прежнему действуют обязательные правила: нужно пройти досмотр транспорта и багажа. ▫️ Достоверные сведения о времени ожидания и об очереди на пунктах досмотра – в официальном канале Крымского моста в Макс . ☎️ Телефон горячей линии: +7 (499) 495-00-11 Два майора ✨ Два майора в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "crimea"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/54332",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54332",
-      "published_at": "2026-12-25T05:55:33+00:00",
-      "text": "❗️ Turkey is preparing to transfer its S-400 systems to Indonesia, reportedly after receiving preliminary approval from Moscow. Ankara hopes the move will help lift US sanctions and pave the way for its return to the F-35 programme. 🇦🇺 What does this mean for Australia? Long-range Russian radars sitting north of Australia change the electromagnetic environment for RAAF maritime patrols (like P-8A Poseidons) and surface ships. The sharpest worry in Canberra and Washington is electronic intelligence (ELINT) and radar-signature exposure—especially around forward hubs like RAAF Base Tindal—which could force tighter emissions rules or limit where fifth-generation jets fly and train. Even though the units come from Turkey, Indonesia would still rely on Russia for spare parts, maintenance, and software/missile support, raising concerns in Canberra about Russian technicians or data access close to Australia's northern approaches. Depending on where Indonesia deploys the batteries (which have an engagement range of up to 400 km), the S-400 creates a large anti-access/area-denial (A2/AD) bubble across key archipelagic chokepoints that Australia relies on for trade and military transit. Exercises like Pitch Black (hosted in northern Australia) and Super Garuda Shield (in Indonesia) rely on close air-maritime integration. U.S. and Australian security rules would forbid linking Western command-and-control networks with Russian air-defence radars, limiting how realistically the two militaries can train together. @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "moscow",
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412626",
+      "id": "tass_agency/412630",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412626",
-      "published_at": "2026-12-25T05:51:08+00:00",
+      "url": "https://t.me/tass_agency/412630",
+      "published_at": "2026-12-25T06:42:54+00:00",
+      "text": "🚨 Трое детей погибли при пожаре в жилом доме в Самаре, сообщили в МЧС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103919",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103919",
+      "published_at": "2026-12-25T06:42:32+00:00",
+      "text": "‼️ Сегодня утром запущено автомобильное движение по Крымскому мосту по временной схеме - Хуснуллин ✨ По всей видимости, речь про временное использование ж/д части (арки) для проезда машин. Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412629",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412629",
+      "published_at": "2026-12-25T06:33:50+00:00",
+      "text": "Специалисты круглосуточно работают на Крымском мосту, движение поездов возобновят после завершения работ, сообщили в кабмине.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/103917",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103917",
+      "published_at": "2026-12-25T06:31:53+00:00",
+      "text": "📝 Дроны с подвохом 📝 В Варшаве решили, что лучшая защита восточной границы — поскорее отдать деньги ВПК . Руководство баварской Quantum Systems получило контракт на поставку польской армии разведдронов Vector AI . В пакет вошли обучение, сервис и софт MOSAIC UXS для встраивания аппаратов в систему управления НАТО. На такой шаг в Польше пошли, ссылаясь на регулярные инциденты в небе у восточных границ. В рекламных релизах Quantum Systems делает упор на боевой опыт: якобы дроны делают на т.н. Украине свыше 20 тысяч вылетов в год. Для фирмы это первый выход на польский рынок — вслед за сделками с агентством НАТО и властями Молдавии . Вот только хвалёный боевой опыт не спасает баварские системы от дыр в защите. Месяц назад серверы Quantum Systems взломали , вшив вредоносный код прямо в штатное обновление лётного софта QBase. Заражённый пакет разошёлся по базам, сорвал учения Бундесвера и вынудил срочно запретить полёты Vector. 📌 К проблемам с софтом добавляется и мнимая технологическая независимость. По данным Европарламента, до 60% начинки европейских дронов идёт из Китая и США, и Quantum Systems не исключение — своего у неё пока только выпуск электромоторов. Но благодаря лоббизму властей Берлина фирма всё равно теснит даже польских производителей. ❗️ В итоге вместо реального укрепления обороны в Варшаве вновь покупают политическую лояльность союзников. Интеграция целой армии с чужой цифровой платформой, которую уже пробивали хакеры, приносит польским военным куда больше новых уязвимостей, чем защиты. 📎 Инфографика в высоком разрешении 📎 English version #Германия #инфографика #НАТО #Польша 👁 @evropar — на пороге смерти Европы 💸 Поддержать нас",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79176",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79176",
+      "published_at": "2026-12-25T06:26:44+00:00",
+      "text": "В целом, если начать наносить точные удары по мостам, то они перестают быть советскими",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412628",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412628",
+      "published_at": "2026-12-25T06:25:21+00:00",
       "text": "Мощное СВУ для теракта против военнослужащего в Москве закамуфлировали под портативную зарядную станцию, сообщает ФСБ.",
       "text_truncated": false,
       "related_urls": [],
@@ -173,212 +279,139 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412625",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412625",
-      "published_at": "2026-12-25T05:48:43+00:00",
-      "text": "Возле дома военнослужащего в Москве планировалось взорвать заминированный автомобиль, перегнанный из Перми, заявили в ФСБ. Машину планировали подорвать дистанционно с территории Украины. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "id": "rybar_in_english/36646",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36646",
+      "published_at": "2026-12-25T06:24:55+00:00",
+      "text": "⚡️ Two Majors #Summary as of the morning of December 25, 2026 ▪️ The Supreme Commander stated yesterday that the Christmas truce is generally being observed by both sides, despite some violations. Leaders of France, Germany, Italy, Poland, the United Kingdom, and the leadership of the EU issued a joint statement calling for a continuous ceasefire until January 8, with the possibility of further extension. The European leaders also expressed their willingness to join negotiations between Russia, the United States, and Ukraine [although it is unclear with whom and why they would want to communicate]. The Kremlin emphasized that there are no other agreements besides the three previously agreed-upon periods of ceasefire. ▪️ A representative of the Ukrainian negotiating group, Arachhamia , announced the launch of a mechanism for monitoring the ceasefire based on the U.S. European Command , involving representatives from Russia and Ukraine. The Kremlin stated that they are unaware of such a mechanism. ▪️ Yesterday, another exchange of bodies of deceased servicemen took place. 22 bodies were returned to the Russian side. A representative of the American negotiating group, Kushner, confirmed the continuation of work on the exchange of prisoners of war on a formula of 700 for 700, which the parties hope to complete by the end of the year. ▪️ In Rostov-on-Don, efforts are continuing to eliminate the consequences of a massive attack by the Ukrainian Armed Forces on the night of December 24th. The body of a woman was found under the rubble of an apartment building, bringing the death toll to two. One of the six injured remains in the hospital. A multi-apartment building and six private homes were damaged, and three more private homes were damaged in the village of Maltsevskaya in the Millerovsky district. A local state of emergency has been declared, and applications for compensation payments are being accepted. ▪️ In Kiev, despite the cessation of massive strikes, the situation with urban services remains difficult. Yesterday evening, the city administration reported the lack of heating in 2100 apartment buildings. According to utility workers, it will take five to seven days to restore heating, and an improvement in the electricity supply is expected in three to four days. Nine mobile boiler rooms are being used in hospitals that do not have their own heating. Additional heating points are being set up in the city. ▪️ \"Ukrenergo\" announced yesterday that Kiev and the Kiev region have switched to emergency power outages outside of the established schedules. Emergency restrictions were also introduced in the Dnepropetrovsk and Kharkov regions, including the regional centers. There are still problems with electricity supply in the Poltava, Zaporozhye, and the part of the Donetsk region controlled by Kiev. Today, most regions of Ukraine are scheduled for round-the-clock power outages for the population and restrictions on electricity consumption for industry. ▪️ The Russian Ministry of Defense stated at noon on December 24th that there were 346 violations of the ceasefire by the Ukrainian Armed Forces. At the same time, the Russian military department noted a general decrease in the intensity of combat operations. Ukrainian sources also acknowledge the absence of large-scale offensive operations, stating that there have been isolated cases of the use of drones and artillery. ▪️ In the Belgorod region, Yuri Fomchenko, the head of the Borisovskaya Central District Hospital, died from injuries sustained on December 23rd during an attack by the Ukrainian Armed Forces. The regional minister of health announced the intention to posthumously award the deceased with the Order of Courage. Governor Shuvaev stated that the authorities are considering options for relocating the population of border areas in the event of a further deterioration of the situation. Temporary accommodation centers are ready to receive citizens. It is also planned to quickly switch schoolchildren and students to distance learning. ▪️ On the Kramatorsk front, the enemy claims that critical infrastructure in Kramatorsk has been damaged even after the start of the truce. The head of the city administration reported a complete power outage in the city, as well as the cessation of water and gas supplies. The Russian military department claims that the ceasefire is being observed. ❗️ The first period of the Christmas truce ends at 00:01 Moscow time on December 26th, that is, tonight at midnight. There are currently no agreements on a ceasefire during the periods between the agreed-upon holiday periods. This summary was compiled by: ⚡️ Two Majors",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "donetsk",
+        "drone",
+        "kharkiv",
+        "kyiv",
+        "moscow",
+        "negotiation",
+        "strike",
+        "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118956",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118956",
-      "published_at": "2026-12-25T05:48:05+00:00",
-      "text": "❗️ В Москве предотвращен планировавшийся СБУ теракт в отношении высокопоставленного российского военнослужащего, сообщили в ФСБ. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/412623",
-        "https://t.me/tass_agency/412622"
-      ],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412624",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412624",
-      "published_at": "2026-12-25T05:47:56+00:00",
-      "text": "❗️ За подготовку теракта в Москве задержаны двое агентов СБУ, жители Перми и Петербурга, сообщили в ФСБ.",
+      "id": "dva_majors/103916",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103916",
+      "published_at": "2026-12-25T06:20:04+00:00",
+      "text": "\"Перемирие\". Курская область. Губернатор: «Всего в период с 9:00 24 декабря до 9:00 25 декабря сбито 5 вражеских беспилотников различного типа. 9 раз враг применил артиллерию по отселённым районам. 1 раз беспилотники атаковали нашу территорию с помощью взрывных устройств. В результате атак в селе Поды Хомутовского района повреждена крыша гаража. ✨ В целом по фронту, конечно, интенсивность ударов кратно ниже чем это обычно. Но вот в принципе так и будет выглядеть \" остановка огня \", которую предлагает Запад. Донбасс прошел всё это еще на стадиях \"Минских соглашений\", которые, как мы всем помним, по оценкам Меркель 🇩🇪 был нужны лишь для подготовки Украины к большой войне. Именно поэтому Москва требует прочного устойчивого мира, а это этого западноевропейского компота с европейскими воинскими контингентами/наблюдателями в виде слепых ОБСЕ/МАГАТЭ и им подобных. Два майора",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow"
+        "kursk",
+        "moscow",
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203056",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203056",
-      "published_at": "2026-12-25T05:46:57+00:00",
-      "text": "🇷🇺 An assassination against a high-ranking Russian military official using a car rigged with explosives was thwarted in Moscow. This was reported by the press service of the FSB. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352264",
+      "id": "rian_ru/352265",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352264",
-      "published_at": "2026-12-25T05:46:37+00:00",
-      "text": "❗️ СБУ хотела убить в Москве высокопоставленного российского военного, взорвав автомобиль, теракт предотвратили . Главное: 🔹 Задержаны пять россиян. Один из них арендовал в Москве квартиру напротив места, где живет военный, установил камеру и передавал данные СБУ. 🔹 Второй перегнал автомобиль из Перми и припарковал его так, чтобы точно убить военного. Из машины извлекли бомбу весом 6 килограммом, замаскированную под зарядную станцию. 🔹 Взорвать бомбу должны были дистанционно – с территории Украины. 🔹 Еще трое россиян в тот момент, когда СБУ готовила теракт, передавала свои личные данные для регистрации сим-карт, которые должны были использовать для дистанционного подрыва, сообщили в ФСБ. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203055",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203055",
-      "published_at": "2026-12-25T05:40:00+00:00",
-      "text": "🇷🇺 🎄 😁 Russian cosmonauts make a traditional New Year \"Olivier\" salad - any Russian will tell you there's no New Year without it 🔴 @DDGeopolitics",
+      "url": "https://t.me/rian_ru/352265",
+      "published_at": "2026-12-25T06:20:04+00:00",
+      "text": "Более 7000 педагогов на Украине могут мобилизовать из-за неточностей в госреестрах, пишут местные СМИ. Сейчас в нескольких электронных системах страны данные учителей не сходятся. Если это не исправят, то минобороны может не продлить им отсрочку от призыва. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412621",
+      "id": "tass_agency/412627",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412621",
-      "published_at": "2026-12-25T05:38:16+00:00",
-      "text": "В большую часть зданий больницы Дудинки запущено тепло, сообщили ТАСС в Минздраве Красноярского края.",
+      "url": "https://t.me/tass_agency/412627",
+      "published_at": "2026-12-25T06:17:02+00:00",
+      "text": "⚖ Суд взыскал почти 133 млн рублей с бывшей подруги Елены Блиновской и главного организатора ее марафонов Лилии Орленко, сообщил ТАСС один из участников процесса о банкротстве осужденной. Ранее Орленко дала на Блиновскую показания во время процесса по уголовному…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412620",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412620",
-      "published_at": "2026-12-25T05:37:18+00:00",
-      "text": "Губернатор Красноярского края Михаил Котюков прилетел в Дудинку, где несколько дней назад произошла крупная коммунальная авария. Об этом ТАСС сообщили в пресс-службе краевого правительства.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352263",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352263",
-      "published_at": "2026-12-25T05:25:12+00:00",
-      "text": "Из каких бокалов правильно пить разные виды вина, рассказал винодел Катаржин. 🔹 Для игристого, сделанного ускоренным резервуарным методом, подойдет тонкий, узкий и высокий бокал. Он сохраняет игру пузырьков. 🔹 Для игристых, сделанных классическим методом, подойдут более широкие бокалы. 🔹 Для красного вина лучше взять бокал пошире и побольше – тогда напиток будет \"дышать\", что поможет раскрыть его аромат. 🔹 Для белого вина лучше взять бокал поуже, в котором чаша поменьше – так оно дольше сохранит свежесть. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118955",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118955",
-      "published_at": "2026-12-25T05:20:18+00:00",
-      "text": "Бойцам группировки «Севера» прислали школьники России более 500 писем. Такие послания поднимают настроение бойцам на фронте, - сообщил командир взвода с позывным \"Пегас\". Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412619",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412619",
-      "published_at": "2026-12-25T05:19:02+00:00",
-      "text": "Путин в 2026 году совершил семь зарубежных визитов, следует из подсчетов ТАСС. Дважды президент съездил в Китай, один раз — в Индию. Еще четыре визита состоялись в страны СНГ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412618",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412618",
-      "published_at": "2026-12-25T05:11:02+00:00",
-      "text": "Мошенники обманывают россиян в преддверии Нового года, предлагая в соцсетях якобы редкий товар со скидкой для постоянных клиентов , после оплаты которого исчезают. Это следует из материалов МВД РФ, с которыми ознакомился ТАСС. Кроме того, злоумышленники могут создавать копии известных интернет-магазинов, маркетплейсов и билетных сервисов с их логотипами, шрифтами, каталогами и отзывами.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54331",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54331",
-      "published_at": "2026-12-25T05:08:40+00:00",
-      "text": "❗️ Aussie Cossack with his younger brother Lawrence. Christmas photo 30 years ago in Geelong. 🌲 Merry Christmas to those on the Western calendar today! @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118954",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118954",
-      "published_at": "2026-12-25T05:04:07+00:00",
-      "text": "🟥 День в истории Донбасса 25 декабря 1942 года летчик-истребитель Виктор Михеев совершил воздушный таран в небе Донбасса - под Каменск-Шахтинским . ▪️ Виктор Илларионович родился 5 октября 1918 года в деревне Приволье Пензенской губернии. ▪️ Окончил 7 классов и ФЗУ, работал помощником машиниста и занимался в парашютном кружке. ▪️ Окончил Энгельсскую военную авиационную школу летчиков. ▪️ На фронтах Великой Отечественной войны с 25 октября 1942 года. ▪️ 25 декабря 1942 года вступил в бой с шестью бомбардировщиками Ju-88, два из них подбил. Израсходовав все боеприпасы, третий уничтожил тараном. ▪️ Выпрыгнул из горящей машины на парашюте и на земле, несмотря на ранение, взял в плен экипаж сбитого «Юнкерса». ▪️ Об этом подвиге 24-летнего лейтенанта Михеева рассказала газета 17-й воздушной армии «Защитник Отечества». ▪️ Впоследствии воевал заместителем командира эскадрильи полка. Награжден орденами Красного Знамени и Красной Звезды. ▪️ Умер от ран 23 сентября 1943 года. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238023",
+      "id": "boris_rozhin/238025",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238023",
-      "published_at": "2026-12-25T05:01:01+00:00",
-      "text": "Замаскированную в лесу САУ ВСУ поразил расчет РУК «Ланцет» Укрытая в лесном массиве самоходная артиллерийская установка ВСУ выведена из строя расчетом РУК «Ланцет». Артиллерийскую позицию противника в ходе воздушной разведки обнаружили операторы разведывательного БПЛА ZALA Z-16. По выявленной САУ отработали барражирующим боеприпасом «Ланцет» с интеллектуальной системой наведения и распознавания целей ИРРА . Попадание по технике противника зафиксировал Z-16. @ZalaAero",
+      "url": "https://t.me/boris_rozhin/238025",
+      "published_at": "2026-12-25T06:17:01+00:00",
+      "text": "Трамп отверг обвинения о причастности России к взрыву завода боеприпасов в Сербии. \"С чего бы это была Россия? С чего бы это был кто-то, кого мы знаем? Может быть, этот взрыв произошел случайно, никто не знает\". (с) Трамп Также Трамп заявил, что США теперь владеют Гренландией, нравится это кому-то или нет.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100584",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100584",
+      "published_at": "2026-12-25T06:15:25+00:00",
+      "text": "🇺🇸 🇨🇺 ⚡️ — Trump stated that in the coming weeks , his administration will make a decision regarding the feasibility of a military operation in Cuba. He stated that he does not want to see military personnel or weapons on the island. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118957",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118957",
+      "published_at": "2026-12-25T06:15:18+00:00",
+      "text": "Бойцам 288-й гвардейской артиллерийской бригады вручили государственные и ведомственные награды в зоне СВО. Сообщили в Минобороны РФ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39259",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39259",
+      "published_at": "2026-12-25T06:13:43+00:00",
+      "text": "ФСБ предотвратила покушение на высокопоставленного военного в Москве В Москве сорвали убийство высокопоставленного военного. По данным ФСБ, теракт готовился по заданию украинских спецслужб. Всего задержали пять россиян. Двое из них живут в Перми и Санкт-Петербурге. По версии ведомства, один из ныне задержанных собирал сведения о военном и передавал их куратору. Второй готовил машину для нападения. В машине нашли самодельное взрывное устройство, амаскированное под зарядную станцию. Привести его в действие планировали дистанционно, с территории Украины. Ещё трое задержанных, 2008 и 2009 г.р живут в Астраханской, Томской и Тульской областях. Они предоставили свои данные кураторам, в том числе аккаунты на «Госуслугах», чтобы оформить SIM-карты для теракта. ФСБ также сообщила СМИ, что организатор нападения был сторонником «Исламского государства», запрещённой в России террористической организации. Он действовал с территории Украины. По словам ведомства, к подготовке причастны и представители самой организации. Нападение остановили на этапе подготовки, до того как взрывное устройство привели в действие. Имена организаторов и личность военного остаются не раскрытыми. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238024",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238024",
+      "published_at": "2026-12-25T06:04:52+00:00",
+      "text": "Детские вопросы военным | Медики Бойцы, которые боятся уколов, и вязаные Чебурашки в медицинской укладке. Что ещё можно узнать, когда вопросы для интервью придумывают дети? В нашей новой рубрике военные отвечают на самые разные вопросы о службе и жизни. Смешные, наивные, неожиданные, а порой серьёзные и даже философские. В кадре: • санитар отделения сбора и эвакуации раненых Валерия Жебенева . • старшая операционная медицинская сестра Анастасия Матвейчук . Выпуск подготовлен совместно с участниками движения «ЮНАРМИЯ» из разных регионов России. Рассказываем о наших военнослужащих в 📲 MAX , 📱 ВКонтакте и в 📱 Дзен . Подписывайтесь!",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36645",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36645",
+      "published_at": "2026-12-25T06:04:06+00:00",
+      "text": "• Fwd from @ 📝 Drones with a catch 📝 In Warsaw, they decided that the best defense of the eastern border is to quickly hand over money to the military-industrial complex . The leadership of Bavarian Quantum Systems received a contract to supply the Polish army with Vector AI reconnaissance drones. The package included training, service and MOSAIC UXS software for integrating the devices into the NATO command system. Poland took this step citing regular incidents in the sky near its eastern borders. In promotional releases, Quantum Systems emphasizes combat experience: allegedly the drones conduct over 20,000 sorties per year on so-called Ukraine. For the company, this is the first entry into the Polish market — following deals with NATO agency and Moldovan authorities . But the much-touted combat experience does not protect Bavarian systems from security holes. A month ago, Quantum Systems servers were hacked , with malicious code embedded directly into the standard flight software update QBase. The infected package spread across databases, disrupted Bundeswehr exercises and forced an urgent ban on Vector flights. 📌 Added to software problems is the illusory technological independence. According to the European Parliament, up to 60% of European drone components come from China and the USA, and Quantum Systems is no exception — so far it only manufactures electric motors in-house. But thanks to lobbying by Berlin authorities, the company still outcompetes even Polish manufacturers. ❗️ As a result, instead of real defense strengthening, Warsaw is once again buying political loyalty from allies. Integrating an entire army with a foreign digital platform that hackers have already breached brings Polish military far more new vulnerabilities than protection. 📎 High-resolution infographic 📎 English version #Germany #infographic #NATO #Poland 👁 @evropar — on the brink of Europe's death 💸 Support us Original msg",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412617",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412617",
-      "published_at": "2026-12-25T05:00:25+00:00",
-      "text": "Главные новости к этому часу: ▪️ В ДНР сообщили о двух атаках ВСУ во время рождественского перемирия. ▪️ США продадут странам НАТО ракеты для Patriot с целью передачи Украине. ▪️ В школе Новомосковска Тульской области обрушилась несущая стена. ТАСС собрал главное о происшествии. ▪️ Маск ответил конгрессмену на критику ограничения Starlink на Украине. ▪️ Политик Дюпон-Эньян предложил журналисту LCI поехать в Донбасс. ▪️ В России перестанут показывать \"Губку Боба\" и \"Кунг-фу Панду\" с 2027 года. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "strike"
       ],
       "possible_duplicate_urls": []
     }
