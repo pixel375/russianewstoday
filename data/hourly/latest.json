@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-25T12",
-  "generated_at_utc": "2026-12-25T13:48:41.562793+00:00",
-  "window_start_utc": "2026-12-25T12:00:00+00:00",
-  "window_end_utc": "2026-12-25T13:00:00+00:00",
+  "hour_id": "2026-12-25T16",
+  "generated_at_utc": "2026-12-25T17:37:48.021025+00:00",
+  "window_start_utc": "2026-12-25T16:00:00+00:00",
+  "window_end_utc": "2026-12-25T17:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 4
     },
     {
       "handle": "bricsnews",
@@ -39,19 +39,19 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 12
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 4
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -93,202 +93,46 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 34,
-    "relevant_posts": 15,
-    "editorial_pool_posts": 34,
-    "retained_without_keyword_match": 17,
+    "raw_posts": 22,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 22,
+    "retained_without_keyword_match": 18,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 32,
-    "candidate_posts": 32
+    "deduplicated_posts": 22,
+    "candidate_posts": 22
   },
   "posts": [
     {
-      "id": "DDGeopolitics/203081",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203081",
-      "published_at": "2026-12-25T12:58:21+00:00",
-      "text": "🇮🇷 🇺🇸 🇵🇸 \"Your fathers decorate Christmas trees. Gaza's fathers put up new tents\": IRGC sends Christmas message to Americans IRGC spokesman Hossein Mohebbi addressed the American people directly on Christmas Day, setting their holiday next to life in Gaza, where two million people are spending the winter in thin tents without heating, electricity or even baby formula. He said Gaza's children go to sleep hungry and are torn to pieces by bombs that America's \"warmongering rulers\" gifted to Israel, and that this is what the US president's peace plan has achieved. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412708",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412708",
-      "published_at": "2026-12-25T12:57:31+00:00",
-      "text": "Актер театра и кино Николай Маликов, известный по фильмам \"Чародеи\", \"Вокзал для двоих\" и \"Два капитана\", умер 23 декабря в возрасте 78 лет, сообщили ТАСС в его окружении. Причиной смерти заслуженного артиста РФ стала сердечная недостаточность.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79185",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79185",
-      "published_at": "2026-12-25T12:57:05+00:00",
-      "text": "Фон дер Ляйен потребовала от России продлить зимнее перемирие после 7 января. Посади свинью за стол, она и ноги на стол. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352295",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352295",
-      "published_at": "2026-12-25T12:46:53+00:00",
-      "text": "Власти и элита Украины тонут в коррупции, пока обычные люди пытаются выжить, заявила экс-советник Зеленского Юлия Мендель. По ее мнению, в Киеве сейчас нет тех, кто хотел бы закончить конфликт. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "corruption",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412707",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412707",
-      "published_at": "2026-12-25T12:46:01+00:00",
-      "text": "Российская экономика сейчас прочно стоит на ногах и выдерживает все вызовы, она выросла за последние три года на 10%. При этом инвестиции выросли на 36% за четыре года, заявил \"Вестям\" Александр Новак.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238054",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238054",
-      "published_at": "2026-12-25T12:43:01+00:00",
-      "text": "Бывший редактор СМИ Иркутска получил 5,5 года колонии за публичное оправдание терактов ВСУ, сообщили в антитеррористической комиссии Забайкальского края. Установлено, что мужчина опубликовал в мессенджере сообщения, оправдывающие теракты Киева в отношении военных объектов, а также атаки на инфраструктуру НПЗ в различных регионах России. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203080",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203080",
-      "published_at": "2026-12-25T12:41:21+00:00",
-      "text": "🇮🇷 Strait of Hormuz Christmas Vibes... 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/118977",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118977",
-      "published_at": "2026-12-25T12:40:30+00:00",
-      "text": "Школьное лесничество ЛНР стало одним из лучших в России. «В Федеральном агентстве лесного хозяйства РФ подвели итоги ежегодного Всероссийского заочного смотра‑конкурса „Лучшее школьное лесничество“. Школьное лесничество „Лесной патруль“ ЛНР стало призером смотра‑конкурса и заняло третье место в номинации „Практическая деятельность школьного лесничества“», — рассказали в Минприроды республики. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412706",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412706",
-      "published_at": "2026-12-25T12:38:01+00:00",
-      "text": "Эксперт Народного фронта предложил переименовать смешные названия населенных пунктов. Города можно назвать в честь современных деятелей культуры, политики и экономики, заявил ТАСС Павел Склянчук. Как ранее сообщалось, города Дно, Зима, Опочка и Пыталово вошли в топ оригинальных названий населенных пунктов России. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "wargonzo/39264",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39264",
-      "published_at": "2026-12-25T12:36:18+00:00",
-      "text": "Война без технологий невозможна. Дроны-антидроны-нейросети... Новые реалии быстро изменили подходы, и, как прежде, уже не будет. На гражданке без ИИ уже тоже ничего не происходит. Со следующего года на программе «СВОй бизнес» для ветеранов, кто решил пойти в предпринимательство, будет специальный модуль по искусственному интеллекту. Её организаторы – «Единая Россия», «Опора России» и Корпорация МСП – привлекли в партнеры Сбер, и тот сделал модуль и вдобавок ИИ-агента, который может проанализировать рынок, рассчитать финмодель и сделать пошаговый бизнес-план. Стартуют уже в январе. Бизнес на коленке уже тоже в прошлом. @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100591",
+      "id": "intelslava/100613",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100591",
-      "published_at": "2026-12-25T12:35:15+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Russian 41st Guards Unmanned Systems Brigade FPV drones strike Ukrainian infantry on the Zaporozhye axis, hitting two individual soldiers and a two-man team. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238053",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238053",
-      "published_at": "2026-12-25T12:35:07+00:00",
-      "text": "Россия уверенно сохраняет четвертое место в мире по размеру экономики, а безработица в стране практически отсутствует, заявил Владимир Путин на предновогодней встрече с членами правительства. Главное из заявлений президента: - Главное достижение 2026 года - сохранение стабильности российской экономики. Власти справились с основными вызовами. - Экономический рост мог быть выше, но этому помешали независящие от России обстоятельства. - Дефицит федерального бюджета оказался ниже запланированного и составил 2,7% ВВП. - Денежно-кредитная политика России остается устойчивой. - Необходимо обеспечить рост реальных зарплат россиян. - Жилищное строительство сохраняется на высоком уровне, а улучшение качества дорог отмечают сами граждане. - Расходы на оборону занимают третье место в структуре бюджета. Важно сохранять баланс между военными и гражданскими расходами. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "url": "https://t.me/intelslava/100613",
+      "published_at": "2026-12-25T16:59:30+00:00",
+      "text": "🇷🇺 ⚡️ — Russia has commissioned new processing facilities at several oil refineries to increase crude oil refining capacity and ease pressure on the domestic fuel market, the Russian government announced following a meeting on the country's fuel market situation. The government is also implementing a series of measures to stabilise fuel supplies, including temporary export restrictions on certain petroleum products and arrangements to allow imports of motor gasoline. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412705",
+      "id": "tass_agency/412738",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412705",
-      "published_at": "2026-12-25T12:29:21+00:00",
-      "text": "🚨 Режим ЧС регионального характера ввели на Таймыре после коммунальной аварии в Дудинке, сообщили ТАСС в пресс-службе губернатора Красноярского края.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412704",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412704",
-      "published_at": "2026-12-25T12:26:01+00:00",
-      "text": "Желтый уровень погодной опасности объявили в Москве и Подмосковье на четверо суток из-за гололедицы, сообщили ТАСС в Гидрометцентре.",
+      "url": "https://t.me/tass_agency/412738",
+      "published_at": "2026-12-25T16:59:14+00:00",
+      "text": "⚖️ Суд отправил под домашний арест аниматора по делу о пожаре в ресторане в центре Москвы, передает корреспондент ТАСС.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -297,234 +141,262 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "mod_russia_en/31375",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31375",
-      "published_at": "2026-12-25T12:24:03+00:00",
-      "text": "Updating our 'birds' to make them even more formidable 🎮 The Tsentr Group's specialists of the technical maintenance unit of the 10th Unmanned Systems Battalion keep UAV teams running around the clock. 🛠 The frontline technical maintenance unit operates on a closed-loop principle: from 3D printing of components to final assembly and restoration of damaged vehicles. Switch to français ➡️",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100590",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100590",
-      "published_at": "2026-12-25T12:23:15+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Footage shows a Russian drone striking a Ukrainian pickup truck in Donetsk Oblast. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk",
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203079",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203079",
-      "published_at": "2026-12-25T12:20:36+00:00",
-      "text": "🇷🇺 🥶 🔥 Not a hooligan act of arson, but a forced measure. In Yakutia, Russia, long-haul truckers warm up their tires with fire. At temperatures below −50 °C, rubber becomes as brittle as plastic. While driving, it can crack or burst. So drivers pour fuel over the tires and set them alight to warm them up before hitting the road. 🔴 @DDGeopolitics",
+      "id": "rian_ru/352303",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352303",
+      "published_at": "2026-12-25T16:51:08+00:00",
+      "text": "Самолет Air Europa подал сигнал бедствия над Италией. UPD: авиалайнер приземлился в Венеции. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118976",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118976",
-      "published_at": "2026-12-25T12:20:30+00:00",
-      "text": "❗️ 24 декабря вражеские беспилотники атаковали два автомобиля фермерского хозяйства при въезде в Каховку, 48-летний водитель грузовика получил смертельные ранения. Второй водитель ранен, сообщил губернатор Херсонской области Владимир Сальдо. Донбасс решает в MАX",
+      "id": "boris_rozhin/238071",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238071",
+      "published_at": "2026-12-25T16:47:01+00:00",
+      "text": "Один из уничтоженных мостов в районе Славянска. На мосту застрял уничтоженный НРТК.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100612",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100612",
+      "published_at": "2026-12-25T16:44:12+00:00",
+      "text": "🇺🇿 🇷🇺 ⚡️ — Uzbekistan plans to build an oil pipeline connecting Omsk, Russia, to Bukhara, with an annual capacity of 20 million tonnes, President Shavkat Mirziyoyev announced in his address to parliament. According to Mirziyoyev, neighboring countries have already expressed their readiness to facilitate the transit. Uzbekistan also plans to double the processing capacity of the Bukhara Oil Refinery as part of a modernization project expected to cost more than $2 billion. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412737",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412737",
+      "published_at": "2026-12-25T16:42:19+00:00",
+      "text": "Курортные отели Мальдив не меняют праздничные программы в связи с указом местных властей об ограничении празднования немусульманских религиозных праздников, сообщили ТАСС в АТОР. При этом на некоторых островах Мальдив, в том числе на популярном у бюджетных…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39269",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39269",
+      "published_at": "2026-12-25T16:39:37+00:00",
+      "text": "25 декабрь, 21:00 – вечерний стрим из Донецка! Семён Пегов вместе с легендарным Матросом и его сыном о войне в кино, книгах и наяву 25 декабрь, 21:00 – вечерний стрим из Донецка! Семён Пегов вместе с легендарным Матросом и его сыном о войне в кино, книгах и на яву Гость нашего стрима Александр Агранович , легендарный Матрос из «Спарты», уже не нуждается в представлении. Это наш старый друг и товарищ, ветеран и ополченец, а также ум, честь, смех и совесть нашего проекта. Но придёт он к нам не один, а со своим сыном Владимиром. Владимир – молодой писатель и режиссёр-самоучка, он снял уже несколько сериалов о войне на Донбассе в духе сурового донецкого реализма. А недавно вышла его новая книга «Пеликан» о своём отце. О творчестве на войне мы и поговорим с семейной династией Аграновичей. Подключайтесь к нашей трансляции «ВКонтакте», лайкайте и задавайте вопросы. Видео-трансляция будет 👉🏻 ЗДЕСЬ Не пропустите! @wargonzo",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118987",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118987",
+      "published_at": "2026-12-25T16:35:38+00:00",
+      "text": "💥 Беспрерывно идёт разминирование в Запорожской области. Инженеры группировки «Восток» обследуют ранее освобождённые населённые пункты и очищают местность от взрывоопасных предметов, рассказали в Минобороны. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36656",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36656",
+      "published_at": "2026-12-25T16:34:40+00:00",
+      "text": "📝 Romanian Conspiracy 📝 the buildup continues The absorption of Moldova by Romania was recently a marginal political topic, but now it is being discussed at the level of presidents of both states. Maia Sandu confirmed that she discussed with Nicușor Dan the prospect of a merger of the countries. She emphasized that \"the decision belongs to the citizens.\" Dan stated that he personally would like unification, but this is \"strictly a matter of the will of Moldova's citizens.\" Polls show that the main condition — a majority — does not exist. However, there are shifts here too. If previously unification was supported by about 30% of Moldovans, now some polls register support growing to 40% . 🖍️ The creation of a single state remains a strategic goal of Sandu, which is colored by the rhetoric of a \"European choice.\" She presents EU membership as a solution to security and economic compatibility problems. 🚩 But the actual surrender of sovereignty is already underway through the transfer of strategic infrastructure to the Romanians and ideological indoctrination — up to the denial of Moldovan identity in favor of Romanian identity. ❗️ While politicians cite public opinion, the most promising scenario for them is unification in case of military threat with rapid entry under NATO protection through Romania. Especially since Chișinău is already passing laws with clear preparation for war. One of them — expansion of the ability to impose martial law even in case of \"hybrid threats.\" And in that case, no one will ask the citizens' opinion anymore. #Moldova #Romania ✉ MAX 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412736",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412736",
+      "published_at": "2026-12-25T16:33:23+00:00",
+      "text": "Возможности и потенциал системы \"Сармат\" с точки зрения обеспечения сдерживания колоссальны, заявил Рябков в интервью журналу \"Международная жизнь\". ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238070",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238070",
+      "published_at": "2026-12-25T16:33:01+00:00",
+      "text": "80 лет назад в стране под руководством Лаврентия Берия и Игоря Курчатова был запущен 1-й в нашей истории ядерный реактор. Началась атомная эра. «Атомная энергия теперь подчинена воле советского человека» (с) Курчатов Результат был обеспечен работой спецслужб, промышленности и физиков-ядерщиков, которые вместе дали необходимый стране результат. Берия и подчиненные ему спецслужбы показал себя как выдающийся организатор процесса, а Курчатов и возглавляемые им советские физики обеспечили решение научных задач. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203107",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203107",
+      "published_at": "2026-12-25T16:18:30+00:00",
+      "text": "🇺🇦 Only 21 Million People Left in Ukraine, Former Prosecutor General Says Millions of Migrants Will Be Needed Former Ukrainian Prosecutor General Yuriy Lutsenko told journalist Natalya Vlashchenko that Ukraine will have to bring in several million migrants after the war. Even if five million Ukrainians return, he says, it still won't be enough. \"If we don't decide who we are inviting, then those who want to will come, not the ones we want.\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412735",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412735",
+      "published_at": "2026-12-25T16:17:03+00:00",
+      "text": "Мошенники перед Новым годом \"предлагают\" в соцсетях деликатесы по низким ценам , предупреждают эксперты проекта \"Перезвони сам\" департамента информационных технологий Москвы. Злоумышленники обещают элитный алкоголь, икру и морепродукты по ценам \"в два-три раза ниже магазинных\" за счет \"прямых поставок\". Для подтверждения заказа они требуют полную предоплату или крупный аванс. Кроме того, мошенники создают ботов и искусственно поддерживают видимость активности в чате, размещают фальшивые \"отзывы\" и фото \"полученных заказов\". ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238069",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238069",
+      "published_at": "2026-12-25T16:17:01+00:00",
+      "text": "Сбитие очередного американского разведывательно-ударного дрона MQ-9 Reaper в районе острова Джаск. \"ПВО Ирана уничтожена на 100% (с) Трамп 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/103944",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/103944",
-      "published_at": "2026-12-25T12:20:12+00:00",
-      "text": "🇪🇺 Виза на Запад с отчётом о службе Родине 🇷🇺 🇪🇸 Испания с 24 декабря обязала российских мужчин от 18 до 60 лет подавать декларацию о военной службе при оформлении визы. Подобные декларации уже требуют Италия, Португалия и Болгария. Генконсульство Венгрии в Казани ввело заявление и анкету с 21 декабря. Возрастные условия различаются: в Италии декларацию выдают всем заявителям старше 18 лет. Швеция также включила эти документы в перечень. По решению Еврокомиссии от 23 ноября заявителю необходимо подтвердить одно из двух: ▪️ С 24 февраля 2022 года он не проходил и не проходит действительную военную службу в ВС России либо связанных с российским государством вооружённых формированиях. ▪️ Если служил, то в этом качестве не участвовал в боевых действиях на Украине или против неё и не содействовал их ведению. ❗️ Одной декларацией дело не ограничивается. В перечень документов входят сведения о трудовой деятельности и выписка из Социального фонда России за десять лет. Показательно, что пробелы в трудовой биографии после февраля 2022 года или отметка о службе в паспорте становятся основанием для дополнительных запросов. В отдельной анкете предлагают перечислить все периоды военной и гражданской службы в Армии России При этом факт срочной службы автоматического отказа в визе не означает, но свою военную биографию и дембельский альбом теперь придётся показывать иностранному консульству с военными атташе и базами данных, а это уже основа для изучения и формирования вербовочной ситуации. ✨ Справочно приведем численность военнослужащих перечисленных государств по оценкам НАТО на 2026 год ▪️ 🇪🇸 Испания: 119 900 человек. ▪️ 🇵🇹 Португалия: 30 500 человек. ▪️ 🇮🇹 Италия: 191 600 человек. ▪️ 🇭🇺 Венгрия: 20 600 человек. ▪️ 🇸🇪 Швеция: 26 800 человек. ▪️ 🇧🇬 Болгария: 27 300 человек. Всего: 416 700 военнослужащих. 🇷🇺 Верховный тем временем подписал ежегодный указ о призыве на срочку в России в 2027 году 286 тысяч человек. Один годовой план российского срочного призыва превышает численность вооружённых сил каждой из этих шести европейских стран в отдельности . Боятся. Думают, мы туристами к ним парашютно-десантный полк инфильтруем. Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "sap_gov_ua/4690",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4690",
-      "published_at": "2026-12-25T12:16:50+00:00",
-      "text": "​​ Схема заволодіння мільйонними коштами концерну «Укроборонпром»: справу направлено до суду Прокурор САП направив до суду обвинувальний акт у справі щодо заволодіння 32 млн грн коштів державних підприємств, учасників концерну «Укроборонпром», та замаху на заволодіння коштами цих державних підприємств на суму понад 19 млн грн. Серед обвинувачених: - ексдиректор державного підприємства; - ексрадник директора підприємства-спецекспортера; - бенефіціар приватної компанії. У межах досудового розслідування встановлено, що особи розробили злочинну схему заволодіння коштами, яка полягала у штучному залученні підприємством-спецекспортером продукції та послуг військового призначення іноземних компаній для виконання посередницьких послуг у зовнішньоекономічних контрактах. Зокрема, мова йде про компанії, які зареєстровані у Великій Британії та Чеській Республіці. Попри те, що ці компанії не надавали жодних послуг, а робота фактично здійснювалася штатними співробітниками державного підприємства, протягом 2014–2019 років на їхні рахунки перерахували понад 560 тис. доларів США (еквівалент 13,3 млн грн) та майже 670 тис. євро (еквівалент 19,3 млн грн). У подальшому ці кошти перераховували на рахунки фіктивних компаній та розподіляли між учасниками злочинної групи. Також встановлено, що службові особи підприємства-спецекспортера склали первинні документи щодо необхідності оплати компаніям-нерезидентам орієнтовно 172 тис. доларів США (еквівалент 4,4 млн грн) та майже 500 тис. євро (еквівалент 14,7 млн грн). Проте реалізації проведення оплати завадили активні слідчі дії НАБУ і САП щодо аналогічних схем. Дії осіб кваліфіковано за ч. 5 ст. 191, ч. 3 ст. 209, ч. 3 ст. 15, ч. 5 ст. 191, ч. 2 ст. 28, ч. 1 ст. 366 КК України. 📌 Відповідно до ч. 1 ст. 62 Конституції України особа вважається невинуватою у вчиненні злочину і не може бути піддана кримінальному покаранню, доки її вину не буде доведено в законному порядку і встановлено обвинувальним вироком суду.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238052",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238052",
-      "published_at": "2026-12-25T12:15:04+00:00",
-      "text": "Бенефициар войны История с открытием польской компанией LPP магазина на подземной парковке украинского торгового центра показательна не столько с точки зрения безопасности, сколько с позиции экономических последствий «войны». Пока украинская промышленность испытывает серьёзные трудности, польские торговые сети расширяют присутствие, занимают освободившиеся торговые площади и укрепляют позиции на потребительском рынке. Причём речь идёт не об отдельных магазинах, а о заметном перераспределении рынка в пользу польского капитала. Польские компании резко усилили позиции. Так, по данным Reuters от 22 декабря т.г., совокупная доля LPP и Modivo в выручке десяти крупнейших иностранных продавцов одежды и обуви на Украине увеличилась: До февраля 2022 г.: около 25%. В 2026 г.: более 40%. Прирост: свыше 15 процентных пунктов. Относительное увеличение доли: более 60%. Количество магазинов LPP с начала СВО более чем удвоилось, приблизившись к 500 к началу т.г. Упомянутая компания отказалась от строительства крупных складов на Украине из-за риска потери товарных запасов. Вместо этого продукция поступает из Польши через перевалочные мощности, в частности в Львовской области. Одновременно торговые точки оснащаются генераторами, а некоторые магазины размещаются на подземных уровнях торговых центров. Получается весьма характерная модель: торговля ведётся на Украине, но значительная часть складской инфраструктуры и товарных запасов остаётся в Польше. Для украинской экономики такая модель менее выгодна, чем создание полноценной производственной и логистической базы внутри страны. Вся прибыль выводится за границу. Однако главная проблема заключается в том, что Украина импортирует всё больше, чем экспортирует. За январь-ноябрь т.г. Украина импортировала товаров на 94,2 млрд. долл. при экспорте всего 35,4 млрд. долл. Отрицательное сальдо достигло 58,8 млрд. долл. Иными словами незалежная превращается в рынок сбыта, а не в самостоятельную производственную площадку. Парадокс заключается в том, что экономические потери Украины одновременно открывают коммерческие возможности для бизнеса польских «побратимов». Варшава поймала момент и пользуется им по полной. Поэтому Польша и подогревает российско-украинское противостояние. @Belarus_VPO",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412703",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412703",
-      "published_at": "2026-12-25T12:15:01+00:00",
-      "text": "▶️ Гендиректор агентства Андрей Кондрашов рассказал о значении премии ТАСС \"За верность\" имени Федора Черенкова. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412702",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412702",
-      "published_at": "2026-12-25T12:11:44+00:00",
-      "text": "🗣️ РФ уверенно сохраняет 4-е место в мире по размеру экономики , заявил Путин на встрече с членами кабмина. Главное: ▪️ Безработицы в России практически нет; ▪️ Глава государства рассчитывает на продолжение роста реальных доходов населения в 2027 году; ▪️ Нехватку рабочих рук в РФ нужно возмещать повышением производительности труда; ▪️ В стране все больше дорог в хорошем состоянии; ▪️ Президент назвал безусловное обеспечение стабильности экономики РФ главной задачей, которую удалось выполнить кабмину в 2026 году; ▪️ В 2026 году обеспечен рост экономики РФ; ▪️ Российская экономика становится более высокотехнологичной, надо продолжать увеличивать несырьевой экспорт и производительность труда; ▪️ Денежно-кредитная политика РФ устойчива, это касается в том числе политики ЦБ; ▪️ Дефицит бюджета РФ будет ниже планируемых ранее показателей, финансы стабильны; ▪️ Владимир Путин назвал соцрасходы первым приоритетом бюджетных расходов; ▪️ Расходы бюджета РФ на оборону находятся на третьем месте, важно сохранять баланс с гражданской сферой. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412701",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412701",
-      "published_at": "2026-12-25T12:07:41+00:00",
-      "text": "▶️ Важно сохранить баланс между повышением обороноспособности и решением гражданских задач, подчеркнул Владимир Путин. Видео: Раптли/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/tass_agency/412698",
-        "https://t.me/tass_agency/412697"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rybar_in_english/36651",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36651",
-      "published_at": "2026-12-25T12:06:27+00:00",
-      "text": "📝 Playing by Your Own Rules 📝 Video games have long become a full-fledged part of modern culture on par with cinema, literature, and music. Using examples of popular series such as Battlefield and Call of Duty , we have repeatedly analyzed how political narratives can be transmitted through game plots to a multi-million audience. The Public Council under the FSB took notice of this and called for state regulation of video game development and distribution, as well as support for the domestic gaming industry . The very formulation of the problem is absolutely sound. It is gratifying that, contrary to interpretations that have already appeared online, the council's statement says nothing about mass bans on foreign video games. Such measures would hardly produce the desired effect, especially in the absence of domestic alternatives comparable in quality and quantity. 📌 Far more promising are the recently announced proposals to provide tax incentives to Russian studios and promote their products abroad. Combined with accessible financing and training of professional personnel, such measures can significantly accelerate industry development. ❗️ Russia, like any developed country, needs to invest resources in creating its own cultural products. To do this, developers must be provided with favorable conditions within the country. Then video games, along with other cultural products, will become an effective tool for promoting Russian soft power. #gaming #mediatechnology #Russia ✉ MAX 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412700",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412700",
-      "published_at": "2026-12-25T12:06:16+00:00",
-      "text": "Мишустин от лица правительства поздравил Путина с наступающим Новым годом, пожелал победы, мира и добра. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238051",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238051",
-      "published_at": "2026-12-25T12:04:07+00:00",
-      "text": "Colonelcassad pinned a video",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412699",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412699",
-      "published_at": "2026-12-25T12:03:37+00:00",
-      "text": "❗️ Путин назвал оценку от граждан самым объективным показателем результата работы властей.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238050",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238050",
-      "published_at": "2026-12-25T12:03:18+00:00",
-      "text": "Сбор на автоколонну 7 Активно занимаемся закупкой . По заявкам подразделений необходима техника повышенной проходимости под МОГи. Желательно пикапы , на них же и будем устанавливать турели. Автоколонна 6 состоялась, машины розданы в войска. Сбер: 2202206862634560 Валентина К СБП: +79185778057 Валентина К (сбер/альфа/втб) Канал в ТГ https://t.me/katya_valya_dnr Канал в МАХ https://max.ru/katya_valya_dnr",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "procurement"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352294",
+      "id": "rian_ru/352302",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352294",
-      "published_at": "2026-12-25T12:02:58+00:00",
-      "text": "Важно сохранять баланс в развитии гражданских областей и повышении обороноспособности России, отметил Путин. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352302",
+      "published_at": "2026-12-25T16:16:12+00:00",
+      "text": "Аниматора, использовавшего пиротехнику в Butler, отправили под домашний арест. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118975",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118975",
-      "published_at": "2026-12-25T12:01:22+00:00",
-      "text": "❗️ Все в стране работает стабильно, а возникающие проблемы преодолеваются , заявил Владимир Путин. Донбасс решает в MАX",
+      "id": "DDGeopolitics/203106",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203106",
+      "published_at": "2026-12-25T16:09:20+00:00",
+      "text": "⚠️ We are LIVE on Garland Nixon's show talking about Serbia! Watch on YouTube: https://www.youtube.com/live/PB6Loj-SHsI?si=l7v4uibRFM0FRyRS 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/118974",
+      "id": "tass_agency/412734",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412734",
+      "published_at": "2026-12-25T16:08:01+00:00",
+      "text": "Три рабочих сценария выгодного использования цифрового рубля назвала зампред ЦБ Кахруманова в интервью для kp. ru: ▪️ при срочном переводе крупной суммы близким бесплатно и без каких-либо лимитов; ▪️ для цифрового \"эквайринга\" среди предпринимателей с целью…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100611",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100611",
+      "published_at": "2026-12-25T16:05:23+00:00",
+      "text": "🇺🇦 🎄 — The AFU used a hexacopter to pull a Christmas tree into Druzhkovka. Active combat operations are currently ongoing for the settlement. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118986",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/118974",
-      "published_at": "2026-12-25T12:00:38+00:00",
-      "text": "Многолетняя политика киевского режима по дискриминации Донбасса привела к нежеланию жителей оставаться в составе Украины , заявил сенатор от ДНР Александр Волошин. \"Нежелание жителей Донбасса оставаться в составе Украины является результатом не какого-то одномоментного сиюминутного решения, а многолетней политики Киева по дискриминации восточных регионов... Нынешний выбор Донбасса - закономерный итог шедшего с 1991 года отчуждения, попыток лишить людей собственной идентичности\", - сказал Волошин. ▪️ Сенатор отметил, что Киев рассматривал Донбасс преимущественно как источник ресурсов и налоговых поступлений, направляя все доходы в центр, тогда как региону приходилось самостоятельно решать собственные проблемы. ▪️ По его словам, украинские власти пренебрежительно относились к русскому языку, культуре и традициям жителей Донбасса, а представители военного командования и политических элит допускали уничижительные высказывания в их адрес. Донбасс решает в MАX",
+      "url": "https://t.me/donbassr/118986",
+      "published_at": "2026-12-25T16:04:10+00:00",
+      "text": "Более 1,5 тысяч школьных учителей в ДНР освоили работу с нейросетями на платформе, разработанной в республике, сообщил первый зампредседателя правительства Кирилл Макаров. \"На пробных уроках они сравнивали ответы разных сервисов, проверяли, действительно ли существуют книги о Донецке, которые ИИ рекомендует школьникам, и разбирали примеры поддельных сообщений. На практике учились распознавать ошибки и выдумки, которые нейросеть может выдавать за достоверную информацию\", - написал он. ✔️ Макаров добавил, что программу обучения запустили на платформе, разработанной совместно министерством цифрового развития и Минобрнауки ДНР при участии регионального института развития образования. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100610",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100610",
+      "published_at": "2026-12-25T16:04:01+00:00",
+      "text": "🇫🇮 🇷🇺 ⚡️ — Finnish Air Force Commander Maj. Gen. Timo Herranen stated that the missile flew a completely straight course all the way from the Lake Ladoga area in Russia toward the Finnish Defence Forces explosives/weapons depot at Haapajärvi. @Intelslava …",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238068",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238068",
+      "published_at": "2026-12-25T16:03:01+00:00",
+      "text": "В Запорожье слуги наркофюрера бежали куда глаза глядят обдристав портки когда к ним вышел \"доброволец\" с ружьём 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352301",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352301",
+      "published_at": "2026-12-25T16:00:12+00:00",
+      "text": "Главные новости дня: 🔹 Путин провел встречу с правительством. 🔹 Путин обсудил с Совбезом совершенствование системы подготовки военных кадров в России. 🔹 Автомобильное движение по Крымскому мосту запустили по временной схеме. 🔹 СБУ хотела убить в Москве высокопоставленного российского военного, взорвав автомобиль, теракт предотвратили . 🔹 Суворова причислили к лику святых. 🔹 Путин подписал указ о призыве в 2027-м на военную службу 286 тысяч россиян. 🔹 \"АвтоВАЗ\" с января проиндексирует цены на автомобили Lada. 🔹 Samsung разблокировал доступ к 5G на смартфонах в России. 🔹 В России создали первый отечественный медицинский биопринтер. 🔹 ФНС заблокировала счета компаний Влада А4. 🔹 Российские рыбаки поставили исторический рекорд по вылову сельди. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "crimea",
+        "moscow"
       ],
       "possible_duplicate_urls": []
     }
