@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-25T22",
-  "generated_at_utc": "2026-12-25T23:59:47.755619+00:00",
-  "window_start_utc": "2026-12-25T22:00:00+00:00",
-  "window_end_utc": "2026-12-25T23:00:00+00:00",
+  "hour_id": "2026-12-26T01",
+  "generated_at_utc": "2026-12-26T02:53:47.024587+00:00",
+  "window_start_utc": "2026-12-26T01:00:00+00:00",
+  "window_end_utc": "2026-12-26T02:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 15
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 5
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "AussieCossack",
@@ -45,7 +45,7 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rian_ru",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,359 +105,157 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 24,
-    "relevant_posts": 15,
-    "editorial_pool_posts": 24,
-    "retained_without_keyword_match": 9,
+    "raw_posts": 11,
+    "relevant_posts": 3,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 8,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 23,
-    "candidate_posts": 23
+    "deduplicated_posts": 11,
+    "candidate_posts": 11
   },
   "posts": [
     {
-      "id": "boris_rozhin/238098",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238098",
-      "published_at": "2026-12-25T22:54:47+00:00",
-      "text": "С ночи боевые действия возобновились. Удары наносятся по Киеву и Запорожью. В Киеве прилеты баллистики. Педалик подтвердил попадание по объекту энергетики.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kyiv",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/DDGeopolitics/203144",
-        "https://t.me/DDGeopolitics/203143"
-      ]
-    },
-    {
-      "id": "intelslava/100624",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100624",
-      "published_at": "2026-12-25T22:53:26+00:00",
-      "text": "🇾🇪 🇸🇦 🇾🇪 ⚡️ — The Saudi-led coalition carried out dozens of intensive airstrikes targeting Houthi positions across the Jabal Sabir mountain range overlooking Taiz, southwestern Yemen.",
+      "id": "bricsnews/20329",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20329",
+      "published_at": "2026-12-26T01:55:48+00:00",
+      "text": "JUST IN: 🇺🇸 🇨🇺 US Navy warship carrying military helicopters spotted 7 miles off Cuba's coast. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203148",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203148",
-      "published_at": "2026-12-25T22:51:42+00:00",
-      "text": "🇺🇦 Reports of at least 20 separate explosions in Zaporozyhe. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203147",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203147",
-      "published_at": "2026-12-25T22:47:51+00:00",
-      "text": "🇺🇦 Another wave of Ballistic Missiles are flying towards Kiev. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79197",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79197",
-      "published_at": "2026-12-25T22:44:04+00:00",
-      "text": "Ракетный удар нанесен по объектам противника в Киеве. В городе слышны разрывы. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/voenkorKotenok/79196"
-      ],
-      "event_signals": [
-        "kyiv",
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/DDGeopolitics/203144"
-      ]
-    },
-    {
-      "id": "DDGeopolitics/203146",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203146",
-      "published_at": "2026-12-25T22:37:59+00:00",
-      "text": "🇷🇺 💥 🇺🇦 Russian strikes are also being carried out in the Sumy region. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203145",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203145",
-      "published_at": "2026-12-25T22:37:09+00:00",
-      "text": "🇫🇮 💬 🇷🇺 Finland's Defense Ministry says a Russian military aircraft is suspected of violating the country's airspace over the Gulf of Finland, off the coast of Porvoo, on Friday evening. \"We take the suspected territorial violation seriously and an investigation has been initiated immediately,\" said Finnish Defense Minister Antti Häkkänen. The Finnish Defense Command confirmed that Hornet fighter jets seen over Turku and Tampere that evening were responding to the incident. The Finnish Border Guard is leading the investigation. Earlier, Helsinki summoned the Russian ambassador over the missile shot down on December 23. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203144",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203144",
-      "published_at": "2026-12-25T22:35:28+00:00",
-      "text": "🇺🇦 The Ukrainian Air Force reports that the Kiev region and Zaporozhye are under attack by ballistic missiles and drones. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv",
-        "missile",
-        "strike",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/boris_rozhin/238098",
-        "https://t.me/voenkorKotenok/79197"
-      ]
-    },
-    {
-      "id": "DDGeopolitics/203143",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203143",
-      "published_at": "2026-12-25T22:33:56+00:00",
-      "text": "🇺🇦 Strikes on energy infrastructure in Kiev continue. As the old Ukrainian proverb goes = “Red sky at night, Russian delight. Blue sky in the morning… better charge your phone tonight” 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/boris_rozhin/238098"
-      ]
-    },
-    {
-      "id": "boris_rozhin/238097",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238097",
-      "published_at": "2026-12-25T22:33:01+00:00",
-      "text": "Отлов \"добровольцев\" в Харькове идёт повышенными темпами 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203142",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203142",
-      "published_at": "2026-12-25T22:23:28+00:00",
-      "text": "🇺🇦 Several districts in Kiev are reported to be without power. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352312",
+      "id": "rian_ru/352316",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352312",
-      "published_at": "2026-12-25T22:22:49+00:00",
-      "text": "Судьба иранского урана после ударов США и Израиля неизвестна. Из-за произошедшего была утрачена непрерывность знаний о его запасах, заявил в интервью РИА Новости постпред России при международных организациях в Вене Михаил Ульянов. МАГАТЭ лишилось возможности последовательно и в полном объеме отслеживать изменения в количестве и состоянии ядерных материалов, включая их перемещение и использование. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203141",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203141",
-      "published_at": "2026-12-25T22:21:40+00:00",
-      "text": "🇺🇦 Lights out in Kiev after a Russian strike. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203140",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203140",
-      "published_at": "2026-12-25T22:19:06+00:00",
-      "text": "#WarData 🔹 Over the past week, the Ukrainian Armed Forces lost about 6,005 soldiers Before the ceasefire regime, from 19 to 23 December, the Armed Forces of the Russian Federation delivered two massive and 12 group strikes, as a result of which Ukrainian defence industry enterprises were hit. 💥 In its daily summary, the Russian Ministry of Defense provides figures for enemy losses in the areas of responsibility of the Armed Forces of Russia. ⚫️ The Tsentr Group of Forces - 2,025+; ⚫️ The Vostok Group of Forces - 1,100+; ⚫️ The Zapad Group of Forces - 1,170+; ⚫️ The Yug Group of Forces - 965+; ⚫️ The Sever Group of Forces - 575+; ⚫️ The Dnepr Group of Forces - up to 170. ▫️ Air defence systems shot down 46 long-range guided missiles, and 4,430 fixed-wing unmanned aerial vehicles. 🇷🇺 Subscribe | Feedback | X | TikTok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203139",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203139",
-      "published_at": "2026-12-25T22:17:33+00:00",
-      "text": "🇺🇦 💥 Massive Explosions reported in Kiev. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203138",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203138",
-      "published_at": "2026-12-25T22:16:12+00:00",
-      "text": "🇺🇦 Another wave of Russian ballistic missiles is moving through Sumy Oblast towards Kiev. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203137",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203137",
-      "published_at": "2026-12-25T22:14:16+00:00",
-      "text": "🇺🇦 Targets continue to be hit in Zaporozyhe 🔴 @DDGeopolitics",
+      "url": "https://t.me/rian_ru/352316",
+      "published_at": "2026-12-26T01:54:27+00:00",
+      "text": "Мошенники обманывают россиян под видом игры в «Тайного Санту». Аферисты создают сайт или бот, куда переходят пользователи для заполнения анкеты со своими данными, следует из материалов МВД, с которыми ознакомилось РИА Новости. Далее предлагается оплатить организационный взнос и отправить подарок незнакомому человеку. В результате таких действий можно не получить ничего взамен и передать мошенникам свои данные. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203136",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203136",
-      "published_at": "2026-12-25T22:12:12+00:00",
-      "text": "🇷🇺 🇺🇦 Russian Ballistic Missiles are heading towards Kiev 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203135",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203135",
-      "published_at": "2026-12-25T22:10:26+00:00",
-      "text": "🇺🇦 Strikes have been carried out by Russian forces on energy infrastructure in Zaporozyhe 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203134",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203134",
-      "published_at": "2026-12-25T22:09:25+00:00",
-      "text": "🇺🇦 💥 Explosions in Kiev. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412751",
+      "id": "tass_agency/412760",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412751",
-      "published_at": "2026-12-25T22:07:02+00:00",
-      "text": "Жители Винницы на западе Украины спасли мужчину от силовой мобилизации , сообщило издание \"Страна\". Сотрудники ТЦК на служебных автомобилях прижали к обочине машину и пытались вытащить из нее водителя. Прохожие отогнали сотрудников военкомата и нанесли несколько ударов по уезжающему служебному автомобилю.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "mobilization",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79195",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79195",
-      "published_at": "2026-12-25T22:03:35+00:00",
-      "text": "Серия взрывов в Запорожье. Местные паблики сообщают о прилетах авиабомб в черте агломерации. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238096",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238096",
-      "published_at": "2026-12-25T22:03:01+00:00",
-      "text": "Архивные видео. Операторы БпЛА 88-й бригады уничтожили станцию РЭБ, два НРТК, группу военнослужащих ВСУ и множество беспилотников противника, а также поразили его опорные пункты и укрытия. @SouthernRepublic",
+      "url": "https://t.me/tass_agency/412760",
+      "published_at": "2026-12-26T01:43:02+00:00",
+      "text": "Единого \"противоядия\" от БПЛА нет, сообщил в интервью ТАСС гендиректор \"Ростеха\" Чемезов. Однако для защиты от них важно одинаково развивать классическую противовоздушную оборону, технологии радиоэлектронной борьбы и дроны-перехватчики, отметил он. ✔️ Подпишись…",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100654",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100654",
+      "published_at": "2026-12-26T01:40:58+00:00",
+      "text": "🇺🇸 🇷🇸 🇷🇺 ⚡ Trump does not believe that Russia was involved in the explosion at the plant in Serbia. “Why would it be Russia? Maybe it was an explosion that happened accidentally? Nobody knows. But I will certainly find out about it. We will figure it out. We…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238110",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238110",
+      "published_at": "2026-12-26T01:33:01+00:00",
+      "text": "Хлопчик не доехал. Мост в сторону Славянска через речку Сухой Торец в районе Сухановки.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100652",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100652",
+      "published_at": "2026-12-26T01:28:55+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — In a second wave, at least 8–10 RM-48U (modified S-400) ballistic missiles were launched at Kyiv, targeting critical energy infrastructure across the capital. The barrage impacted a pedestrian Park Bridge, and a 5-story residential building was also damaged in the Desnyanskyi district.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412759",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412759",
+      "published_at": "2026-12-26T01:25:24+00:00",
+      "text": "🚨 Режим ЧС регионального характера ввели на Таймыре после коммунальной аварии в Дудинке, сообщили ТАСС в пресс-службе губернатора Красноярского края.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100651",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100651",
+      "published_at": "2026-12-26T01:16:24+00:00",
+      "text": "🇷🇺 🇹🇷 ⚡ A meeting took place in Moscow between Vladimir Putin and Bilal Erdogan, son of Turkish President Recep Tayyip Erdogan. The younger Erdogan, who holds no official position in the Turkish government, came to Russia as part of his work as president of the World Federation of Traditional Sports, ahead of an international festival to be held in the country in 2027. According to Turkish media reports, the meeting was one-on-one, and details of the conversation were not made public. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100650",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100650",
+      "published_at": "2026-12-26T01:13:37+00:00",
+      "text": "🇺🇦 In the Refectory Church of the Kiev Lavra, GUR (Main Intelligence Directorate) officers with assault rifles guarded the carol singers.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238106",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238106",
+      "published_at": "2026-12-26T01:03:01+00:00",
+      "text": "На кадрах - зенитный ракетный комплекс FrankenSAM на вооружении 302-й зенитной ракетной бригады ВСУ. С 2025 году противник реализует проект FrankenSAM , который представляет собой адаптацию американских ракет RIM-7 Sea Sparrow для советской самоходной огневой установки ЗРК «Бук-М1».",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100645",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100645",
+      "published_at": "2026-12-26T01:02:49+00:00",
+      "text": "🇫🇷 🇩🇪 ⚡ Off the coast of France, after more than a century, a German submarine from World War I has reappeared. More than 100 years after its crew abandoned the submarine minelayer UC-61 in 1917, two of its parts have re-emerged during low tide near Wissant — just 100 meters from the dunes. This submarine is credited with at least 11 sunken vessels. By 1930 it was completely buried under sand, but due to the sand's movement, the submarine resurfaces every two or three years before the sands swallow it again. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
