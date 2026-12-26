@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-26T01",
-  "generated_at_utc": "2026-12-26T02:53:47.024587+00:00",
-  "window_start_utc": "2026-12-26T01:00:00+00:00",
-  "window_end_utc": "2026-12-26T02:00:00+00:00",
+  "hour_id": "2026-12-26T04",
+  "generated_at_utc": "2026-12-26T05:54:36.423065+00:00",
+  "window_start_utc": "2026-12-26T04:00:00+00:00",
+  "window_end_utc": "2026-12-26T05:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 7
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 3
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "WarGonzo",
@@ -75,7 +75,7 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "voenkorKotenok",
@@ -99,132 +99,90 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 11,
-    "relevant_posts": 3,
-    "editorial_pool_posts": 11,
-    "retained_without_keyword_match": 8,
+    "raw_posts": 16,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 16,
+    "retained_without_keyword_match": 11,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 11,
-    "candidate_posts": 11
+    "deduplicated_posts": 15,
+    "candidate_posts": 15
   },
   "posts": [
     {
-      "id": "bricsnews/20329",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20329",
-      "published_at": "2026-12-26T01:55:48+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇺 US Navy warship carrying military helicopters spotted 7 miles off Cuba's coast. @BRICSNews",
+      "id": "tass_agency/412776",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412776",
+      "published_at": "2026-12-26T04:59:54+00:00",
+      "text": "200 человек прибудут в Дудинку из Норильска для помощи в ликвидации ЧС, сообщил губернатор Красноярского края Михаил Котюков.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/352316",
+      "id": "DDGeopolitics/203153",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203153",
+      "published_at": "2026-12-26T04:56:31+00:00",
+      "text": "🇷🇺 🔹 After the term for the ceasefire regime expired, the Russian Armed Forces launched a group strike with high-precision ground-based weapons, according to the Russian Ministry of Defense. ➡️ A thermal power plant, TPP-4 Darnitskaya in Kiev, which supplies power to Ukrainian defense industry enterprises, was hit. ➡️ A sea vessel of the \"dry cargo\" type, transporting military cargo to the port of Odessa, was hit at sea. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/dva_majors/103954"
+      ]
+    },
+    {
+      "id": "dva_majors/103954",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/103954",
+      "published_at": "2026-12-26T04:54:32+00:00",
+      "text": "❗️ С окончанием действия режима прекращения огня Вооруженные Силы Российской Федерации сегодня ночью нанесли групповой удар высокоточным оружием наземного базирования, сообщило МО России ▪️ В городе Киеве поражена теплоэлектроцентраль ТЭЦ-4 Дарницкая, обеспечивающая работу предприятий ВПК Украины. ▪️ На переходе морем поражено морское судно типа «сухогруз», доставлявшее в порт Одесса грузы военного назначения. Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "odesa",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/DDGeopolitics/203153"
+      ]
+    },
+    {
+      "id": "rian_ru/352325",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352316",
-      "published_at": "2026-12-26T01:54:27+00:00",
-      "text": "Мошенники обманывают россиян под видом игры в «Тайного Санту». Аферисты создают сайт или бот, куда переходят пользователи для заполнения анкеты со своими данными, следует из материалов МВД, с которыми ознакомилось РИА Новости. Далее предлагается оплатить организационный взнос и отправить подарок незнакомому человеку. В результате таких действий можно не получить ничего взамен и передать мошенникам свои данные. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352325",
+      "published_at": "2026-12-26T04:52:12+00:00",
+      "text": "Российские войска поразили теплоэлектроцентраль ТЭЦ-4 Дарницкая, которая обеспечивает работу предприятий ВПК Украины, сообщили в Минобороны. Кроме того, поражен сухогруз, доставлявший в порт «Одесса» военные грузы. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [],
+      "event_signals": [
+        "odesa"
+      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412760",
+      "id": "tass_agency/412775",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412760",
-      "published_at": "2026-12-26T01:43:02+00:00",
-      "text": "Единого \"противоядия\" от БПЛА нет, сообщил в интервью ТАСС гендиректор \"Ростеха\" Чемезов. Однако для защиты от них важно одинаково развивать классическую противовоздушную оборону, технологии радиоэлектронной борьбы и дроны-перехватчики, отметил он. ✔️ Подпишись…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100654",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100654",
-      "published_at": "2026-12-26T01:40:58+00:00",
-      "text": "🇺🇸 🇷🇸 🇷🇺 ⚡ Trump does not believe that Russia was involved in the explosion at the plant in Serbia. “Why would it be Russia? Maybe it was an explosion that happened accidentally? Nobody knows. But I will certainly find out about it. We will figure it out. We…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238110",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238110",
-      "published_at": "2026-12-26T01:33:01+00:00",
-      "text": "Хлопчик не доехал. Мост в сторону Славянска через речку Сухой Торец в районе Сухановки.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100652",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100652",
-      "published_at": "2026-12-26T01:28:55+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — In a second wave, at least 8–10 RM-48U (modified S-400) ballistic missiles were launched at Kyiv, targeting critical energy infrastructure across the capital. The barrage impacted a pedestrian Park Bridge, and a 5-story residential building was also damaged in the Desnyanskyi district.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kyiv",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412759",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412759",
-      "published_at": "2026-12-26T01:25:24+00:00",
-      "text": "🚨 Режим ЧС регионального характера ввели на Таймыре после коммунальной аварии в Дудинке, сообщили ТАСС в пресс-службе губернатора Красноярского края.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100651",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100651",
-      "published_at": "2026-12-26T01:16:24+00:00",
-      "text": "🇷🇺 🇹🇷 ⚡ A meeting took place in Moscow between Vladimir Putin and Bilal Erdogan, son of Turkish President Recep Tayyip Erdogan. The younger Erdogan, who holds no official position in the Turkish government, came to Russia as part of his work as president of the World Federation of Traditional Sports, ahead of an international festival to be held in the country in 2027. According to Turkish media reports, the meeting was one-on-one, and details of the conversation were not made public. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100650",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100650",
-      "published_at": "2026-12-26T01:13:37+00:00",
-      "text": "🇺🇦 In the Refectory Church of the Kiev Lavra, GUR (Main Intelligence Directorate) officers with assault rifles guarded the carol singers.",
+      "url": "https://t.me/tass_agency/412775",
+      "published_at": "2026-12-26T04:52:03+00:00",
+      "text": "🚨 В Киеве поражена теплоэлектроцентраль ТЭЦ-4 \"Дарницкая\", обеспечивающая работу предприятий ВПК Украины, сообщили в МО РФ.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -233,29 +191,138 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238106",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238106",
-      "published_at": "2026-12-26T01:03:01+00:00",
-      "text": "На кадрах - зенитный ракетный комплекс FrankenSAM на вооружении 302-й зенитной ракетной бригады ВСУ. С 2025 году противник реализует проект FrankenSAM , который представляет собой адаптацию американских ракет RIM-7 Sea Sparrow для советской самоходной огневой установки ЗРК «Бук-М1».",
+      "id": "tass_agency/412774",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412774",
+      "published_at": "2026-12-26T04:51:15+00:00",
+      "text": "❕ С окончанием действия режима прекращения огня ВС РФ сегодня ночью нанесли групповой удар высокоточным оружием, сообщили в Минобороны.",
       "text_truncated": false,
-      "related_urls": [],
+      "related_urls": [
+        "https://t.me/tass_agency/412773"
+      ],
       "event_signals": [
-        "missile"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/100645",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100645",
-      "published_at": "2026-12-26T01:02:49+00:00",
-      "text": "🇫🇷 🇩🇪 ⚡ Off the coast of France, after more than a century, a German submarine from World War I has reappeared. More than 100 years after its crew abandoned the submarine minelayer UC-61 in 1917, two of its parts have re-emerged during low tide near Wissant — just 100 meters from the dunes. This submarine is credited with at least 11 sunken vessels. By 1930 it was completely buried under sand, but due to the sand's movement, the submarine resurfaces every two or three years before the sands swallow it again. @IntelSlava",
+      "id": "donbassr/118994",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118994",
+      "published_at": "2026-12-26T04:45:15+00:00",
+      "text": "☂️ Погода на Юге России утром 26 декабря ☁️ В Донецке +3°, пасмурно. ☁️ В Луганске +3°, пасмурно. 🌧 В Ростове-на-Дону: +4°, дождь. ☁️ В Херсоне +4°, пасмурно. ⛅️ В Запорожье +3°, облачно с прояснениями. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412772",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412772",
+      "published_at": "2026-12-26T04:36:02+00:00",
+      "text": "▶️ Взлом \"Госуслуг\" грозит оформлением микрокредитов, новых номеров телефонов и банковских карт для вывода средств, сообщил в интервью ТАСС подполковник полиции Денис Костин. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203152",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203152",
+      "published_at": "2026-12-26T04:34:01+00:00",
+      "text": "🇷🇺 \"We were flying, we are flying, and we will continue to fly.\" Russia will have airplanes, and no sanctions will prevent that. This was stated by Sergei Chemezov, CEO of Rostec, in an interview with TASS. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/118993",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/118993",
+      "published_at": "2026-12-26T04:33:34+00:00",
+      "text": "❗️ Около 50 беспилотников уничтожены минувшей ночью в Каменске-Шахтинском, а также в шести районах Ростовской области , сообщил губернатор региона Юрий Слюсарь. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352324",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352324",
+      "published_at": "2026-12-26T04:26:08+00:00",
+      "text": "Военнослужащие теробороны ВСУ массово дезертируют в Черниговской области. Во время задержания одного из них дезертир устроил стрельбу из тренировочного оружия по ВСП и полиции, сообщили РИА Новости в силовых структурах. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412771",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412771",
+      "published_at": "2026-12-26T04:25:03+00:00",
+      "text": "Госдолг Украины на конец года составляет более $247 млрд , что превышает спрогнозированную министерством финансов страны в середине 2026 года сумму $240 млрд. Об этом свидетельствуют подсчеты ТАСС на основе данных украинского Минфина. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412770",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412770",
+      "published_at": "2026-12-26T04:12:28+00:00",
+      "text": "⚖️ Суд Москвы оштрафовал на 50 тыс. рублей бывшего первого зампредседателя Центрального банка РФ Алексашенко* за дискредитацию ВС РФ, сообщили ТАСС в пресс-службе Мосгорсуда. Отмечается, что в интернете была размещена видеозапись с его участием, где он выступает…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352323",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352323",
+      "published_at": "2026-12-26T04:10:14+00:00",
+      "text": "В войсках беспилотных систем ввели дополнительное материальное стимулирование военнослужащих. Большинство по завершении годичного контракта снова заключают его с Минобороны, сообщили в ведомстве. В ходе проведения спецоперации состоялся телемост с военнослужащими из подразделений беспилотных систем группировки «Запад». Оператор БПЛА с позывным Славян рассказал, что он «летал на беспилотнике \"Рой\" и охранял небо в ЛНР». «Понял, что мне это интересно, в этом есть перспективы и на гражданской службе... Перспективы — это поступить в Смоленскую военную академию ПВО и там уже дальше обучаться на офицера... То есть я нашел настоящую работу, на которой могу постоянно приносить пользу нашей стране», — сказал он. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238116",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238116",
+      "published_at": "2026-12-26T04:03:01+00:00",
+      "text": "В 2027 году в составе надводного флота ВМС Японии на базе опытового подразделения сформируют отряд применения беспилотных систем (Mujinki Un'yō-tai). Отряд объединит воздушные, надводные и подводные системы: БпЛА MQ-9B SeaGuardian (парк во флоте расширят до 23 единиц вместо части патрульной авиации), БЭКи и АНПА. Задачи – разведка, наблюдение за акваториями, противолодочная оборона и работа в контуре системы береговой обороны SHIELD (готовность – к марту 2028). @poisk_mil",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
       "possible_duplicate_urls": []
     }
   ]
