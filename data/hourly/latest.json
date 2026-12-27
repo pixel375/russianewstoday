@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-27T19",
-  "generated_at_utc": "2026-12-27T20:43:01.381549+00:00",
-  "window_start_utc": "2026-12-27T19:00:00+00:00",
-  "window_end_utc": "2026-12-27T20:00:00+00:00",
+  "hour_id": "2026-12-27T22",
+  "generated_at_utc": "2026-12-27T23:42:17.449354+00:00",
+  "window_start_utc": "2026-12-27T22:00:00+00:00",
+  "window_end_utc": "2026-12-27T23:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 0
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
-      "pages": 2,
-      "raw_count": 7
+      "pages": 1,
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
@@ -39,19 +39,19 @@
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 7
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 1
     },
     {
       "handle": "nab_ukraine",
@@ -99,79 +99,91 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 26,
-    "relevant_posts": 10,
-    "editorial_pool_posts": 26,
-    "retained_without_keyword_match": 16,
+    "raw_posts": 15,
+    "relevant_posts": 2,
+    "editorial_pool_posts": 15,
+    "retained_without_keyword_match": 13,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 26,
-    "candidate_posts": 26
+    "deduplicated_posts": 15,
+    "candidate_posts": 15
   },
   "posts": [
     {
-      "id": "tass_agency/412980",
+      "id": "bricsnews/20358",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20358",
+      "published_at": "2026-12-27T22:59:16+00:00",
+      "text": "JUST IN: 🇦🇷 🇨🇺 Argentina's President Javier Milei says he is ready to help liberate Cuba and let it regain its \"freedom.\" @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412998",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412980",
-      "published_at": "2026-12-27T19:59:01+00:00",
-      "text": "Протестующие в Кишиневе потребовали от Санду отдать нуждающимся свои премии, полученные от западных фондов. \"Если зайти в любой магазин в Кишиневе, увидите, что вся продукция с Украины. Мы уже помогаем этой стране\", — прокомментировал участник акции объявленный Санду сбор средств в поддержку Украины. За границей президент Молдавии получила порядка 20 различных премий, но внутри страны ее рейтинг неуклонно снижается. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/412998",
+      "published_at": "2026-12-27T22:45:02+00:00",
+      "text": "Мошенники создают поддельные сайты известных ресторанов с праздничным меню и предлагают заказать новогодний ужин на дом по предоплате. Об этом ТАСС сообщил эксперт платформы \"Мошеловка\" Галактион Кучава. ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/100808",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100808",
-      "published_at": "2026-12-27T19:58:04+00:00",
-      "text": "🇷🇴 🇹🇷 ⚡️ — Two Turkish F-16 fighter jets based at the 86th Squadron airbase in Fetesti, Romania, were scrambled to intercept an unidentified aerial object approaching Romanian airspace. The Turkish F-16s, moving at supersonic speed, successfully intercepted the unidentified aerial object that was rapidly approaching Romanian airspace. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100800",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100800",
-      "published_at": "2026-12-27T19:56:53+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — The 1KRK1 Sapsan operational-tactical missile system, developed by the Yuzhnoye Design Bureau, fell more than 600 m short of the outskirts of the \"Elektrodetal\" plant in Karachev, Bryansk Oblast, or was shot down by Russian air defense. Judging by the debris, it is indeed a Ukrainian Sapsan missile. Zelensky and the Ukrainian General Staff claimed that the strike was carried out using Ukrainian ballistic and cruise missiles FP-7, Neptune, Sapsan, and FP-5 Flamingo. @IntelSlava",
+      "id": "rian_ru/352431",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352431",
+      "published_at": "2026-12-27T22:38:21+00:00",
+      "text": "Арктическое вторжение начнется в Москве к концу января, а в феврале могут ударить морозы до минус 30, предупредили в центре погоды \"Фобос\". 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "missile",
+        "moscow",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/352427",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352427",
-      "published_at": "2026-12-27T19:55:10+00:00",
-      "text": "Полицейский погиб, 24 человека пострадали из-за протестов в Бангладеш. Стычки произошли с участием сторонников запрещенной партии «Авами лиг», пишет Daily Sun. В ходе отдельных операций силовики задержали сотни человек. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "tass_agency/412997",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412997",
+      "published_at": "2026-12-27T22:33:35+00:00",
+      "text": "Армения становится расходным материалом в крестовом походе стран Запада против России, заявил Лавров в интервью ТАСС по итогам 2026 года.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203356",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203356",
-      "published_at": "2026-12-27T19:51:59+00:00",
-      "text": "🇩🇪 More than half of Germans look to the future with pessimism against the backdrop of an economic downturn. Over the past year, the share of German residents with such sentiments has risen from 49% to 55%. According to Welt, 48% of those surveyed expect the country’s economic situation to worsen in 2027. Germans are most concerned about the rising cost of living and foreign conflicts (86% each), as well as high energy prices (83%). The most pessimistic are people over 46 years old, while those under 35 are more likely to believe in an improvement in their financial situation. However, there are nuances here as well one in four people in this group fears losing their job. 🔴 @DDGeopolitics",
+      "id": "bricsnews/20356",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20356",
+      "published_at": "2026-12-27T22:31:37+00:00",
+      "text": "JUST IN: 🇨🇳 🇯🇵 China and Japan hit by wave of cyberattacks. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238325",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238325",
+      "published_at": "2026-12-27T22:29:59+00:00",
+      "text": "📆 Еженедельная авторская колонка; ⚡️ Руководителя проекта «Курсы тактической медицины» с позывным «Латыш » ✅ Специально для канала Colonelcassad Ранения, вызванные современными многоэлементными боеприпасами (шариковыми, стреловидными элементами), представляют значительную сложность для тактической медицины в условиях СВО. Эти боеприпасы, включая кассетные суббоеприпасы и специальные артиллерийские снаряды, предназначены для поражения живой силы на площади. Статистика свидетельствует о росте доли таких ранений, особенно при применении противником кассетных боеприпасов; по некоторым сводкам медицинских служб, они составляют до 15-20% от всех минно-взрывных травм на отдельных участках фронта. Физика воздействия шариковых и стреловидных элементов принципиально отличается от пулевых или осколочных ранений классического типа. Шариковые элементы (стальные или вольфрамовые шарики диаметром 1.5-6 мм), обладая высокой начальной скоростью, создают множественные входные отверстия относительно малого диаметра. Раневой канал каждого шарика обычно неглубокий, короткий и часто слепой, но при этом сопровождается значительной зоной контузии и временной пульсирующей полостью из-за передачи кинетической энергии тканям. Высока вероятность рикошетов элементов внутри тканей, особенно при попадании в кости. Основная опасность – множественность ранений: один боеприпас может поразить десятки шариками, вызывая обширное повреждение мягких тканей, сосудов, нервов на значительной площади тела с высоким риском массивной кровопотери даже при отсутствии магистрального кровотечения. Контаминация раны (земля, обрывки одежды, бактерии) из-за множества входных отверстий и кинетики поражения крайне высока. Стреловидные элементы (тонкие, легкие металлические «иглы» или «стрелки» длиной 20-40 мм) ведут себя иначе. Благодаря аэродинамической форме они сохраняют скорость на большей дистанции и обладают высокой проникающей способностью. Входное отверстие может быть очень маленьким и малозаметным. Раневой канал часто глубокий, узкий, извилистый, с высоким риском повреждения глубоко расположенных органов, крупных сосудов, нервных стволов, позвоночника даже при, казалось бы, неопасном входе. Из-за малого поперечного сечения и специфической баллистики стреловидные элементы склонны к неустойчивому полету внутри тканей («кувырканию»), что увеличивает зону разрушения. Риск скрытого внутреннего кровотечения, перфорации полых органов, повреждения позвоночника чрезвычайно велик. Обнаружение и извлечение глубоко залегающих стреловидных элементов сложно даже в стационаре. Тактика первой помощи (ПХО) при таких ранениях имеет четкие приоритеты, основанные на непосредственной угрозе жизни. Абсолютный первый приоритет – остановка массивного наружного кровотечения. Множественные раны от шариков могут создавать сложности для наложения жгута из-за рассредоточенного характера повреждений; требуется тщательный поиск источника сильного кровотечения и применение давящих повязок, гемостатиков, а при невозможности – наложение жгута проксимальнее зоны множественных ран. Оценка проходимости дыхательных путей и дыхания проводится по стандарту. Особое внимание – выявлению признаков пневмоторакса (особенно напряженного), который может развиться при множественных проникающих ранениях грудной клетки шариками или глубоком ранении стрелой. Наложение окклюзионной повязки на каждое подозрительное входное отверстие в грудной клетке обязательно. Борьба с шоком – ключевая задача. Множественные раны, даже без видимого массивного кровотечения, приводят к значительной скрытой кровопотере и болевому синдрому. Необходим ранний венозный доступ и инфузия кристаллоидов. Адекватное обезболивание (в рамках разрешенного протокола) критически важно для стабилизации. Обработка ран на этапе ПХО ограничивается бережным удалением крупных видимых инородных тел с поверхности (не из глубины!), наложением асептических повязок на все входные отверстия для снижения риска инфицирования и теплопотери. ⚡️ ⚡️ ⚡️ ⚡️",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -180,53 +192,39 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "dva_majors/104040",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/104040",
-      "published_at": "2026-12-27T19:51:17+00:00",
-      "text": "✨ Сбор на Фронтового снабженца ✨ Народный проект « Фронтовой снабженец » нуждается в регулярной поддержке! Волонтеры своими силами готовят реторт-пакеты с питанием для фронтовиков и самостоятельно плетут маскировочные сети , которые затем отправляются в подразделения, работающие в зоне боевых действий. Необходимо : 700 000 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк : https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда: 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — Фронтовой Снабженец БФ \"Два Майора \" Два Майора",
+      "id": "tass_agency/412996",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412996",
+      "published_at": "2026-12-27T22:20:19+00:00",
+      "text": "Западные кураторы киевского режима делают все возможное для срыва переговоров, заявил Лавров в интервью ТАСС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412995",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412995",
+      "published_at": "2026-12-27T22:18:02+00:00",
+      "text": "▶️ Полное импортозамещение лекарств нецелесообразно. Такое мнение в интервью ТАСС высказал первый зампред комитета Госдумы по охране здоровья Сергей Курбатов. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/79247",
+      "id": "voenkorKotenok/79257",
       "channel": "voenkorKotenok",
       "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79247",
-      "published_at": "2026-12-27T19:47:14+00:00",
-      "text": "В н.п. Ковель Волынской области нанесен БпЛА-удар по стоянке большегрузных автомобилей. Зафиксирован пожар. Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100799",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100799",
-      "published_at": "2026-12-27T19:47:08+00:00",
-      "text": "🇸🇰 🇷🇺 Slovak Prime Minister Robert Fico has likely traveled to Russia to meet with Vladimir Putin. The preparation of the visit is reported by the Slovak publication Denník N, citing two diplomatic sources. The Slovak government aircraft landed at Moscow's Vnukovo Airport, bypassing the airspace of Poland and the Baltic states. Events involving the Slovak delegation are expected on December 28. At the same time, there is no official confirmation that Fico was on board. The leader of the opposition party \"Progressive Slovakia,\" Michal Šimečka, called on the prime minister to cancel the meeting with Putin, emphasizing that the government had not discussed this trip. Fico last visited Moscow in May 2026.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203350",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203350",
-      "published_at": "2026-12-27T19:45:29+00:00",
-      "text": "🇺🇦 ⚔️ 🇷🇺 ZELENSKY'S \"NEW BALLISTIC MISSILE\" MISSES THE FACTORY BY 600 METERS AND LANDS NEXT TO PEOPLE'S HOMES Zelensky is celebrating the first strike on Russia with Ukraine's \"own\" ballistic missiles. He says the Elektrodetal plant in Karachev, Bryansk region, was hit overnight with FP-5 Flamingo, Neptune, Sapsan and FP-7 missiles. One of them came down about 600 meters from the plant, in a residential area, according to a Ukrainian open-source group that located the crater. The group says the debris is probably from a Sapsan, one of the two new ballistic missiles. It's not known if it was shot down or never made it to the target. The attack wounded three people and damaged more than 160 private houses, four of them beyond repair, said Bryansk Governor Yegor Kovalchuk. Two kindergartens, two schools and a university building were also damaged. The Russian Defense Ministry says air defenses shot down four Flamingos and two tactical missiles over the past day. 🔴 @DDGeopolitics",
+      "url": "https://t.me/voenkorKotenok/79257",
+      "published_at": "2026-12-27T22:16:46+00:00",
+      "text": "Трамп этим вечером прямым текстом пригрозил Гаване ударом. Дословно: \"У нас есть шанс освободить Кубу\". \"Миротворец, завершивший десятки войн\" (как Трамп любит себя называть) также заявил, что Гавана производит все больше беспилотников и ракет, и ему это \"не нравится\". Подпишись в MAX @voenkorKotenok",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -236,239 +234,77 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203349",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203349",
-      "published_at": "2026-12-27T19:38:02+00:00",
-      "text": "🇵🇱 A drone with a warhead crashed and exploded on Saturday evening in a field near Mietkie-Kolonia in eastern Poland, about 13 km from the town of Hrubieszow. The blast left a crater and damaged windows at three farms. Polish Defense Minister Wladyslaw Kosiniak-Kamysz called the drone Russian and said Ukrainian electronic warfare caused the crash. It was in Polish airspace for about two and a half minutes. The Lublin District Prosecutor's Office has now finished examining the site. It says the engine and warhead parts point to a jet-powered Geran-5 and has ruled out a Kh-101 cruise missile. Prosecutors haven't confirmed where the drone came from. No serial number was found on the body, and both its origin and the type of explosive still have to be examined. The investigation is continuing, with witnesses being questioned and security footage collected. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31404",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31404",
-      "published_at": "2026-12-27T19:32:21+00:00",
-      "text": "With fire and grit, we conquer new frontiers 🔥 #BreakingNews 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203348",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203348",
-      "published_at": "2026-12-27T19:30:36+00:00",
-      "text": "🇷🇺 🇺🇦 The Ministry of Defense of the Russian Federation has released footage showing the liberation of Svyatogorovka and Lyman in the DPR. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238320",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238320",
-      "published_at": "2026-12-27T19:29:59+00:00",
-      "text": "\"Разговор на родном языке спас жизнь\": как чудо свело двух земляков на передовой. На передовой служит боец с позывным ИНОРС, родом из Башкортостана, но сердцем давно прикипел к Югре: здесь прошла большая часть его жизни, здесь он освоил профессию сварщика шестого разряда и набрался опыта, который потом не раз пригодился в самых непростых условиях. ИНОРС ушёл на СВО добровольцем. Он долго не мог отделаться от мысли: \"Почему я не могу пойти защищать Родину? Почему я должен сидеть в стороне?\" — и в итоге сделал свой выбор. Чудо случилось в прошлом году: вражеский беспилотник атаковал машину с бойцами, и ИНОРС, оказавшийся рядом, тут же бросился к раненому, чтобы помочь. Чтобы дотянуть время до прибытия группы эвакуации, стал перевязывать бойца и отвлекать его разговорами. Оказалось, что оба говорят на татарском. Оба из Башкортостана. Бойца с позывным ТАТАРИН спасли, и у ИНОРСА появился новый близкий друг, боевой брат. Народный фронт передал военнослужащим два внедорожника, а волонтёры полностью загрузили их гуманитарной помощью.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203347",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203347",
-      "published_at": "2026-12-27T19:25:18+00:00",
-      "text": "🇷🇺 THE ROAD OF LIFE: 100+ TRIPS UNDER UKRAINIAN DRONES TO KEEP ENERGODAR FED There's practically only one road left into Energodar, the city next to the Zaporozhye Nuclear Power Plant, and Ukraine keeps hitting it with drones and artillery. Our friends at RT Documentary rode along with the volunteers who bring in food, gas canisters, generators and diesel from Melitopol. One of the drivers has made the trip more than 100 times. A drone slammed into the side of his van on one run, wounding him and his passenger in the legs. They bandaged themselves up and drove on. \"If we don't do it, who will?\" he says. The city's population has dropped from about 23,000 to 12,000 since April, says Mayor Maksim Pukhov. Each district gets electricity one day out of six, running water comes on twice a day, and some people have been living in apartments at 4°C. A local priest has stayed with his wife and 8-year-old child. He says that leaving would be a betrayal of the people who trusted him. Before every trip, the driver hugs his wife and daughter and promises to come home in one piece. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100798",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100798",
-      "published_at": "2026-12-27T19:25:01+00:00",
-      "text": "🇺🇸 🇮🇷 ⚡️ — Axios reports that JD Vance and Scott Bessent sent a letter to Tehran urging Iran to begin direct negotiations with the United States to “avoid war.” @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54384",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54384",
-      "published_at": "2026-12-27T19:23:35+00:00",
-      "text": "❗️ Russia & Brazil Pull Off Major Prisoner Swap. Moscow has shown once again that Russia never abandons its own. The Brazilian Ministry of Justice and Ministry of Foreign Affairs have confirmed a landmark prisoner exchange with Moscow. 🇷🇺 Russia handed over six Brazilian citizens—including footballer Leticia Villard Pais, who had been serving a five-year sentence in Russia on drug-related charges. She arrived back in Brasilia on a Russian government plane Sunday morning, declaring: \"I'm home. I'm safe.\" 🇧🇷 In return, Brazil handed over Russian national Sergei Cherkasov, who had been sentenced to over five years in a Brazilian prison for using forged documents. Cherkasov had been arrested in the Netherlands in 2022 and accused by Western authorities of being an undercover GRU officer attempting to infiltrate the ICC, before being deported to Brazil. Despite Washington also demanding Cherkasov’s extradition on espionage and money laundering charges, Brazil chose diplomacy and sovereignty, prioritizing the return of its own citizens over US pressure. The case is reminiscent of the exchange of American basketball player Brittney Griner for Russian arms dealer Viktor Bout. 🇦🇺 🇷🇺 If Brazil can sit down with Moscow, and execute a clean diplomatic swap to bring its citizens home—there is zero excuse why Australia cannot do the exact same thing. For years, Simeon Boikov (the Aussie Cossack) has been trapped in a legal and diplomatic standoff in Sydney awaiting exchange or exfiltration to Russia. This Brazil–Russia exchange is living proof that where there is political will, there is a way. High-level prisoner swaps are happening right now between sovereign nations that actually care about getting their people home. Does Albanese care about getting Oscar Jenkins home? @AussieCossack",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238319",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238319",
-      "published_at": "2026-12-27T19:21:59+00:00",
-      "text": "Боевая работа операторов батальона «Волхов» 37 ОБр БпС. Расчёт уничтожает укрытия противника.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79246",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79246",
-      "published_at": "2026-12-27T19:20:22+00:00",
-      "text": "Андрей Андреевич , при всем уважении, проясню пару моментов: ▪️ Да, люди действительно устали. Они добились победы над Вучичем на парламентских выборах, и многие посчитали, что работа сделана. ▪️ Да, людям правда все надоело, за последние годы уровень жизни сильно просел, цены конские, зарплаты - нет. ▪️ Да, Саичич победит при любом раскладе. Он пользуется авторитетом и у него нет конкурентов. ▪️ Да, явка низкая. Этому способствовало много факторов: усталость, после трагедии в Бариче многим не до выборов, сейчас сезон праздников (Слава для многих важнее чего угодно), не все избиратели были за Саичича, сколько против предыдущей власти и тд. ❗️ При всем уважении, но \"балканистов\" развелось много, но никто понятия не имеет, что происходит \"на земле\". Когда я и мои коллеги за несколько месяцев до выборов писали, что студенты победят, что народ хочет перемен, что общество накалено, на нас смотрели, как на идиотов. А после выборов бегали с круглыми глазами и вопросом: \"А что теперь делать?!\" Изучать матчасть, например. Настроения общества и события в стране не изучаются в кабинетах или по словам \"уважаемых\" и проплаченных экспертов. ▪️ Те люди, которые активно критикуют студентов - это те же люди, которые поддерживали Вучича, который продавал вооружение ВСУ, при котором обвалилась торговля России с Сербией (с 4 млрд до 2 млрд евро в год), при котором началось активное \"братание\" Белграда с Киевом и так далее. Где логика? Почему эти уважаемые эксперты, которые сейчас топят за СНС и против студентов не работали с массами? Почему не изучали обстановку \"на земле\"? Всех устраивали снаряды для ВСУ? ▪️ Вы репостите пост о том, что в правительстве есть албанец Камбери. Да, он был и при Вучиче, как кандидат от национального меньшинства, как есть и венгры, и бошняки. Но об этом никто не писал и даже не интересовался раньше. И люди были против него и тогда, и сейчас. И я тоже. Посмотрим, уберут ли его после формирования правительства. Хотя лучше бы \"эксперты\" поинтересовались, как \"друг\" Вучич сдал Косово и Метохию, где сербов осталось менее 80 000, а из институтов работают (пока еще) только образование и здравоохранение. ▪️ А что будет, если отношения России и Сербии не изменятся? И если кризиса не будет? Вот что будет тогда? Эти же эксперты начнут говорить, что все знали заранее (ага, верим). В итоге ставку опять сделают на Вучича и Россия окончательно потеряет Сербию, как до этого Черногорию. Впрочем, учитывая медийную составляющую, \"экспертные мнения\" и желание некоторых \"вернуть, как было\", Сербия уже потеряна. ▪️ Студенческий список еще со дня выборов, в том числе в российских СМИ (РТ и Спутник) говорил, что санкций против России не будет. Сербия не может себе позволить портить отношения с \"большими игроками\". Студенческий список хочет заключить долгосрочный контракт на поставки газа, а не продлевать их каждый месяц, как \"друг\" из предыдущей власти. \"СП\" готов сотрудничать с Россией во всех сферах, особенно в ООН. Но в ответ пока что холод. 📌 Напоследок скажу непопулярное мнение: сербам важно, чтобы в Сербии было просербское правительство. Чтобы интересы сербов были выше интересов кого-то еще. Если у сербов будет просербское правительство, за отношения с Россией можно будет не переживать. Хотя отмечу, что многие разочаровались как поддержкой Вучича до выборов, так и массовыми постами против Студенческого списка. Особенно много разочарованных было из-за радостных постов некоторых военблогеров после взрыва в Бариче, где погибли гражданские, никак не связанные с поставками боеприпасов Вучичем ВСУ. Студенческий список хочет прекратить экспорт вооружений в горячие точки, но и тут опять не угодить \"экспертам\"! Сейчас некоторые СМИ снова начали совершать ту же ошибку: восхвалять предыдущую власть и критиковать еще не сформировавшееся правительство, что вызывает сильное раздражение в сербском обществе. Но, чтобы это увидеть, должны работать реальные эксперты, а не \"балканисты по вызову\". Если вы думаете, что все это не попадает в сербское инфополе, то вы ошибаетесь. Посмотрим, что будет в ближайшие полгода-год, пока нет нового правительства, все посты и цитаты \"экспертов\" - это мусор, реальность покажут дела. И пока еще есть время наладить отличные отношения с новой властью в Сербии, особенно учитывая любовь сербов к русским. Можно, конечно, еще какое-то время \"вывозить\" двусторонние отношения только на историческом братстве, но при таком подходе и это скоро закончится. П.С. Будущий президент Сербии Радомир Саичич - потомок офицера русской императорской армии Александра Саичича, который убил самурая в Русско-японской войне. Какой мог бы быть грамотный пиар-ход, основанный на братстве сербского и русского народов. Но \"эксперты\" сказали, что надо поддерживать Вучича на парламентских выборах, и критиковать Студенческий список на пре",
-      "text_truncated": true,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203346",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203346",
-      "published_at": "2026-12-27T19:20:01+00:00",
-      "text": "🇺🇦 💥 Zaporozhye. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100797",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100797",
-      "published_at": "2026-12-27T19:17:34+00:00",
-      "text": "🇺🇦 🇷🇺 ⚡️ — Ukrainian drone attack on the Crimean Bridge. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100795",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100795",
-      "published_at": "2026-12-27T19:15:36+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — A Russian drone struck an 18-storey residential building in Kiev’s Vyhurivshchyna-Troieshchyna neighborhood, sparking a fire on the 10th and 11th floors. Four people have been injured, including a 13-year-old child. Two of the injured have been hospitalized. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203345",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203345",
-      "published_at": "2026-12-27T19:14:21+00:00",
-      "text": "🇩🇪 Left-wing filmmaker makes an AI video against the AfD, and AfD supporters love it The video is a Marvel parody made to show how terrible Germany would be under the Alternative for Germany party (AfD). An AfD politician plays the villain, snaps his fingers and all the migrants turn to dust, leaving the country without workers. It was supposed to scare voters. Instead, the right has been sharing it all over X as if it were a campaign ad. \"It's simply better than anything the AfD's entire marketing department could ever pull off,\" wrote the user whose repost went viral. \"Probably the most beautiful scenes in a long time. A real Christmas present!\" reads one reply with 1,600 likes. \"LOL, this is literally an AfD ad,\" says another. Someone else asked whether the leftist who made it is an undercover AfD agent. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352426",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352426",
-      "published_at": "2026-12-27T19:12:23+00:00",
-      "text": "Вэнс и Бессент предложили Ирану прямые переговоры во избежание эскалации, сообщает Axios. Они направили иранскому руководству письмо. «США больше не общаются через посредников. Нужен прямой контакт в течение дней, если обе стороны надеются избежать эскалации и двигать дальше нынешнего статус-кво», — говорится в тексте. Ситуацию там описали как «ни мира, ни войны». В письме также предупредили, что послаблений по санкциям или блокаде не будет, но диалог позволит обеим сторонам четко доносить свои позиции. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation",
-        "sanctions"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412979",
+      "id": "tass_agency/412994",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412979",
-      "published_at": "2026-12-27T19:12:01+00:00",
-      "text": "Работа систем Starshield опять ухудшилась на Украине, это негативно влияет на ВСУ, заявил экс-советник министра обороны Украины Сергей Стерненко. Ранее Starlink, на базе которого построена Starshield, подтвердил ограничение связи для Украины и обвинил Киев…",
+      "url": "https://t.me/tass_agency/412994",
+      "published_at": "2026-12-27T22:13:55+00:00",
+      "text": "Средняя пенсия среди неработающих граждан за пять лет увеличилась чуть более чем на 9,5 тыс. рублей , выяснил ТАСС, изучив статистику. В ноябре 2026 года средняя пенсия среди неработающих составила 25 852 тыс. рублей, в ноябре 2021 года — 16 315 тыс. рублей. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20354",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20354",
+      "published_at": "2026-12-27T22:09:02+00:00",
+      "text": "JUST IN: 🇺🇸 🇨🇳 🇹🇼 President Trump says China invading Taiwan is \"inevitable\" after US restricts advanced AI chip exports. \"Remember, almost all chips are made in China (Taiwan).\" @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/412993",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412993",
+      "published_at": "2026-12-27T22:06:37+00:00",
+      "text": "Удары возмездия по военно-промышленному комплексу Украины эффективны, заявил Лавров в интервью ТАСС по итогам 2026 года.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kyiv"
+        "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/100794",
+      "id": "tass_agency/412992",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/412992",
+      "published_at": "2026-12-27T22:05:28+00:00",
+      "text": "❗️ Путин назвал самолет Су-57 лучшим в мире.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100820",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100794",
-      "published_at": "2026-12-27T19:04:05+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — Operators of Mangas heavy-lift hexacopters from the Russian Armed Forces' Vostok Group of Forces are targeting Ukrainian positions in the Zaporozhye direction with TM-62 anti-tank mine drops. @IntelSlava",
+      "url": "https://t.me/intelslava/100820",
+      "published_at": "2026-12-27T22:05:12+00:00",
+      "text": "🇺🇸 🇮🇱 🇸🇾 ⚡️ — U.S. President Donald Trump on Israel-Syria relations: I asked Eisenkot to normalize relations with Syria. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/119080",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119080",
-      "published_at": "2026-12-27T19:02:02+00:00",
-      "text": "Эвакуация небом: российского бойца, получившего ранение на одном из участков фронта на Запорожском направлении, спас грузовой беспилотник. Ситуация была такова, что подобраться к нему другим способом не получалось. Было принято решение использовать беспилотник: военнослужащий пристегнулся к специальному оборудованию и благополучно доставлен к медикам. Донбасс решает в MАX",
+      "id": "boris_rozhin/238324",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238324",
+      "published_at": "2026-12-27T22:02:31+00:00",
+      "text": "Первые атомные подлодки начала делать Южная Корея на основе своих технологий. Сеул уже привлекает финансирование и перешел к этапу детального проектирования, сообщил президент Ли Чжэ Мён. Для топлива будущих субмарин нужен обогащенный уран из США — его использование регулируется двусторонним соглашением между странами. Сейчас идет этап обсуждения с Вашингтоном процедуры импорта ядерного топлива. Срок действующего соглашения истекает до предполагаемого ввода подлодок в эксплуатацию, поэтому президент допустил его продление. В настоящее время ВМС Южной Кореи располагают более чем 20 дизельными подлодками. Zvezdanews",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "zaporizhzhia"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
