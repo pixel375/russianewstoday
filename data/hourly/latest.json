@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-27T22",
-  "generated_at_utc": "2026-12-27T23:42:17.449354+00:00",
-  "window_start_utc": "2026-12-27T22:00:00+00:00",
-  "window_end_utc": "2026-12-27T23:00:00+00:00",
+  "hour_id": "2026-12-28T00",
+  "generated_at_utc": "2026-12-28T01:06:35.453573+00:00",
+  "window_start_utc": "2026-12-28T00:00:00+00:00",
+  "window_end_utc": "2026-12-28T01:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 7
+      "raw_count": 8
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -105,60 +105,125 @@
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 15,
-    "relevant_posts": 2,
-    "editorial_pool_posts": 15,
-    "retained_without_keyword_match": 13,
+    "raw_posts": 11,
+    "relevant_posts": 0,
+    "editorial_pool_posts": 11,
+    "retained_without_keyword_match": 10,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 15,
-    "candidate_posts": 15
+    "deduplicated_posts": 10,
+    "candidate_posts": 10
   },
   "posts": [
     {
-      "id": "bricsnews/20358",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20358",
-      "published_at": "2026-12-27T22:59:16+00:00",
-      "text": "JUST IN: 🇦🇷 🇨🇺 Argentina's President Javier Milei says he is ready to help liberate Cuba and let it regain its \"freedom.\" @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412998",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412998",
-      "published_at": "2026-12-27T22:45:02+00:00",
-      "text": "Мошенники создают поддельные сайты известных ресторанов с праздничным меню и предлагают заказать новогодний ужин на дом по предоплате. Об этом ТАСС сообщил эксперт платформы \"Мошеловка\" Галактион Кучава. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352431",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352431",
-      "published_at": "2026-12-27T22:38:21+00:00",
-      "text": "Арктическое вторжение начнется в Москве к концу января, а в феврале могут ударить морозы до минус 30, предупредили в центре погоды \"Фобос\". 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "DDGeopolitics/203363",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203363",
+      "published_at": "2026-12-28T00:51:01+00:00",
+      "text": "🇮🇱 💥 🇱🇧 Three blasts tore through Dahiyeh, Beirut's southern suburbs, in the early hours of Monday. Smoke is rising over the Madi neighborhood and residents are fleeing. Casualties are reported. Lebanese security sources say it was three Israeli strikes. The IDF denies it, two days after bragging about killing Hezbollah's military commander just south of the city. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "moscow",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/412997",
+      "id": "tass_agency/413013",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/412997",
-      "published_at": "2026-12-27T22:33:35+00:00",
+      "url": "https://t.me/tass_agency/413013",
+      "published_at": "2026-12-28T00:41:02+00:00",
+      "text": "🚨 В Таиланде россиянин погиб в ДТП на мотоцикле, сообщил портал The Pattaya News. По данным свидетелей, 34-летний мужчина ехал на мотоцикле на высокой скорости, когда перед ним неожиданно выбежала собака. Водитель не успел затормозить и сбил животное, потеряв управление.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413012",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413012",
+      "published_at": "2026-12-28T00:37:02+00:00",
+      "text": "Су-57 уже идет на экспорт, на него сформирован внушительный портфель заказов. Об этом в интервью ТАСС заявил гендиректор госкорпорации \"Ростех\" Сергей Чемезов.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413011",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413011",
+      "published_at": "2026-12-28T00:30:20+00:00",
+      "text": "▶️ Военный эксперт Ксавье Моро рассказал ТАСС о хрупкости стволов САУ Caesar. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352434",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352434",
+      "published_at": "2026-12-28T00:22:00+00:00",
+      "text": "Взрыв прогремел в Киеве на фоне воздушной тревоги. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413010",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413010",
+      "published_at": "2026-12-28T00:18:02+00:00",
+      "text": "Зарубежные заказчики будут приобретать российские гражданские самолеты, нужно быть готовыми к этому и с точки зрения сервиса. Об этом в интервью ТАСС сообщил глава госкорпорации \"Ростех\" Сергей Чемезов.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413009",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413009",
+      "published_at": "2026-12-28T00:17:02+00:00",
+      "text": "🚨 Воздушную атаку отражает ПВО в Ростовской области, сообщил губернатор региона.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/413007"
+      ],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413008",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413008",
+      "published_at": "2026-12-28T00:15:02+00:00",
+      "text": "▶️ Детей и сопровождающего их взрослого следует пускать на представления по одному билету. Ввести такую практику уже в новогодние праздники предложила в беседе с ТАСС заместитель председателя Госдумы Мария Воропаева. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413006",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413006",
+      "published_at": "2026-12-28T00:03:33+00:00",
       "text": "Армения становится расходным материалом в крестовом походе стран Запада против России, заявил Лавров в интервью ТАСС по итогам 2026 года.",
       "text_truncated": false,
       "related_urls": [],
@@ -166,145 +231,18 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20356",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20356",
-      "published_at": "2026-12-27T22:31:37+00:00",
-      "text": "JUST IN: 🇨🇳 🇯🇵 China and Japan hit by wave of cyberattacks. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238325",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238325",
-      "published_at": "2026-12-27T22:29:59+00:00",
-      "text": "📆 Еженедельная авторская колонка; ⚡️ Руководителя проекта «Курсы тактической медицины» с позывным «Латыш » ✅ Специально для канала Colonelcassad Ранения, вызванные современными многоэлементными боеприпасами (шариковыми, стреловидными элементами), представляют значительную сложность для тактической медицины в условиях СВО. Эти боеприпасы, включая кассетные суббоеприпасы и специальные артиллерийские снаряды, предназначены для поражения живой силы на площади. Статистика свидетельствует о росте доли таких ранений, особенно при применении противником кассетных боеприпасов; по некоторым сводкам медицинских служб, они составляют до 15-20% от всех минно-взрывных травм на отдельных участках фронта. Физика воздействия шариковых и стреловидных элементов принципиально отличается от пулевых или осколочных ранений классического типа. Шариковые элементы (стальные или вольфрамовые шарики диаметром 1.5-6 мм), обладая высокой начальной скоростью, создают множественные входные отверстия относительно малого диаметра. Раневой канал каждого шарика обычно неглубокий, короткий и часто слепой, но при этом сопровождается значительной зоной контузии и временной пульсирующей полостью из-за передачи кинетической энергии тканям. Высока вероятность рикошетов элементов внутри тканей, особенно при попадании в кости. Основная опасность – множественность ранений: один боеприпас может поразить десятки шариками, вызывая обширное повреждение мягких тканей, сосудов, нервов на значительной площади тела с высоким риском массивной кровопотери даже при отсутствии магистрального кровотечения. Контаминация раны (земля, обрывки одежды, бактерии) из-за множества входных отверстий и кинетики поражения крайне высока. Стреловидные элементы (тонкие, легкие металлические «иглы» или «стрелки» длиной 20-40 мм) ведут себя иначе. Благодаря аэродинамической форме они сохраняют скорость на большей дистанции и обладают высокой проникающей способностью. Входное отверстие может быть очень маленьким и малозаметным. Раневой канал часто глубокий, узкий, извилистый, с высоким риском повреждения глубоко расположенных органов, крупных сосудов, нервных стволов, позвоночника даже при, казалось бы, неопасном входе. Из-за малого поперечного сечения и специфической баллистики стреловидные элементы склонны к неустойчивому полету внутри тканей («кувырканию»), что увеличивает зону разрушения. Риск скрытого внутреннего кровотечения, перфорации полых органов, повреждения позвоночника чрезвычайно велик. Обнаружение и извлечение глубоко залегающих стреловидных элементов сложно даже в стационаре. Тактика первой помощи (ПХО) при таких ранениях имеет четкие приоритеты, основанные на непосредственной угрозе жизни. Абсолютный первый приоритет – остановка массивного наружного кровотечения. Множественные раны от шариков могут создавать сложности для наложения жгута из-за рассредоточенного характера повреждений; требуется тщательный поиск источника сильного кровотечения и применение давящих повязок, гемостатиков, а при невозможности – наложение жгута проксимальнее зоны множественных ран. Оценка проходимости дыхательных путей и дыхания проводится по стандарту. Особое внимание – выявлению признаков пневмоторакса (особенно напряженного), который может развиться при множественных проникающих ранениях грудной клетки шариками или глубоком ранении стрелой. Наложение окклюзионной повязки на каждое подозрительное входное отверстие в грудной клетке обязательно. Борьба с шоком – ключевая задача. Множественные раны, даже без видимого массивного кровотечения, приводят к значительной скрытой кровопотере и болевому синдрому. Необходим ранний венозный доступ и инфузия кристаллоидов. Адекватное обезболивание (в рамках разрешенного протокола) критически важно для стабилизации. Обработка ран на этапе ПХО ограничивается бережным удалением крупных видимых инородных тел с поверхности (не из глубины!), наложением асептических повязок на все входные отверстия для снижения риска инфицирования и теплопотери. ⚡️ ⚡️ ⚡️ ⚡️",
+      "id": "rian_ru/352433",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352433",
+      "published_at": "2026-12-28T00:01:26+00:00",
+      "text": "Ракетную опасность объявили в Воронежской и Курской областях, а также в Ставропольском крае. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy"
+        "kursk",
+        "missile"
       ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412996",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412996",
-      "published_at": "2026-12-27T22:20:19+00:00",
-      "text": "Западные кураторы киевского режима делают все возможное для срыва переговоров, заявил Лавров в интервью ТАСС.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412995",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412995",
-      "published_at": "2026-12-27T22:18:02+00:00",
-      "text": "▶️ Полное импортозамещение лекарств нецелесообразно. Такое мнение в интервью ТАСС высказал первый зампред комитета Госдумы по охране здоровья Сергей Курбатов. Видео: ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "voenkorKotenok/79257",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79257",
-      "published_at": "2026-12-27T22:16:46+00:00",
-      "text": "Трамп этим вечером прямым текстом пригрозил Гаване ударом. Дословно: \"У нас есть шанс освободить Кубу\". \"Миротворец, завершивший десятки войн\" (как Трамп любит себя называть) также заявил, что Гавана производит все больше беспилотников и ракет, и ему это \"не нравится\". Подпишись в MAX @voenkorKotenok",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412994",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412994",
-      "published_at": "2026-12-27T22:13:55+00:00",
-      "text": "Средняя пенсия среди неработающих граждан за пять лет увеличилась чуть более чем на 9,5 тыс. рублей , выяснил ТАСС, изучив статистику. В ноябре 2026 года средняя пенсия среди неработающих составила 25 852 тыс. рублей, в ноябре 2021 года — 16 315 тыс. рублей. ✔️ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20354",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20354",
-      "published_at": "2026-12-27T22:09:02+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇳 🇹🇼 President Trump says China invading Taiwan is \"inevitable\" after US restricts advanced AI chip exports. \"Remember, almost all chips are made in China (Taiwan).\" @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412993",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412993",
-      "published_at": "2026-12-27T22:06:37+00:00",
-      "text": "Удары возмездия по военно-промышленному комплексу Украины эффективны, заявил Лавров в интервью ТАСС по итогам 2026 года.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/412992",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/412992",
-      "published_at": "2026-12-27T22:05:28+00:00",
-      "text": "❗️ Путин назвал самолет Су-57 лучшим в мире.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/100820",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/100820",
-      "published_at": "2026-12-27T22:05:12+00:00",
-      "text": "🇺🇸 🇮🇱 🇸🇾 ⚡️ — U.S. President Donald Trump on Israel-Syria relations: I asked Eisenkot to normalize relations with Syria. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238324",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238324",
-      "published_at": "2026-12-27T22:02:31+00:00",
-      "text": "Первые атомные подлодки начала делать Южная Корея на основе своих технологий. Сеул уже привлекает финансирование и перешел к этапу детального проектирования, сообщил президент Ли Чжэ Мён. Для топлива будущих субмарин нужен обогащенный уран из США — его использование регулируется двусторонним соглашением между странами. Сейчас идет этап обсуждения с Вашингтоном процедуры импорта ядерного топлива. Срок действующего соглашения истекает до предполагаемого ввода подлодок в эксплуатацию, поэтому президент допустил его продление. В настоящее время ВМС Южной Кореи располагают более чем 20 дизельными подлодками. Zvezdanews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
