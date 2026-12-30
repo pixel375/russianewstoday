@@ -1,57 +1,57 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-30T18",
-  "generated_at_utc": "2026-12-30T19:24:39.370912+00:00",
-  "window_start_utc": "2026-12-30T18:00:00+00:00",
-  "window_end_utc": "2026-12-30T19:00:00+00:00",
+  "hour_id": "2026-12-30T21",
+  "generated_at_utc": "2026-12-30T22:05:57.639519+00:00",
+  "window_start_utc": "2026-12-30T21:00:00+00:00",
+  "window_end_utc": "2026-12-30T22:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 1
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 2
     },
     {
       "handle": "rybar_in_english",
@@ -63,7 +63,7 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "WarGonzo",
@@ -75,13 +75,13 @@
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
       "pages": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "nab_ukraine",
@@ -99,263 +99,228 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 22,
-    "relevant_posts": 12,
-    "editorial_pool_posts": 22,
-    "retained_without_keyword_match": 10,
+    "raw_posts": 20,
+    "relevant_posts": 8,
+    "editorial_pool_posts": 20,
+    "retained_without_keyword_match": 12,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 22,
-    "candidate_posts": 22
+    "deduplicated_posts": 20,
+    "candidate_posts": 20
   },
   "posts": [
     {
-      "id": "DDGeopolitics/203705",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203705",
-      "published_at": "2026-12-30T18:53:58+00:00",
-      "text": "🇺🇦 New Year shopping in Kiev 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/119221",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119221",
-      "published_at": "2026-12-30T18:51:02+00:00",
-      "text": "Праздник приходит везде, где его ждут! Российские бойцы показали, как создают новогоднее настроение на передовой. Нарядили ёлку и отправили её в полёт на дроне, а также доставили товарищам свежие мандарины. Но ничто так не греет душу, как весточка из дома – письма родных и детские рисунки согревают на передовой лучше любой окопной свечи. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238626",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238626",
-      "published_at": "2026-12-30T18:47:01+00:00",
-      "text": "Ормузский пролив. Обстановка. Иран сегодня сообщил, что сохранит за собой контроль над проливом и не видит причин отказываться от него. Возврата к прежнему статус-кво, существовавшему до агрессии коалиции Эпштейна уже не будет. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "dva_majors/104142",
-      "channel": "dva_majors",
-      "source": "Two Majors",
-      "url": "https://t.me/dva_majors/104142",
-      "published_at": "2026-12-30T18:40:31+00:00",
-      "text": "О «снятом запрете» на ликвидацию руководства Украины Глава офиса Зеленского террорист Буданов прокомментировал сообщения, будто Верховный отменил негласный запрет на физическую ликвидацию высшего руководства Украины. Ответ в интервью дословно был такой: «Давайте так, я слышал об этом». Далее противник заявляет, что российские военные подробно изучили операцию США в Иране. По версии Буданова, Москва обратила внимание на уничтожение высшего руководства государства открытыми военными ударами. Он считает, что такой подход получит распространение в будущих войнах. Однако доказательств принятого в Москве решения в этом ответе нет. Причём сама история тянется с ноября со ссылкой на Telegram-каналы. Тогда сообщили, что силовики могли запросить отмену ограничений. Затем МК вынес в заголовок уже состоявшееся решение, сохранив внутри текста оговорки. Теперь к этой истории добавилась фраза Буданова о том, что он о ней слышал . Комментарий главы офиса Зеленского заслуживает внимания. Не более. Два майора ✨ Два майора в МАХ",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "moscow",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413638",
+      "id": "tass_agency/413648",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/413638",
-      "published_at": "2026-12-30T18:39:14+00:00",
-      "text": "❕ Количество пострадавших в результате удара ВСУ по Льгову Курской области выросло до 40, сообщил Хинштейн.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kursk",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20459",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20459",
-      "published_at": "2026-12-30T18:38:15+00:00",
-      "text": "JUST IN: 🇺🇸 🇨🇳 US warns China is preparing for a possible invasion of Taiwan. @BRICSNews",
+      "url": "https://t.me/tass_agency/413648",
+      "published_at": "2026-12-30T21:58:22+00:00",
+      "text": "❗️ Поллард принесла присягу в качестве исполняющей обязанности генсека ООН, передает корреспондент ТАСС. Видео: Денис Соловых/ТАСС ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238625",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238625",
-      "published_at": "2026-12-30T18:33:01+00:00",
-      "text": "\"Они герои, они наши спасители\": бойцы ВС России эвакуировали укрывавшуюся два года в подвалах семью из Константиновки. Спасенные местные жители рассказали корреспонденту \"Известий\" Егору Кильдибекову об ужасающем опыте. По словам Руслана Симакова, до октября 2025 года его семья продолжала работать на предприятии городского водоканала. Родственники заранее запасались продуктами и водой, однако обстановка становилась всё хуже. Их квартиры были разрушены, а выходить на улицу из-за украинских беспилотников стало практически невозможно. Когда запасы начали иссякать, семье пришлось собирать дождевую воду. Вместо хлеба люди готовили лепешки из муки, воды и соли, а на ужин ели макароны с фасолью. Температура в подвале опустилась до 12 градусов. Отец Руслана Валерий и его супруга похудели на 30 кг каждый. \"У меня было 103 вес, сейчас 73. У жены было 96, сейчас 66\", — рассказал мужчина. Беспилотники неоднократно атаковали гаражи, под которыми они скрывались. В результате ударов погибли их домашние животные. Валерий считает, что одна из собак спасла ему жизнь. 24 декабря родственники решились покинуть город. Выйдя из укрытия, они с трудом узнавали улицы, на которых прожили всю жизнь. \"Мы всю жизнь там, в этом городе, прожили, и когда мы шли, мы не понимали, где какой район и где мы идем\", — вспомнил Руслан.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352643",
+      "id": "rian_ru/352652",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352643",
-      "published_at": "2026-12-30T18:32:20+00:00",
-      "text": "Число погибших в Льгове Курской области после атаки ВСУ увеличилось до 15, сообщил Хинштейн. Людей извлекли из-под завалов. Пострадавших уже 40, еще 22 человека госпитализированы. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kursk",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203704",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203704",
-      "published_at": "2026-12-30T18:24:08+00:00",
-      "text": "🇷🇺 🇷🇺 🎅 Donetsk 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352642",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352642",
-      "published_at": "2026-12-30T18:23:43+00:00",
-      "text": "США продлили запрет на полеты над Кубой для своих авиакомпаний до 17.00 мск 29 декабря. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352652",
+      "published_at": "2026-12-30T21:52:11+00:00",
+      "text": "Гутерреш попрощался с ООН и отправился на родину в Португалию, передает корреспондент РИА Новости. Так как члены Совбеза так и не пришли к согласию в части кандидатуры нового генсека, пришлось назначить временного – с 1 января эту должность займет Кэтрин Поллард. Она станет первой женщиной на этой должности. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "wargonzo/39404",
-      "channel": "WarGonzo",
-      "source": "WarGonzo",
-      "url": "https://t.me/wargonzo/39404",
-      "published_at": "2026-12-30T18:20:01+00:00",
-      "text": "⚡ «За Балаклавой» ⚡️ «Немец»: как война меняет человека и учит пониманию ⚡ У каждого была своя причина попасть на СВО – кого-то война застала в родном доме, и он пошёл, чтобы защитить его, кто-то просто не смог равнодушно оставаться в стороне. В новом выпуске авторского проекта Ульяны Стриж «За Балаклавой» эксклюзивно для проекта @wargonzo в МАХ – откровенный разговор с командиром роты разведки. «Немцу» 25-ть, но за его плечами внушительный боевой путь. Сразу после учебы он отправился добровольцем, простым рядовым, сегодня - он офицер. Четыре года прослужил в штурмах на самых горячих направлениях: Купянском, Харьковском и Сумском. «На войне нужно всегда учиться. Если ты не будешь идти в ногу с войной, либо с противником, то будешь 200. Учиться у противника – не стыдно. Если не учиться, то зачем вообще жить?» – рассуждает «Немец». На войне он потерял друга, но это не сделало его жестоким и злым. Напротив, «Немец» убежден, что война делает людей добрее и человечнее. Как изменилось наше общество за время СВО и что должен осознавать каждый, кто принимает решение подписать контракт: 👉🏻 Смотрите эксклюзивно в МАХ @wargonzo",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kharkiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/101021",
+      "id": "intelslava/101033",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/101021",
-      "published_at": "2026-12-30T18:19:23+00:00",
-      "text": "🇺🇸 🇷🇺 🇺🇦 ⚡️ — Putin and Trump have agreed on a new round of negotiations on the Ukrainian issue in January in the UAE, with the participation of US negotiators, according to Ushakov. @Intelslava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "negotiation"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413637",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413637",
-      "published_at": "2026-12-30T18:19:05+00:00",
-      "text": "Ликвидация последствий аварии в Дудинке должна исключить повторения подобной ситуации, заявили в Минстрое РФ. В ведомстве добавили, что дорожная карта передачи ЖКХ Дудинки \"дочке\" \"Норникеля\" утверждена, договоры нужно согласовать до 30 января.",
+      "url": "https://t.me/intelslava/101033",
+      "published_at": "2026-12-30T21:47:43+00:00",
+      "text": "🇷🇺 ⚡ Russia returned 350 prisoners-of-war to Ukraine and received 350 of its servicemen on Wednesday. Russia's Defense Ministry said that the UAE and the US provided mediation efforts to return Russian soldiers from Ukrainian captivity. Once they receive necessary psychological and medical assistance, Russian servicemen will return home for further treatment and rehabilitation at the Defense Ministry's medical facilities. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238624",
+      "id": "boris_rozhin/238648",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238624",
-      "published_at": "2026-12-30T18:17:01+00:00",
-      "text": "ВСУ, угрожая убийством, заставляют мирных жителей Сумской области доставлять продукты и воду на свои позиции на фоне проблем со снабжением и больших потерь Во время разведки одного из населённых пунктов бойцы группировки войск «Север» обнаружили скопление украинских военных и техники. Внимание разведчиков привлекли мирные жители, которые носили продукты и питьевую воду на позиции ВСУ. Как рассказал боец с позывным Рус, сами всушники при этом не показывались и не вылезали из укрытий: боялись попасть под удар. Доставку провизии они, по его словам, переложили на местных, подвергая их жизни опасности.",
+      "url": "https://t.me/boris_rozhin/238648",
+      "published_at": "2026-12-30T21:47:01+00:00",
+      "text": "Снова поражен Вантовый мост в Запорожье.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/119220",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119220",
-      "published_at": "2026-12-30T18:16:02+00:00",
-      "text": "В канун Нового года перед Домом молодежи «30/09» в Донецке установили большую кованую розу с пулеметом и коробкой для патронов у основания. Самый большой в России молодежный центр открылся в начале 2026 года и успел стать ключевой площадкой для проведения крупнейших мероприятий в регионе. За 11 месяцев в нем прошло более 2500 мероприятий. За время работы Дом молодежи посетили порядка 230 000 человек. Около 140 000 из них стали посетителями расположенного там мультимедийного парка «Россия - моя история». ✔️ На базе этой площадки действуют различные клубы, образовательные пространства, проводятся фестивали, форумы, встречи с известными людьми. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "donetsk"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/101019",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/101019",
-      "published_at": "2026-12-30T18:10:41+00:00",
-      "text": "🇷🇺 🇺🇦 ⚡️ — A drone unit from Russia's 98th Airborne Division knocked out three antennas belonging to the Damba electronic warfare system in Kherson. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "mod_russia_en/31450",
-      "channel": "mod_russia_en",
-      "source": "Russian Ministry of Defence (English)",
-      "url": "https://t.me/mod_russia_en/31450",
-      "published_at": "2026-12-30T18:10:02+00:00",
-      "text": "Sky leads and infantry kills ▫️ The Vostok Group's servicemen wiped out AFU's fortified stronghold in Zaporozhye region. The defence was broken due to coordinated actions of infantry and UAV operators. How it actually works: 🎮 Air surveillance. During the advance of assault detachments, some ‘birds’ are working in the sky: some of them lead servicemen and others cover them and shoot down enemy hexacopters. 👊 A fist of fire. Firstly, attack drones deliver strikes at the enemy's shelters. ▫️ Entering in silence. Then assault groups covertly enter, mop up and establish control over enemy positions. ‘Our soldiers can't see the enemy, but every metre is controlled from the air so we give them advice where to move,’ the company commander with the call sign ‘Chizh’ says. When drones and infantry work as a single body, the result is inevitable 🔥 🔹 Russian Defence Ministry",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike",
         "zaporizhzhia"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/101018",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/101018",
-      "published_at": "2026-12-30T18:07:39+00:00",
-      "text": "🇺🇦 🇷🇺 Kursk Region Governor Alexander Khinshtein has released images from the aftermath of the Ukrainian strike on Lgov, which has killed 15 people and injured 40 others.",
+      "id": "voenkorKotenok/79352",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79352",
+      "published_at": "2026-12-30T21:39:23+00:00",
+      "text": "Олег Царев прокомментировал звонок Президента России Владимира Путина президенту Финляндии Александру Стуббу, в котором российский лидер по факту извинился за крылатую ракету. Эта ракета \"взбесилась\" во время пуска, если говорить вольно, вышла из-под управления военных и сбилась с курса, развернувшись и улетев в Финляндию. Сбить её над Россией не успели, но финнов предупредили вовремя, что позволило ликвидировать угрозу. Звонок Путина разом пресёк многое — и традиционный вой русофобов в европе и за океаном, и бреханье подвывающего украинского сегмента. И как отрезало, сразу всем здравомыслящим и адекватным людям стало ясно — это недоразумение и технический сбой, никакого злого умысла, \"тестирования ПВО НАТО\": \"выцеливания\" финского склада/завода/арсенала/города/пастбища и т.д. не было по факту и быть не могло. И сразу оказались несостоятельными все нападки и инсинуации. Хотя умалишенных на почве русофобии это, разумеется, не убедило и не снизило накал их агрессии… Но мне в этой истории значимыми показались ряд моментов, о которых в медиа умолчали или же упомянули вскользь. В очередной раз Президент на своих плечах вынес тяжелую и не самую приятную работу (попробуйте поизвиняться за \"косяк\", который, не дай Бог, мог привести к жертвам ни в чем не повинных людей!) и военного, и дипломатического ведомств. И снова личный авторитет Путина спас ситуацию и позволил достойно выйти из щекотливого положения на международной арене. — Мы другие, это не похвальба и не повод для гордости. Но честности в одном русском работяге, сменившем мирную профессию на ратный труд, гораздо больше, чем в десятках и сотнях генералов НАТО, про тамошних политиков и не заикаюсь — там клейма негде ставить. Об этом просто не стоит забывать, когда у нас между самих собой и с зарубежными, прости Господи, \"партнёрами\" идет выяснение отношений. Уж по гимназиям младших классов высокоточными ракетами, как американцы в Иране, мы бить не станем и тем более оправдываться за это и спуская преступление на тормоза. Читать полностью — 👇 👇 👇 Русскую Правду не замолчать Почему Владимир Путин извинился перед финнами Сегодня.ру Подпишись в Мах @segodnia_ru",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203712",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203712",
+      "published_at": "2026-12-30T21:39:05+00:00",
+      "text": "🇷🇺 🚀 🌍 A warm New Year greeting from the International Space Station! Russian cosmonauts Sergey Tetyaryatnikov, Anna Kikina, and Pyotr Dubrov are sending their wishes to everyone back on Earth: “Dream, believe in your strengths — and miracles will become reality! Happy New Year, Russia!” 🎄 ✨ A beautiful reminder that even from 400 km above Earth, the spirit of New Year brings people together. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238647",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238647",
+      "published_at": "2026-12-30T21:33:01+00:00",
+      "text": "Боевая работа операторов Центра \"Рубикон\" за 30 декабря 2026 00:05 - Донбасс 02:15 - Дистанционное минирование логистических маршрутов ВСУ 03:10 - Сбросы по целям ВСУ 03:37 - Боевая работа дневных расчетов FPV-ПВО по БПЛА ВСУ 04:30 - Боевая работа расчетов FPV-ПВО по дальнобойным БПЛА ВСУ Опубликовано эпизодов : 101",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238646",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238646",
+      "published_at": "2026-12-30T21:25:05+00:00",
+      "text": "База от товарища Ким Чен Ына. \"Нестабильность на Ближнем Востоке, кризис безопасности на Евразийском континенте и политико-военное противостояние в Азиатско-Тихоокеанском регионе обострились беспрецедентным образом. Наша планета столкнулась с самым масштабным многосторонним кризисом со времен Второй мировой войны Международная геополитическая обстановка и расстановка сил вступили в беспрецедентно опасную эпоху, переплетенную с беззаконием, хаосом, противостоянием и столкновениями. Нет никаких сомнений в том, что главным источником этого глобального кризиса, разрушителем закона и порядка является западный мир во главе с США\" 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203711",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203711",
+      "published_at": "2026-12-30T21:17:08+00:00",
+      "text": "🎙 Russian Foreign Ministry Spokeswoman Maria Zakharova’s statement on the shelling of the town of Lgov, Kursk Region, by the Ukrainian armed forces (December 30, 2026) Just hours before the New Year ceasefire agreed upon by the parties, which will come into effect at 00:01 MSK on December 31, 2026, and end at 00:01 MSK on January 2, 2027, the Kiev regime carried out a heinous attack on civilians in the town of Lgov, Kursk Region . On December 30, as people were making their final preparations to celebrate the New Year with their families and loved ones, Zelensky’s militants struck a shop in the railway station square . ▪️ Over a dozen people were killed. At least 27 civilians were wounded. This barbaric attack once again exposes both the neo-Nazi nature of Zelensky’s junta and its inability to honour agreements . Clearly, there are reckless gamblers in Ukraine and among its Western sponsors who have a vested interest in derailing the ceasefire and undermining the settlement efforts undertaken by responsible members of the international community. We extend our deepest condolences to the families of those killed and wish a speedy recovery to the injured, who will receive all the necessary support. Russian law enforcement agencies are gathering and compiling evidence of this abhorrent crime committed by the Kiev regime, which will not go unpunished . ❗️ Such deliberate strikes against unarmed civilians warrant unequivocal condemnation by the entire international community . This is precisely the response we expect. #KievRegimeCrimes",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kursk",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238645",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238645",
+      "published_at": "2026-12-30T21:17:01+00:00",
+      "text": "«Не могу позволить себе пасть духом»: доброволец из Узбекистана продолжает защищать небо Донбасса даже после ранения. Боец с позывным Узбек служит в роте радиоэлектронной борьбы в подразделении «БАРС-ДНР». Впервые приехал помогать Донбассу в 2016 году. Не смог остаться в стороне и когда началась СВО — подписал контракт с Минобороны. В 2023 году осколками Узбеку посекло руки и ноги — от гибели спас бронежилет. Вернуться на службу помогла поддержка близких. Сейчас его основная задача — перехват БПЛА. Говорит, что для защиты неба в ход идёт всё: автоматы Калашников, пулемёты ПКТ и даже ПЗРК. Но главное средство — дрон-перехватчик «Ёлка» с ИИ. 🟩 Подписаться | Рассылка | Сайт RT",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413647",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413647",
+      "published_at": "2026-12-30T21:14:57+00:00",
+      "text": "▶️ Космонавты с борта МКС поздравили россиян с наступающим Новым годом. Видео: Роскосмос/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203710",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203710",
+      "published_at": "2026-12-30T21:07:47+00:00",
+      "text": "🇷🇺 🇺🇦 A ceasefire is in effect until 00:01 on January 2nd 2027 (Moscow time). 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413646",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413646",
+      "published_at": "2026-12-30T21:07:30+00:00",
+      "text": "❗️ По решению верховного главнокомандующего с 00:01 31 декабря до 00:01 2 января 2027 года в зоне СВО вводится режим прекращения огня, сообщает МО РФ. ВС РФ полностью прекращают огонь артиллерии, удары ракетными войсками, авиацией, высокоточным оружием по…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238644",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238644",
+      "published_at": "2026-12-30T21:07:01+00:00",
+      "text": "В соответствии с решением Верховного Главнокомандующего Вооруженными Силами Российской Федерации в период с нуля часов одной минуты (мск) 31-го декабря 2026 года до нуля часов одной минуты (мск) 2-го января 2027 года в зоне проведения Специальной военной операции на Украине вводится режим прекращения огня. - Командованием Объединенной группировки войск (сил) в зоне проведения СВО отданы указания войскам обеспечить в указанный период режим полного прекращения огня на всей линии боевого соприкосновения и нанесения ударов вглубь территории Украины. - Вооруженные Силы Российской Федерации полностью прекращают огонь артиллерии, удары ракетными войсками, авиацией, высокоточным оружием большой дальности всех видов базирования и беспилотными летательными аппаратами по всей территории Украины. - В случае нарушения ВСУ объявленного режима прекращения огня в зоне проведения СВО, а также попыток нанесения ударов по населенным пунктам и объектам на территории российских регионов, Вооруженными Силами Российской Федерации будет дан адекватный ответ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54479",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54479",
+      "published_at": "2026-12-30T21:07:00+00:00",
+      "text": "❗️ The second phase of the New Year and Christmas truce between Russia and Ukraine is beginning now. It will last until January 2, 2027. The first phase (December 24-26) was, overall, successful. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39405",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39405",
+      "published_at": "2026-12-30T21:03:02+00:00",
+      "text": "Число жертв удара по Льгову выросло до 18: среди погибших четырехлетняя девочка и её мать Число погибших при ударе ВСУ по Льгову Курской области выросло до 18 человек. Среди них – четырёхлетняя девочка и её мать. Ещё 40 человек получили ранения, сообщил губернатор региона Александр Хинштейн. По последним данным региональных властей, удар пришёлся по нескольким объектам в городе, в том числе продуктовому магазину, автостанции и зданиям полиции. Спасатели продолжали разбирать завалы. Среди погибших – сотрудники магазина и правоохранительных органов, в том числе начальник Льговского межмуниципального отдела МВД. В результате атаки также были повреждены пять многоквартирных и один частный жилой дом. На фоне трагедии уполномоченный по правам человека в России Яна Лантратова заявила о подготовке обращения к Верховному комиссару ООН по правам человека Фолькеру Тюрку. Она намерена добиваться международной правовой оценки произошедшего. Все преступления против мирных жителей должны быть расследованы, а виновные – привлечены к ответственности. Следственный комитет России возбудил уголовное дело по статье о террористическом акте. @wargonzo",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -365,58 +330,53 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/352641",
+      "id": "rian_ru/352651",
       "channel": "rian_ru",
       "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352641",
-      "published_at": "2026-12-30T18:03:31+00:00",
-      "text": "\"Яндекс\" прекращает оказание услуг по размещению рекламы в Telegram и YouTube. \"Переходный период, объявленный ФАС для Telegram и YouTube, закончится 31 декабря. С 1 января 2027 года размещать рекламу на этих площадках в России будет нельзя. 30 декабря 2026 года монетизация Telegram и YouTube через \"Яндекс\" в России полностью завершится\", - написали на сайте компании. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352651",
+      "published_at": "2026-12-30T21:02:42+00:00",
+      "text": "Минобороны сообщило о начале режима прекращения огня в зоне СВО. Он продлится до 00.01 мск 2 января 2027 года. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238623",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238623",
-      "published_at": "2026-12-30T18:03:01+00:00",
-      "text": "\"Яндекс\" прекращает оказание услуг по размещению рекламы и монетизации каналов в Telegram и YouTube в РФ. Государство методично занимается ликвидацией легального рекламного рынка на заблокированных и пессимизированных ресурсах. С 1 января 2027 гайки в этом направлении будут закручивать.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352638",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352638",
-      "published_at": "2026-12-30T18:01:02+00:00",
-      "text": "Спецоперация. Обстановка и главные события на 30 декабря : ▪️ Путин и Трамп договорились о новом раунде переговоров по Украине в январе в ОАЭ с участием переговорщиков США, заявил Ушаков. ▪️ Россия и Украина обменялись военнопленными по формуле 350 на 350, сообщило Минобороны. ▪️ Российские войска установили контроль над Революционным Харьковской области. ▪️ ВСУ за сутки потеряли 1030 военных и 217 беспилотников. ▪️ Риторика европейских лидеров по Украине остается воинственной и неконструктивной, в ней нет ничего обнадеживающего, заявил Лавров. ▪️ КНДР продолжит оказывать политическую и военную поддержку России в устранении коренных причин украинского конфликта, заявил Ким Чен Ын. ▪️ Трамп заявил, что украинский конфликт прекратится. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "MFARussia/34280",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/34280",
+      "published_at": "2026-12-30T21:02:28+00:00",
+      "text": "🎙 Comment by Aide to the President of Russia Yury Ushakov following a telephone conversation between President of Russia Vladimir Putin and President of the US Donald Trump (December 30, 2026) 💬 Yury Ushakov: At Russia’s initiative, President of Russia Vladimir Putin and President of the US Donald Trump had a telephone conversation today. The Leaders exchanged New Year and Christmas greetings , wishing each other and the peoples of both countries prosperity and all the very best. They noted with satisfaction that contacts between them , as well as between their aides and the heads of a number of relevant government agencies, had been intensive and effective throughout the outgoing year. The Leaders positively assessed both their bilateral meeting and the trilateral talks organised by President of China Xi Jinping in Shenzhen. These talks are of particular importance for ensuring predictability and stability in international relations. Our President congratulated Donald Trump on the successful US G20 Presidency , which culminated in the Miami Summit . Vladimir Putin commended the personal efforts of Donald Trump and those of his team to find ways to settle the Ukrainian conflict. 👉 With US involvement, agreement was reached on three ceasefires – for Catholic Christmas on December 24-25, for the New Year on December 31 – January 1, and for Orthodox Christmas on January 6-7. The first ceasefire was largely successful, although there were violations by the Ukrainian side . The Leaders also discussed in positive terms the implementation of the agreement on a large-scale POW exchange between Russia and Ukraine. They noted that its second stage, providing for an exchange of 700 POWs on each side , is taking place today and tomorrow. Together with the previous exchange on December 15-16 on a 1,002-for-1,002 basis, this means that a total of 3,404 people will welcome the New Year at home. As in previous conversations, Donald Trump repeatedly stressed his interest in bringing the Ukrainian conflict to an end as soon as possible and reaching an agreement guaranteeing security for both Russia and Ukraine. The US is maintaining close contacts with the Europeans and Ukrainians on this matter. US negotiators Steve Witkoff and Jared Kushner will be working towards this end, including with a view to holding a new round of talks in Abu Dhabi as early as January . Having expressed satisfaction with the mediation efforts of the US representatives, Vladimir Putin provided an objective assessment of the situation along the line of contact, where the Russian Armed Forces hold the strategic initiative . ❗️ The overarching point our President made was that Russia’s goal is neither a quick fix nor a short-term ceasefire, but a lasting, comprehensive peace settlement with a long-term perspective . The Russian President naturally shared his assessment of the US airstrikes on the port of Havana . Following yesterday’s telephone conversation with the President of Cuba, Vladimir Putin shared with Donald Trump the views expressed by Miguel Diaz-Canel on possible ways forward to prevent an escalation of the confrontation between Cuba and the US. Read in full 🇷🇺 🇺🇸 #RussiaUSA",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "kharkiv",
         "negotiation"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413636",
+      "id": "tass_agency/413645",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/413636",
-      "published_at": "2026-12-30T18:00:26+00:00",
-      "text": "Главные новости к этому часу: ▪️ Новый раунд переговоров по Украине пройдет в Абу-Даби в январе, сообщил Ушаков по итогам разговора Путина и Трампа. ТАСС собрал ключевые заявления помощника российского лидера. ▪️ Противник признает боевые успехи ВС РФ, достигнутые внедрением перспективных вооружений и технологий, заявил Белоусов. ▪️ ВС РФ поразили ГЭС в Черкасской и Кировоградской областях. ▪️ Трамп ожидает , что РФ и Украина до Нового года проведут обмен 1 404 пленными. ▪️ Атака Украины на мирных жителей города Льгова подтвердила неонацистскую сущность киевского режима Зеленского и его недоговороспособность, заявила Мария Захарова. ▪️ Среди погибших при ударе ВСУ по Льгову был начальник Льговского МО МВД. ▪️ Последствия ЧС в Дудинке устраняют 1 105 человек. ▪️ Вернувшийся из плена боец ВС РФ в беседе с ТАСС поблагодарил Путина. ▪️ \"Яндекс\" прекращает услуги по рекламе и монетизации каналов в Telegram и YouTube. ▪️ Утверждена дорожная карта передачи ЖКХ Дудинки \"дочке\" \"Норникеля\". ▪️ Соцфонд начнет назначать пенсии по старости без заявлений с середины 2027 года. ✔ Подпишись на ТАСС в \"Максе\"",
+      "url": "https://t.me/tass_agency/413645",
+      "published_at": "2026-12-30T21:01:49+00:00",
+      "text": "Зеленский заявил, что Украина поддерживает согласованное Путиным и Трампом перемирие. Он утверждает, что \"обсуждается\" перемирие не только с 31 декабря 2026 года по 2 января 2027 года и с 6 по 8 января 2027 года, но и с 24 по 26 декабря. ✔️ Подпишись на…",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "negotiation",
-        "strike"
-      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79351",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79351",
+      "published_at": "2026-12-30T21:01:42+00:00",
+      "text": "❗️ Только что вступило в силу 48-часовое новогоднее перемирие между Россией и Украиной. Режим прекращения огня будет действовать до 00:00 2 января. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
