@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "hour_id": "2026-12-30T06",
-  "generated_at_utc": "2026-12-30T07:55:12.486175+00:00",
-  "window_start_utc": "2026-12-30T06:00:00+00:00",
-  "window_end_utc": "2026-12-30T07:00:00+00:00",
+  "hour_id": "2026-12-30T10",
+  "generated_at_utc": "2026-12-30T11:45:10.092403+00:00",
+  "window_start_utc": "2026-12-30T10:00:00+00:00",
+  "window_end_utc": "2026-12-30T11:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 8
     },
     {
       "handle": "bricsnews",
@@ -27,31 +27,31 @@
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 2
+      "raw_count": 0
     },
     {
       "handle": "MFARussia",
       "name": "Russian Ministry of Foreign Affairs",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "mod_russia_en",
       "name": "Russian Ministry of Defence (English)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "tass_agency",
       "name": "TASS",
-      "pages": 1,
-      "raw_count": 10
+      "pages": 2,
+      "raw_count": 11
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 3
+      "raw_count": 4
     },
     {
       "handle": "rybar_in_english",
@@ -63,13 +63,13 @@
       "handle": "dva_majors",
       "name": "Two Majors",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "WarGonzo",
       "name": "WarGonzo",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "boris_rozhin",
@@ -81,7 +81,7 @@
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 2
     },
     {
       "handle": "nab_ukraine",
@@ -93,75 +93,275 @@
       "handle": "sap_gov_ua",
       "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 4
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 28,
-    "relevant_posts": 12,
-    "editorial_pool_posts": 28,
-    "retained_without_keyword_match": 16,
+    "raw_posts": 40,
+    "relevant_posts": 19,
+    "editorial_pool_posts": 40,
+    "retained_without_keyword_match": 21,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 27,
-    "candidate_posts": 27
+    "deduplicated_posts": 40,
+    "candidate_posts": 40
   },
   "posts": [
     {
-      "id": "DDGeopolitics/203644",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203644",
-      "published_at": "2026-12-30T06:58:02+00:00",
-      "text": "🇺🇦 The dam of the Dnieper Hydroelectric Power Station in Zaporozhye. It is not suitable for vehicular traffic; pedestrians cross from one bank to the other at their own risk. 🔴 @DDGeopolitics",
+      "id": "tass_agency/413554",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413554",
+      "published_at": "2026-12-30T10:54:16+00:00",
+      "text": "Главное из заявлений Дмитрия Пескова: ▪️ Системами С-400 в Турции владеет Анкара, хотя они и российского производства; ▪️ РФ считает эскалирующим заявление Парижа о возможности перехвата российских ракет над Украиной; ▪️ Кремль надеется, что во Франции, как в Польше, найдутся те, кто объяснит руководству последствия перехвата ракет РФ над Украиной; ▪️ РФ придает огромное значение развитию отношений с КНДР и будет продолжать это делать; ▪️ Путин сегодня встретится с председателем Совфеда Валентиной Матвиенко; ▪️ Уходящий год был интересным и напряженным, следующий год, по всей видимости, будет таким же. Видео: ТАСС/Kremlin. ru ✔️ Подпишись на ТАСС в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "zaporizhzhia"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413501",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413501",
-      "published_at": "2026-12-30T06:49:01+00:00",
-      "text": "👨‍🚀 SpaceX заявила о разработке спутниковой сети Lunarlink для обеспечения связи на Луне. Как сообщило агентство Reuters, компания подала заявку в Федеральную комиссию по связи США на отправку 605 спутников. Как заявили в SpaceX, это позволит снизить стоимость миссий по освоению Луны. Также среди причин — связь с \"исследователями и саморастущими городами\". ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "rian_ru/352616",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352616",
+      "published_at": "2026-12-30T10:53:57+00:00",
+      "text": "Волгоградец выпил жидкость для вейпа и съел траву, чтобы обмануть алкотестер – не помогло. Полицейские заметили машину, попытались ее остановить, подозревая, что водитель может быть пьян, но тот проехал мимо. После погони нарушителя все же задержали и предложили пройти медосвидетельствование. В этот момент мужчина вскрыл картридж вейпа, выпил жидкость, съел сорванную с земли траву и лишь после согласился. Алкотестер все равно установил, что водитель выпивал. Ему назначили штраф и лишили прав почти на два года. 🔹 Подписаться / Мы в \"Максе\"",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238548",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238548",
-      "published_at": "2026-12-30T06:47:01+00:00",
-      "text": "В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 69 украинских беспилотных летательных аппаратов самолетного типа над территориями Белгородской, Брянской, Курской, Ростовской областей, Краснодарского края, Республики Крым, над акваториями Черного и Азовского морей.",
+      "id": "intelslava/100996",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100996",
+      "published_at": "2026-12-30T10:48:58+00:00",
+      "text": "✍️ If you're an anti-Zionist and interested in what's happening in Europe, then subscribe to our friends' channel @The_Europe_Update . It's really worth reading this channel. ✅ @The_Europe_Update",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413553",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413553",
+      "published_at": "2026-12-30T10:47:37+00:00",
+      "text": "Тема систем С-400, о вывозе которых сообщила Анкара, фигурировала в контактах РФ и Турции, уточнил Песков.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413552",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413552",
+      "published_at": "2026-12-30T10:46:57+00:00",
+      "text": "Кремль надеется, что во Франции, как в Польше, найдутся те, кто объяснит руководству последствия перехвата ракет РФ над Украиной, заявил Песков.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "crimea",
-        "kursk"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "AussieCossack/54461",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54461",
-      "published_at": "2026-12-30T06:44:51+00:00",
-      "text": "❗️ According to monitoring channels, the first groups of Russian Kh-101 cruise missiles are expected to enter Ukrainian airspace within the next 15 minutes, with a larger attack potentially unfolding in two waves over the next 30–40 minutes. @AussieCossack",
+      "id": "tass_agency/413551",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413551",
+      "published_at": "2026-12-30T10:46:20+00:00",
+      "text": "❕ Вечером у Путина может состояться международный телефонный разговор, заявил Песков.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238571",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238571",
+      "published_at": "2026-12-30T10:45:07+00:00",
+      "text": "Два истребителя F-16 ВВС США столкнулись на авиабазе в штате Аризона и загорелись 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119195",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119195",
+      "published_at": "2026-12-30T10:44:02+00:00",
+      "text": "ВС РФ продолжают расширять зону безопасности в Харьковской области Минобороны показали кадры освобождения Революционного в Волчанском районе. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100995",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100995",
+      "published_at": "2026-12-30T10:41:30+00:00",
+      "text": "🇷🇺 🇺🇸 🇺🇦 ⚡ Russia has not attempted to influence Elon Musk regarding the provision of Starlink satellite communications to Ukraine — Kremlin spokesman Dmitry Peskov. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413550",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413550",
+      "published_at": "2026-12-30T10:41:01+00:00",
+      "text": "Мошенники стали использовать легенду о найденном питомце для обмана людей , предупредили в МВД. Аферисты находят в интернете объявления о пропаже животных и связываются с владельцами. Пользуясь переживаниями граждан, он выманивают денежные средства под предлогом получения вознаграждения или компенсации расходов на содержание, а потом пропадают. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "mod_russia_en/31441",
+      "channel": "mod_russia_en",
+      "source": "Russian Ministry of Defence (English)",
+      "url": "https://t.me/mod_russia_en/31441",
+      "published_at": "2026-12-30T10:40:32+00:00",
+      "text": "⚡️ The Sever Group's units established control over the settlement of Revolyutsionnoye in Kharkov region. 🔹 Russian Defence Ministry",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39390",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39390",
+      "published_at": "2026-12-30T10:40:20+00:00",
+      "text": "10 жителей Курской области погибли в результате атак ВСУ Укронацисты в предпраздничные дни ударили по магазину и отделению полиции в Курской области. По сообщению губернатора, погибли 10 человек. Спасатели извлекли тела из-под завалов и продолжают разбирать обломки. Ещё 27 человек пострадали. Медики оказывают им помощь. Оперативные службы продолжают работу. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kursk",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100994",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100994",
+      "published_at": "2026-12-30T10:39:07+00:00",
+      "text": "🇲🇩 ⚡ Several power lines in Moldova were disconnected due to damage from Russian strikes on Ukraine, Moldova's Energy Ministry reports. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100993",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100993",
+      "published_at": "2026-12-30T10:34:21+00:00",
+      "text": "🇺🇦 🇧🇾 🇷🇺 ⚡ A column of Ukrainian POWs in buses has moved toward the Ukrainian-Belarusian border. The prisoner exchange between Russia and Ukraine — 700 for 700 — will take place there. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413549",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413549",
+      "published_at": "2026-12-30T10:34:01+00:00",
+      "text": "У одного из найденных в Киргизии младенцев обнаружили ВИЧ, заявила депутат Жогорку кенеша (Верховного совета) Эльвира Сурабалдиева: \"Одна женщина рожала там как суррогатная мать <...>. Ей, оказывается, про одного из тех детей сказали: \"У твоего ребенка ВИЧ\"…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238570",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238570",
+      "published_at": "2026-12-30T10:33:01+00:00",
+      "text": "Объект газовой инфраструктуры горит в районе Стрыя Львовской области после попадания ракет.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100992",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100992",
+      "published_at": "2026-12-30T10:32:57+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡ The AFU attacked the town of Lgov in Kursk Oblast, damaging a school and an energy facility. Three people were killed and eleven were injured. Currently, 119 settlements are without power. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kursk",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/rian_ru/352615"
+      ]
+    },
+    {
+      "id": "voenkorKotenok/79337",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79337",
+      "published_at": "2026-12-30T10:32:41+00:00",
+      "text": "Уважаемый Никита Михалков продолжает жечь глаголом, призывая соотечественников не жировать и поддерживать бойцов на фронте. Народный артист РСФСР заявил, что российское общество в период проведения Специальной военной операции должно вести себя скромнее, чтобы бойцы ощущали поддержку всей страны. \"Я бы очень хотел, чтобы как можно большая часть нашей страны поняла, что невозможно, когда одна часть воюет, а другая часть жирует. Солдат должен знать, что за ним стоит страна, а не тусовка\", - сказал Михалков. Трудно не согласиться с мэтром, как и с тем, что его честные слова прежде всего адресованы представителям элиты, того слоя общества, в которую оно себя само определило. Иной раз возникает ощущение, что значительная часть общества в России не просто живет вне политики и чаяний государства, но и сознательно игнорирует их, не говоря уже об отдельных случаях вольного/невольного саботажа или чего похуже. Подобное в условиях войны бьёт по России не хуже вражеских дронов и ракет, а разделение точит само государственное древо. В итоге часть страны напряглась, взяв на свои плечи бремя войны в полной мере, а часть не считает себя обязанной нести какую-либо ответственность в дни военных испытаний. Отсюда и по этой причине тоже во многом пробуксовка там, где все мы давно хотим видеть результат. Так бывает, когда зрителей гораздо больше надпывающихся исполнителей... Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100991",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100991",
+      "published_at": "2026-12-30T10:32:10+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡ Cruise missiles are flying into Ukraine again. Border cities are being attacked with aerial bombs. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -171,157 +371,38 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "donbassr/119179",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119179",
-      "published_at": "2026-12-30T06:44:02+00:00",
-      "text": "В Горловке в результате удара БПЛА ВСУ в Центрально-Городском районе поврежден объект теплоснабжающей организации и жилые дома , сообщил глава города Иван Приходько. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/119178",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119178",
-      "published_at": "2026-12-30T06:41:02+00:00",
-      "text": "Российские войска ударили по промпредприятию Борисполь (\"Костал Украина\") под Киевом – там производили комплектующие для дронов, сообщило Минобороны. Другие цели массированного ночного удара: ▪️ В Киеве – место сборки БПЛА, пункты, где готовят операторов дронов. ▪️ В Киевской области – электроподстанция. ▪️ В Львовской области – электроподстанция. ▪️ В море – сухогруз, доставлявший военные товары. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/rian_ru/352595"
-      ],
-      "event_signals": [
-        "drone",
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/119177",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119177",
-      "published_at": "2026-12-30T06:39:36+00:00",
-      "text": "❗️ В результате прямого удара дрона ВФУ в Горловке поврежден пассажирский автобус. К счастью, без пострадавших, сообщил Иван Приходько. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "AussieCossack/54460",
-      "channel": "AussieCossack",
-      "source": "Aussie Cossack",
-      "url": "https://t.me/AussieCossack/54460",
-      "published_at": "2026-12-30T06:38:17+00:00",
-      "text": "❗️ Today, we celebrate the anniversary of the 6th Separate Guards Motor Rifle Lisichansk Cossack Brigade named after Matvey Ivanovich Platov. The brigade's combat path began in May 2014, when the Cossacks stood up to defend their homeland. The soldiers fought in fierce battles for Rubizhne, Pervomaysk, and Debaltsevo, and participated in the liberation of Popasna, Soledar, and Lisichansk. Today, the brigade continues the combat traditions of the Cossacks, preserving the memory of fallen comrades and the continuity of generations. Throughout its combat history, the Cossacks have honorably defended their homeland, opposed neo-Nazism, and defended the historical truth, security, and future of Russia. Over these years, a difficult combat path has been traversed, defending native cities and villages, enduring difficult trials, and demonstrating true Cossack brotherhood. I congratulate the command, veterans, and all members of the brigade on this anniversary! I wish the Cossacks strength of spirit, unity, resilience, reliable camaraderie, and a swift return home with victory! We will never forget the comrades who gave their lives for the Motherland... Their feat will forever remain in history and in our hearts... Glory to the Cossacks! Deputy of the State Duma of the Russian Federation, Cossack General Vodolatsky V.P. @ro stovdonbass",
+      "id": "dva_majors/104111",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/104111",
+      "published_at": "2026-12-30T10:30:56+00:00",
+      "text": "Рубрика «Будни солдата». Разбавим ленту фронтовыми котиками! — Фронтовики, можете присылать нам фотографии/видео вашего быта: @media_front_bot , и мы их опубликуем (и отредактируем). Два майора ✨ Два майора в МАХ",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413500",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413500",
-      "published_at": "2026-12-30T06:38:15+00:00",
-      "text": "▶️ Плавучий дом прибило к аэропорту Бостона . Сильный шторм унес его от местной пристани на расстояние около полутора километров, сообщил телеканал ABC News. Отмечается, что инцидент не повлиял на работу аэропорта \"Логан\". Видео: Only In Boston/X ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238545",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238545",
-      "published_at": "2026-12-30T06:35:06+00:00",
-      "text": "Ночные удары по Киеву. Поражались объекты энергетики и инфраструктуры.",
+      "id": "intelslava/100990",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100990",
+      "published_at": "2026-12-30T10:30:55+00:00",
+      "text": "🇺🇦 ⚡ As of now, the AFU claims to have shot down 2 out of 15 ballistic missiles from 18:00 yesterday evening to 11:30 today. They also managed to down 38 out of 40 cruise missiles and 310 out of 350 UAVs. @IntelSlava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "energy",
-        "kyiv",
-        "strike"
-      ],
-      "possible_duplicate_urls": [
-        "https://t.me/boris_rozhin/238544"
-      ]
-    },
-    {
-      "id": "rybar_in_english/36781",
-      "channel": "rybar_in_english",
-      "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36781",
-      "published_at": "2026-12-30T06:32:55+00:00",
-      "text": "Fwd from @ 📝 Judges' Boycott 📝 Haiti's election preparations are stalling Haiti hasn't even properly launched its election campaign, and there's already no one to oversee it. Three key associations of judges and magistrates called on their colleagues to boycott work on bodies resolving electoral disputes. ⠀ The reason — a conflict with the interim government. The authorities scheduled January 7 for a ceremony to enact new Criminal and Criminal Procedure Codes, ignoring requests from the judicial community for a postponement. Additionally, the Justice Ministry is preparing a decree on court reform without consultations, which judges believe undermines their independence. ⠀ The timing for this protest is rather painful. Just before this, the electoral commission allowed only 19 of 33 candidates to run for president, eliminating 14 people without explanation — including ex-president Michel Martelly (under US sanctions), the widow of assassinated president Jovenel Moïse , and ex-premier Claude Joseph . It's precisely in early January that courts are supposed to hear their appeals to confirm the final list. If judges actually go on strike, the electoral process will stall at the start, and sidelined heavyweights like Martelly will have a perfect excuse to reject the legitimacy of the race. ⠀ ❗️ As we noted before, there was already little faith in holding the vote on July 18, 2027: gangs control most of the country, polling stations sit empty, and the Salvadoran contingent is losing fighters. Now, added to the chaos on the streets is paralysis within the system itself, making another election postponement almost inevitable. #Haiti 🔪 @rybar_latam — pulse of the New World 💸 Support us Original msg",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "sanctions",
-        "strike"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413499",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413499",
-      "published_at": "2026-12-30T06:30:54+00:00",
-      "text": "В акватории Черного моря к юго-западу от Одессы поражен сухогруз, доставлявший грузы военного назначения, сообщили в МО РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "odesa"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413498",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413498",
-      "published_at": "2026-12-30T06:30:15+00:00",
-      "text": "❗️ Во Львовской области поражена электроподстанция Западноукраинская, сообщили в МО РФ.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "sap_gov_ua/4695",
-      "channel": "sap_gov_ua",
-      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
-      "url": "https://t.me/sap_gov_ua/4695",
-      "published_at": "2026-12-30T06:30:01+00:00",
-      "text": "​​ ​​​​ ​​ Отримання неправомірної вигоди нардепами: САП та НАБУ завершили слідство у справі Прокурор САП прийняв рішення про завершення досудового розслідування у справі стосовно 5 народних депутатів України, підозрюваних в одержанні неправомірної вигоди для себе і третіх осіб в особливо великому розмірі за вчинення та невчинення дій з використанням наданої їм влади чи службового становища, зокрема голосування за певні закони. За дорученням прокурора детективи НАБУ відкрили матеріали справи стороні захисту для ознайомлення. У ході досудового розслідування встановлено, що учасники організованої групи дотримувались наперед визначених ролей. Контроль та координацію інших учасників здійснював один із нардепів, який доводив до відома інших інформацію щодо проєктів законів та постанов, а також змін, які потрібно підтримати, проголосувавши «за», або, навпаки, відхилити, проголосувавши «проти». Крім того, до кола питань, делегованих організатором групи, входили одержання, розподіл та передача народним депутатам України неправомірної вигоди. Інші учасники групи мали дотримуватись виконавської дисципліни, неухильно підтримувати позицію щодо голосування «за» або «проти», бути присутніми в сесійній залі в день голосування. За виконання всіх вказівок вони отримували грошові кошти, які надавались як особисто, так і через інших учасників організованої групи. Депутатам інкриміновано вчинення злочину, передбаченого за ч. 3 ст. 28, ч. 4 ст. 368 КК України. Зазначимо, що матеріали щодо можливої причетності інших осіб до вчинення зазначеного злочину виділені в окреме кримінальне провадження, досудове розслідування в якому триває. Крім того, керівник САП ініціював перед виконувачем обовʼязків Генерального прокурора питання щодо внесення в ЄРДР відомостей про можливе вчинення кримінальних правопорушень іншими народними депутатами України ІХ скликання, інформацію про які отримано під час розслідування. 📌 Відповідно до ч. 1 ст. 62 Конституції України особа вважається невинуватою у вчиненні злочину і не може бути піддана кримінальному покаранню, доки її вину не буде доведено в законному порядку і встановлено обвинувальним вироком суду.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "crimea"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413497",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413497",
-      "published_at": "2026-12-30T06:29:47+00:00",
-      "text": "❗️ ВС РФ ночью поразили электроподстанцию Киевская, сообщили в Минобороны. ✔ Подпишись на ТАСС в \"Максе\"",
+      "id": "intelslava/100986",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100986",
+      "published_at": "2026-12-30T10:30:15+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — The SBU (Security Service of Ukraine) has confirmed the incident of a car explosion involving a Ukrainian military serviceman , which occured in Boryspil , Kiev region, on December 23rd. The specific individual who was driving the car has not been specified. It is stated that the 43-year-old Ukrainian military serviceman survived the explosion. According to some reports, it could have been Igor Ishchenko, the head of the security department of the Ukrainian Defense Intelligence. According to Ukrainian security officials, the explosion was orchestrated by a local resident who had been recruited by Russian intelligence services. She purchased the necessary components according to instructions and manufactured the explosive device. Before installing it, she conducted surveillance of the target, studying his daily routine. The bomb was activated by a phone call during the surveillance, using an online camera installed in a parked car. @Intelslava",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -330,153 +411,100 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413496",
+      "id": "tass_agency/413548",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/413496",
-      "published_at": "2026-12-30T06:28:49+00:00",
-      "text": "❗️ ВС РФ поразили в Борисполе Киевской области предприятие по производству комплектующих для БПЛА, сообщили в Минобороны.",
+      "url": "https://t.me/tass_agency/413548",
+      "published_at": "2026-12-30T10:28:27+00:00",
+      "text": "❗️ При ударе ВСУ по Льгову 3 человека погибли, 11 пострадали, сообщил Хинштейн. Без света остались 119 населенных пунктов Курской области.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "drone",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413495",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413495",
-      "published_at": "2026-12-30T06:28:21+00:00",
-      "text": "❗️ ВС РФ поразили в Киеве место сборки и хранения БПЛА, а также пункты подготовки технического персонала и операторов, сообщили в Минобороны.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "kyiv"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/119176",
-      "channel": "donbassr",
-      "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119176",
-      "published_at": "2026-12-30T06:25:21+00:00",
-      "text": "ВСУ полторы недели снабжали провизией и боекомплектом российских штурмовиков, которые накапливались у Красного Лимана на отбитых у ВСУ позициях. Об этом рассказал оператор-сапер 1437-го мотострелкового полка группировки войск \"Центр\" Иван Авдеев. \"В районе полутора недель противник не знал, что наши бойцы там находятся, и продолжал отправлять туда продукты, воду, боекомплект. Наши бойцы, как правило, этим пользовались\", - рассказал военнослужащий. ✔️ Он подчеркнул, что времени и обеспечения российским войскам хватило на то, чтобы накопить достаточное количество сил в благоприятной обстановке. Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413494",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413494",
-      "published_at": "2026-12-30T06:21:01+00:00",
-      "text": "\"Солдат должен знать, что за ним стоит страна, а не тусовка\" . Российское общество должно понимать, что во время спецоперации необходимо вести себя скромнее, чтобы солдат чувствовал, что за ним стоит вся страна. Такое мнение ТАСС высказал режиссер Никита Михалков. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352594",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352594",
-      "published_at": "2026-12-30T06:19:26+00:00",
-      "text": "США должны прекратить высокомерное поведение в Западном полушарии и на Ближнем Востоке, где они не уважают интересы народов, заявил Лавров РИА Новости. Главное из интервью министра агентству: 🔹 Россия пока не видит, чтобы США отказались от посягательств на интересы безопасности Москвы. 🔹 Диалог России и США по стратегической стабильности востребован, но его возобновление не может рассматриваться в отрыве от реалий. 🔹 Говорить о контурах возможных договоренностей с США по вопросам стратегической стабильности на нынешнем этапе рано. 🔹 Россия совместно с другими прикаспийскими странами считает недопустимым внешнее вмешательство в дела региона. 🔹 Вердикт немецкого суда по делу о подрыве \"Северных потоков\" покажет, осталось ли у немцев чувство собственного достоинства. 🔹 Министр назвал безрассудством готовность Европы помогать Киеву \"столько, сколько потребуется\". 🔹 Кризис в Персидском заливе разрушил миф о гегемонии США и Израиля там и должен был чему-то научить Вашингтон. 🔹 Западное военное лобби - главный бенефициар милитаризации Европы, оно постарается держать европейцев в \"милитаристском угаре\". 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "kyiv",
-        "moscow"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238544",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238544",
-      "published_at": "2026-12-30T06:17:01+00:00",
-      "text": "Сегодня ночью Вооруженными Силами Российской Федерации нанесен массированный удар высокоточным оружием наземного и воздушного базирования, ударными беспилотными летательными аппаратами. В результате удара поражены объекты военно-промышленного комплекса и энергетики , используемые в интересах ВСУ в городе Киеве, Киевской и Львовской областях. Кроме того, на переходе морем в порты Одесской области поражено морское судно типа «сухогруз» .",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "energy",
-        "kyiv",
-        "odesa",
+        "kursk",
         "strike"
       ],
-      "possible_duplicate_urls": [
-        "https://t.me/boris_rozhin/238545"
-      ]
-    },
-    {
-      "id": "tass_agency/413493",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413493",
-      "published_at": "2026-12-30T06:16:02+00:00",
-      "text": "❗️ До 14 увеличилось число пострадавших при ударе по автобусу и домам в Ивановке на Запорожье, сообщили ТАСС в Минздраве региона. 29 декабря Балицкий заявил об ударе ВСУ по центру села Ивановка.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike",
-        "zaporizhzhia"
-      ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413492",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413492",
-      "published_at": "2026-12-30T06:11:01+00:00",
-      "text": "▶️ Число жертв взрыва и обрушения дома на западе Германии выросло до трех. Пятеро числятся пропавшими без вести, сообщило агентство DPA. Правоохранительные органы начали расследование в отношении 56-летнего жильца дома по подозрению в причастности к взрыву.…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "donbassr/119175",
+      "id": "donbassr/119194",
       "channel": "donbassr",
       "source": "Donbass Decides (Донбасс решает)",
-      "url": "https://t.me/donbassr/119175",
-      "published_at": "2026-12-30T06:06:02+00:00",
-      "text": "💥 Экипаж ТОС-1А «Солнцепек» группировки «Запад» уничтожил укрепленный опорный пункт с живой силой ВСУ на Краснолиманском направлении . Донбасс решает в MАX",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238543",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238543",
-      "published_at": "2026-12-30T06:03:22+00:00",
-      "text": "Молодой санитар выносил раненного товарища на себе и сам получил травму, но им удалось выбраться. Данила Борисов с позывным «Лев» эвакуировал раненого военнослужащего с передней линии обороны. Он практически тащил товарища на себе, когда рядом с ними разорвался снаряд, осколок которого попал Даниле в спину. Его бронежилет согнулся, защемив нерв. Медик не мог идти дальше. Данила увидел в небе дрон и стал кричать, чтобы его вместе с другим раненным увидели. Беспилотник оказался нашим и бойцов удалось забрать. Всего на счету Данилы Борисова – больше 200 бойцов, которых он вытащил с поля боя. Рассказываем о наших военнослужащих в 📲 MAX , 📱 ВКонтакте и в 📱 Дзен . Подписывайтесь!",
+      "url": "https://t.me/donbassr/119194",
+      "published_at": "2026-12-30T10:27:02+00:00",
+      "text": "💥 Российские военнослужащие уничтожили американские дроны-камикадзе Hornet и БПЛА средней дальности В-2 ВСУ в районе Донецка, сообщили в Минобороны РФ. Донбасс решает в MАX",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "donetsk",
         "drone"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "MFARussia/34273",
-      "channel": "MFARussia",
-      "source": "Russian Ministry of Foreign Affairs",
-      "url": "https://t.me/MFARussia/34273",
-      "published_at": "2026-12-30T06:02:18+00:00",
-      "text": "📰 Russia's Foreign Minister Sergey Lavrov ’s interview for International Information Agency 'Rossiya Segodnya' (December 30, 2026) ❓ One of the most important issues of Russia-US relations is strategic stability. Have the Americans made any new proposals to resume the dialogue on this topic after recent contacts? What, in your opinion, could be the contours of a new arms control treaty? <...> Are there any consultations underway on sending a new Russian ambassador to Washington? 💬 Sergey Lavrov : I would like to say that we welcome the current administration’s return to the normal practice of regular political and diplomatic contacts at all levels. However, such contacts do not imply that an agreement has been reached — and at this stage, no such agreement is visible on a number of key issues on the Russian‑American agenda. This also applies to the dialogue between Russia and the United States, as the two largest nuclear powers, on #StrategicStability . Such a dialogue is definitely in demand , but the question of its potential resumption cannot be considered in isolation from existing realities, and above all from the overall context of bilateral relations. ☝️ Specific, practical steps are needed to restore trust in the military‑political sphere. This primarily implies a clearly expressed rejection by the American side of any encroachments on Russia’s fundamental security interests <...>. So far, we have not observed such approach from the US administration. ❓ In late November, the US launched the Iron Gate operation. Its goal is to cut off supplies to Iran by land and via the Caspian Sea. What will Russia do if American restrictions affect Russian cargoes in the Caspian Sea and along the North–South route? 💬 Sergey Lavrov: We assess the plans described as a reckless attempt of crude, forceful interference in the affairs of the Caspian region countries. This is yet another blatant instance of arrogant behavior of the US administration and the Pentagon on the international stage. The Americans’ inability to foresee the consequences of their actions has long been no surprise to us. The sad experience of armed aggression in the #Gulf region, where the myth of American‑Israeli hegemony in the #MiddleEast is hopelessly sinking , would seem to have taught them something. Why would they engage in new doomed affairs instead of reaching a peaceful agreement with Iran? As for Russia, we proceed from the premise that the Convention on the Legal Status of the Caspian Sea establishes sovereign rights and jurisdiction of the five coastal states over the sea and its resources, collective responsibility of the Caspian states, and their exclusive prerogative in maintaining regional security. Jointly with our partners — #Azerbaijan , #Iran , #Kazakhstan , and #Turkmenistan — we have a common understanding that the agreed position on the inadmissibility of unsolicited external interference in the affairs of the #CaspianRegion . ❓ What do you think: have the Europeans developed own “red lines” in their assistance to Ukraine? Will Kiev’s terrorist actions affect the amounts of aid for Kiev? 💬 Sergey Lavrov: We still hear utterly unconstructive and hostile rhetoric from leaders of top countries of Europe, European Union and the European Commission we still hear utterly unconstructive and hostile rhetoric . They blame Russia for all mortal sins and promise to help the neo-Nazi regime in Kiev “as much as is required.” We can also see a purely commercial interest in such recklessness. Military-industrial concerns closely associated with the political establishment act as the main beneficiaries of Europe’s militarisation. It is evident that the military lobby on both side of the Atlantic will do its utmost to consolidate the \"militaristic frenzy\" of the leading European circles. This is a universally known principle: one hand washes the other. 📄 Read in full",
+      "id": "donbassr/119193",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119193",
+      "published_at": "2026-12-30T10:26:20+00:00",
+      "text": "❗️ До десяти выросло число погибших при атаке ВСУ по Льгову, сообщил Александр Хинштейн. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352615",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352615",
+      "published_at": "2026-12-30T10:25:20+00:00",
+      "text": "❗️ Три человека погибли, 11 пострадали при ударе ВСУ по курскому Льгову, сообщил Хинштейн. Без электричества из-за того, что поврежден объект энергетики, остались около 35 тысяч человек в 119 населенных пунктах региона. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy",
+        "kursk",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/intelslava/100992"
+      ]
+    },
+    {
+      "id": "tass_agency/413547",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413547",
+      "published_at": "2026-12-30T10:22:02+00:00",
+      "text": "▶️ Карты \"Тройка\" с героями мультфильма \"Щелкунчик\" выпустили в Москве в преддверии Нового года, рассказал ТАСС заммэра столицы Ликсутов. Видео: Пресс-служба Департамента транспорта Москвы ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352614",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352614",
+      "published_at": "2026-12-30T10:21:29+00:00",
+      "text": "В Петербурге завтра пойдет дождь, который закончится уже в 2027-м – второго января, прогнозирует синоптик Колесов. Днем в городе в этот период будет около +4. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238569",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238569",
+      "published_at": "2026-12-30T10:17:01+00:00",
+      "text": "Добрые предновогодние мысли Мы все хотим оставить в уходящем году то, что нам мешало. Было обременением. Досадным фактом. Опасной болезнью. Давайте похороним в 26-м гадкий европейский зоопарк. Весь. Целиком. Пусть он сгорит дотла. Макрошки, мерцы, бёрнемы, туски, науседы, урсулки и какие-то несуразные каи. Все-все. Пусть останется только пепел. И про основного выродка. Я часто слышу слова о том, что правящий киевский нацист – это лишь функция. Де, мол, он ставленник Европы / Штатов / дип стейта / мировой закулисы и всех врагов России. Это так, но лишь отчасти. На самом деле он – главное препятствие на пути признания очевидных итогов войны. Так называемая Украина утратила пятую часть территории, почти всю промышленность и сельское хозяйство. Население бандеровского государства уменьшилось минимум в два раза. Это разгром, конец, мучительная смерть. Признание этого факта – способ сохранить жизни и убывающую территорию. Но это не подходит ублюдку на Банковой. Его власть закончится в момент остановки войны. Он понимает это и будет воевать до последнего. Альтернатива – позорный суд или внесудебная казнь. Очевидно, что дальнейшее сохранение гниды у власти – продление скотобойни. Именно поэтому тварь тоже должна остаться в уходящем году. Ещё есть почти два дня. С наступающим! P. S. Но чуда, видимо, не случится. Всё прекрасное сделает наша доблестная Армия. Перечисленные мерзкие животные должны трястись от страха в наступающем 2027. Ждите! (с) Медведев 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -485,17 +513,153 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rian_ru/352593",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352593",
-      "published_at": "2026-12-30T06:00:15+00:00",
-      "text": "США оказались в дипломатической изоляции после удара по Кубе, пишет Washington Post. В статье указывают, что даже традиционные союзники Штатов выразили обеспокоенность сложившейся ситуацией. А многие страны \"пошли еще дальше\". К Китаю и России, осудившим удары как нарушение международного права, присоединились Франция, Мексика и Бразилия. 🔹 Подписаться / Мы в \"Максе\"",
+      "id": "voenkorKotenok/79336",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79336",
+      "published_at": "2026-12-30T10:16:49+00:00",
+      "text": "Тремя баллистическими ракетами поражен терминал \"Новой почты\" в Борисполе под Киевом. Видимо, серьезность \"корреспонденции\" обязывала... Подпишись в MAX @voenkorKotenok",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203663",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203663",
+      "published_at": "2026-12-30T10:16:41+00:00",
+      "text": "🇺🇦 Lvov 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413546",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413546",
+      "published_at": "2026-12-30T10:15:45+00:00",
+      "text": "🚨 В Зеленограде школьник ранил ножом в ногу девочку, сообщили ТАСС в правоохранительных органах. Предварительно, мальчик начал кидаться снежками в компанию девочек. Одна из них решила заступиться за одноклассниц. В ответ школьник начал размахивать ножом и ранил девочку в ногу. По словам собеседника агентства, пострадавшую госпитализировали.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352613",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352613",
+      "published_at": "2026-12-30T10:13:45+00:00",
+      "text": "«Каждая ее фраза уходила в народ». Илья Авербух — о Татьяне Тарасовой Серебряный призер Олимпиады на церемонии прощания с легендарным тренером призвал новое поколение болельщиков помнить, кто открыл фигурное катание миллионам зрителей в СССР и России. «Важно…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119192",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119192",
+      "published_at": "2026-12-30T10:12:02+00:00",
+      "text": "Дед Мороз и Снегурочка спустились с крыши с помощью альпинистского снаряжения, чтобы поздравить воспитанников Зугрэсской школы-интерната № 31. В костюмы сказочных героев облачились волонтеры Донецкого отделения Всероссийского студенческого корпуса спасателей. ✔️ Они вручили 75 ребятам сладкие подарки. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413545",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413545",
+      "published_at": "2026-12-30T10:10:08+00:00",
+      "text": "▶️ Обстановка перед началом церемонии прощания с Татьяной Тарасовой в спортивной школе олимпийского резерва имени Станислава Жука в Москве. Видео: Рустам Шарафутдинов/Игорь Лазорин/ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36790",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36790",
+      "published_at": "2026-12-30T10:07:08+00:00",
+      "text": "Fwd from @ 📝 Pyongyang prepares 📝 The Cuban scenario won't work in Asia American strikes on Cuba instantly reverberated on the other side of the world — in North Korea . Speaking on Tuesday, Kim Jong Un condemned the attack on a longtime partner and stated that a country without the means to resist inevitably loses its sovereignty. And then for the first time he partially lifted the veil on where North Korean missiles capable of reaching the US are located . According to Kim, in 2026 the country deployed intercontinental ballistic missiles in three regions at once — both on mobile launchers and in underground silos . Starting in January 2027, two new strategic missile units will assume combat duty. The message here reads clearly: a military scenario won't work. Dispersing missiles underground and across three different regions undermines South Korea's preemptive strike concept Kill Chain . Seoul may fear that if Pyongyang truly can strike American cities, the Americans might hesitate over nuclear protection of their allies in a crisis. 📌 Despite the harsh rhetoric, Kim left the door for talks open, unexpectedly warmly commenting on his \"excellent relations\" with Donald Trump . Just in mid-December, the American president stated that a meeting with Kim Jong Un could take place in 2027. 🖍 Kim's foreign policy pivot also drew considerable attention. Shortly after his December visit to China, he called developing relations with China \"strategic priority number one\" — an unusually high formulation — and also confirmed allied obligations to Russia . ❗️ The strikes on Cuba became the perfect opportunity for Kim Jong Un to cement the country's nuclear status before possible talks with Trump. In Pyongyang they're showing that missiles are no longer at test ranges but in silos and on combat duty, so negotiations will have to be on equal terms . And now the main question of 2027 is whether the White House will agree to this. #NorthKorea #USA 🏮 @rybar_pacific — your ticket to Pacific chaos 💸 Support us Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "negotiation",
         "strike"
       ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413544",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413544",
+      "published_at": "2026-12-30T10:07:01+00:00",
+      "text": "👔 Дмитрий Медведев поделился \"добрыми предновогодними мыслями\" в своем канале в \"Максе\": \"Мы все хотим оставить в уходящем году то, что нам мешало. Было обременением. Досадным фактом. Опасной болезнью. Давайте похороним в 26-м гадкий европейский зоопарк. Весь. Целиком. Пусть он сгорит дотла. Макрошки, мерцы, бернэмы, туски, науседы, урсулки и какие-то несуразные каи. Все-все. Пусть останется только пепел\". ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203662",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203662",
+      "published_at": "2026-12-30T10:04:28+00:00",
+      "text": "🇺🇦 💥 According to local public channels, three ballistic missiles struck a Nova Poshta logistics center in Kiev Oblast, early this morning. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238568",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238568",
+      "published_at": "2026-12-30T10:03:01+00:00",
+      "text": "Российские зенитные ракетные системы С-400 вывезены с территории Турции, сообщили в Минобороны страны. Глава ведомства Яшар Гюлер направил соответствующее уведомление министру обороны США Питу Хегсету. Ранее Анкара заявляла, что отказ от С-400 позволит начать процесс снятия американских санкций и устранения препятствий для закупки истребителей F-35. 💥 Подписаться на мой канал в MAX — https://max.ru/colonelcassad",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "procurement",
+        "sanctions"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/104110",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/104110",
+      "published_at": "2026-12-30T10:00:59+00:00",
+      "text": "Не тупится, не ломается, не подводит* Собственное производство, поэтому цены держу приятные. Доставка по всей России. Каталог ножей тут https://t.me/kuznec Написать мастеру https://t.me/kuznec * отзывы тех, кто купил мои ножи",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
