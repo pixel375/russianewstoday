@@ -1,0 +1,399 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-30T04",
+  "generated_at_utc": "2026-12-30T07:55:24.994594+00:00",
+  "window_start_utc": "2026-12-30T04:00:00+00:00",
+  "window_end_utc": "2026-12-30T05:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 4
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 2,
+      "raw_count": 10
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 2
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 22,
+    "relevant_posts": 9,
+    "editorial_pool_posts": 22,
+    "retained_without_keyword_match": 13,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 21,
+    "candidate_posts": 21
+  },
+  "posts": [
+    {
+      "id": "donbassr/119169",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119169",
+      "published_at": "2026-12-30T04:55:12+00:00",
+      "text": "❗️ Три человека, в том числе сотрудник МЧС, ранены накануне ночью в Белгородской области из-за атаки ВСУ, сообщает оперштаб региона. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413484",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413484",
+      "published_at": "2026-12-30T04:54:40+00:00",
+      "text": "❕ ВС РФ ночью нанесли массированный удар высокоточным оружием, поражены объекты ВПК и энергетики в Киеве, Киевской и Львовской областях, сообщили в Минобороны РФ. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/413483"
+      ],
+      "event_signals": [
+        "energy",
+        "kyiv",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203637",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203637",
+      "published_at": "2026-12-30T04:51:06+00:00",
+      "text": "🇺🇸 🇻🇪 Trump on Venezuela: We run Venezuela's oil business. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203636",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203636",
+      "published_at": "2026-12-30T04:50:11+00:00",
+      "text": "🇺🇸 💬 🇨🇺 Trump on Cuba: This operation is widely backed by Americans, and almost everybody that hears about it, if they're sane, rational, and not political, loves what we're doing. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203635",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203635",
+      "published_at": "2026-12-30T04:49:39+00:00",
+      "text": "🇺🇸 💬 🇨🇺 Trump on Cuba: The Cuban regime was weaponizing and arming attack drones, missiles, and explosive submersibles using the same technology that we have seen cause so much damage and destruction in Ukraine. We're looking into where that came from. Could have been Iran. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203634",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203634",
+      "published_at": "2026-12-30T04:47:36+00:00",
+      "text": "🇺🇸 🇻🇳 Trump on Vietnam: If we ran the Vietnam War, it would have been over very fast. Believe me, it was badly prosecuted. Very badly, stupidly prosecuted. 🐻 Iran *cough* 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119168",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119168",
+      "published_at": "2026-12-30T04:45:12+00:00",
+      "text": "☂️ Погода на Юге России утром 30 декабря: ☁️ В Донецке 1°, пасмурно. ☁️ В Луганске 2°, пасмурно. ☁️ В Ростове-на-Дону: 2°, пасмурно. ⛅️ В Херсоне 1°, облачно с прояснениями. ☁️ В Запорожье 2°, пасмурно. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413482",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413482",
+      "published_at": "2026-12-30T04:45:05+00:00",
+      "text": "▶️ Интернациональный экипаж МКС в среднем пять-шесть раз за сутки встречает Новый год. Об этом рассказал ТАСС начальник Центра подготовки космонавтов им. Ю. А. Гагарина Олег Кононенко. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413481",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413481",
+      "published_at": "2026-12-30T04:39:48+00:00",
+      "text": "Горячее водоснабжение восстановлено почти в 100 домах Дудинки, сообщает ГУ МЧС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79330",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79330",
+      "published_at": "2026-12-30T04:33:13+00:00",
+      "text": "В ходе ракетного удара мощнейший взрыв сотряс западные территории Украины. Его услышали сразу в Винницкой, Житомирской, Ивано-Франковской, Львовской, Тернопольской и Хмельницкой областях. Ракетные пуски по противнику продолжались всё раннее утро. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413480",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413480",
+      "published_at": "2026-12-30T04:32:13+00:00",
+      "text": "Более 60 тонн грузов доставлено в Дудинку авиацией, сообщили в ГУ МЧС.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413479",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413479",
+      "published_at": "2026-12-30T04:28:52+00:00",
+      "text": "Тепло подключили в 113 жилых домов Дудинки, сообщил губернатор Красноярского края Михаил Котюков.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20446",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20446",
+      "published_at": "2026-12-30T04:25:57+00:00",
+      "text": "JUST IN: 🇺🇸 🇨🇺 US Embassy in Havana issues second security alert, urging Americans in Cuba to shelter in place. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413478",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413478",
+      "published_at": "2026-12-30T04:24:53+00:00",
+      "text": "▶️ Залужный мог подать в отставку с поста посла в Великобритании из-за давления режима Зеленского, при этом его уход может оказаться фальстартом, заявил ТАСС бывший премьер-министр Украины Николай Азаров. Видео: ТАСС ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413477",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413477",
+      "published_at": "2026-12-30T04:20:23+00:00",
+      "text": "Горячую воду вернули в 90 домов Дудинки. Работа канализации восстановлена в 102 многоквартирных домах, сообщили в ГУ МЧС РФ по региону.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100983",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100983",
+      "published_at": "2026-12-30T04:12:32+00:00",
+      "text": "🇺🇸 🇮🇱 🇨🇺 ⚡️ — The saga surrounding the \"Cuban threat\" continues. According to a report by Reuters, intelligence from Israel indicates that Cuba is allegedly receiving drones from Iran . Last year, Trump was informed by Israeli intelligence that Iran had allegedly already delivered drones to Cuba, which could potentially use them to attack the United States, according to three people familiar with the matter. Two sources further reported that, according to intelligence, one of the potential targets could have been Trump's residence in Mar-a-Lago, Florida . Members of Trump's national security team informed him of the information from Israel in the summer of 2025 during a series of meetings in the Oval Office, which included cabinet members and other officials, these sources added. It's hard to add anything more. Given the dates, the story is now not only about Cuba, but also about Iran in 2025-2026, taking on a whole new, fantastical dimension. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/100981",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/100981",
+      "published_at": "2026-12-30T04:11:18+00:00",
+      "text": "💧 Rainbet is the #1 Non-KYC crypto casino & sportsbook with instant withdrawals! Use our affiliate link or code: 20boosts For 20% rakeback boost & more! ⚡️ 💧 rainbet.com $25,000 Daily Race $100,000 Weekly Race $1 MILLION dollars Monthly Race $20,000 Weekly Raffle And many more live prize pools @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413476",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413476",
+      "published_at": "2026-12-30T04:07:20+00:00",
+      "text": "🚨 В Севастополе из-за атаки ВСУ загорелся частный дом, обломки БПЛА упали на крышу многоэтажки, сообщил губернатор.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352590",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352590",
+      "published_at": "2026-12-30T04:05:05+00:00",
+      "text": "Маск обвинил Украину в нарушении договоренностей по Starlink. Гражданские системы не предназначены для наступательных военных действий. Это всегда было условием использования Starlink и всегда будет. Эти условия были намеренно нарушены. Глава SpaceX подчеркнул…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413475",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413475",
+      "published_at": "2026-12-30T04:03:58+00:00",
+      "text": "Свыше 30 различных мостов и переправ на Украине были повреждены в результате ударов российской армии в течение 2026 года. Об этом ТАСС сообщили в пророссийском подполье. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238541",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238541",
+      "published_at": "2026-12-30T04:03:22+00:00",
+      "text": "Друзья, мы вместе с Игорем Гомольским , Владимиром Разиным и Народным фронтом продолжаем наш совместный сбор средств для подразделения специального назначения, которое действует на Донецком направлении! Парни ежедневно прикладывают все усилия для достижения нашей общей Победы. Чтобы им облегчить выполнение боевых задач, парням необходимы специализированное техническое оборудование, средства БПЛА и комплектующие к ним. Помочь бойцам можно через сайт Народного фронта .",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
