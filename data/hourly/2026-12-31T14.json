@@ -1,0 +1,516 @@
+{
+  "schema_version": 2,
+  "hour_id": "2026-12-31T14",
+  "generated_at_utc": "2026-12-31T16:17:26.416228+00:00",
+  "window_start_utc": "2026-12-31T14:00:00+00:00",
+  "window_end_utc": "2026-12-31T15:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 7
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 6
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 1,
+      "raw_count": 4
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 2,
+      "raw_count": 3
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 2
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 32,
+    "relevant_posts": 7,
+    "editorial_pool_posts": 32,
+    "retained_without_keyword_match": 24,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 31,
+    "candidate_posts": 31
+  },
+  "posts": [
+    {
+      "id": "bricsnews/20478",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20478",
+      "published_at": "2026-12-31T14:59:23+00:00",
+      "text": "JUST IN: 🇨🇳 🇹🇼 Chinese President Xi Jinping calls on Taiwan to support reunification with China in his New Year's address. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413731",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413731",
+      "published_at": "2026-12-31T14:58:54+00:00",
+      "text": "Малолетняя девочка пропала в Екатеринбурге в преддверии Нового года . Ребенка ищут, сообщили ТАСС в городском управлении МВД. По записям с камер, ребенка из магазина увел неизвестный мужчина, отметили ТАСС в свердловском отделении \"ЛизаАлерт\". В полиции прокомментировали, что эта информация пока не подтверждена.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101084",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101084",
+      "published_at": "2026-12-31T14:58:17+00:00",
+      "text": "🇺🇦 🇷🇺 ⚡️ — The Armed Forces of Ukraine's 19th Separate Missile Brigade has backtracked and disavowed yesterday's video showing a double launch of Sapsan missiles. The footage actually shows archival launches of Tochka-U ballistic missiles, not recent launches of the Sapsan operational-tactical missile system. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101083",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101083",
+      "published_at": "2026-12-31T14:57:05+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — emergency power outages in kiev city and the kiev region are active again. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119257",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119257",
+      "published_at": "2026-12-31T14:57:01+00:00",
+      "text": "В центре Донецка сегодня прошел карнавальный новогодний забег. В нем приняли участие члены бегового сообщества Донбасса DonRun и клуба любителей бега «Стайер», которому осенью исполнилось уже 45 лет. Именно ветераны этого клуба являются инициаторами ежегодных забегов. Старшим его участникам уже больше 80 лет. «Суммарный километраж забега – примерно девять километров», – сообщил соорганизатор сообщества DonRun Игорь Бутяев. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101082",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101082",
+      "published_at": "2026-12-31T14:54:11+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — The dynamics of combat sorties by the Ukrainian Armed Forces’ aviation in 2025–2026 show that, with the number of sorties for air support of troops remaining almost unchanged, there has been a sharp increase, roughly two and a half times, in sorties aimed at destroying aerial targets. The peak of this increase occurred in the second half of the summer, which coincided with the start of serial production of Russian jet-powered UAVs. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20476",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20476",
+      "published_at": "2026-12-31T14:50:09+00:00",
+      "text": "JUST IN: 🇮🇷 Iranian Navy says two oil tankers caught fire after hitting sea mines east of the Strait of Hormuz. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352675",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352675",
+      "published_at": "2026-12-31T14:48:46+00:00",
+      "text": "Семилетняя девочка пропала в Екатеринбурге за несколько часов до Нового года. Она ушла на прогулку и не вернулась. В поисково-спасательном отряде сообщили, что девочку, судя по камерам наблюдения, увел из магазина незнакомец. Ребенка ищут. UPD: мужчина, уведший девочку, был в колпаке Деда Мороза. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413730",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413730",
+      "published_at": "2026-12-31T14:47:04+00:00",
+      "text": "Петер Мадьяр прервал отдых на горнолыжном курорте в Австрии после информации об убийстве цыганской девочки , чтобы отправиться в поселок Заласентбалаж. Венгерские власти опасаются, что это преступление может вызвать общественные беспорядки. Цыганская девочка была жестоко убита в Заласентбалаже 56-летним местным жителем, у которого возник конфликт с ее семьей. Он выстрелил в ребенка из охотничьего ружья. Мужчина был задержан. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101081",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101081",
+      "published_at": "2026-12-31T14:41:40+00:00",
+      "text": "🇷🇺 🇺🇦 ⚡️ — Ukrainian media report that more than 9,600 impact sites were recorded in Ukraine during 2026. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238717",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238717",
+      "published_at": "2026-12-31T14:41:02+00:00",
+      "text": "Трамп подписал закон запрещающий ввоз в США китайских автомобилей до 2042 года. Кроме того, закон дает право пролонгировать данный запрет на неограниченный срок и после 2042. Очередной шаг в торговой войне против Китая. Кроме того, Трамп ввел 15-процентные пошли на импорт рафинированной меди в США. Пострадают Мексика, Канада, Чили, Конго и Перу.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20475",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20475",
+      "published_at": "2026-12-31T14:40:28+00:00",
+      "text": "JUST IN: 🇨🇳 Chinese President Xi Jinping delivers 2027 New Years address. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/bricsnews/20473"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203749",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203749",
+      "published_at": "2026-12-31T14:34:36+00:00",
+      "text": "🇺🇸 BILL CLINTON ACCUSED OF SEXUALLY ABUSING A CHILD AT EPSTEIN'S RANCH An anonymous woman has accused former US President Bill Clinton of sexually abusing her as a child at Jeffrey Epstein's Zorro Ranch. Her account appears in the 332-page final report of the New Mexico Survivors' Truth Commission, released on Wednesday. 🔸 She says she was abused at the ranch when she was 3 or 4 years old, and again when she was 7 🔸 She names Clinton and billionaire Les Wexner among her abusers 🔸 She believes her mother took her there because she was in a relationship with Epstein, and that Epstein is her biological father 🔸 The report cites flight logs showing Clinton flew once on Epstein's plane to or from New Mexico, but they do not show that he visited the ranch The report offers no evidence corroborating her account and says the allegations it contains are not findings of wrongdoing. Neither man has been charged. Clinton's spokesperson denied the allegation, saying he was never at the ranch, knew nothing of Epstein's crimes and cut ties with him two decades ago. Wexner's spokesperson said he has never sexually abused anyone. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20474",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20474",
+      "published_at": "2026-12-31T14:34:01+00:00",
+      "text": "JUST IN: 🇺🇸 US President Donald Trump wishes Americans a Happy New Year, says he accomplished more in one year than most presidents do in four. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39430",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39430",
+      "published_at": "2026-12-31T14:33:12+00:00",
+      "text": "Новогодняя мозаика Мы снова плывём по ночному морю – только теперь палуба накрыта снегом, а впереди не чёрная точка на волнах, а тёплый купол храма и толпа людей, спешащих к огню. Наше творческое кредо прежнее: хаотично, но ритмично, как фри-джаз Арчи Шеппа – слушать тяжело, зато там есть и ритм, и смысл. Год промчался туннелем: от «Рождественского блюза» Canned Heat до тайных коммуникаций прошлого и будущего, где пересекаются параллельные прямые эстрады и судьбы. Туннели шестидесятых ведут нас в итальянские «Пароксизмы» Джесса Франко и советский «А человек играет на трубе». Трубач-денди, стилизованный под Херба Альперта, джазовые импровизации Манфреда Мэнна, Барбара МакНейр, Костя Беляев с его одесским колоритом – всё это один калейдоскоп лиц и звуков. В нём двойники Высоцкого и Северного, пародисты без артистизма и эстеты, плюющиеся от «Тихуана-саунд», сходятся в одной сумеречной зоне бесполезных ископаемых, где крайности встречаются лишь раз в году. Столы уже накрыты, год точечных попаданий в ноту и такт замаскирован под импровизацию – и то, что кажется кошачьим концертом, может громыхнуть салютом победы. В праздничное музыкальное кинопутешествие подписчиков проекта @wargonzo проводит Георгий «Гарик» Осипов (Граф Хортица) , который уже записал поздравление – смотрите кружок выше. 👉🏻 Читать дальше на ДЗЕН @wargonzo",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "odesa"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101080",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101080",
+      "published_at": "2026-12-31T14:31:20+00:00",
+      "text": "🇷🇺 ⚡️ — Footage showing the return of Russian soldiers after a prisoner exchange between the Russian Federation and Ukraine. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101079",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101079",
+      "published_at": "2026-12-31T14:29:58+00:00",
+      "text": "🇷🇺 — New Year greetings from Putin. In Kamchatka, the year 2027 has already begun. @Intelslava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203748",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203748",
+      "published_at": "2026-12-31T14:29:34+00:00",
+      "text": "🌍 Teaser... Today's show is gonna be lit 🔥 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119254",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119254",
+      "published_at": "2026-12-31T14:29:01+00:00",
+      "text": "Лантратова надеется, что гуманитарные миссии и обмен гражданскими между Россией и Украиной продолжится в ближайшие дни. \"За эти два дня из украинского плена домой вернулись 700 наших бойцов. А всего в этом году вернули более 3600 российских военнослужащих. От всей души благодарю каждого, кто помогал в этой непростой работе\", – отметила уполномоченный по правам человека в РФ. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79357",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79357",
+      "published_at": "2026-12-31T14:27:36+00:00",
+      "text": "Куба никогда не разрабатывала ракет, способных бить по американской территории. И это не очередное заявление кубинских властей, а публикация Reuters, которая идет со ссылкой аж на три источника в американских спецслужбах. Все они утверждают, что у Гаваны нет (и не было) не то что ракет, а даже самой программы. По \"страшным кубинским дронам\", на которые ссылался Трамп, пока тоже нет никаких \"пруфов\". Скорее всего, и не будет. Впрочем, как известно, ни при одной администрации Штатам это не мешало. Была бы страна, а обоснование для агрессии найдется. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413727",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413727",
+      "published_at": "2026-12-31T14:26:02+00:00",
+      "text": "📸 Сестра лидера КНДР Ким Чен Ына, заведующий отделом ЦК Трудовой партии Кореи Ким Ё Чжон поздравила Марию Захарову с Новым годом. Посол Син Хон Чхоль доставил новогоднее поздравление. \"Я также попросила товарища посла передать Ким Ё Чжон наш подарок — оренбургский пуховый платок и чайную пару работы Императорского фарфорового завода для чаепития с братом\", — рассказала дипломат. Фото: Telegram-канал Марии Захаровой ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352674",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352674",
+      "published_at": "2026-12-31T14:24:55+00:00",
+      "text": "Бомбоубежища открыли в нескольких городах Израиля. Сегодня Times of Israel писала, что израильские силовики находятся в состоянии повышенной боевой готовности из-за возможного возобновления конфликта с Ираном. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101078",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101078",
+      "published_at": "2026-12-31T14:22:58+00:00",
+      "text": "⚡️ 🇮🇷 🇺🇸 — Iran’s Foreign Minister Abbas Araghchi: “Our Powerful Armed Forces are locked and loaded. Any aggression will receive a prompt and decisive response. And any threat by the U.S. is doubtlessly against the whole region.” @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238716",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238716",
+      "published_at": "2026-12-31T14:21:01+00:00",
+      "text": "Уничтожение БпЛА ВСУ RZ-100 Морок расчетами ПВО 50-й отдельной бригады «Варяг» до перемирия 31.12.2026. Нашим оператором FPV был сбит ударный дрон RZ-100 «Морок». Этот БПЛА предназначен для поражения целей на стратегической глубине. Также «Морок» может набирать скорость до 290 км/ч, что существенно осложняет его поражение. Во время сбития данный беспилотник летел со скоростью 281 км/ч. Однако Варяги справились и с этой целью! @Brigada_VARYAG",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20472",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20472",
+      "published_at": "2026-12-31T14:18:57+00:00",
+      "text": "JUST IN: 🇦🇺 Australia officially enters 2027. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203747",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203747",
+      "published_at": "2026-12-31T14:14:44+00:00",
+      "text": "🇷🇺 🎄 The New Year's journey of Ded Moroz has begun: he has started his trip in the Far East, according to the Russian Ministry of Transport. The first stop is Kamchatka, followed by Magadan. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54493",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54493",
+      "published_at": "2026-12-31T14:13:05+00:00",
+      "text": "Пишут из Австралии, что уже всё. 2027 встретили. Скидывают что то на богатом.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413726",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413726",
+      "published_at": "2026-12-31T14:12:01+00:00",
+      "text": "📃 Владимир Путин продлил до конца 2027 года запрет для резидентов РФ покупать доли в иностранных компаниях без разрешения ЦБ. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54492",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54492",
+      "published_at": "2026-12-31T14:03:05+00:00",
+      "text": "❗️ Some bloody Cossack in Melbourne is cruising around on New Year’s Eve with a massive Russian flag, blasting Soviet war songs at full volume — and half the locals are starting to wonder if this is still a party or a surprise Victory Day parade rehearsal. 🇷🇺 😁 Наш казак в Мельбурне в новогоднюю ночь катается по городу с российским триколором, орёт военно-патриотические песни на всю громкость и заставляет местных австралийцев думать, что это не праздник, а внезапная репетиция Парада Победы. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238715",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238715",
+      "published_at": "2026-12-31T14:01:01+00:00",
+      "text": "Сводка Минобороны России о ходе СВО на 31 декабря 2026 г. В соответствии с приказом Верховного Главнокомандующего Вооружёнными Силами РФ все группировки войск в зоне СВО с 00:01 31 декабря строго соблюдают режим прекращения огня и остаются на ранее занятых рубежах и позициях. В целом наблюдается снижение интенсивности ведения огня по всей линии фронта. В то же время украинские формирования на отдельных участках продолжают вести артиллерийский огонь и наносить удары БПЛА по позициям наших войск. Всего зафиксировано 420 нарушений. За время действия режима прекращения огня противник применил 407 БПЛА, включая 257 ударов с использованием FPV-дронов; все БПЛА уничтожены. Совершено 79 сбросов различных боеприпасов по позициям наших войск, зафиксировано 13 обстрелов из арторудий и миномётов. До начала режима прекращения огня подразделениями группировки войск «Север» на Харьковском направлении поражены живая сила и техника механизированной бригады ВСУ и бригады теробороны у Цуповки, Колодезного и Сонино (Харьковская обл.). В Сумской области поражены механизированная и аэромобильная бригады ВСУ у Осоевки, Ольшанки и Коренька (Сумская обл.). – Потери ВСУ: свыше 80 военных, 6 автомобилей, 1 станция контрбатарейной борьбы. Группировка войск «Запад»: заняты более выгодные рубежи и позиции. Поражены механизированная и штурмовая бригады ВСУ у Изюма, Червоного Оскола, Студенка, Самборовки, Грушевки (Харьковская обл.), Яцковки и Рубцов (ДНР). – Потери ВСУ: свыше 180 военных, 4 ББМ, 16 автомобилей. Группировка войск «Юг»: улучшено положение по переднему краю. Поражены механизированная бригада, штурмовой полк ВСУ и бригада морпехов у Николаевки, Белокузьминовки, Дружковки и Красного Молочара (ДНР). – Потери ВСУ: до 160 военных, 3 ББМ, 24 автомобиля, 1 арторудие. Группировка войск «Центр»: у лучшено тактическое положение. Поражены штурмовая бригада, штурмовой полк ВСУ и две бригады нацгвардии у Белозерского, Степановки, Криворожья (ДНР) и Новопавловки (Днепропетровская обл.). – Потери ВСУ: до 430 военных, 4 ББМ, 13 автомобилей, 2 РЭБ-станции. Группировка войск «Восток»: продолжено продвижение в глубину обороны. Поражены механизированная, штурмовая, десантно-штурмовая бригады и штурмовой полк ВСУ у Покровского (Днепропетровская обл.), Новорозовки, Новоукраинки, Жёлтой Кручи и Счастливого (Запорожская обл.). – Потери ВСУ: свыше 190 военных, 5 автомобилей. Группировка войск «Днепр»: улучшено положение по переднему краю. Поражена механизированная бригада ВСУ у Димитрово и Запорожья (Запорожская обл.). – Уничтожено: свыше 50 военных, 10 автомобилей, 2 РЭБ-станции. Удары ВКС РФ: до начала действия режима прекращения огня Вооружённые Силы РФ наносили удары по объектам транспортной и энергетической инфраструктуры Украины, а также морским судам, задействованным в интересах ВСУ. В результате ударов БПЛА в течение дня 30 декабря поражены: в городе Сумы — система электроснабжения Ковпаковского промышленного района, обеспечивающая работу предприятий ВПК Украины; в н.п. Барвенково (Харьковская обл.) — электроподстанция 110 кВ, обеспечивающая работу предприятий, производящих БПЛА. Кроме того, в порту Черноморск (Одесская обл.) и на переходе морем юго-западнее Одессы поражены два морских судна типа «сухогруз», доставлявшие на Украину грузы военного назначения. Оперативно-тактической авиацией, ударными БПЛА, ракетными войсками и артиллерией в течение дня 30 декабря поражены места хранения и запуска БПЛА, а также пункты временной дислокации украинских формирований и иностранных наёмников в 133 районах. ПВО: сбиты четыре крылатые ракеты и 521 БПЛА самолётного типа.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "energy",
+        "kharkiv",
+        "missile",
+        "odesa",
+        "strike",
+        "zaporizhzhia"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "sap_gov_ua/4703",
+      "channel": "sap_gov_ua",
+      "source": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "url": "https://t.me/sap_gov_ua/4703",
+      "published_at": "2026-12-31T14:00:26+00:00",
+      "text": "Кінець року — це час підбивати підсумки 🎄 Протидія корупції є системною роботою: від збирання доказів до судового рішення. Саме так, крок за кроком, упродовж 2026 року працювали детективи НАБУ та прокурори САП. В умовах війни особливо важливо, щоб результати цієї роботи також йшли на користь Сил оборони України. Дякуємо всім, хто щодня боронить нашу державу! У 2027 році ця робота продовжиться. Далі буде.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "corruption"
+      ],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
