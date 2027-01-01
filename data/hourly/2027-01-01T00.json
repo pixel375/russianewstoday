@@ -1,0 +1,208 @@
+{
+  "schema_version": 2,
+  "hour_id": "2027-01-01T00",
+  "generated_at_utc": "2027-01-01T03:44:23.634382+00:00",
+  "window_start_utc": "2027-01-01T00:00:00+00:00",
+  "window_end_utc": "2027-01-01T01:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 1,
+      "raw_count": 3
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 0
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 7,
+    "relevant_posts": 1,
+    "editorial_pool_posts": 7,
+    "retained_without_keyword_match": 6,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 7,
+    "candidate_posts": 7
+  },
+  "posts": [
+    {
+      "id": "tass_agency/413765",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413765",
+      "published_at": "2027-01-01T00:50:02+00:00",
+      "text": "В официальном аккаунте в соцсети X нью-йоркской Таймс-сквер россиян поздравили с Новым годом. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101113",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101113",
+      "published_at": "2027-01-01T00:41:00+00:00",
+      "text": "🇺🇸 ❌ 🇮🇷 — The Hormozgan Governor’s Office denies any impacts in Bandar Abbas, Sirik, or Qeshm. CENTCOM has also denied carrying out any strikes, according to U.S. media reports. @IntelSlava",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413764",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413764",
+      "published_at": "2027-01-01T00:31:02+00:00",
+      "text": "Ушедший 2026 год стал самым кровавым по числу погибших от рук украинских боевиков, заявил Родион Мирошник. Дипломат выразил уверенность в том, что за все совершенное врагу придется заплатить и ответить по закону и по совести. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238773",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238773",
+      "published_at": "2027-01-01T00:26:38+00:00",
+      "text": "Несмотря на публикуемые видео взрывов на юге Ирана, CENTCOM заявил, что пока не наносил удары по Ирану. Губернатор провинции Хормозган заявил, что аэропорт в Бандар-Аббасе не поврежден.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "voenkorKotenok/79364",
+      "channel": "voenkorKotenok",
+      "source": "Voenkor Kotenok",
+      "url": "https://t.me/voenkorKotenok/79364",
+      "published_at": "2027-01-01T00:19:46+00:00",
+      "text": "Поступают сообщения о взрывах в районе Бендер-Аббаса и Бушира, а также на острове Кешм. Предварительно, американские ВВС наносят удары по иранским военным объектам. Подпишись в MAX @voenkorKotenok",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413763",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413763",
+      "published_at": "2027-01-01T00:10:10+00:00",
+      "text": "В Великобритании вступил в силу запрет на покупку сигарет для родившихся с 1 января 2009 года. Теперь правонарушением считается продажа этим лицам табачных изделий, травяных курительных изделий и сигаретной бумаги. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238772",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238772",
+      "published_at": "2027-01-01T00:01:44+00:00",
+      "text": "50-я отдельная бригада БПС ВГК «Варяг» — Итоги 2026 года Уходящий год стал для бригады временем формирования, становления и активной боевой работы. За неполный год отряды «Варяга» прошли путь от первых занятий на полигонах до выполнения задач на различных направлениях в зоне проведения специальной военной операции. О главных результатах нашей работы — в итоговом фильме. Дорогие боевые товарищи! Стоять у истоков «Варяга» — особая честь и большая ответственность. Именно Вы сегодня закладываете боевые традиции бригады и участвуете в становлении нового рода войск — войск беспилотных систем. Благодарим каждого из Вас за мужество, профессионализм и верность воинскому долгу. Желаем Вам, вашим семьям и всем, кто поддерживал «Варяг» в уходящем году, крепкого здоровья, благополучия и добрых вестей! Победа будет за нами! @Brigada_VARYAG",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
