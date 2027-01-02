@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "hour_id": "2027-01-02T00",
-  "generated_at_utc": "2027-01-02T01:55:16.662589+00:00",
-  "window_start_utc": "2027-01-02T00:00:00+00:00",
-  "window_end_utc": "2027-01-02T01:00:00+00:00",
+  "hour_id": "2027-01-02T05",
+  "generated_at_utc": "2027-01-02T06:18:49.265707+00:00",
+  "window_start_utc": "2027-01-02T05:00:00+00:00",
+  "window_end_utc": "2027-01-02T06:00:00+00:00",
   "sources": [
     {
       "handle": "DDGeopolitics",
       "name": "DD Geopolitics",
-      "pages": 4,
-      "raw_count": 28
+      "pages": 1,
+      "raw_count": 11
     },
     {
       "handle": "intelslava",
       "name": "Intel Slava",
       "pages": 1,
-      "raw_count": 5
+      "raw_count": 12
     },
     {
       "handle": "bricsnews",
       "name": "BRICS News",
       "pages": 1,
-      "raw_count": 10
+      "raw_count": 5
     },
     {
       "handle": "AussieCossack",
       "name": "Aussie Cossack",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     {
       "handle": "MFARussia",
@@ -45,13 +45,13 @@
       "handle": "tass_agency",
       "name": "TASS",
       "pages": 1,
-      "raw_count": 6
+      "raw_count": 5
     },
     {
       "handle": "rian_ru",
       "name": "RIA Novosti",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "rybar_in_english",
@@ -74,14 +74,14 @@
     {
       "handle": "boris_rozhin",
       "name": "Colonelcassad",
-      "pages": 2,
-      "raw_count": 16
+      "pages": 1,
+      "raw_count": 13
     },
     {
       "handle": "voenkorKotenok",
       "name": "Voenkor Kotenok",
       "pages": 1,
-      "raw_count": 1
+      "raw_count": 0
     },
     {
       "handle": "nab_ukraine",
@@ -99,57 +99,196 @@
       "handle": "donbassr",
       "name": "Donbass Decides (Донбасс решает)",
       "pages": 1,
-      "raw_count": 0
+      "raw_count": 3
     }
   ],
   "source_failures": [],
   "coverage_complete": true,
   "stats": {
-    "raw_posts": 68,
-    "relevant_posts": 0,
-    "editorial_pool_posts": 68,
-    "retained_without_keyword_match": 66,
+    "raw_posts": 51,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 51,
+    "retained_without_keyword_match": 45,
     "excluded_by_candidate_cap": 0,
-    "deduplicated_posts": 66,
-    "candidate_posts": 66
+    "deduplicated_posts": 49,
+    "candidate_posts": 49
   },
   "posts": [
     {
-      "id": "bricsnews/20532",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20532",
-      "published_at": "2027-01-02T00:58:17+00:00",
-      "text": "JUST IN: 🇮🇷 🇮🇱 Explosions heard over Tel Aviv live on Fox News as Iran launches ballistic missiles at Israel. @BRICSNews",
+      "id": "boris_rozhin/238929",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238929",
+      "published_at": "2027-01-02T05:59:04+00:00",
+      "text": "Зафиксированы атаки на 159 объектов на территории Ирана в 27 провинциях.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "AussieCossack/54528",
+      "channel": "AussieCossack",
+      "source": "Aussie Cossack",
+      "url": "https://t.me/AussieCossack/54528",
+      "published_at": "2027-01-02T05:58:13+00:00",
+      "text": "❗️ U.S. Embassy in Baghdad is under attack. @AussieCossack",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238928",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238928",
+      "published_at": "2027-01-02T05:57:16+00:00",
+      "text": "Мощный пожар в аэропорту Эрбиля после иранского удара. Сообщается также об атаке на посольство США в Багдаде.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101246",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101246",
+      "published_at": "2027-01-02T05:53:55+00:00",
+      "text": "The bridge connecting the cities of Urmia and Tabriz has collapsed following US/Israeli airstrikes.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203991",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203991",
+      "published_at": "2027-01-02T05:51:54+00:00",
+      "text": "🇺🇸 It's actually funny how stupid Pete Hegseth really is. On December 23, Tucker Carlson reported that Hegseth was pushing for a radical escalation of the war with Iran, in a meeting at Mar-a-Lago with the new Israeli prime minister, Gadi Eisenkot. Hegseth called it \"completely false\", a \"shameless smear\" and \"fake garbage\". Nine days later, the US and Israel were bombing Iran together. The Community Note under his post needed just one sentence: \"The US did end up continuing to bomb Iran.\" The denial is still up. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20568",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20568",
+      "published_at": "2027-01-02T05:50:57+00:00",
+      "text": "JUST IN: 🇮🇷 Iran threatens to strike terminals for loading oil tankers in the Middle East. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101243",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101243",
+      "published_at": "2027-01-02T05:49:52+00:00",
+      "text": "🇮🇷 🇮🇶 ⚡️ — The Erbil airport was hit by an Iranian attack. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203990",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203990",
+      "published_at": "2027-01-02T05:48:46+00:00",
+      "text": "🇺🇸 THEY'RE REALLY GOING WITH THE FENTANYL STORY Zionist Congressman Randy Fine went on Newsmax to sell the idea that Iran was going to load fentanyl into missiles and drones, fly it over American cities and kill \"tens if not hundreds of thousands of people.\" \"I think there is value in telling the story,\" he said. In 2003 they at least gave Colin Powell a little vial to wave around at the UN. They don't even bother to make up good shit anymore. And judging by the look of some American cities, people would be out in the streets with their mouths open if fentanyl started falling from the sky. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
         "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413841",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413841",
-      "published_at": "2027-01-02T00:58:09+00:00",
-      "text": "🚨 КСИР заявил, что начал наносить массированные удары ракетами и беспилотниками по американским и израильским целям в рамках операции \"Явная победа\".",
+      "id": "intelslava/101242",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101242",
+      "published_at": "2027-01-02T05:46:10+00:00",
+      "text": "🇮🇶 ⚡️ — Explosions rock Erbil airport. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/intelslava/101241",
+        "https://t.me/intelslava/101236"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238925",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238925",
+      "published_at": "2027-01-02T05:44:39+00:00",
+      "text": "Еще кадры из Эрбиля. В ответ на удары по иранским прокси в Ираке Иран ожидаемо лупит по оставшимся американским объектам в Ираке.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203989",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203989",
+      "published_at": "2027-01-02T05:44:20+00:00",
+      "text": "🇮🇷 🇦🇪 IRAN'S ARMY HITS AL MINHAD BASE IN THE UAE WITH SWARM OF ATTACK DRONES The Iranian Army says it has carried out the second phase of Operation Fajr, sending a mass wave of one-way attack drones at American-Zionist radars and facilities at Al Minhad Air Base in the United Arab Emirates. The Army says its target list has been updated, and that enemy bases in the countries the attacks are launched from are now being hit with its drones and missiles. \"The zealous sons of the nation in the Army stand shoulder to shoulder with the rest of the armed forces, with all their strength, in defense of the independence, security and dignity of the homeland,\" the statement reads. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
         "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238862",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238862",
-      "published_at": "2027-01-02T00:58:00+00:00",
-      "text": "Израильские источники сообщают о 40 пострадавших после иранских ударов по Израилю. Как обычно по потерям в Израиле действует жесткая военная цензура.",
+      "id": "donbassr/119303",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119303",
+      "published_at": "2027-01-02T05:43:02+00:00",
+      "text": "Запад и Киев потерпели ряд чувствительных поражений в главном судебном органе ООН - Международном суде, заявил глава правового департамента МИД РФ Максим Мусихин. Дипломат отметил, что попытки Запада и Киева привлечь Россию к ответственности за якобы спонсирование терроризма, расовую дискриминацию и даже нарушение Конвенции о геноциде провалились. ◾️ Мусихин добавил, что Международный суд ООН, напротив, официально признал отсутствие оснований считать ДНР и ЛНР \"террористическими организациями\" вопреки многолетним утверждениям Киева, \"тем самым дезавуировав главный предлог, под которым киевская власть развязала бойню в Донбассе\". ◾️ При этом Суд, напомнил он, отверг все касающиеся якобы геноцида обвинения против России, но \"принял к рассмотрению обвинения против Украины\". Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203988",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203988",
+      "published_at": "2027-01-02T05:42:32+00:00",
+      "text": "🇮🇱 🇬🇷 ISRAEL'S STATE PLANE HAS FLED TO GREECE Wing of Zion, the official plane of Israel's prime minister, has landed in Athens as Iranian strikes hit Israel. 🔴 @DDGeopolitics",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -158,250 +297,351 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "rybar_in_english/36863",
+      "id": "DDGeopolitics/203987",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203987",
+      "published_at": "2027-01-02T05:40:09+00:00",
+      "text": "🇺🇸 🇮🇱 A group of US Air Force tankers has been flying holding patterns off the coast of Israel for a while now. It looks like they can't land because of the constant Iranian strikes. 🔴 @DGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413883",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413883",
+      "published_at": "2027-01-02T05:38:43+00:00",
+      "text": "🚨 Силы ПВО за ночь перехватили и уничтожили 91 беспилотник ВСУ над регионами РФ и Черным морем, сообщает Минобороны.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203986",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203986",
+      "published_at": "2027-01-02T05:37:31+00:00",
+      "text": "🇮🇱 🇮🇷 ISRAELI SOURCES CLAIM IRAN'S SUPREME LEADER WAS KILLED. THERE IS NO CONFIRMATION Israeli sources allege that Supreme Leader Mojtaba Khamenei was killed in the strike on Mashhad, according to Israel's Channel 12. No evidence has been presented. Axios reports that Israel has told Washington the same thing. A US official told the outlet that his death is unconfirmed, but that the building was flattened and he would be dead if he was inside. Trump put the odds at \"50-50, maybe 70-30\" and said the US may know within 24 to 48 hours. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101240",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101240",
+      "published_at": "2027-01-02T05:36:59+00:00",
+      "text": "🇮🇷 🇮🇱 ⚡️ — A new barrage of rockets has been launched towards Tel Aviv and its surrounding areas. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238924",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238924",
+      "published_at": "2027-01-02T05:36:14+00:00",
+      "text": "Дым после прилета в аэропорту Эрбиля в Иракском Курдистане.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36889",
       "channel": "rybar_in_english",
       "source": "Rybar in English",
-      "url": "https://t.me/rybar_in_english/36863",
-      "published_at": "2027-01-02T00:57:52+00:00",
-      "text": "Fwd from @ 📝 Situation in the region 📝 as of 03:00 American-Israeli strikes continue, but the Iranians are already launching their response in full. Missiles and drones have been fired at the territory of Israel , countries of the Persian Gulf , and American facilities in Iraq . ➡️ Israel remains the primary target: the Iranians delivered five waves of strikes against the northern regions of the country, with the main target reportedly being the port of Haifa , near which oil refineries and a naval base operate . Sirens also sounded in Tel Aviv , Holon , and Kfar Saba , with alerts issued across areas from Upper Galilee and the Sea of Galilee to Sharon , Dan , and the Jordan Valley , while in the capital, there appear to have been direct hits and possible debris falls recorded. ➡️ American facilities in Iraq and the territory of Persian Gulf countries represent a separate axis of attack: in Baghdad , reports indicate a hit on the US embassy and a fire, though confirmation is pending, and explosions were heard in Dhi Qar province. Dubai also reported explosions, Saudi Arabia activated its alert system without clarifying whether the threat comes from Iran or Yemen . In Kuwait , three people were wounded as a result of an Iranian UAV attack on an oil refinery. #Iran #Israel #USA 🧨 @rybar_mena — on Middle Eastern chaos with love 💸 Support us Original msg",
+      "url": "https://t.me/rybar_in_english/36889",
+      "published_at": "2027-01-02T05:34:30+00:00",
+      "text": "Fwd from @ # Morning Summary for January 2, 2027 ▪️ At midnight, a two-day New Year ceasefire ended. Russia's Defense Ministry reported yesterday 4,007 violations of the ceasefire regime by the AFU, including the use of missiles, artillery and drones. The opponent by yesterday morning claimed 5,726 violations from the Russian side. U.S. Armed Forces European Command noted the absence of reports of large-scale long-range strikes during the ceasefire period, despite ongoing combat clashes. The next ceasefire phase is scheduled for January 6–7. ▪️ Trump's special envoy Kushner reported yesterday on conducting talks with Moscow and Kyiv to organize new prisoner exchanges. He separately noted the return of ten Russian civilians. According to him, December exchanges allowed 3,404 families on both sides to reunite. ▪️ Financing of the Ukrainian military machine continues. Zelensky, following yesterday's conversation with Norway's Prime Minister, announced Oslo's allocation of 7 billion euros for Ukraine's military needs in 2027. Additionally, Kyiv is conducting talks with Washington on acquiring 100 new F-16 fighters, and in February, according to Zelensky, Swedish Gripens are expected to arrive. ▪️ Poland's Foreign Ministry reported sending Russia a protest note in connection with a drone falling on Polish territory on December 26. Warsaw claims it provided photographic materials proving the apparatus's Russian origin. The Polish side reserves the right to take additional measures. ▪️ After the ceasefire ended overnight, a number of Russian regions declared drone danger alerts. In Bryansk Region, a missile danger alert regime was also in effect, with enemy drone movement noted continuing. ▪️ The Russian Armed Forces resumed the use of long-range strike weapons against Ukrainian territory after the ceasefire ended. The opponent reported overnight a missile and drone attack, including the use of reactive drones. Explosions were heard in Sumy and Mykolaiv. ▪️ \"Ukrenergo\" reported yesterday morning the return of all regions of the country to scheduled electricity consumption restrictions. ▪️ In Kursk Region today is a day of mourning for those killed by AFU strikes on Lgov on December 30. In Kursk, restoration of three apartment buildings on Orlovskaya Street continues. ▪️ In Belgorod Region in Shebekino, from AFU strikes, including during the ceasefire, a man and woman were injured, sustaining barotrauma from separate attacks on a car and an apartment building. Commercial buildings caught fire in the city, apartment and private houses were damaged, numerous vehicles were destroyed. In Dorogoshchi, a private residential house burned down completely. In Belyanka, a garage and enterprise equipment were damaged, in Malomikhailvoka and Voznesenovka private houses, in Razumnoye an apartment building and four vehicles. In Novaya Nelidovka, Shagarovka, Rzhevka, Krasnaya Yaruga, Sergievka and Borkhi residential houses, fences and outbuildings were damaged. In Proletarskoe a private house and commercial facility were damaged, in Saltykov a vehicle, in Borisovka two apartment buildings and seven vehicles. ✨ Thus, the second phase of the holiday ceasefire has ended. Despite a temporary reduction in combat intensity and achieved agreements on prisoner exchanges, there is no agreement on a long-term ceasefire. At the same time, Western countries continue financing the opponent's armed forces for 2027. Summary compiled by: Two Majors Original msg",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
+        "kursk",
+        "kyiv",
+        "missile",
+        "moscow",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/donbassr/119302"
+      ]
+    },
+    {
+      "id": "tass_agency/413882",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413882",
+      "published_at": "2027-01-02T05:34:01+00:00",
+      "text": "🚨 Один человек погиб, двое пострадали в результате падения обломков из-за работы ПВО, сообщают власти Дубая.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203985",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203985",
+      "published_at": "2027-01-02T05:33:55+00:00",
+      "text": "🇮🇷 💥 🇮🇱 Another wave of missiles towards Israel. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203984",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203984",
+      "published_at": "2027-01-02T05:31:53+00:00",
+      "text": "🇮🇷 IRGC Navy Command on the tanker ban: \"From this moment, we no longer have the problem of finding violating vessels. We will strike the places where they load.\" 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238923",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238923",
+      "published_at": "2027-01-02T05:29:04+00:00",
+      "text": "Иранские ракеты идут на цели в Израиле.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238922",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238922",
+      "published_at": "2027-01-02T05:28:53+00:00",
+      "text": "Командующий ВКС КСИР генерал-майор Мусави сообщил, что живой. Анонсировал скорую доставку ответки агрессорам. В целом, многие ключевые фигуры иранского руководства пережили попытки убийства и в целом не наблюдается сколь-нибудь критической потери управления процессами. Заранее подготовленные планы приведены в действие и с первых часов агрессии Иран достойно отвечает. Не думаю, что США и Израиль чего-то смогут добиться авиаударами даже в течение 1-2 недель.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413881",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413881",
+      "published_at": "2027-01-02T05:28:37+00:00",
+      "text": "КСИР объявил о запрете на швартовку танкеров у нефтяных терминалов Персидского и Оманского заливов с 16:30 мск 2 января, пригрозил нарушителям ударами.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203980",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203980",
+      "published_at": "2027-01-02T05:27:43+00:00",
+      "text": "🇺🇸 🇮🇷 WHITE HOUSE \"EVIDENCE\" FOR BOMBING IRAN: 4 PAGES, MOSTLY FROM OPEN SOURCES The White House has released declassified intelligence to justify the new strikes on Iran. 🔸 The main report, by the US National Counterterrorism Center, says its analysis is \"derived primarily from open-source reporting\" on plots already publicly attributed to Iran 🔸 It names no US official as a target and describes no specific upcoming attack on the US. It says Iran's ability to operate inside the US has probably been degraded 🔸 The word \"probably\" appears six times on the first page alone 🔸 It lists Germany among the countries where plots have been disrupted since 2024. Its own map shows Germany only under 2020-2023 🔸 The last page claims Iran will likely have enough chemical or biological material to arm at least one missile within weeks. The next block of text is blacked out. What's left is \"notional\" maps of sarin, VX and anthrax hitting Tel Aviv, with modeled death tolls of up to 23,000 🔸 The four pages say nothing about Iran's nuclear program. Trump told The New York Times the US had seen no evidence that Iran tried to access its nuclear stockpile Iraq had WMDs too, \"probably\". 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20531",
+      "id": "bricsnews/20567",
       "channel": "bricsnews",
       "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20531",
-      "published_at": "2027-01-02T00:57:52+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 US military tells Iranian civilians to remain indoors as strikes continue. @BRICSNews",
+      "url": "https://t.me/bricsnews/20567",
+      "published_at": "2027-01-02T05:27:31+00:00",
+      "text": "JUST IN: 🇮🇷 Iran releases footage of a missile barrage it says was launched in response to US-Israeli attacks. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238861",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238861",
-      "published_at": "2027-01-02T00:57:05+00:00",
-      "text": "Ракеты над Дубаем.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203904",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203904",
-      "published_at": "2027-01-02T00:56:27+00:00",
-      "text": "🇦🇪 Missiles over Abu Dhabi, East Israel. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238860",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238860",
-      "published_at": "2027-01-02T00:55:22+00:00",
-      "text": "Корпус Стражей Исламской Революции сообщил, что начал операцию \"Явная победа\". Осуществлена плановая 1-я волна ударов по США и Израилю с применением ракет и дронов. По оценке КСИР США и Израиль не смогли достичь поставленных целей. Анонсированы новые волны ударов, которые выйдут за пределы региона.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
         "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "tass_agency/413840",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413840",
-      "published_at": "2027-01-02T00:54:46+00:00",
-      "text": "США и Израиль возобновили удары по Ирану. Главное: ▪️ Армия обороны Израиля и ВС США начали совместную операцию против Ирана, сообщила израильская армейская пресс-служба. Операцией руководит начальник Генштаба ЦАХАЛ Эяль Замир; ▪️ В ЦАХАЛ указали, что возобновили…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203903",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203903",
-      "published_at": "2027-01-02T00:53:19+00:00",
-      "text": "🇮🇷 Mehrabad Airport in Tehran has been struck. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203902",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203902",
-      "published_at": "2027-01-02T00:53:16+00:00",
-      "text": "🇺🇸 🇮🇷 US Central Command has released footage of its warplanes taking part in the attack on Iran, confirming that major combat operations have begun on Trump's orders and are ongoing. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20530",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20530",
-      "published_at": "2027-01-02T00:52:38+00:00",
-      "text": "JUST IN: 🇺🇸 🇮🇷 US military dropped 'Mother of All Bombs' (MOAB) on Iran for the first time in the war. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20529",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20529",
-      "published_at": "2027-01-02T00:49:38+00:00",
-      "text": "JUST IN: 🇮🇷 Homes of multiple Iranian ministers and leaders have been struck. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238859",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238859",
-      "published_at": "2027-01-02T00:49:18+00:00",
-      "text": "Иран подтвердил гибель в результате атаки коалиции Эпштейна доверенного лица Моджтабы Хаменеи Саида Джалили. Представитель Верховного лидера в Высшем совете национальной безопасности, а также бывший кандидат в президенты доктор Саид Джалили вместе со всей своей семьей погиб, получив высшую степень мученической смерти.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203901",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203901",
-      "published_at": "2027-01-02T00:48:54+00:00",
-      "text": "🇮🇷 IRGC LAUNCHES OPERATION FATH AL-MUBIN: HEAVY MISSILE AND DRONE FIRE ON US AND ISRAELI TARGETS Iran's Revolutionary Guards say they are now carrying out heavy missile and drone strikes on US and Israeli targets, in the first wave of Operation Fath al-Mubin (\"Clear Victory\"). The IRGC said the American-Zionist enemy repeated its big mistake and strategic miscalculation by attacking Iran again at midnight, hitting various parts of the country in a large-scale operation, but failed to achieve its goals. It promised heavy, successive strikes that will teach the aggressors a lesson they will not forget for many years. \"The aggressor enemy chose to start this war, but by the grace of God, when and how it ends will be up to your brave sons,\" the IRGC told Iranians. It praised the people for turning out in the squares and vowed not to let the enemy escape the disaster it has created for itself. Details of the operation will follow. 🔴 @DDGeopolitics",
+      "id": "intelslava/101239",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101239",
+      "published_at": "2027-01-02T05:25:09+00:00",
+      "text": "🇮🇷 🇦🇪 ⚡️ — Iranian Army: We targeted the Al-Mina Had base in the UAE with drone strikes. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
         "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101238",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101238",
+      "published_at": "2027-01-02T05:24:11+00:00",
+      "text": "🇮🇷 🇮🇱 ⚡️ — IRGC shot down a Israeli Hermes 450 drone. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238921",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238921",
+      "published_at": "2027-01-02T05:23:38+00:00",
+      "text": "Иран сообщил, что первой сбитой воздушной целью стал не американский самолет, а израильский разведывательный дрон \"Гермес 450\".",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101237",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101237",
+      "published_at": "2027-01-02T05:22:34+00:00",
+      "text": "🇮🇷 ⚡️ — \"From now on, we will no longer need to bother ourselves with trying to track down ships that violate the rules; we will simply strike at their ports.\" (c) Islamic Revolutionary Guard Corps Navy. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119302",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119302",
+      "published_at": "2027-01-02T05:20:11+00:00",
+      "text": "2 января в Курской области объявлен днём траура по погибшим в результате атаки на Льгов, — сообщил оперштаб региона Решение принял губернатор Хинштейн. ◾️ В результате удара ВСУ по городу 30 декабря погибли 23 человека. Под удар БПЛА попали продуктовый магазин и отдел полиции. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kursk",
+        "strike"
+      ],
+      "possible_duplicate_urls": [
+        "https://t.me/rybar_in_english/36889"
+      ]
+    },
+    {
+      "id": "boris_rozhin/238920",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238920",
+      "published_at": "2027-01-02T05:19:52+00:00",
+      "text": "«Отныне нам не нужно будет утруждать себя попытками отследить суда-нарушители, мы просто будем наносить удары по их портам». (с) ВМС КСИР",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203979",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203979",
+      "published_at": "2027-01-02T05:19:04+00:00",
+      "text": "🇮🇷 IRAN'S TOP SECURITY OFFICIAL: WE WILL HIT AMERICA LIKE NEVER BEFORE IN ITS HISTORY Major General Mohsen Rezaei, Secretary of Iran's Supreme National Security Council, has addressed the nation in a video message. He says Iran has identified all of the enemy's weak points and updated its targets, including sites the enemy doesn't believe Iran has found. Rezaei called on Iranians to stay united and close ranks as they did in previous wars. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203978",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203978",
+      "published_at": "2027-01-02T05:17:11+00:00",
+      "text": "🇮🇷 IRAN BANS OIL TANKERS FROM EVERY TERMINAL IN THE PERSIAN GULF AND SEA OF OMAN The Islamic Revolutionary Guard Corps (IRGC) has banned tankers from docking at oil terminals across the Persian Gulf and the Sea of Oman. The ban starts today, January 2, at 5PM Tehran time (2:30PM CET / 4:30PM MSK / 8:30AM ET). Any oil terminal that violates it will be a legitimate target, the IRGC says. The IRGC says the Epstein Coalition's overnight strikes hit scientific and political figures who were civilians, along with civilian infrastructure including a bridge and electrical substations. It says Iran has the right to hit infrastructure in return. If attacks on civilian infrastructure and public figures continue, Iran's next response will target infrastructure. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238919",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238919",
+      "published_at": "2027-01-02T05:16:06+00:00",
+      "text": "1. Израиль сообщил, что начал новые удары по Ирану. 2. Иран продолжает запускать ракеты по Израилю. 3. Иран также нанес удар в районе аэропорта Эрбиль в Ираке. 4. Ормузский пролив сегодня закрывается. 5. Суда которые будут швартоваться у терминалов в Заливе будут считаться законными военными целями. 6. Продолжаются атаки на Дубай, Абу-Даби, Кувейт и Бахрейн.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
         "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203899",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203899",
-      "published_at": "2027-01-02T00:48:32+00:00",
-      "text": "🇮🇷 People are now gathering at Enghelab (Revolution) Square in Tehran as the US-Israeli attack continues. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203898",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203898",
-      "published_at": "2027-01-02T00:47:37+00:00",
-      "text": "🇮🇱 The IDF is reinforcing its troops on a broad scale for a possible multi-front war, both defensive and offensive, on the orders of Chief of the General Staff Eyal Zamir. Significant reinforcements are also planned for the Israeli Air Force and Navy, along with all fire capabilities. The IDF says more troops will be deployed if necessary. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238858",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238858",
-      "published_at": "2027-01-02T00:47:23+00:00",
-      "text": "Разрушения в Кербеле в Ираке после ударов коалиции Эпштейна. Иранские прокси в Ираке готовятся к ответным действиям. В Багдаде закрыли \"зеленую зону\" после удара по посольству США.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203894",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203894",
-      "published_at": "2027-01-02T00:46:22+00:00",
-      "text": "🇮🇱 🇮🇷 The IDF has released photos of the terrorist pilots who took part in the strikes on Iran. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/101215",
+      "id": "intelslava/101235",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/101215",
-      "published_at": "2027-01-02T00:46:02+00:00",
-      "text": "🇮🇷 ❌ 🇮🇱 — Ballistic missiles launched from iran towards central Israel again. @IntelSlava",
+      "url": "https://t.me/intelslava/101235",
+      "published_at": "2027-01-02T05:14:22+00:00",
+      "text": "🇮🇶 ⚡️ — Al Jazeera correspondent: The Popular Mobilization Forces (PMF) in Iraq announce the killing of 10 of their members and the injury of 10 others in bombing operations. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
-      "related_urls": [
-        "https://t.me/intelslava/101209"
-      ],
+      "related_urls": [],
       "event_signals": [
-        "missile"
+        "mobilization"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "bricsnews/20528",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20528",
-      "published_at": "2027-01-02T00:45:10+00:00",
-      "text": "JUST IN: 🇯🇴 🇮🇷 Jordan intercepts Iranian missiles entering its airspace. @BRICSNews",
+      "id": "boris_rozhin/238918",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238918",
+      "published_at": "2027-01-02T05:14:04+00:00",
+      "text": "Работа ПВО в Бахрейне. Сегодня очевидно было израсходовано очень много ракет ПВО. Кризис в этом вопросе будет усугубляться.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -410,498 +650,56 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "intelslava/101214",
+      "id": "intelslava/101234",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/101214",
-      "published_at": "2027-01-02T00:45:05+00:00",
-      "text": "🇮🇷 ❌ 🇺🇸 🇮🇱 — Iran's Supreme National Security Council has issued a statement announcing that the Armed Forces will launch a transregional war against the United States. Plans had been put in place to ensure the country's governance continues uninterrupted despite Israeli-U.S. strikes. @IntelSlava",
+      "url": "https://t.me/intelslava/101234",
+      "published_at": "2027-01-02T05:13:03+00:00",
+      "text": "🇮🇱 🇮🇷 ⚡️ — The Israeli military has announced that it has begun a new series of strikes against Iranian ballistic missile stockpiles and air defense systems. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238857",
+      "id": "boris_rozhin/238917",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238857",
-      "published_at": "2027-01-02T00:44:37+00:00",
-      "text": "Пошли первые дети убитые коалицией Эпштейна. Без убитых детей никуда. Первым стал 2-летний Хосейн.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203893",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203893",
-      "published_at": "2027-01-02T00:43:18+00:00",
-      "text": "🇮🇷 A child's schoolbooks have been pulled from the rubble at the site of the US-Israeli strike in Mashhad. 🔴 @DDGeopolitics",
+      "url": "https://t.me/boris_rozhin/238917",
+      "published_at": "2027-01-02T05:12:15+00:00",
+      "text": "В Дубае 1 200, 2 300. Утверждают, что \"обломки сбитых ракет\". Ох уж эти обломки...",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
-        "strike"
+        "missile"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238856",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238856",
-      "published_at": "2027-01-02T00:41:28+00:00",
-      "text": "Высший совет национальной безопасности Ирана сообщил, что война выйдет за пределы региона и не ограничится Ближним Востоком.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203892",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203892",
-      "published_at": "2027-01-02T00:41:12+00:00",
-      "text": "🇮🇷 IRAN VOWS WAR BEYOND ITS BORDERS: \"A HISTORIC AND UNFORGETTABLE LESSON\" Iran's Supreme National Security Council says it is imposing a cross-border war on the country's enemies, with the help of resistance forces and freedom-seekers around the world. In its first statement since the US-Israeli attack began, the Council said Iran did not want war and tried throughout to secure its people's rights through peaceful means, but had prepared itself for this moment. It said Iran's fighters will teach warmongering America, the child-killing Zionist regime and their supporters a historic and unforgettable lesson. The Council assured Iranians that the country will keep running without disruption. Arrangements for governing during the war had already been adopted and approved by the Supreme Leader, and the government has made its own preparations. It also said the military, intelligence, security and police forces will not rest for a moment in facing the enemy and the terrorists linked to it. The Council called on people to keep turning out in squares and streets, saying their presence breaks the enemy's plans and that a great victory lies ahead. It closed with a verse from the Quran promising victory over the enemy. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413839",
+      "id": "tass_agency/413880",
       "channel": "tass_agency",
       "source": "TASS",
-      "url": "https://t.me/tass_agency/413839",
-      "published_at": "2027-01-02T00:41:08+00:00",
-      "text": "🚨 Армия Израиля и ВС США начали совместную операцию \"Истинный альянс\" против Ирана, сообщает израильская армейская пресс-служба.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20526",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20526",
-      "published_at": "2027-01-02T00:39:44+00:00",
-      "text": "JUST IN: 🇸🇦 🇺🇸 Saudi Crown Prince Mohammed bin Salman called President Trump to discuss Iran hours before US-Israeli strikes. @BRICSNews",
+      "url": "https://t.me/tass_agency/413880",
+      "published_at": "2027-01-02T05:11:43+00:00",
+      "text": "❗️ Армия Израиля заявила, что начала новую серию ударов по арсеналу баллистических ракет и системам противовоздушной обороны Ирана.",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
+        "missile",
         "strike"
       ],
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203891",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203891",
-      "published_at": "2027-01-02T00:39:25+00:00",
-      "text": "🇮🇷 A two-year-old child is the first child killed in the US-Israeli attack on Iran, Iranian media report. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238855",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238855",
-      "published_at": "2027-01-02T00:39:09+00:00",
-      "text": "Кадры одного из прилетов в Израиле. Иранские ракеты пробивают консолидированную ПВО США и Израиля.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238854",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238854",
-      "published_at": "2027-01-02T00:36:16+00:00",
-      "text": "Сообщается о прилетах по американской военной базе Муваффак Салти в Иордании. По ней уже несколько раз прилетало в ходе предыдущего раунда войны.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203890",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203890",
-      "published_at": "2027-01-02T00:35:00+00:00",
-      "text": "🇮🇱 🇺🇸 🇮🇷 Israeli Prime Minister Gadi Eisenkot, who the Western liberal media shoved down our throats as \"different than Bibi,\" has launched a war on Iran together with the US, just three weeks after taking office. He calls Trump the greatest of Israel's friends, claims the goal is to cause lasting damage to Iran's nuclear and military capabilities, and warns Israelis that this may be a prolonged effort with challenging days ahead. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238853",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238853",
-      "published_at": "2027-01-02T00:34:14+00:00",
-      "text": "Один из ракетных прилетов в Израиле. Основная масса попаданий пришлась на центральные районы Израиля, включая Тель-Авив.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20525",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20525",
-      "published_at": "2027-01-02T00:34:05+00:00",
-      "text": "JUST IN: 🇮🇱 🇮🇷 Israel says it is trying to intercept missiles from Iran. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413838",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413838",
-      "published_at": "2027-01-02T00:33:36+00:00",
-      "text": "Айзенкот заявил, что совместная операция США и Израиля против Ирана направлена против ядерного и военного потенциала исламской республики.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203889",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203889",
-      "published_at": "2027-01-02T00:32:59+00:00",
-      "text": "🇮🇷 🇺🇸 🇮🇱 NYT: STRIKES HIT HOMES OF IRAN'S TOP LEADERS AND SUPREME LEADER'S BUNKER Airstrikes on Tehran targeted the homes of Iran's senior leadership, The New York Times reports, citing two senior Iranian officials and a member of the Revolutionary Guards. The homes targeted belong to: 🔸 First Vice President Mohammad Reza Aref 🔸 Parliament Speaker Mohammad Bagher Ghalibaf 🔸 Judiciary Chief Gholam-Hossein Mohseni-Eje'i 🔸 Interior Minister Eskandar Momeni The bunker of Supreme Leader Mojtaba Khamenei in Mashhad was also struck. The commander-in-chief of the Revolutionary Guards, General Ahmad Vahidi, was with him, according to the same sources. The report does not say whether any of them were killed or wounded. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238852",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238852",
-      "published_at": "2027-01-02T00:32:29+00:00",
-      "text": "В Конгрессе США заявили, что демпартия начала готовить статьи обвинения для импичмента Трампа. Запустить процесс смогут с понедельника и скорее всего смогут даже принять решение за импичмент в Палате Представителей. Но вот в Сенате это маловероятно.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203888",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203888",
-      "published_at": "2027-01-02T00:32:15+00:00",
-      "text": "🇦🇪 Explosions reported in Dubai! 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238851",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238851",
-      "published_at": "2027-01-02T00:30:40+00:00",
-      "text": "В Средиземном море Иран поразил израильскую нефтяную платформу.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20524",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20524",
-      "published_at": "2027-01-02T00:29:17+00:00",
-      "text": "JUST IN: 🇦🇪 Explosions in Dubai, UAE. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413837",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413837",
-      "published_at": "2027-01-02T00:29:01+00:00",
-      "text": "🚨 Системы ПВО ОАЭ зафиксировали ракетную угрозу, сообщают власти.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238850",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238850",
-      "published_at": "2027-01-02T00:28:03+00:00",
-      "text": "США и Израиль ожидаемо атаковали и ядерные объекты Ирана. Учитывая, что две предыдущих попытки были неудачными, маловероятно, что и с третьего раза что-то получится. Особенно с объектами в Фордо и Исфахане.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203887",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203887",
-      "published_at": "2027-01-02T00:25:24+00:00",
-      "text": "🇺🇸 🇮🇱 Fox News, now in a helmet, reporting from Tel Aviv. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "tass_agency/413836",
-      "channel": "tass_agency",
-      "source": "TASS",
-      "url": "https://t.me/tass_agency/413836",
-      "published_at": "2027-01-02T00:25:09+00:00",
-      "text": "❕ Законодатель США после удара по Ирану заявил о подготовке статей обвинения для запуска процедуры импичмента Трампа. ✔ Подпишись на ТАСС в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203886",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203886",
-      "published_at": "2027-01-02T00:23:48+00:00",
-      "text": "🇮🇷 At least two people have been killed and 20 injured in the US-Israeli attack on the holy city of Mashhad, Iran's Fars news agency reports. A number of people are still trapped under the rubble, and the search to reach them continues. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20523",
-      "channel": "bricsnews",
-      "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20523",
-      "published_at": "2027-01-02T00:22:41+00:00",
-      "text": "JUST IN: 🇮🇷 🇺🇸 Nuclear and chemical weapons sites were targeted in strikes on Iran, CBS reports. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203885",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203885",
-      "published_at": "2027-01-02T00:22:30+00:00",
-      "text": "🇮🇶 Several people have been martyred in the attack on the holy city of Karbala, according to Iraqi sources. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203884",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203884",
-      "published_at": "2027-01-02T00:21:16+00:00",
-      "text": "🇮🇶 🇺🇸 UPDATE: The attack in Baghdad's Green Zone hit the chief of staff headquarters of the Popular Mobilization Forces, not the US embassy as first reported, according to Iraqi sources. The headquarters is next to the Republican Palace, about one kilometer from the residence of the Iraqi Prime Minister. The Popular Mobilization Forces are officially part of Iraq's armed forces. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "mobilization",
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203883",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203883",
-      "published_at": "2027-01-02T00:19:59+00:00",
-      "text": "🇺🇸 🇮🇷 Resident White House psychopath Stephen Miller is accusing Democrats of trying to force a US surrender to \"Islamists\" because they want to end the war on Iran. He was responding to incoming House Speaker Hakeem Jeffries, who said House Democrats will advance binding legislation early next week to end the \"reckless and costly war of choice.\" Jeffries promised to use every tool available to stop a war he says has sent costs soaring for everyday Americans. Miller claims intelligence just declassified by Trump shows Iran has launched a vast effort to assassinate US officials. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203881",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203881",
-      "published_at": "2027-01-02T00:18:35+00:00",
-      "text": "🇮🇶 Destruction in Karbala. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [
-        "https://t.me/DDGeopolitics/203875"
-      ],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203880",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203880",
-      "published_at": "2027-01-02T00:17:34+00:00",
-      "text": "🇺🇸 🇮🇷 US targets in Iran include nuclear sites, drone and missile storage areas, launchers and other military sites, US officials told the New York Times. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "drone",
-        "missile"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238849",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238849",
-      "published_at": "2027-01-02T00:16:39+00:00",
-      "text": "В Кувейте поражен местный НПЗ. На угрозы Трампа Иран положил с прибором.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203879",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203879",
-      "published_at": "2027-01-02T00:16:25+00:00",
-      "text": "🇮🇱 🇺🇸 🇮🇷 The IDF has confirmed it launched a campaign in Iran together with the US military, saying the two armies had been planning it closely for months. The IDF says the goal is to degrade Iran's nuclear program and disrupt efforts to rebuild it. It also claims Iran is working on chemical weapons and still aims to destroy Israel. The army also threatened Hezbollah, saying any attack will be met with a decisive response. It claims to remain committed to the agreement in Lebanon. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "boris_rozhin/238848",
-      "channel": "boris_rozhin",
-      "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238848",
-      "published_at": "2027-01-02T00:15:54+00:00",
-      "text": "Идет атака на Дубай. Сообщается о взрывах в Тель-Авиве и Иерусалиме. Также сообщается о воздушной тревоги в районе Хайфы. Параллельно продолжается атака коалиции Эпштейна на Иран.",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203878",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203878",
-      "published_at": "2027-01-02T00:13:25+00:00",
-      "text": "🇺🇸 🇮🇷 \"Not even a day into 2027 and Trump, Rubio, and Hegseth are waging another round of illegal, immoral war in Iran.\" US Senator-elect Abdul El-Sayed of Michigan, a Democrat who will be sworn in on Sunday as the first Muslim in the US Senate, says Americans made it clear last year that they don't want this war. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/101213",
+      "id": "intelslava/101233",
       "channel": "intelslava",
       "source": "Intel Slava",
-      "url": "https://t.me/intelslava/101213",
-      "published_at": "2027-01-02T00:12:20+00:00",
-      "text": "🇮🇷 ❌ 🇦🇪 🇺🇸 — Explosions reported in Dubai, UAE. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "rian_ru/352731",
-      "channel": "rian_ru",
-      "source": "RIA Novosti",
-      "url": "https://t.me/rian_ru/352731",
-      "published_at": "2027-01-02T00:11:46+00:00",
-      "text": "ЦАХАЛ заявила о начале совместной с США операции «Истинный альянс» против Ирана. Операция направлена на существенное нанесение ущерба ядерному и военному потенциалу Тегерана. 🔹 Подписаться / Мы в \"Максе\"",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203876",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203876",
-      "published_at": "2027-01-02T00:10:32+00:00",
-      "text": "🇮🇱 🇱🇧 Israel has sent Hezbollah a message that it will pay a heavy price if it joins the war in support of Iran, Israel's Channel 12 claims. 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203874",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203874",
-      "published_at": "2027-01-02T00:08:15+00:00",
-      "text": "🇮🇱 Smoke rising in Tel Aviv following Iranian strikes. 🔴 @DDGeopolitics",
+      "url": "https://t.me/intelslava/101233",
+      "published_at": "2027-01-02T05:11:40+00:00",
+      "text": "🇮🇷 🇺🇸 🇮🇱 ⚡️ — Secretary of Iran's Supreme National Security Council, Mohsen Rezai: \"When the United States and its allies decided to re-examine your capabilities, your resilience, and your steadfastness, we will strike them with a blow that the United States has never experienced in its history. The armed forces of Iran have identified all of the enemy's vulnerabilities and updated their targets. These targets will include, and will continue to include, even points that the enemy does not believe we have been able to identify.\" \"The most important thing in the current circumstances is to maintain your unity and cohesion, your cooperation with each other, to reach out to one another, and to create those united ranks from previous wars, in order to demonstrate them to the enemy.\" @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -910,60 +708,12 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "DDGeopolitics/203873",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203873",
-      "published_at": "2027-01-02T00:07:27+00:00",
-      "text": "🇮🇷 🇺🇸 \"THE TARGET BANK IS FULL\": IRAN TELLS US TO GET OUT OF THE REGION FOREVER Ebrahim Azizi, head of the Iranian Parliament's National Security and Foreign Policy Commission, says Washington should not expect this war to stay limited. Iran's response will…",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "bricsnews/20522",
+      "id": "bricsnews/20566",
       "channel": "bricsnews",
       "source": "BRICS News",
-      "url": "https://t.me/bricsnews/20522",
-      "published_at": "2027-01-02T00:07:23+00:00",
-      "text": "JUST IN: 🇮🇷 Internet access across Iran has been shut down. @BRICSNews",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203872",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203872",
-      "published_at": "2027-01-02T00:06:32+00:00",
-      "text": "🇮🇷 🇺🇸 \"THE TARGET BANK IS FULL\": IRAN TELLS US TO GET OUT OF THE REGION FOREVER Ebrahim Azizi, head of the Iranian Parliament's National Security and Foreign Policy Commission, says Washington should not expect this war to stay limited. Iran's response will remain in the memory of world history, and the Americans will regret what they have done. 🔸 US forces must leave the region for good, and retreating to the Indian Ocean won't be enough 🔸 The Americans started a fire that will reach their own lives and property 🔸 Victory belongs to the Islamic Ummah and the Iranian nation 🔴 @DDGeopolitics",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "intelslava/101208",
-      "channel": "intelslava",
-      "source": "Intel Slava",
-      "url": "https://t.me/intelslava/101208",
-      "published_at": "2027-01-02T00:06:02+00:00",
-      "text": "🇺🇸 🇮🇱 ❌ 🇮🇶 🇮🇷 — U.S.-Israeli airstrikes targeted Kata'ib Hezbollah positions in Jurf al-Nasr (Jurf al-Sakhr), central Iraq. @IntelSlava",
-      "text_truncated": false,
-      "related_urls": [],
-      "event_signals": [],
-      "possible_duplicate_urls": []
-    },
-    {
-      "id": "DDGeopolitics/203871",
-      "channel": "DDGeopolitics",
-      "source": "DD Geopolitics",
-      "url": "https://t.me/DDGeopolitics/203871",
-      "published_at": "2027-01-02T00:04:08+00:00",
-      "text": "🇮🇷 Iranians are gathering at Enghelab (Revolution) Square in Tehran, just hours after the US-Israeli attack began. People in the square are chanting slogans of unity and solidarity, with more residents of the capital steadily arriving. 🔴 @DDGeopolitics",
+      "url": "https://t.me/bricsnews/20566",
+      "published_at": "2027-01-02T05:11:38+00:00",
+      "text": "JUST IN: 🇮🇷 Iranian Major General Mohsen Rezaei says \"we will strike the enemy such a blow to the mouth that history has never seen the like.\" @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [
@@ -972,29 +722,82 @@
       "possible_duplicate_urls": []
     },
     {
-      "id": "boris_rozhin/238847",
+      "id": "tass_agency/413879",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413879",
+      "published_at": "2027-01-02T05:09:49+00:00",
+      "text": "❗️ КСИР заявил об уничтожении трех американских систем противоракетной обороны THAAD на территории ОАЭ, Саудовской Аравии и Иордании. ✔ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20565",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20565",
+      "published_at": "2027-01-02T05:07:14+00:00",
+      "text": "JUST IN: 🇺🇸 🇮🇷 US launches a new wave of intense strikes on Iranian military targets. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119301",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119301",
+      "published_at": "2027-01-02T05:04:24+00:00",
+      "text": "🟥 День в истории Донбасса 2 января 1909 года состоялась премьера первой художественной картины киноателье Ханжонкова – «Драма в таборе подмосковных цыган» ▪️ Александр Ханжонков , сын казачьего сотника, и сам подъесаул Всевеликого войска Донского. Признан первым организатором кинопроизводства в России. ▪️ Бывшее имение Ханжонковых в 20 километрах от Донецка стало в свое время едва ли не местом кинопоклонения. ▪️ Ханжонков, как сейчас бы сказали, был продюсером «Драмы в таборе подмосковных цыган». Лента длится шесть минут, но и они сохранились лишь на треть. ▪️ Актерскую группу набирали из цыган, остановившихся неподалеку от Кунцевского парка в Москве. ▪️ После окончания работы Ханжонков вспоминал: «Цыгане были терроризированы съемочным аппаратом. Стоило режиссеру завертеть ручку, как лица цыган «замораживались» от страха». ▪️ Несмотря на то, что работа по мнению специалистов, получила неодобрительные отзывы, она поступила в прокат. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "donetsk",
+        "moscow"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238915",
       "channel": "boris_rozhin",
       "source": "Colonelcassad",
-      "url": "https://t.me/boris_rozhin/238847",
-      "published_at": "2027-01-02T00:03:01+00:00",
-      "text": "Карта работы стратегической авиации России в 2026 году по версии противника.",
+      "url": "https://t.me/boris_rozhin/238915",
+      "published_at": "2027-01-02T05:03:01+00:00",
+      "text": "Безмозглый бандерлог из села решил потроллить московские трамваи, но что-то пошло не так... Трамвай оказался - Харьковский!",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kharkiv"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238914",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238914",
+      "published_at": "2027-01-02T05:01:30+00:00",
+      "text": "Нефтяным танкерам запрещено швартоваться у нефтяных терминалов в Персидском и Оманском заливах (с) Корпус Стражей Исламской Революции",
       "text_truncated": false,
       "related_urls": [],
       "event_signals": [],
       "possible_duplicate_urls": []
     },
     {
-      "id": "voenkorKotenok/79382",
-      "channel": "voenkorKotenok",
-      "source": "Voenkor Kotenok",
-      "url": "https://t.me/voenkorKotenok/79382",
-      "published_at": "2027-01-02T00:01:18+00:00",
-      "text": "Сообщается об атаке на американское посольство в Ираке. Подпишись в MAX @voenkorKotenok",
+      "id": "bricsnews/20564",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20564",
+      "published_at": "2027-01-02T05:00:17+00:00",
+      "text": "JUST IN: Footage capture the moment a US-Israeli airstrike hits Mashhad, Iran. @BRICSNews",
       "text_truncated": false,
       "related_urls": [],
-      "event_signals": [
-        "strike"
-      ],
+      "event_signals": [],
       "possible_duplicate_urls": []
     }
   ]
