@@ -1,0 +1,722 @@
+{
+  "schema_version": 2,
+  "hour_id": "2027-01-02T07",
+  "generated_at_utc": "2027-01-02T09:00:05.664266+00:00",
+  "window_start_utc": "2027-01-02T07:00:00+00:00",
+  "window_end_utc": "2027-01-02T08:00:00+00:00",
+  "sources": [
+    {
+      "handle": "DDGeopolitics",
+      "name": "DD Geopolitics",
+      "pages": 1,
+      "raw_count": 8
+    },
+    {
+      "handle": "intelslava",
+      "name": "Intel Slava",
+      "pages": 1,
+      "raw_count": 8
+    },
+    {
+      "handle": "bricsnews",
+      "name": "BRICS News",
+      "pages": 1,
+      "raw_count": 5
+    },
+    {
+      "handle": "AussieCossack",
+      "name": "Aussie Cossack",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "MFARussia",
+      "name": "Russian Ministry of Foreign Affairs",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "mod_russia_en",
+      "name": "Russian Ministry of Defence (English)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "tass_agency",
+      "name": "TASS",
+      "pages": 2,
+      "raw_count": 10
+    },
+    {
+      "handle": "rian_ru",
+      "name": "RIA Novosti",
+      "pages": 1,
+      "raw_count": 5
+    },
+    {
+      "handle": "rybar_in_english",
+      "name": "Rybar in English",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "dva_majors",
+      "name": "Two Majors",
+      "pages": 1,
+      "raw_count": 2
+    },
+    {
+      "handle": "WarGonzo",
+      "name": "WarGonzo",
+      "pages": 1,
+      "raw_count": 1
+    },
+    {
+      "handle": "boris_rozhin",
+      "name": "Colonelcassad",
+      "pages": 1,
+      "raw_count": 4
+    },
+    {
+      "handle": "voenkorKotenok",
+      "name": "Voenkor Kotenok",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "nab_ukraine",
+      "name": "National Anti-Corruption Bureau of Ukraine (NABU)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "sap_gov_ua",
+      "name": "Specialized Anti-Corruption Prosecutor's Office (SAPO)",
+      "pages": 1,
+      "raw_count": 0
+    },
+    {
+      "handle": "donbassr",
+      "name": "Donbass Decides (Донбасс решает)",
+      "pages": 1,
+      "raw_count": 4
+    }
+  ],
+  "source_failures": [],
+  "coverage_complete": true,
+  "stats": {
+    "raw_posts": 49,
+    "relevant_posts": 4,
+    "editorial_pool_posts": 49,
+    "retained_without_keyword_match": 42,
+    "excluded_by_candidate_cap": 0,
+    "deduplicated_posts": 46,
+    "candidate_posts": 46
+  },
+  "posts": [
+    {
+      "id": "tass_agency/413894",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413894",
+      "published_at": "2027-01-02T07:58:52+00:00",
+      "text": "❗️ ВСУ периодически вели артиллерийский огонь и наносили удары дронами по ВС РФ во время режима прекращения огня, сообщили в МО РФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238938",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238938",
+      "published_at": "2027-01-02T07:57:33+00:00",
+      "text": "МАГАТЭ заявило, что получило от Ирана официальное уведомление об авиационных и ракетных ударах по ядерному объекту в Фордо, уровень радиации в норме",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413893",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413893",
+      "published_at": "2027-01-02T07:55:37+00:00",
+      "text": "❗️ ВСУ в целом соблюдали режим прекращения огня, сообщили в МО РФ.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119309",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119309",
+      "published_at": "2027-01-02T07:55:22+00:00",
+      "text": "💥 Семнадцать вражеских БПЛА были сбиты с 9.00 1 января до 9.00 2 января в Курской области, в результате атак повреждена ЛЭП в Тимском районе, два населенных пункта отключены от подачи воды, сообщил губернатор Александр Хинштейн. Он уточнил, что электроснабжение и подача воды будут восстановлены в ближайшее время. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "kursk",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413892",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413892",
+      "published_at": "2027-01-02T07:55:15+00:00",
+      "text": "❗️ ВСУ после окончания режима прекращения огня потеряли в зонах ответственности всех группировок войск ВС РФ около 390 военнослужащих, заявили в МО РФ. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119308",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119308",
+      "published_at": "2027-01-02T07:55:12+00:00",
+      "text": "💥 ВСУ 6770 раз нарушили режим прекращения огня в зоне спецоперации, сообщило Минобороны. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413891",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413891",
+      "published_at": "2027-01-02T07:54:46+00:00",
+      "text": "❗️ ВС РФ строго соблюдали режим прекращения огня в период с 31 декабря до 2 января, сообщает МО.",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/413890"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352747",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352747",
+      "published_at": "2027-01-02T07:54:30+00:00",
+      "text": "ВСУ 6770 раз нарушили режим прекращения огня, объявленный с 00.01 31 декабря до 00.01 2 января , сообщило Минобороны. ВС России строго соблюдали договоренности и дали адекватный ответ на все нарушения со стороны противника. О потерях ВСУ за сутки - в нашей инфографике. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352746",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352746",
+      "published_at": "2027-01-02T07:49:43+00:00",
+      "text": "Около 23 тысяч организованных туристов из России может находиться в ОАЭ , заявили в РСТ. Туроператоры помогают им решать вопросы размещения на фоне эскалации в регионе. Ранее сообщалось, что в аэропортах Дубая отменяют рейсы. Кроме того, один человек погиб, двое пострадали при падении обломков на здание в Дубае после работы ПВО. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413889",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413889",
+      "published_at": "2027-01-02T07:49:01+00:00",
+      "text": "❗️ По меньшей мере 8 человек погибли, 68 получили ранения в результате удара США и Израиля по городу Мешхед на северо-востоке Ирана, сообщает Tasnim.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/204004",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/204004",
+      "published_at": "2027-01-02T07:47:59+00:00",
+      "text": "🇺🇸 Ro Khanna announced they want to initiate Trump's impeachment 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rybar_in_english/36891",
+      "channel": "rybar_in_english",
+      "source": "Rybar in English",
+      "url": "https://t.me/rybar_in_english/36891",
+      "published_at": "2027-01-02T07:45:29+00:00",
+      "text": "📝 Persian Gulf in Flames 📝 Well, the question of resuming US and Israeli strikes on Iran has ceased to be rhetorical. A clear sign of preparation for new attacks was the deployment of American refueling aircraft in the region, observed in recent days. The list of targets was diverse — military facilities, bridges, residences of Iranian leadership. Moreover, Israel claimed the alleged death of Mojtaba Khamenei, effectively admitting that all previous assurances about his death since March of last year were false. 📌 The US deployed the world's most powerful non-nuclear bomb MOAB against Farsi Island in the Persian Gulf. Its drop from a C-130 transport aircraft clearly demonstrates the state of Iranian air defense, although the target for such a munition turned out to be not the most \"valuable.\" The Iranians did not sit idle and resumed strikes on facilities in Persian Gulf countries, as well as attempts to \"reach\" Israel. However, judging by statements from Tehran about tightening the blockade of the Strait of Hormuz, strikes on oil terminals are still to come. Since spring 2026, both sides believed that time was working in their favor. The US wanted to bend Iran through economic strangulation, while Tehran hoped that everything would change with the defeat of the Republicans and Netanyahu's departure. Neither happened, and everything returned to its course. ❗️ Since both sides continue to consider themselves winning, war for the region remains inevitable. Even if the current wave of escalation somehow ends today or tomorrow, combat operations will resume after some time anyway. #Israel #Iran #USA ✉ MAX 💸 Support Original msg",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/204003",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/204003",
+      "published_at": "2027-01-02T07:41:12+00:00",
+      "text": "🇮🇶 There are reports of powerful explosions in the Iraqi city of Karbala 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413888",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413888",
+      "published_at": "2027-01-02T07:40:32+00:00",
+      "text": "🚨 Четыре человека, в том числе несовершеннолетний, погибли при пожаре в Пермском крае, сообщает СК. Официальная страница СУ СК РФ по Пермскому краю во \"ВКонтакте\" ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352745",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352745",
+      "published_at": "2027-01-02T07:38:20+00:00",
+      "text": "Тепло осталось вернуть в три дома в Дудинке, сообщили в МЧС. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/204001",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/204001",
+      "published_at": "2027-01-02T07:33:23+00:00",
+      "text": "🇺🇸 🇮🇷 Let's wait for a briefing from the White House - they might present this video as evidence of \"Iranian activities against innocent Americans\", wouldn't put it past them 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238937",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238937",
+      "published_at": "2027-01-02T07:33:01+00:00",
+      "text": "Трое иракских военнослужащих погибли, 14 получили ранения в результате трех авиаударов по армейскому объекту в районе Эр-Рутба — Министерство обороны Ирака",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20582",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20582",
+      "published_at": "2027-01-02T07:32:46+00:00",
+      "text": "JUST IN: 🇶🇦 🇮🇷 Qatar calls on Iran to halt attacks and return to negotiations. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "negotiation",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119307",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119307",
+      "published_at": "2027-01-02T07:32:31+00:00",
+      "text": "Мариупольский республиканский русский драматический театр с 2022 года представил 30 новых постановок, в том числе 23 - для взрослой аудитории, сообщил гендиректор театра Александр Чайн. \"30 спектаклей мы уже подготовили и поставили - это всего, если с 2022 года. 23 для взрослой аудитории, остальное - для детской, детские сказки. Помимо этого театр также всегда готовит, так сказать, “датские” концерты. Это к Дню Победы, Дню России, Дню народного единства\", - сказал Чайн. Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352744",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352744",
+      "published_at": "2027-01-02T07:32:15+00:00",
+      "text": "Алкоголь не выводится быстрее в бане или сауне – врач опровергла этот миф . Алкоголь невозможно \"выпарить\" из организма. Основная его часть метаболизируется в печени, а с потом выводится лишь незначительное количество. Баня при похмелье и опьянении увеличивает нагрузку на сердечно-сосудистую систему, усиливает потерю жидкости и повышает риск нарушения сердечного ритма и обморока. В бане лучше всего пить воду и травяные чаи, а не алкоголь, отметила врач. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101270",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101270",
+      "published_at": "2027-01-02T07:31:33+00:00",
+      "text": "🇮🇷 🇮🇶 ⚡️ — Smoke plumes are rising from Karbala. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/intelslava/101267"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413887",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413887",
+      "published_at": "2027-01-02T07:31:22+00:00",
+      "text": "🚨 Семь детей и один взрослый погибли на пожаре в частном доме в Волгоградской области, сообщает МЧС России. Фото: Официальный канал ГУ МЧС России по Волгоградской области в \"Максе\" ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [
+        "https://t.me/tass_agency/413885"
+      ],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "MFARussia/34294",
+      "channel": "MFARussia",
+      "source": "Russian Ministry of Foreign Affairs",
+      "url": "https://t.me/MFARussia/34294",
+      "published_at": "2027-01-02T07:30:02+00:00",
+      "text": "🇷🇺 Key foreign policy outcomes of 2026 #Outcomes2026 Read in full In 2026, Russia made a substantial contribution to shaping a more just world order, ensuring international energy and food security and addressing other issues of common concern. Russia’s…",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "energy"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101266",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101266",
+      "published_at": "2027-01-02T07:29:58+00:00",
+      "text": "🇮🇷 🇬🇧 🇨🇾 ⚡️ — Explosions rock British base in Cyprus. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101264",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101264",
+      "published_at": "2027-01-02T07:26:22+00:00",
+      "text": "🇮🇷 🇺🇸 ⚡️ — Scenes from Erbil and Baghdad: Columns of smoke rise from U.S. interests in Iraq. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20581",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20581",
+      "published_at": "2027-01-02T07:25:25+00:00",
+      "text": "JUST IN: 🇮🇷 🇮🇱 Iran launches another ballistic missile attack on Israel. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "tass_agency/413886",
+      "channel": "tass_agency",
+      "source": "TASS",
+      "url": "https://t.me/tass_agency/413886",
+      "published_at": "2027-01-02T07:25:21+00:00",
+      "text": "✈️ Воздушное пространство ОАЭ частично закрыто, для полетов из аэропортов страны определено четыре коридора, сообщил ТАСС источник в авиадиспетчерских службах. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203999",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203999",
+      "published_at": "2027-01-02T07:23:21+00:00",
+      "text": "🇺🇸 🇮🇷 The US regime now claims Iran was preparing mass assassination against... well, pretty much everyone 🐻 Were they planning to drop a fentanyl bomb on them? Asking for a friend... 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101263",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101263",
+      "published_at": "2027-01-02T07:20:24+00:00",
+      "text": "🇺🇸 🇮🇷 ⚡️ — Trump to the New York Times: There is no time limit on American attacks in Iran. We will continue as long as it takes to achieve what we need. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20579",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20579",
+      "published_at": "2027-01-02T07:18:07+00:00",
+      "text": "JUST IN: 🇮🇶 Iraq shuts down its airspace. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203998",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203998",
+      "published_at": "2027-01-02T07:17:11+00:00",
+      "text": "🇮🇷 Iranian rescue workers are conducting a search and rescue operation at the site of the destruction caused by an airstrike in Tehran. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238936",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238936",
+      "published_at": "2027-01-02T07:17:01+00:00",
+      "text": "Беспилотник атаковал объект в логистической зоне Вади-Аба-Салиль в Катаре Удары приходятся по объектам на Ближнем Востоке на фоне атаки США и Израиля на Иран. Где слышны взрывы: — ОАЭ, в том числе Дубай и Абу-Даби; — Саудовская Аравия; — Катар; — Ирак; — Бахрейн; — Оман. В Израиле звучит сирена. Жители Ирана выходят на митинги против США и Израиля. Ирак объявляет о закрытии воздушного пространства для всех полетов на 24 часа",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "rian_ru/352743",
+      "channel": "rian_ru",
+      "source": "RIA Novosti",
+      "url": "https://t.me/rian_ru/352743",
+      "published_at": "2027-01-02T07:16:01+00:00",
+      "text": "Хаменеи мог погибнуть из-за удара по Мешхеду, считают в Израиле. Однако подтверждений этого у него нет, пишет Axios. 🔹 Подписаться / Мы в \"Максе\"",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/104236",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/104236",
+      "published_at": "2027-01-02T07:15:12+00:00",
+      "text": "🇮🇷 Иран отвечает КСИР проводит операцию «Явная победа» , заявлено о нанесении ударов по: 🇮🇱 Израилю – предприятия ВПК в Хайфе, авиабаза Пальмахим; 🇸🇦 Саудовской Аравии – военная инфраструктура США в Эль-Хардже, комплексы THAAD; 🇦🇪 ОАЭ – авиабазы Лива и Аль-Минхад, средства РЭБ, РЛС и THAAD; 🇶🇦 Катару – узел спутниковой связи авиабазы Эль-Удейд, РЛС TPS-70; 🇰🇼 Кувейту – центр управления беспилотниками на авиабазе Али эс Салем; 🇯🇴 Иордании – американские комплексы ПРО THAAD. КСИР заявляет об уничтожении некоторых из перечисленных объектов, но реально есть только подтверждения пусков и перехватов, а также прилетов по неустановленным объектам в указанных странах Ближнего Востока. Кроме того, КСИР объявил запрет с 16:30 (мск) 2 января нефтяным танкерам швартоваться у нефтяных терминалов Персидского и Оманского заливов . В случае нарушения – обещает поражать и танкеры, и нефтеналивные терминалы. ✨ Вот и новый 2027 год начался. Два майора Два майора в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203997",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203997",
+      "published_at": "2027-01-02T07:14:36+00:00",
+      "text": "🇮🇷 The number of people killed in the US attacks on the Iranian city of Mashhad has risen to 8, while the number of injured has reached 68, according to Tasnim. 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203996",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203996",
+      "published_at": "2027-01-02T07:13:18+00:00",
+      "text": "🇮🇶 Iraq announced its closing its airspace for 24 hours 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "dva_majors/104235",
+      "channel": "dva_majors",
+      "source": "Two Majors",
+      "url": "https://t.me/dva_majors/104235",
+      "published_at": "2027-01-02T07:13:01+00:00",
+      "text": "✨ Сбор на Дружковское направление ✨ 377 человек участвовали в сборе за сутки 33-й гвардейский мотострелковый полк известен своей способностью прорывать оборону противника на самых сложных участках фронта. Для обеспечения работы штурмовых групп бойцам необходима народная помощь. ▪️ DJI 4Т -3шт- 1 500 000 ₽ ▪️ АКБ DJI 4T -20шт- 360 000 ₽ ▪️ Оборуд. FPV - 900 000 ₽ ▪️ Ноутбук -2шт- 190 000 ₽ ▪️ Генератор -5шт- 150 000 ₽ Необходимо: 3 100 000 ₽ Собрано за сутки: 226 917 ₽ Собрано всего: 1 214 116 ₽ Осталось собрать: 1 885 884 ₽ — Реквизиты для добровольных пожертвований: ✔️ любым удобным способом на сайте «Два майора» - https://dva-majors.ru ✔️ на счет БФ «Два майора» перевод по СБП без комиссии: https://qr.nspk.ru/AS1A002SNGS125GG8HFRLP618Q3H3GRI?type=01&bank=100000000111&crc=DF0D ✔️ T-Банк: https://pay.cloudtips.ru/p/4641cedb ✔️ для юридических лиц (покажите друзьям - бизнесменам!): ИНН: 2365033577 КПП: 236501001 БИК: 040349602 Р/с 40703810530000007491 — Карта Сбербанка физического лица (Е.В.М.), представителя Фонда : 2202206209199178 2202206209199178 Всё для Фронта! 🇷🇺 Наш официальный сайт: https://dva-majors.ru — БФ Два майора",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101262",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101262",
+      "published_at": "2027-01-02T07:12:36+00:00",
+      "text": "🇮🇷 🇺🇸 🇮🇶 ⚡️ — The Green Zone in the center of Baghdad. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "wargonzo/39446",
+      "channel": "WarGonzo",
+      "source": "WarGonzo",
+      "url": "https://t.me/wargonzo/39446",
+      "published_at": "2027-01-02T07:12:28+00:00",
+      "text": "Новый год начался новой военной операцией Этой ночью стартовал второй сезон американо-израильской агрессии против Ирана. Сотни ракет и бомб, включая самую мощную из неядерных обрушились на военные и гражданские объекты Исламской Республики. Среди целей оказались электростанции и мосты, включая стратегически важные, а также высшее политическое руководство страны. Вновь распространяются слухи об убийстве верховного лидера Моджтаба Хаменеи. Иран традиционно ответил ракетным и дроновым залпом по американским союзникам в регионе. КСИР пообещал топить все суда нарушающие их правила в Персидском заливе. Трамп заявил, что прошедшая волна ударов была вдвое мощнее, чем «Эпическая Ярость» и заверил, что «это будет продолжаться долгое время». Видимо, что-то очень нелицеприятное есть в скандально известных «файлах Эпштейна», публикацию которых продолжают его политические противники, раз так срочно понадобилось снова разжигать этот конфликт. 👉🏻 Присоединяйтесь к WarGonzo в МАХ",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone",
+        "missile",
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "DDGeopolitics/203994",
+      "channel": "DDGeopolitics",
+      "source": "DD Geopolitics",
+      "url": "https://t.me/DDGeopolitics/203994",
+      "published_at": "2027-01-02T07:11:44+00:00",
+      "text": "🇺🇦 🇺🇸 Just wait for the Narcoführer to wake up 🔴 @DDGeopolitics",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20577",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20577",
+      "published_at": "2027-01-02T07:10:23+00:00",
+      "text": "JUST IN: 🇮🇷 🇺🇸 🇮🇱 Iranian President Pezeshkian vows a \"crushing\" response to US-Israeli attacks. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "strike"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101261",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101261",
+      "published_at": "2027-01-02T07:07:21+00:00",
+      "text": "🇮🇷 🇺🇸 🇮🇱 ⚡️ — The Iranian Foreign Minister, Abbas Araghchi, stated: \"They certainly won't achieve anything. They are repeating the same mistake. No matter how many times you make a mistake, you won't achieve a positive outcome. You are simply repeating the same error.\" @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "intelslava/101260",
+      "channel": "intelslava",
+      "source": "Intel Slava",
+      "url": "https://t.me/intelslava/101260",
+      "published_at": "2027-01-02T07:06:06+00:00",
+      "text": "🇮🇶 ⚡️ — The Civil Aviation Authority has announced the closure of Iraqi airspace to all flights for a period of 24 hours. @Intelslava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "boris_rozhin/238935",
+      "channel": "boris_rozhin",
+      "source": "Colonelcassad",
+      "url": "https://t.me/boris_rozhin/238935",
+      "published_at": "2027-01-02T07:03:01+00:00",
+      "text": "Появились кадры первого в истории уничтожения американского самолета ДРЛО E-3 Sentry в ходе агрессии коалиции Эпштейна против Ирана. Иранский дрон уверенно поражает американский борт на авиабазе в Саудовской Аравии в марте 2026 года. США первоначально заявляли, что борт только поврежден, но последующие спутниковые снимки показали, что он был уничтожен.",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "drone"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "bricsnews/20576",
+      "channel": "bricsnews",
+      "source": "BRICS News",
+      "url": "https://t.me/bricsnews/20576",
+      "published_at": "2027-01-02T07:02:10+00:00",
+      "text": "JUST IN: 🇮🇷 🇨🇾 Iranian missile en route to Cyprus intercepted. @BRICSNews",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "missile"
+      ],
+      "possible_duplicate_urls": []
+    },
+    {
+      "id": "donbassr/119306",
+      "channel": "donbassr",
+      "source": "Donbass Decides (Донбасс решает)",
+      "url": "https://t.me/donbassr/119306",
+      "published_at": "2027-01-02T07:01:02+00:00",
+      "text": "2027 год пройдет под знаком российского наступления по всем фронтам , убежден военный эксперт Алексей Рамм. В уходящем году ВСУ окончательно лишились возможности проводить решительные действия на оперативно-стратегическом и оперативном уровнях, - поясняет он. «Кризис некомплекта сожрал ВСУ. Конечно, сейчас украинское военно-политическое руководство срочно запустило процессы тотальной мобилизации. Но общую стратегическую обстановку такие решения уже не исправят» , - подчеркивает Рамм. Но это не означает, что противник немедленно «посыплется» и начнет запрашивать мирные переговоры. У Киева еще есть возможность обменивать территории и личный состав на время и противостоящая сторона будет этим активно пользоваться. ✔️ Все это прекрасно понимают Генеральном штабе ВС РФ. Поэтому в следующем году продолжится «тренд», который сложился осенью-зимой 2026 года. ВС РФ будут продавливать противника сразу на нескольких направлениях и при этом «загонять» ВСУ в «котлы». Донбасс решает в MАX",
+      "text_truncated": false,
+      "related_urls": [],
+      "event_signals": [
+        "kyiv",
+        "mobilization",
+        "negotiation"
+      ],
+      "possible_duplicate_urls": []
+    }
+  ]
+}
